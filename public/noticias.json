@@ -2,9 +2,49 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-11-28T12:00:44.000Z",
+  "updatedAt": "2026-11-28T17:01:47.519Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "tesouro-direto-recorde-outubro-2026-11-28",
+      "date": "2026-11-28",
+      "category": "ECONOMIA",
+      "title": "TESOURO DIRETO REGISTRA RECORDE DE VENDAS PARA OUTUBRO, COM R$ 10,56 BILHÕES",
+      "subtitle": "Balanço divulgado em 27 de novembro mostra captação líquida de R$ 2,87 bilhões e quase quatro milhões de investidores ativos.",
+      "facts": "O Tesouro Nacional divulgou em 27 de novembro de 2026 o balanço das aplicações no Tesouro Direto no Brasil referentes a outubro: R$ 10,56 bilhões em cerca de 1,22 milhão de operações, segundo o Ministério da Fazenda. Foi o melhor resultado para um mês de outubro desde o início do programa, conforme a Agência Brasil. Os resgates e vencimentos atingiram R$ 7,69 bilhões, deixando uma emissão líquida de R$ 2,87 bilhões, de acordo com o Tesouro. Aplicações de até R$ 1 mil responderam por 58,4% das operações, e os títulos vinculados à taxa do Sistema Especial de Liquidação e de Custódia (Selic) concentraram 48,4% do valor vendido.",
+      "analysis": "O volume de aplicações mostra a relevância dos títulos públicos na carteira dos investidores individuais. A participação das operações de pequeno valor indica que o programa não se limita a grandes aportes, embora não revele a distribuição da riqueza investida. Para o governo, a emissão líquida positiva representa ingresso de recursos por esse canal de financiamento; para os poupadores, a escolha entre títulos prefixados, pós-fixados e ligados à inflação depende do prazo e da necessidade de liquidez.",
+      "counterpoint": "O recorde é específico para outubro, não para todos os meses da série. Vendas brutas não equivalem à captação líquida nem demonstram, isoladamente, redução da dívida pública. A rentabilidade de títulos vendidos antes do vencimento pode variar com os preços de mercado; o volume de compras não garante retorno futuro.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/investimentos-no-tesouro-direto-somam-r-10-56-bilhoes-em-outubro-aponta-balanco-divulgado-nesta-sexta-feira"
+        },
+        {
+          "name": "Tesouro Transparente — Balanço de outubro de 2026",
+          "url": "https://www.tesourotransparente.gov.br/publicacoes/balanco-do-tesouro-direto-btd/2026/10"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/vendas-do-tesouro-direto-registram-melhor-outubro-da-historia"
+        }
+      ],
+      "en": {
+        "category": "ECONOMY",
+        "title": "BRAZIL'S TESOURO DIRETO POSTS RECORD OCTOBER SALES OF R$10.56 BILLION",
+        "subtitle": "The November 27 report shows net issuance of R$2.87 billion and nearly four million active investors.",
+        "facts": "On November 27, 2026, Brazil's National Treasury released October figures for its retail government bond program, Tesouro Direto: R$10.56 billion across about 1.22 million transactions, according to the Finance Ministry. It was the strongest October since the program began, Agência Brasil reported. Redemptions and maturities totaled R$7.69 billion, leaving net issuance of R$2.87 billion, according to the Treasury. Investments of up to R$1,000 accounted for 58.4% of transactions, and bonds linked to the benchmark rate of the Special System for Settlement and Custody (Selic) represented 48.4% of sales value.",
+        "analysis": "Investment volumes show the importance of government bonds in individual investors' portfolios. The share of small transactions indicates that the program is not limited to large investments, although it does not reveal the distribution of invested wealth. For the government, positive net issuance means an inflow through this funding channel; for savers, choosing between fixed-rate, floating-rate and inflation-linked bonds depends on investment horizons and liquidity needs.",
+        "counterpoint": "The record applies specifically to October, not every month in the series. Gross sales are not equivalent to net issuance and do not by themselves demonstrate a reduction in public debt. Returns on bonds sold before maturity can vary with market prices; purchase volumes do not guarantee future returns."
+      },
+      "es": {
+        "category": "ECONOMÍA",
+        "title": "TESOURO DIRETO DE BRASIL REGISTRA VENTAS RÉCORD EN OCTUBRE POR 10.560 MILLONES DE REALES",
+        "subtitle": "El informe del 27 de noviembre muestra una emisión neta de 2.870 millones de reales y casi cuatro millones de inversores activos.",
+        "facts": "El Tesoro Nacional de Brasil divulgó el 27 de noviembre de 2026 el balance de octubre de su programa de bonos públicos para particulares, Tesouro Direto: 10.560 millones de reales en unos 1,22 millones de operaciones, según el Ministerio de Hacienda. Fue el mejor octubre desde el inicio del programa, informó Agência Brasil. Los rescates y vencimientos sumaron 7.690 millones de reales, dejando una emisión neta de 2.870 millones, según el Tesoro. Las inversiones de hasta 1.000 reales representaron el 58,4% de las operaciones, y los bonos vinculados al tipo de referencia del Sistema Especial de Liquidación y Custodia (Selic) concentraron el 48,4% del valor vendido.",
+        "analysis": "El volumen invertido muestra la importancia de los bonos públicos en las carteras de los inversores particulares. La proporción de operaciones pequeñas indica que el programa no se limita a grandes inversiones, aunque no revela la distribución del patrimonio invertido. Para el Gobierno, la emisión neta positiva representa una entrada de recursos por esta vía de financiación; para los ahorradores, la elección entre bonos a tipo fijo, variable o ligados a la inflación depende del plazo y de las necesidades de liquidez.",
+        "counterpoint": "El récord corresponde específicamente a octubre, no a todos los meses de la serie. Las ventas brutas no equivalen a la emisión neta ni demuestran por sí solas una reducción de la deuda pública. La rentabilidad de los bonos vendidos antes del vencimiento puede variar con los precios de mercado; el volumen de compras no garantiza rendimientos futuros."
+      }
+    },
     {
       "id": "fgv-confianca-servicos-novembro-2026-11-27",
       "date": "2026-11-27",
