@@ -2,9 +2,45 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-11-28T17:01:47.519Z",
+  "updatedAt": "2026-11-29T13:59:01.050Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "governo-central-superavit-primario-outubro-2026-11-27",
+      "date": "2026-11-29",
+      "category": "ECONOMIA",
+      "title": "GOVERNO CENTRAL TEM SUPERÁVIT PRIMÁRIO DE R$ 52,3 BILHÕES EM OUTUBRO",
+      "subtitle": "Resultado supera a expectativa do mercado, mas as contas acumulam déficit de R$ 37,9 bilhões no ano.",
+      "facts": "O Tesouro Nacional divulgou em 27 de novembro de 2026, em Brasília, um saldo primário positivo de R$ 52,3 bilhões nas contas do Governo Central em outubro. Segundo o Ministério da Fazenda, o saldo de outubro de 2025 foi de R$ 36,6 bilhões, enquanto a expectativa mediana para outubro de 2026 era de R$ 43,4 bilhões. O Tesouro informou que, descontada a inflação, a receita líquida avançou 5,6% e a despesa recuou 0,2% na comparação anual. Entre janeiro e outubro, o déficit primário somou R$ 37,9 bilhões.",
+      "analysis": "O desempenho mensal reduz a necessidade de financiamento associada às despesas primárias e melhora o saldo acumulado. Para contribuintes e investidores, a evolução das receitas e despesas ajuda a avaliar a trajetória fiscal e a capacidade de financiar serviços públicos.",
+      "counterpoint": "Um mês positivo não garante equilíbrio no encerramento do exercício. O resultado primário exclui juros da dívida pública e, portanto, não demonstra por si só uma redução do endividamento.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/governo-central-registra-superavit-primario-de-r-52-3-bilhoes-em-outubro"
+        },
+        {
+          "name": "Tesouro Transparente",
+          "url": "https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn/2026/10"
+        }
+      ],
+      "en": {
+        "category": "ECONOMY",
+        "title": "BRAZIL'S CENTRAL GOVERNMENT POSTS R$52.3 BILLION PRIMARY SURPLUS IN OCTOBER",
+        "subtitle": "The result exceeds market expectations, but the year-to-date primary deficit stands at R$37.9 billion.",
+        "facts": "On November 27, 2026, in Brasília, Brazil's National Treasury reported an October central government primary surplus of R$52.3 billion. According to the Finance Ministry, the October 2025 surplus was R$36.6 billion, while the median forecast for October 2026 was R$43.4 billion. The Treasury reported that inflation-adjusted net revenue rose 5.6% and expenditure fell 0.2% year on year. The January–October primary deficit totaled R$37.9 billion.",
+        "analysis": "The monthly performance reduces financing needs associated with primary spending and improves the cumulative balance. For taxpayers and investors, revenue and expenditure trends help assess fiscal prospects and the ability to fund public services.",
+        "counterpoint": "One positive month does not guarantee a balanced fiscal year. The primary balance excludes interest on public debt and therefore does not by itself demonstrate a reduction in indebtedness."
+      },
+      "es": {
+        "category": "ECONOMÍA",
+        "title": "EL GOBIERNO CENTRAL DE BRASIL REGISTRA UN SUPERÁVIT PRIMARIO DE 52.300 MILLONES DE REALES EN OCTUBRE",
+        "subtitle": "El resultado supera las expectativas del mercado, pero el déficit primario acumulado alcanza 37.900 millones de reales.",
+        "facts": "El Tesoro Nacional de Brasil informó el 27 de noviembre de 2026, en Brasilia, de un superávit primario del Gobierno Central de 52.300 millones de reales en octubre. Según el Ministerio de Hacienda, el superávit de octubre de 2025 fue de 36.600 millones de reales y la previsión mediana para octubre de 2026 era de 43.400 millones. El Tesoro informó que los ingresos netos reales aumentaron un 5,6% y el gasto cayó un 0,2% interanual. El déficit primario de enero a octubre sumó 37.900 millones de reales.",
+        "analysis": "El resultado mensual reduce las necesidades de financiación asociadas al gasto primario y mejora el saldo acumulado. Para contribuyentes e inversores, la evolución de ingresos y gastos ayuda a evaluar las perspectivas fiscales y la capacidad de financiar servicios públicos.",
+        "counterpoint": "Un mes positivo no garantiza el equilibrio al cierre del ejercicio. El saldo primario excluye los intereses de la deuda pública y no demuestra por sí solo una reducción del endeudamiento."
+      }
+    },
     {
       "id": "tesouro-direto-recorde-outubro-2026-11-28",
       "date": "2026-11-28",
