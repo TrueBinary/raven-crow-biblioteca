@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": "lula-reafirma-expansao-pe-de-meia-universitario-2026-11-29",
+      "date": "2026-11-29",
+      "category": "EDUCAÇÃO",
+      "title": "LULA REAFIRMA COMPROMISSO DE AMPLIAR O PÉ-DE-MEIA UNIVERSITÁRIO",
+      "subtitle": "Presidente defendeu a ampliação do auxílio a estudantes de baixa renda em evento do Ministério da Educação em Brasília.",
+      "facts": "Em Brasília, neste domingo, 29 de novembro de 2026, o presidente Luiz Inácio Lula da Silva reafirmou a intenção de universalizar o Pé-de-Meia Universitário para estudantes de baixa renda das universidades federais. Segundo a Agência Brasil, a declaração ocorreu em evento pelos 96 anos do Ministério da Educação (MEC). Em 4 de novembro, a Secretaria de Comunicação Social informou que o desenho do benefício previa R$ 700 mensais e outros R$ 250 em poupança, com implementação prevista para 2027.",
+      "analysis": "O auxílio pode reduzir a pressão financeira sobre estudantes que precisam conciliar graduação e trabalho. A ampliação também exige previsão orçamentária e critérios transparentes de elegibilidade.",
+      "counterpoint": "A declaração presidencial não equivale à regulamentação ou ao início dos pagamentos. O alcance definitivo, o custo total e o calendário dependem das regras e dos recursos aprovados.",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/lula-diz-que-continuara-investir-em-educacao-no-quarto-mandato"
+        },
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/leonardo-barchini-201cestamos-comprometidos-a-expandir-o-pe-de-meia-para-todos-os-estudantes-da-rede-publica201d/"
+        }
+      ],
+      "en": {
+        "category": "EDUCATION",
+        "title": "LULA REAFFIRMS PLEDGE TO EXPAND UNIVERSITY STUDENT AID",
+        "subtitle": "The president advocated expanding aid for low-income students at an Education Ministry event in Brasília.",
+        "facts": "In Brasília on Sunday, November 29, 2026, President Luiz Inácio Lula da Silva reaffirmed his intention to extend the Pé-de-Meia Universitário program to all eligible low-income students at federal universities. According to Agência Brasil, he spoke at an event marking the Education Ministry's 96th anniversary. On November 4, the government's Social Communication Secretariat said the proposed benefit included R$700 monthly and another R$250 in savings, with implementation planned for 2027.",
+        "analysis": "The aid could ease financial pressure on students balancing university and employment. Expansion also requires budget allocations and transparent eligibility criteria.",
+        "counterpoint": "The presidential statement does not constitute regulation or the start of payments. Final coverage, total cost and timing depend on approved rules and funding.",
+        "slug": "lula-reaffirms-pledge-to-expand-university-student-aid-2026-11-29"
+      },
+      "es": {
+        "category": "EDUCACIÓN",
+        "title": "LULA REAFIRMA SU COMPROMISO DE AMPLIAR EL PÉ-DE-MEIA UNIVERSITARIO",
+        "subtitle": "El presidente defendió ampliar la ayuda a estudiantes de bajos ingresos en un acto del Ministerio de Educación en Brasilia.",
+        "facts": "En Brasilia, este domingo 29 de noviembre de 2026, el presidente Luiz Inácio Lula da Silva reafirmó su intención de universalizar el programa Pé-de-Meia Universitario para estudiantes de bajos ingresos de universidades federales. Según Agência Brasil, habló en un acto por los 96 años del Ministerio de Educación (MEC). El 4 de noviembre, la Secretaría de Comunicación Social informó que la propuesta contemplaba 700 reales mensuales y otros 250 en ahorros, con implementación prevista para 2027.",
+        "analysis": "La ayuda podría aliviar la presión económica de estudiantes que compaginan estudios y trabajo. La ampliación también requiere recursos presupuestarios y criterios transparentes de elegibilidad.",
+        "counterpoint": "La declaración presidencial no equivale a la reglamentación ni al inicio de los pagos. La cobertura definitiva, el costo total y el calendario dependen de las normas y los recursos aprobados.",
+        "slug": "lula-reafirma-su-compromiso-de-ampliar-el-pe-de-meia-universitario-2026-11-29"
+      },
+      "firstSeen": "2026-11-29T21:57:39.000Z"
+    },
+    {
       "id": "enade-18-areas-graduacao-2026-11-29",
       "date": "2026-11-29",
       "category": "EDUCAÇÃO",
