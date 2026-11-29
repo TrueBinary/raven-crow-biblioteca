@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": "enade-18-areas-graduacao-2026-11-29",
+      "date": "2026-11-29",
+      "category": "EDUCAÇÃO",
+      "title": "ENADE AVALIA CONCLUINTES DE 18 ÁREAS DA GRADUAÇÃO NESTE DOMINGO",
+      "subtitle": "Exame nacional reúne bacharelados e cursos tecnológicos; ausência injustificada impede a colação de grau.",
+      "facts": "Neste domingo, 29 de novembro de 2026, o Brasil realiza o Exame Nacional de Desempenho dos Estudantes (Enade) para concluintes de bacharelados e cursos superiores de tecnologia. Segundo a Agência Brasil, são 18 áreas avaliadas em todos os estados e no Distrito Federal. O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) estabeleceu quatro horas de prova, das 13h30 às 17h30, no horário de Brasília. Entre as áreas estão engenharia, computação e gestão ambiental.",
+      "analysis": "A avaliação fornece informações sobre a formação universitária e permite identificar lacunas nos cursos. Para os concluintes habilitados, a regularidade no exame tem consequência imediata: a ausência sem justificativa impede a colação de grau.",
+      "counterpoint": "O exame não mede sozinho toda a qualidade de uma instituição. A participação e os resultados efetivos ainda precisam ser divulgados; o cronograma não comprova a presença de todos os inscritos.",
+      "sources": [
+        {
+          "name": "Inep",
+          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enade/enade-2026-concluintes-cursos-de-bacharelado-e-superiores-de-tecnologia-fazem-o-enade-neste-domingo-29-de-novembro"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/enade-universitarios-de-18-areas-da-graduacao-fazem-prova-nesta-tarde"
+        }
+      ],
+      "en": {
+        "category": "EDUCATION",
+        "title": "BRAZIL'S ENADE EXAM ASSESSES GRADUATING STUDENTS IN 18 FIELDS ON SUNDAY",
+        "subtitle": "The national exam covers bachelor's and technology programs; unjustified absence prevents graduation.",
+        "facts": "On Sunday, November 29, 2026, Brazil is holding its National Student Performance Examination (Enade) for graduating students in bachelor's and higher technology programs. According to Agência Brasil, 18 fields are covered across all states and the Federal District. The National Institute for Educational Studies and Research Anísio Teixeira (Inep) scheduled four hours of testing, from 1:30 to 5:30 p.m. Brasília time. Fields include engineering, computing and environmental management.",
+        "analysis": "The assessment provides information about university education and helps identify gaps in programs. For eligible graduating students, compliance has an immediate consequence: unjustified absence prevents graduation.",
+        "counterpoint": "The exam alone cannot measure an institution's overall quality. Actual participation and results remain to be released; the schedule does not establish that every registered student attended.",
+        "slug": "brazil-s-enade-exam-assesses-graduating-students-in-18-fields-on-sunday-2026-11-29"
+      },
+      "es": {
+        "category": "EDUCACIÓN",
+        "title": "EL ENADE EVALÚA A ESTUDIANTES DE 18 ÁREAS UNIVERSITARIAS ESTE DOMINGO",
+        "subtitle": "El examen nacional abarca grados y carreras tecnológicas; la ausencia injustificada impide graduarse.",
+        "facts": "Este domingo, 29 de noviembre de 2026, Brasil realiza el Examen Nacional de Desempeño de los Estudiantes (Enade) para alumnos que finalizan grados y carreras superiores de tecnología. Según Agência Brasil, se evalúan 18 áreas en todos los estados y el Distrito Federal. El Instituto Nacional de Estudios e Investigaciones Educativas Anísio Teixeira (Inep) programó cuatro horas de examen, de 13:30 a 17:30, hora de Brasilia. Entre las áreas figuran ingeniería, informática y gestión ambiental.",
+        "analysis": "La evaluación aporta información sobre la formación universitaria y permite detectar carencias en los programas. Para los estudiantes habilitados que terminan sus carreras, la regularidad tiene una consecuencia inmediata: la ausencia injustificada impide graduarse.",
+        "counterpoint": "El examen por sí solo no mide toda la calidad de una institución. La participación efectiva y los resultados aún deben publicarse; el calendario no demuestra que todos los inscritos hayan asistido.",
+        "slug": "el-enade-evalua-a-estudiantes-de-18-areas-universitarias-este-domingo-2026-11-29"
+      },
+      "firstSeen": "2026-11-29T19:04:26.000Z"
+    },
+    {
       "id": "alcantara-novo-teste-sebit-2026-11-29",
       "date": "2026-11-29",
       "category": "CIÊNCIA",
