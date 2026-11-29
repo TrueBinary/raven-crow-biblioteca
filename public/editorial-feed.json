@@ -1,6 +1,49 @@
 {
   "articles": [
     {
+      "id": "ibge-divulgacao-pib-terceiro-trimestre-2026-12-02",
+      "date": "2026-11-29",
+      "category": "ECONOMIA",
+      "title": "IBGE DIVULGA PIB DO TERCEIRO TRIMESTRE NA QUARTA-FEIRA",
+      "subtitle": "Resultado de julho a setembro será divulgado em 2 de dezembro, após revisão para baixo da previsão anual de crescimento.",
+      "facts": "O Instituto Brasileiro de Geografia e Estatística (IBGE) prevê divulgar em 2 de dezembro de 2026 o Produto Interno Bruto (PIB) brasileiro de julho a setembro. A agenda econômica publicada pelo UOL em 29 de novembro destaca a divulgação em meio à desaceleração da atividade. Segundo o UOL, a economia cresceu 0,5% no segundo trimestre ante o anterior; o Ministério da Fazenda reduziu sua previsão anual de crescimento de 2% para 1,9%, conforme noticiado pela CNN Brasil em 23 de novembro.",
+      "analysis": "O resultado permitirá avaliar a evolução da produção e da demanda antes do encerramento do ano. Empresas e trabalhadores podem acompanhar os componentes setoriais para entender se a desaceleração é disseminada ou concentrada.",
+      "counterpoint": "A data prevista não antecipa o resultado. Projeções anuais e indicadores antecedentes não substituem as contas nacionais, e os dados trimestrais podem ser revisados.",
+      "sources": [
+        {
+          "name": "IBGE",
+          "url": "https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais/9300-contas-nacionaistrimestrais"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/colunas/pra-comecar-a-semana/2026/11/29/semana-tem-pib-cupula-do-mercosul-penas-do-8-de-janeiro-no-stf-e-decisoes-no-futebol.htm"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-reduz-previsao-de-crescimento-do-pib-para-19-em-2026/"
+        }
+      ],
+      "en": {
+        "category": "ECONOMY",
+        "title": "IBGE TO RELEASE THIRD-QUARTER GDP ON WEDNESDAY",
+        "subtitle": "July–September figures are due December 2 after the annual growth forecast was revised downward.",
+        "facts": "The Brazilian Institute of Geography and Statistics (IBGE) plans to release Brazil's gross domestic product (GDP) for July–September on December 2, 2026. UOL's November 29 economic calendar highlights the release amid slowing activity. According to UOL, the economy grew 0.5% in the second quarter from the previous quarter; the Finance Ministry lowered its annual growth forecast from 2% to 1.9%, as CNN Brasil reported on November 23.",
+        "analysis": "The release will help assess output and demand before year-end. Businesses and workers can examine sectoral components to determine whether the slowdown is widespread or concentrated.",
+        "counterpoint": "The scheduled date does not predict the result. Annual forecasts and leading indicators cannot replace national accounts, and quarterly figures may be revised.",
+        "slug": "ibge-to-release-third-quarter-gdp-on-wednesday-2026-12-02"
+      },
+      "es": {
+        "category": "ECONOMÍA",
+        "title": "EL IBGE PUBLICARÁ EL PIB DEL TERCER TRIMESTRE EL MIÉRCOLES",
+        "subtitle": "Los datos de julio a septiembre se divulgarán el 2 de diciembre tras una revisión a la baja de la previsión anual de crecimiento.",
+        "facts": "El Instituto Brasileño de Geografía y Estadística (IBGE) prevé divulgar el 2 de diciembre de 2026 el producto interno bruto (PIB) de Brasil correspondiente a julio-septiembre. La agenda económica de UOL del 29 de noviembre destaca la publicación en un contexto de desaceleración. Según UOL, la economía creció un 0,5% en el segundo trimestre respecto al anterior; el Ministerio de Hacienda redujo su previsión anual de crecimiento del 2% al 1,9%, según informó CNN Brasil el 23 de noviembre.",
+        "analysis": "El resultado permitirá evaluar la producción y la demanda antes del cierre del año. Empresas y trabajadores podrán examinar los componentes sectoriales para determinar si la desaceleración es generalizada o concentrada.",
+        "counterpoint": "La fecha prevista no anticipa el resultado. Las previsiones anuales y los indicadores adelantados no sustituyen las cuentas nacionales, y los datos trimestrales pueden revisarse.",
+        "slug": "el-ibge-publicara-el-pib-del-tercer-trimestre-el-miercoles-2026-12-02"
+      },
+      "firstSeen": "2026-11-29T23:04:08.000Z"
+    },
+    {
       "id": "lula-reafirma-expansao-pe-de-meia-universitario-2026-11-29",
       "date": "2026-11-29",
       "category": "EDUCAÇÃO",
