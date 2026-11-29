@@ -2,9 +2,49 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-11-29T13:59:01.050Z",
+  "updatedAt": "2026-11-29T15:02:49.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "alcantara-novo-teste-sebit-2026-11-29",
+      "date": "2026-11-29",
+      "category": "CIÊNCIA",
+      "title": "ALCÂNTARA TEM NOVO TESTE DE FOGUETE SUL-COREANO PREVISTO PARA ESTE DOMINGO",
+      "subtitle": "Voo experimental do SEBIT no Maranhão depende das condições operacionais e meteorológicas.",
+      "facts": "A empresa sul-coreana Innospace tem um novo voo experimental do SEBIT previsto para 29 de novembro de 2026, no Centro de Lançamento de Alcântara, no Maranhão. A Agência Espacial Brasileira (AEB) informa que a janela operacional termina em 11 de dezembro e que o veículo mede 8,7 metros. Segundo a Folha de S.Paulo, a previsão para este domingo é de lançamento às 14h30, no horário de Brasília. O teste anterior, em agosto, foi encerrado após um desvio de trajetória, sem feridos ou danos materiais, conforme a AEB.",
+      "analysis": "A operação oferece à empresa uma oportunidade de avaliar as mudanças realizadas desde o teste anterior e pode ampliar a experiência brasileira na prestação de serviços espaciais comerciais. Pesquisadores e empresas poderão se beneficiar de futuras oportunidades de experimentação suborbital.",
+      "counterpoint": "A previsão não equivale à confirmação da decolagem ou do sucesso da missão. O voo depende das avaliações de segurança, do clima e da prontidão técnica. Um teste suborbital também não demonstra capacidade de colocar satélites em órbita.",
+      "sources": [
+        {
+          "name": "Agência Espacial Brasileira",
+          "url": "https://www.gov.br/aeb/pt-br/assuntos/noticias/innospace-confirma-janela-de-lancamento-para-proximo-voo-de-teste-do-sebit"
+        },
+        {
+          "name": "Agência Espacial Brasileira — teste anterior",
+          "url": "https://www.gov.br/aeb/pt-br/assuntos/noticias/innospace-realiza-primeiro-voo-de-teste-do-foguete-suborbital-sebit-no-cla/"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/ciencia/2026/11/alcantara-ma-deve-ter-lancamento-de-foguete-sul-coreano-neste-domingo-29.shtml"
+        }
+      ],
+      "en": {
+        "category": "SCIENCE",
+        "title": "NEW SOUTH KOREAN ROCKET TEST SCHEDULED FOR SUNDAY AT ALCÂNTARA",
+        "subtitle": "The SEBIT experimental flight in Maranhão depends on weather and operational conditions.",
+        "facts": "South Korean company Innospace has scheduled another SEBIT experimental flight for November 29, 2026, at the Alcântara Launch Center in Maranhão, Brazil. The Brazilian Space Agency (AEB) says the launch window ends on December 11 and the vehicle is 8.7 meters long. Folha de S.Paulo reports a planned launch at 2:30 p.m. Brasília time on Sunday. The previous test in August was terminated after a trajectory deviation, with no injuries or property damage, according to AEB.",
+        "analysis": "The operation gives the company an opportunity to assess changes made since the previous test and could expand Brazil's experience in commercial space services. Researchers and businesses may benefit from future suborbital experimentation opportunities.",
+        "counterpoint": "A scheduled launch is not confirmation of liftoff or mission success. The flight depends on safety assessments, weather and technical readiness. A suborbital test also does not demonstrate the ability to place satellites in orbit."
+      },
+      "es": {
+        "category": "CIENCIA",
+        "title": "ALCÂNTARA PREVÉ UNA NUEVA PRUEBA DE UN COHETE SURCOREANO ESTE DOMINGO",
+        "subtitle": "El vuelo experimental del SEBIT en Maranhão depende de las condiciones meteorológicas y operativas.",
+        "facts": "La empresa surcoreana Innospace tiene previsto otro vuelo experimental del SEBIT para el 29 de noviembre de 2026 en el Centro de Lanzamiento de Alcântara, en Maranhão, Brasil. La Agencia Espacial Brasileña (AEB) informa que la ventana operativa termina el 11 de diciembre y que el vehículo mide 8,7 metros. Según Folha de S.Paulo, el lanzamiento está previsto para las 14:30, hora de Brasilia, este domingo. La prueba anterior, en agosto, terminó tras una desviación de trayectoria, sin heridos ni daños materiales, según la AEB.",
+        "analysis": "La operación ofrece a la empresa una oportunidad de evaluar los cambios realizados desde la prueba anterior y podría ampliar la experiencia brasileña en servicios espaciales comerciales. Investigadores y empresas podrían beneficiarse de futuras oportunidades de experimentación suborbital.",
+        "counterpoint": "La previsión no confirma el despegue ni el éxito de la misión. El vuelo depende de las evaluaciones de seguridad, del clima y de la preparación técnica. Una prueba suborbital tampoco demuestra capacidad para colocar satélites en órbita."
+      }
+    },
     {
       "id": "governo-central-superavit-primario-outubro-2026-11-27",
       "date": "2026-11-29",
