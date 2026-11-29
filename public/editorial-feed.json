@@ -405,6 +405,44 @@
       "firstSeen": "2026-11-27T03:56:31-03:00"
     },
     {
+      "id": "brasil-deficit-contas-externas-outubro-2026-11-26",
+      "date": "2026-11-26",
+      "category": "ECONOMIA",
+      "title": "BRASIL REGISTRA DÉFICIT DE US$ 4 BILHÕES NAS CONTAS EXTERNAS EM OUTUBRO",
+      "subtitle": "Saldo negativo em 12 meses chegou a US$ 60,6 bilhões, apesar da melhora comercial.",
+      "facts": "O Banco Central do Brasil divulgou em 26 de novembro de 2026 as estatísticas externas de outubro, com déficit em transações correntes de US$ 4 bilhões, igual ao de outubro de 2025. Segundo a instituição, o saldo negativo em 12 meses atingiu US$ 60,6 bilhões, ou 2,34% do Produto Interno Bruto (PIB). O superávit comercial alcançou US$ 8,5 bilhões, mas os déficits de serviços e renda primária aumentaram. O investimento direto no país teve ingresso líquido de US$ 9,1 bilhões.",
+      "analysis": "A melhora das exportações não bastou para eliminar o desequilíbrio das transações correntes. Empresas importadoras e exportadoras devem acompanhar as condições de financiamento externo e o câmbio, enquanto a composição dos investimentos ajuda a avaliar a capacidade de financiar o déficit.",
+      "counterpoint": "O déficit externo não equivale ao déficit fiscal do governo nem implica automaticamente uma crise cambial. O investimento direto superou o déficit mensal, mas os fluxos futuros podem variar e um único mês não determina a trajetória do câmbio.",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/contas-externas-tem-deficit-de-us-4-bilhoes-em-outubro"
+        },
+        {
+          "name": "UOL Economia",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/11/26/deficit-externo-do-brasil-fica-em-us-4-bilhoes-em-outubro-diz-bc.ghtm"
+        }
+      ],
+      "en": {
+        "category": "ECONOMY",
+        "title": "BRAZIL POSTS US$4 BILLION CURRENT ACCOUNT DEFICIT IN OCTOBER",
+        "subtitle": "The 12-month deficit reached US$60.6 billion despite an improved trade balance.",
+        "facts": "On November 26, 2026, Brazil's central bank released October external sector statistics showing a US$4 billion current account deficit, unchanged from October 2025. According to the bank, the 12-month deficit reached US$60.6 billion, or 2.34% of gross domestic product (GDP). The trade surplus reached US$8.5 billion, but deficits in services and primary income increased. Net direct investment inflows reached US$9.1 billion.",
+        "analysis": "Stronger exports were insufficient to eliminate the current account imbalance. Importers and exporters should monitor external financing conditions and exchange rates, while the composition of investment helps assess the ability to finance the deficit.",
+        "counterpoint": "The external deficit is not the government's fiscal deficit and does not automatically imply a currency crisis. Direct investment exceeded the monthly deficit, but future flows may vary and one month does not determine exchange rate trends.",
+        "slug": "brazil-posts-us-4-billion-current-account-deficit-in-october-2026-11-26"
+      },
+      "es": {
+        "category": "ECONOMÍA",
+        "title": "BRASIL REGISTRA UN DÉFICIT DE US$ 4.000 MILLONES EN CUENTA CORRIENTE EN OCTUBRE",
+        "subtitle": "El déficit de doce meses alcanzó US$ 60.600 millones pese a la mejora comercial.",
+        "facts": "El Banco Central de Brasil publicó el 26 de noviembre de 2026 las estadísticas externas de octubre, con un déficit en cuenta corriente de US$ 4.000 millones, igual al de octubre de 2025. Según la institución, el déficit de doce meses alcanzó US$ 60.600 millones, equivalente al 2,34% del producto interno bruto (PIB). El superávit comercial llegó a US$ 8.500 millones, pero aumentaron los déficits de servicios y renta primaria. La inversión directa registró entradas netas de US$ 9.100 millones.",
+        "analysis": "La mejora de las exportaciones no bastó para eliminar el desequilibrio de la cuenta corriente. Importadores y exportadores deben vigilar las condiciones de financiación externa y el tipo de cambio, mientras la composición de las inversiones ayuda a evaluar la capacidad de financiar el déficit.",
+        "counterpoint": "El déficit externo no equivale al déficit fiscal del gobierno ni implica automáticamente una crisis cambiaria. La inversión directa superó el déficit mensual, pero los flujos futuros pueden variar y un solo mes no determina la evolución del tipo de cambio.",
+        "slug": "brasil-registra-un-deficit-de-us-4-000-millones-en-cuenta-corriente-en-octubre-2026-11-26"
+      }
+    },
+    {
       "id": "governo-bloqueia-3941-celulares-presidios-2026-11-26",
       "date": "2026-11-26",
       "category": "SEGURANÇA",
