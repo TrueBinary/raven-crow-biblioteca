@@ -2,9 +2,41 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-11-30T21:06:00.063Z",
+  "updatedAt": "2026-11-30T19:03:46-03:00",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "elac-agenda-digital-sao-paulo-2026-11-30",
+      "date": "2026-11-30",
+      "category": "TECNOLOGIA",
+      "title": "SÃO PAULO SEDIA CONFERÊNCIA REGIONAL SOBRE AGENDA DIGITAL",
+      "subtitle": "Encontro previsto de 30 de novembro a 3 de dezembro reúne autoridades para discutir inteligência artificial e conectividade.",
+      "facts": "A décima conferência ministerial eLAC está programada para ocorrer em São Paulo de 30 de novembro a 3 de dezembro de 2026, segundo comunicado do Serviço Federal de Processamento de Dados (Serpro) de 19 de novembro. A programação prevê representantes de 33 países e oito sessões, sob organização da Comissão Econômica para a América Latina e o Caribe (Cepal) e do Ministério da Ciência, Tecnologia e Inovação (MCTI). O Brasil deverá presidir o mecanismo regional até 2028.",
+      "analysis": "A cooperação pode facilitar a troca de experiências em serviços públicos digitais e ampliar a discussão sobre conectividade e inteligência artificial. Empresas e cidadãos podem ser afetados por futuras políticas nacionais decorrentes desse diálogo.",
+      "counterpoint": "O anúncio descreve a programação prevista, não comprova a presença efetiva de todas as delegações nem a aprovação final da agenda. A implementação dependerá das decisões e capacidades de cada país.",
+      "sources": [
+        {
+          "name": "Serpro",
+          "url": "https://www.serpro.gov.br/es/insights/serpro-elac"
+        }
+      ],
+      "en": {
+        "category": "TECHNOLOGY",
+        "title": "SÃO PAULO HOSTS REGIONAL DIGITAL AGENDA CONFERENCE",
+        "subtitle": "The meeting scheduled for November 30 to December 3 brings officials together to discuss artificial intelligence and connectivity.",
+        "facts": "The tenth eLAC ministerial conference is scheduled for São Paulo from November 30 to December 3, 2026, according to a November 19 announcement by Brazil's Federal Data Processing Service (Serpro). The program anticipates representatives from 33 countries and eight sessions, organized by the Economic Commission for Latin America and the Caribbean (ECLAC) and the Ministry of Science, Technology and Innovation (MCTI). Brazil is expected to chair the regional mechanism until 2028.",
+        "analysis": "Cooperation could facilitate exchanges on digital public services and broaden discussions about connectivity and artificial intelligence. Businesses and citizens may be affected by future national policies arising from this dialogue.",
+        "counterpoint": "The announcement describes the planned program; it does not establish actual attendance by every delegation or final adoption of the agenda. Implementation will depend on each country's decisions and capacity."
+      },
+      "es": {
+        "category": "TECNOLOGÍA",
+        "title": "SÃO PAULO ACOGE CONFERENCIA REGIONAL SOBRE LA AGENDA DIGITAL",
+        "subtitle": "La reunión prevista del 30 de noviembre al 3 de diciembre convoca a autoridades para debatir inteligencia artificial y conectividad.",
+        "facts": "La décima conferencia ministerial eLAC está prevista en São Paulo del 30 de noviembre al 3 de diciembre de 2026, según un comunicado del Servicio Federal de Procesamiento de Datos (Serpro) del 19 de noviembre. El programa contempla representantes de 33 países y ocho sesiones, organizadas por la Comisión Económica para América Latina y el Caribe (CEPAL) y el Ministerio de Ciencia, Tecnología e Innovación (MCTI). Brasil deberá presidir el mecanismo regional hasta 2028.",
+        "analysis": "La cooperación podría facilitar el intercambio de experiencias sobre servicios públicos digitales y ampliar el debate sobre conectividad e inteligencia artificial. Empresas y ciudadanos podrían verse afectados por futuras políticas nacionales derivadas del diálogo.",
+        "counterpoint": "El anuncio describe el programa previsto, no acredita la asistencia efectiva de todas las delegaciones ni la aprobación definitiva de la agenda. La implementación dependerá de las decisiones y capacidades de cada país."
+      }
+    },
     {
       "id": "brasil-recorde-demanda-eletrica-1082-gw-2026-11-25",
       "date": "2026-11-30",
