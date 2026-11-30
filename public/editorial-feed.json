@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "fazenda-revisa-projecao-ipca-53-2026-11-23",
+      "date": "2026-11-30",
+      "category": "ECONOMIA",
+      "title": "FAZENDA ELEVA PROJEÇÃO DE INFLAÇÃO DE 2026 PARA 5,3%",
+      "subtitle": "Boletim de novembro também eleva a estimativa de inflação de 2027 para 4,5%.",
+      "facts": "O Ministério da Fazenda revisou as projeções de inflação brasileira no Boletim Macrofiscal de 23 de novembro de 2026. Segundo a Secretaria de Política Econômica (SPE), a estimativa do Índice Nacional de Preços ao Consumidor Amplo (IPCA) passou de 4,9% para 5,3% em 2026 e de 3,8% para 4,5% em 2027. O documento aponta pressões cambiais, custos de energia e expectativas de inflação entre os fatores relevantes.",
+      "analysis": "A revisão sinaliza riscos para o poder de compra das famílias e para o custo do crédito. Empresas podem precisar ajustar seus orçamentos diante da perspectiva de preços mais elevados.",
+      "counterpoint": "As estimativas são condicionais, não resultados observados. Mudanças no câmbio, no petróleo e na atividade econômica podem alterar a trajetória dos preços.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda — Boletim Macrofiscal",
+          "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/boletim-macrofiscal/2026/2026-11-23_boletim_macrofiscal_vf4.pdf/%40%40download/file"
+        }
+      ],
+      "en": {
+        "category": "ECONOMY",
+        "title": "BRAZIL'S FINANCE MINISTRY RAISES 2026 INFLATION FORECAST TO 5.3%",
+        "subtitle": "The November bulletin also raises the 2027 inflation forecast to 4.5%.",
+        "facts": "Brazil's Finance Ministry revised its inflation forecasts in the macro-fiscal bulletin dated November 23, 2026. According to the Economic Policy Secretariat (SPE), projected Broad National Consumer Price Index (IPCA) inflation rose from 4.9% to 5.3% for 2026 and from 3.8% to 4.5% for 2027. The document identifies exchange-rate pressures, energy costs and inflation expectations as relevant factors.",
+        "analysis": "The revision signals risks to household purchasing power and borrowing costs. Businesses may need to adjust budgets in anticipation of higher prices.",
+        "counterpoint": "These are conditional forecasts, not observed outcomes. Changes in exchange rates, oil prices and economic activity may alter the price trajectory.",
+        "slug": "brazil-s-finance-ministry-raises-2026-inflation-forecast-to-5-3-2026-11-23"
+      },
+      "es": {
+        "category": "ECONOMÍA",
+        "title": "HACIENDA DE BRASIL ELEVA AL 5,3% LA PREVISIÓN DE INFLACIÓN PARA 2026",
+        "subtitle": "El boletín de noviembre también eleva al 4,5% la previsión de inflación para 2027.",
+        "facts": "El Ministerio de Hacienda de Brasil revisó sus previsiones de inflación en el boletín macrofiscal del 23 de noviembre de 2026. Según la Secretaría de Política Económica (SPE), la previsión del Índice Nacional de Precios al Consumidor Amplio (IPCA) pasó del 4,9% al 5,3% para 2026 y del 3,8% al 4,5% para 2027. El documento señala las presiones cambiarias, los costes energéticos y las expectativas de inflación como factores relevantes.",
+        "analysis": "La revisión señala riesgos para el poder adquisitivo de los hogares y el coste del crédito. Las empresas podrían necesitar ajustar sus presupuestos ante la perspectiva de precios más altos.",
+        "counterpoint": "Son previsiones condicionales, no resultados observados. Los cambios en el tipo de cambio, el petróleo y la actividad económica pueden modificar la trayectoria de los precios.",
+        "slug": "hacienda-de-brasil-eleva-al-5-3-la-prevision-de-inflacion-para-2026-2026-11-23"
+      },
+      "firstSeen": "2026-11-30T07:01:54.096Z"
+    },
+    {
       "id": "alcantara-sebit-2-voo-bem-sucedido-2026-11-29",
       "date": "2026-11-29",
       "category": "CIÊNCIA",
