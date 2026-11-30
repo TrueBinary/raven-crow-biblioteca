@@ -2,9 +2,41 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-11-30T12:59:02-03:00",
+  "updatedAt": "2026-11-30T16:59:28.009Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-acordo-congresso-postal-upaep-2030-2026-11-30",
+      "date": "2026-11-30",
+      "category": "ECONOMIA",
+      "title": "BRASIL PREPARA ACORDO PARA SEDIAR CONGRESSO POSTAL DE 2030",
+      "subtitle": "Ministério das Comunicações prevê assinatura em Montevidéu e estima participação de cerca de 130 representantes internacionais.",
+      "facts": "O Ministério das Comunicações anunciou em 30 de novembro de 2026 que o Brasil deverá firmar, em Montevidéu, um acordo com a União Postal das Américas, Espanha e Portugal (UPAEP) para organizar seu 26º Congresso, previsto para 2030 no Brasil. Segundo a pasta, a assinatura está prevista durante a reunião de 1º a 3 de dezembro de 2026, e o congresso deverá reunir cerca de 130 representantes internacionais. A escolha do Brasil como sede ocorreu em abril, em Cascais, Portugal.",
+      "analysis": "A organização do encontro oferece ao Brasil uma oportunidade de participar da definição de prioridades regionais para logística, comércio eletrônico internacional e modernização postal. Operadores e empresas que dependem de entregas internacionais poderão ser afetados pelas futuras diretrizes.",
+      "counterpoint": "A assinatura ainda estava prevista, e não confirmada como realizada, no corpo do comunicado de 30 de novembro. O acordo organizacional não implica mudanças imediatas em tarifas ou prazos de entrega.",
+      "sources": [
+        {
+          "name": "Ministério das Comunicações",
+          "url": "https://www.gov.br/mcom/pt-br/noticias/2026/novembro/brasil-formaliza-acordo-com-upaep-para-sediar-o-congresso-de-2030"
+        }
+      ],
+      "en": {
+        "category": "ECONOMY",
+        "title": "BRAZIL PREPARES AGREEMENT TO HOST 2030 POSTAL CONGRESS",
+        "subtitle": "The Communications Ministry expects the agreement to be signed in Montevideo and anticipates about 130 international representatives.",
+        "facts": "On November 30, 2026, Brazil's Communications Ministry announced that Brazil expects to sign an agreement in Montevideo with the Postal Union of the Americas, Spain and Portugal (UPAEP) to organize its 26th Congress, scheduled for 2030 in Brazil. According to the ministry, signing is planned during the December 1–3, 2026 meeting, and the congress is expected to bring together about 130 international representatives. Brazil was selected as host in April in Cascais, Portugal.",
+        "analysis": "Hosting the meeting offers Brazil an opportunity to help shape regional priorities for logistics, cross-border e-commerce and postal modernization. Operators and businesses relying on international deliveries may be affected by future guidelines.",
+        "counterpoint": "The November 30 announcement's body described the signing as planned, not completed. The organizational agreement does not imply immediate changes in delivery rates or times."
+      },
+      "es": {
+        "category": "ECONOMÍA",
+        "title": "BRASIL PREPARA ACUERDO PARA ACOGER EL CONGRESO POSTAL DE 2030",
+        "subtitle": "El Ministerio de Comunicaciones prevé la firma en Montevideo y estima la participación de unos 130 representantes internacionales.",
+        "facts": "El Ministerio de Comunicaciones anunció el 30 de noviembre de 2026 que Brasil prevé firmar en Montevideo un acuerdo con la Unión Postal de las Américas, España y Portugal (UPAEP) para organizar su 26.º Congreso, previsto para 2030 en Brasil. Según el ministerio, la firma está prevista durante la reunión del 1 al 3 de diciembre de 2026 y el congreso reunirá previsiblemente a unos 130 representantes internacionales. Brasil fue elegido sede en abril, en Cascais, Portugal.",
+        "analysis": "La organización del encuentro ofrece a Brasil una oportunidad de participar en la definición de prioridades regionales de logística, comercio electrónico transfronterizo y modernización postal. Los operadores y empresas que dependen de entregas internacionales podrían verse afectados por las futuras directrices.",
+        "counterpoint": "El cuerpo del comunicado del 30 de noviembre describía la firma como prevista, no realizada. El acuerdo organizativo no implica cambios inmediatos en tarifas ni plazos de entrega."
+      }
+    },
     {
       "id": "fgv-incerteza-economica-1196-novembro-2026-11-30",
       "date": "2026-11-30",
