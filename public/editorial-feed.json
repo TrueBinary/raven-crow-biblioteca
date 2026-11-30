@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": "fgv-incerteza-economica-1196-novembro-2026-11-30",
+      "date": "2026-11-30",
+      "category": "ECONOMIA",
+      "title": "INCERTEZA ECONÔMICA SOBE 10,6 PONTOS EM NOVEMBRO, APONTA FGV",
+      "subtitle": "Indicador chega a 119,6 pontos em meio a dúvidas sobre a política fiscal e divergências nas projeções econômicas.",
+      "facts": "A Fundação Getulio Vargas (FGV) divulgou em 30 de novembro de 2026 uma alta da incerteza econômica no Brasil. Segundo os dados da instituição publicados pelo UOL e pela ADVFN, o Indicador de Incerteza da Economia (IIE-Br) aumentou 10,6 pontos em novembro, para 119,6 pontos; sua média móvel trimestral avançou 2,6 pontos, para 113,1. A avaliação da FGV relaciona o movimento ao debate fiscal e à dispersão das previsões de inflação e câmbio.",
+      "analysis": "A menor previsibilidade pode levar empresas a adiar investimentos e dificultar o planejamento financeiro de famílias e negócios. A clareza das medidas fiscais do próximo mandato será relevante para reduzir divergências nas expectativas.",
+      "counterpoint": "O indicador mede incerteza, não uma contração efetiva da atividade nem uma previsão de recessão. Seus componentes podem mudar à medida que novas informações sobre a política econômica se tornam disponíveis.",
+      "sources": [
+        {
+          "name": "UOL",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/11/30/incerteza-na-economia-sobe-106-pontos-em-novembro-diz-fgv.ghtm"
+        },
+        {
+          "name": "ADVFN",
+          "url": "https://br.advfn.com/jornal/2026/11/incerteza-economica-no-brasil-dispara-10-6-pontos-em-novembro-e-chega-a-119-6-politica-fiscal-preocupa"
+        }
+      ],
+      "en": {
+        "category": "ECONOMY",
+        "title": "BRAZILIAN ECONOMIC UNCERTAINTY RISES 10.6 POINTS IN NOVEMBER, FGV SAYS",
+        "subtitle": "The index reaches 119.6 points amid fiscal policy concerns and diverging economic forecasts.",
+        "facts": "The Getulio Vargas Foundation (FGV) reported rising economic uncertainty in Brazil on November 30, 2026. According to its data reported by UOL and ADVFN, the Economic Uncertainty Indicator (IIE-Br) rose 10.6 points in November to 119.6, while its three-month moving average increased 2.6 points to 113.1. FGV links the movement to fiscal debates and diverging inflation and exchange-rate forecasts.",
+        "analysis": "Reduced predictability may prompt companies to postpone investment and complicate financial planning for households and businesses. Clarity about the next administration's fiscal measures will matter for narrowing differences in expectations.",
+        "counterpoint": "The indicator measures uncertainty, not an actual contraction in activity or a recession forecast. Its components may change as new information about economic policy becomes available.",
+        "slug": "brazilian-economic-uncertainty-rises-10-6-points-in-november-fgv-says-2026-11-30"
+      },
+      "es": {
+        "category": "ECONOMÍA",
+        "title": "LA INCERTIDUMBRE ECONÓMICA EN BRASIL SUBE 10,6 PUNTOS EN NOVIEMBRE, SEGÚN FGV",
+        "subtitle": "El indicador alcanza 119,6 puntos ante dudas sobre la política fiscal y divergencias en las previsiones económicas.",
+        "facts": "La Fundación Getulio Vargas (FGV) informó el 30 de noviembre de 2026 de un aumento de la incertidumbre económica en Brasil. Según sus datos publicados por UOL y ADVFN, el Indicador de Incertidumbre de la Economía (IIE-Br) subió 10,6 puntos en noviembre, hasta 119,6; su media móvil trimestral aumentó 2,6 puntos, hasta 113,1. La FGV relaciona el movimiento con el debate fiscal y la dispersión de las previsiones de inflación y tipo de cambio.",
+        "analysis": "La menor previsibilidad puede llevar a las empresas a aplazar inversiones y complicar la planificación financiera de hogares y negocios. La claridad de las medidas fiscales del próximo mandato será importante para reducir las divergencias en las expectativas.",
+        "counterpoint": "El indicador mide incertidumbre, no una contracción efectiva de la actividad ni una previsión de recesión. Sus componentes pueden cambiar cuando se disponga de nueva información sobre la política económica.",
+        "slug": "la-incertidumbre-economica-en-brasil-sube-10-6-puntos-en-noviembre-segun-fgv-2026-11-30"
+      },
+      "firstSeen": "2026-11-30T12:59:02-03:00"
+    },
+    {
       "id": "focus-inflacao-519-pib-09-2027-2026-11-30",
       "date": "2026-11-30",
       "category": "ECONOMIA",
