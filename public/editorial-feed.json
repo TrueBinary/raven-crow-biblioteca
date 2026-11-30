@@ -1,6 +1,44 @@
 {
   "articles": [
     {
+      "id": "comercio-brasil-china-159-bilhoes-2026-11-29",
+      "date": "2026-11-29",
+      "category": "ECONOMIA",
+      "title": "COMÉRCIO BRASIL-CHINA SOMA US$ 159,25 BILHÕES ATÉ OUTUBRO",
+      "subtitle": "Corrente bilateral cresce 10,3% em 2026 até outubro, enquanto exportações brasileiras recuam no último mês do período.",
+      "facts": "O comércio de bens entre Brasil e China atingiu US$ 159,25 bilhões de janeiro a outubro de 2026, segundo dados do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) destacados em reportagem de 29 de novembro. Os números divulgados em Brasília em 6 de novembro mostram exportações brasileiras de US$ 93,104 bilhões e importações de US$ 66,146 bilhões. Em outubro, as exportações para a China recuaram 5,3% na comparação anual, enquanto as importações cresceram 17,1%.",
+      "analysis": "O avanço acumulado amplia a importância do mercado chinês para exportadores brasileiros e fornecedores de bens importados. A diferença entre o desempenho anual e o mensal mostra que o crescimento não é uniforme. A diversificação de mercados e produtos pode reduzir a exposição a oscilações da demanda.",
+      "counterpoint": "A corrente comercial soma exportações e importações e não mede investimento direto nem valor agregado doméstico. O crescimento acumulado não garante continuidade nos próximos meses, e a queda de outubro merece acompanhamento.",
+      "sources": [
+        {
+          "name": "TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/11/29/comercio-brasil-china-soma-159-bi-alem-commodities"
+        },
+        {
+          "name": "BOL / UOL",
+          "url": "https://www.bol.uol.com.br/economia/2026/11/06/exportacoes-brasileiras-para-a-china-caem-53-em-outubro-ante-outubro-de-2025.htm"
+        }
+      ],
+      "en": {
+        "category": "ECONOMY",
+        "title": "BRAZIL-CHINA TRADE REACHES US$159.25 BILLION THROUGH OCTOBER",
+        "subtitle": "Bilateral trade rises 10.3% through October 2026, while Brazilian exports decline in the final month of the period.",
+        "facts": "Goods trade between Brazil and China reached US$159.25 billion from January through October 2026, according to figures from Brazil's Ministry of Development, Industry, Trade and Services (MDIC) highlighted in a November 29 report. Figures released in Brasília on November 6 show Brazilian exports of US$93.104 billion and imports of US$66.146 billion. In October, exports to China fell 5.3% year on year, while imports rose 17.1%.",
+        "analysis": "The cumulative increase highlights the importance of the Chinese market for Brazilian exporters and suppliers of imported goods. The difference between annual and monthly performance shows that growth is uneven. Diversifying markets and products could reduce exposure to demand fluctuations.",
+        "counterpoint": "Total trade adds exports and imports and does not measure direct investment or domestic value added. Cumulative growth does not guarantee continued expansion, and October's decline warrants monitoring.",
+        "slug": "brazil-china-trade-reaches-us-159-25-billion-through-october-2026-11-29"
+      },
+      "es": {
+        "category": "ECONOMÍA",
+        "title": "EL COMERCIO ENTRE BRASIL Y CHINA ALCANZA 159.250 MILLONES DE DÓLARES HASTA OCTUBRE",
+        "subtitle": "El comercio bilateral crece un 10,3% hasta octubre de 2026, mientras las exportaciones brasileñas caen en el último mes del período.",
+        "facts": "El comercio de bienes entre Brasil y China alcanzó 159.250 millones de dólares entre enero y octubre de 2026, según datos del Ministerio de Desarrollo, Industria, Comercio y Servicios (MDIC) de Brasil destacados en un reportaje del 29 de noviembre. Las cifras divulgadas en Brasilia el 6 de noviembre muestran exportaciones brasileñas de 93.104 millones de dólares e importaciones de 66.146 millones. En octubre, las exportaciones a China cayeron un 5,3% interanual y las importaciones aumentaron un 17,1%.",
+        "analysis": "El avance acumulado destaca la importancia del mercado chino para los exportadores brasileños y los proveedores de bienes importados. La diferencia entre el desempeño anual y mensual muestra que el crecimiento es desigual. Diversificar mercados y productos podría reducir la exposición a las fluctuaciones de la demanda.",
+        "counterpoint": "El comercio total suma exportaciones e importaciones y no mide la inversión directa ni el valor añadido nacional. El crecimiento acumulado no garantiza su continuidad y la caída de octubre merece seguimiento.",
+        "slug": "el-comercio-entre-brasil-y-china-alcanza-159-250-millones-de-dolares-hasta-2026-11-29"
+      }
+    },
+    {
       "id": "lula-sanciona-ajuste-fiscal-lei-complementar-239-2026-11-24",
       "date": "2026-11-29",
       "category": "ECONOMIA",
