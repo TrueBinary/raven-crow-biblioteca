@@ -2,9 +2,45 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-11-30T13:55:59.162Z",
+  "updatedAt": "2026-11-30T15:00:20.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "focus-inflacao-519-pib-09-2027-2026-11-30",
+      "date": "2026-11-30",
+      "category": "ECONOMIA",
+      "title": "FOCUS ELEVA INFLAÇÃO PREVISTA PARA 2027 A 5,19% E REDUZ CRESCIMENTO A 0,9%",
+      "subtitle": "Mercado piora perspectivas para 2027 e mantém previsão de juros básicos de 13% ao ano.",
+      "facts": "O Banco Central do Brasil (BC) divulgou em 30 de novembro de 2026, no Brasil, uma nova rodada de expectativas do mercado financeiro. Segundo a Agência Brasil, a mediana para o Índice Nacional de Preços ao Consumidor Amplo (IPCA) de 2027 avançou de 5,12% para 5,19%, enquanto a expansão esperada do Produto Interno Bruto (PIB) caiu de 1% para 0,9%. A Reuters confirmou que a previsão da Selic para o fim de 2027 permaneceu em 13% ao ano.",
+      "analysis": "A combinação de inflação esperada acima do limite de tolerância de 4,5% e crescimento mais fraco sugere um cenário difícil para famílias e empresas. Crédito caro pode restringir consumo e investimentos, enquanto a inflação reduz o poder de compra.",
+      "counterpoint": "O Focus reúne estimativas de participantes do mercado, não previsões oficiais do Banco Central nem resultados já observados. As projeções podem mudar conforme a política econômica e os choques de oferta.",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/mercado-eleva-projecoes-de-inflacao-e-dolar-para-2026"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://economia.uol.com.br/noticias/reuters/2026/11/30/mercado-eleva-projecoes-para-inflacao-este-ano-e-no-proximo-no-focus.htm"
+        }
+      ],
+      "en": {
+        "category": "ECONOMY",
+        "title": "FOCUS RAISES BRAZIL'S 2027 INFLATION FORECAST TO 5.19% AND CUTS GROWTH TO 0.9%",
+        "subtitle": "Market expectations for 2027 worsen while the benchmark interest rate forecast remains at 13% annually.",
+        "facts": "Brazil's central bank (BC) released a new survey of financial market expectations in Brazil on November 30, 2026. According to Agência Brasil, the median forecast for the Broad National Consumer Price Index (IPCA) in 2027 rose from 5.12% to 5.19%, while expected gross domestic product (GDP) growth fell from 1% to 0.9%. Reuters confirmed that the year-end 2027 Selic forecast remained at 13% annually.",
+        "analysis": "Expected inflation above the 4.5% tolerance ceiling alongside weaker growth suggests a difficult outlook for households and businesses. Expensive credit may constrain consumption and investment, while inflation erodes purchasing power.",
+        "counterpoint": "Focus compiles market participants' estimates, not official central bank forecasts or observed outcomes. Projections may change with economic policy and supply shocks."
+      },
+      "es": {
+        "category": "ECONOMÍA",
+        "title": "FOCUS ELEVA LA INFLACIÓN PREVISTA PARA 2027 AL 5,19% Y REDUCE EL CRECIMIENTO AL 0,9%",
+        "subtitle": "El mercado empeora sus perspectivas para 2027 y mantiene la previsión de tipos de interés en el 13% anual.",
+        "facts": "El Banco Central de Brasil (BC) publicó el 30 de noviembre de 2026 en Brasil una nueva encuesta de expectativas del mercado financiero. Según Agência Brasil, la mediana prevista del Índice Nacional de Precios al Consumidor Amplio (IPCA) para 2027 subió del 5,12% al 5,19%, mientras que el crecimiento esperado del producto interior bruto (PIB) bajó del 1% al 0,9%. Reuters confirmó que la previsión de la Selic para finales de 2027 se mantuvo en el 13% anual.",
+        "analysis": "La inflación esperada por encima del límite de tolerancia del 4,5%, junto con un crecimiento más débil, apunta a un panorama difícil para hogares y empresas. El crédito caro puede limitar el consumo y la inversión, mientras la inflación erosiona el poder adquisitivo.",
+        "counterpoint": "Focus recoge estimaciones de participantes del mercado, no previsiones oficiales del banco central ni resultados observados. Las proyecciones pueden cambiar con la política económica y las perturbaciones de oferta."
+      }
+    },
     {
       "id": "governo-renova-subsidio-diesel-2026-11-28",
       "date": "2026-11-28",
