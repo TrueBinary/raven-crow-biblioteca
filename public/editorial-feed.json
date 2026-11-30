@@ -1,6 +1,48 @@
 {
   "articles": [
     {
+      "id": "lula-sanciona-ajuste-fiscal-lei-complementar-239-2026-11-24",
+      "date": "2026-11-29",
+      "category": "ECONOMIA",
+      "title": "LEI DO AJUSTE FISCAL REDUZ REPASSES DA LEI KANDIR A PARTIR DE 2027",
+      "subtitle": "Sancionada em 24 de novembro, a Lei Complementar 239 prevê economia de até R$ 56 bilhões em 2027.",
+      "facts": "O presidente Luiz Inácio Lula da Silva sancionou em Brasília, em 24 de novembro de 2026, a Lei Complementar 239, que modifica regras de receitas e despesas federais. Segundo o Ministério do Planejamento e Orçamento, os repasses anuais associados à Lei Kandir passam de R$ 4 bilhões para R$ 2 bilhões entre 2027 e 2030, e o pacote pode gerar economia de até R$ 56 bilhões em 2027. A Agência Câmara confirmou a sanção sem vetos.",
+      "analysis": "A mudança reduz o fluxo anual previsto de compensações federais pela desoneração das exportações. Governos estaduais e municipais precisarão considerar o novo calendário de transferências em seus orçamentos. A União ganha instrumentos adicionais para controlar despesas.",
+      "counterpoint": "A economia anunciada é uma estimativa, não um resultado realizado. O efeito sobre cada ente depende da distribuição dos recursos e da execução orçamentária.",
+      "sources": [
+        {
+          "name": "Ministério do Planejamento e Orçamento",
+          "url": "https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/sancionada-nesta-terca-24-11-a-lei-complementar-no-239-2026-que-promove-ajuste-nas-contas-publicas"
+        },
+        {
+          "name": "Agência Câmara",
+          "url": "https://www.camara.leg.br/noticias/1322586-lei-do-ajuste-fiscal-e-sancionada-sem-vetos-e-ja-esta-em-vigor"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-o-pacote-fiscal-que-preve-ajuste-de-ate-r-56-bilhoes"
+        }
+      ],
+      "en": {
+        "category": "ECONOMY",
+        "title": "FISCAL ADJUSTMENT LAW CUTS KANDIR LAW TRANSFERS FROM 2027",
+        "subtitle": "Signed on November 24, Complementary Law 239 projects savings of up to R$56 billion in 2027.",
+        "facts": "Brazilian President Luiz Inácio Lula da Silva signed Complementary Law 239 in Brasília on November 24, 2026, changing federal revenue and spending rules. According to the Ministry of Planning and Budget, annual Kandir Law transfers fall from R$4 billion to R$2 billion between 2027 and 2030, and the package could save up to R$56 billion in 2027. The Chamber of Deputies news agency confirmed the law was signed without vetoes.",
+        "analysis": "The change reduces scheduled annual federal compensation for export tax exemptions. State and municipal governments will need to account for the new transfer schedule in their budgets. The federal government gains additional spending control tools.",
+        "counterpoint": "The announced savings are an estimate, not an achieved result. The impact on each government depends on the allocation of funds and budget execution.",
+        "slug": "fiscal-adjustment-law-cuts-kandir-law-transfers-from-2027-2026-11-24"
+      },
+      "es": {
+        "category": "ECONOMÍA",
+        "title": "LA LEY DE AJUSTE FISCAL REDUCE LAS TRANSFERENCIAS DE LA LEY KANDIR DESDE 2027",
+        "subtitle": "Sancionada el 24 de noviembre, la Ley Complementaria 239 prevé un ahorro de hasta 56.000 millones de reales en 2027.",
+        "facts": "El presidente brasileño Luiz Inácio Lula da Silva sancionó en Brasilia, el 24 de noviembre de 2026, la Ley Complementaria 239, que modifica las reglas federales de ingresos y gastos. Según el Ministerio de Planificación y Presupuesto, las transferencias anuales de la Ley Kandir bajan de 4.000 a 2.000 millones de reales entre 2027 y 2030, y el paquete podría ahorrar hasta 56.000 millones de reales en 2027. La agencia de noticias de la Cámara confirmó la sanción sin vetos.",
+        "analysis": "El cambio reduce el flujo anual previsto de compensaciones federales por las exenciones fiscales a las exportaciones. Los gobiernos estatales y municipales deberán considerar el nuevo calendario de transferencias en sus presupuestos. La Unión obtiene herramientas adicionales de control del gasto.",
+        "counterpoint": "El ahorro anunciado es una estimación, no un resultado efectivo. El impacto en cada administración depende de la distribución de recursos y de la ejecución presupuestaria.",
+        "slug": "la-ley-de-ajuste-fiscal-reduce-las-transferencias-de-la-ley-kandir-desde-2027-2026-11-24"
+      }
+    },
+    {
       "id": "ibge-divulgacao-pib-terceiro-trimestre-2026-12-02",
       "date": "2026-11-29",
       "category": "ECONOMIA",
