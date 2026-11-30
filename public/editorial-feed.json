@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": "fgv-confianca-empresarial-quinta-queda-2026-11-30",
+      "date": "2026-11-30",
+      "category": "ECONOMIA",
+      "title": "CONFIANÇA EMPRESARIAL CAI PELO QUINTO MÊS CONSECUTIVO, APONTA FGV",
+      "subtitle": "Indicador chega a 86,7 pontos em novembro, com deterioração das perspectivas para os próximos meses.",
+      "facts": "O Instituto Brasileiro de Economia da Fundação Getulio Vargas (FGV IBRE) divulgou em 30 de novembro de 2026, no Rio de Janeiro, a quinta queda mensal consecutiva da confiança empresarial brasileira. Segundo o levantamento, o índice recuou 1,9 ponto, chegando a 86,7 pontos. O indicador de situação atual ficou em 89,5 pontos, enquanto o de expectativas atingiu 84 pontos.",
+      "analysis": "A diferença entre a avaliação presente e as expectativas indica cautela em relação aos próximos meses. Empresas podem adiar investimentos e contratações se a demanda esperada continuar fraca, com consequências para fornecedores e trabalhadores.",
+      "counterpoint": "A sondagem registra percepções, não resultados efetivos de produção ou emprego. A definição do futuro ministro da Fazenda ocorreu após a coleta, segundo a FGV, e seus efeitos não estão incorporados ao levantamento.",
+      "sources": [
+        {
+          "name": "FGV IBRE — boletim de novembro",
+          "url": "https://portalibre.fgv.br/system/files?file=divulgacao%2Freleases%2F2026-11%2FPress+Release_ICE_Boletim_Empresarial_ICE_vF.pdf"
+        },
+        {
+          "name": "Estadão Conteúdo / UOL",
+          "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/11/30/fgv-confianca-empresarial-cai-19-ponto-em-novembro-ante-outubro-para-867-pontos.htm"
+        }
+      ],
+      "en": {
+        "category": "ECONOMY",
+        "title": "BUSINESS CONFIDENCE FALLS FOR FIFTH CONSECUTIVE MONTH, FGV REPORTS",
+        "subtitle": "The index reaches 86.7 points in November as expectations for the coming months deteriorate.",
+        "facts": "The Brazilian Institute of Economics at Fundação Getulio Vargas (FGV IBRE) reported the fifth consecutive monthly decline in Brazilian business confidence on November 30, 2026, in Rio de Janeiro. According to the survey, the index fell 1.9 points to 86.7. The current situation indicator stood at 89.5 points, while the expectations indicator reached 84 points.",
+        "analysis": "The gap between current assessments and expectations suggests caution about the coming months. Businesses may postpone investment and hiring if expected demand remains weak, affecting suppliers and workers.",
+        "counterpoint": "The survey measures perceptions rather than actual output or employment. According to FGV, the selection of the future finance minister occurred after data collection, so its effects are not reflected in the survey.",
+        "slug": "business-confidence-falls-for-fifth-consecutive-month-fgv-reports-2026-11-30"
+      },
+      "es": {
+        "category": "ECONOMÍA",
+        "title": "LA CONFIANZA EMPRESARIAL CAE POR QUINTO MES CONSECUTIVO, SEGÚN LA FGV",
+        "subtitle": "El indicador llega a 86,7 puntos en noviembre ante el deterioro de las perspectivas para los próximos meses.",
+        "facts": "El Instituto Brasileño de Economía de la Fundación Getulio Vargas (FGV IBRE) informó el 30 de noviembre de 2026, en Río de Janeiro, de la quinta caída mensual consecutiva de la confianza empresarial brasileña. Según la encuesta, el índice bajó 1,9 puntos hasta 86,7. El indicador de situación actual quedó en 89,5 puntos y el de expectativas alcanzó 84 puntos.",
+        "analysis": "La diferencia entre la evaluación actual y las expectativas indica cautela ante los próximos meses. Las empresas podrían aplazar inversiones y contrataciones si la demanda esperada sigue débil, con consecuencias para proveedores y trabajadores.",
+        "counterpoint": "La encuesta mide percepciones, no resultados efectivos de producción o empleo. Según la FGV, la designación del futuro ministro de Hacienda ocurrió después de la recopilación de datos, por lo que sus efectos no se reflejan en la encuesta.",
+        "slug": "la-confianza-empresarial-cae-por-quinto-mes-consecutivo-segun-la-fgv-2026-11-30"
+      },
+      "firstSeen": "2026-11-30T12:04:09.000Z"
+    },
+    {
       "id": "cni-confianca-cai-29-setores-industriais-2026-11-27",
       "date": "2026-11-30",
       "category": "ECONOMIA",
