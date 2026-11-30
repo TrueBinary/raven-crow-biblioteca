@@ -1,6 +1,44 @@
 {
   "articles": [
     {
+      "id": "alcantara-sebit-2-voo-bem-sucedido-2026-11-29",
+      "date": "2026-11-29",
+      "category": "CIÊNCIA",
+      "title": "FOGUETE SUL-COREANO CONCLUI TESTE COM SUCESSO EM ALCÂNTARA",
+      "subtitle": "SEBIT#2 alcançou 28,6 km de altitude em voo experimental no Maranhão, segundo a Força Aérea Brasileira.",
+      "facts": "A Força Aérea Brasileira (FAB) confirmou que o foguete suborbital SEBIT#2, da empresa sul-coreana Innospace, cumpriu os objetivos do teste realizado em 29 de novembro de 2026 no Centro de Lançamento de Alcântara, no Maranhão. Segundo a Agência Brasil, com dados da FAB, o veículo alcançou 28,6 quilômetros de altitude e percorreu 90,7 quilômetros em um voo de 213 segundos. A missão avaliou modificações realizadas após o teste interrompido em agosto.",
+      "analysis": "O resultado oferece à empresa dados para avaliar os aperfeiçoamentos do veículo e demonstra a capacidade da infraestrutura brasileira de atender campanhas comerciais de testes espaciais. A operação interessa a pesquisadores, empresas aeroespaciais e prestadores de serviços tecnológicos.",
+      "counterpoint": "O êxito de um teste suborbital não comprova capacidade de colocar satélites em órbita nem garante novos contratos. A janela operacional disponível até 11 de dezembro não significa que outro lançamento esteja confirmado.",
+      "sources": [
+        {
+          "name": "Força Aérea Brasileira",
+          "url": "https://www.fab.mil.br/noticias/negocios-espaco/26298/2026/11/fab-conclui-lancamento-comercial-em-alcantara-slot-disponivel-vai-ate-11-de-dezembro/"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/foguete-sul-coreano-e-lancado-com-sucesso-de-alcantara-no-maranhao"
+        }
+      ],
+      "en": {
+        "category": "SCIENCE",
+        "title": "SOUTH KOREAN ROCKET COMPLETES SUCCESSFUL TEST IN ALCÂNTARA",
+        "subtitle": "The SEBIT#2 reached an altitude of 28.6 km during an experimental flight in Maranhão, according to the Brazilian Air Force.",
+        "facts": "The Brazilian Air Force (FAB) confirmed that South Korean company Innospace's SEBIT#2 suborbital rocket met its test objectives on November 29, 2026, at the Alcântara Launch Center in Maranhão, Brazil. Agência Brasil, citing FAB data, reported that the vehicle reached an altitude of 28.6 kilometers and traveled 90.7 kilometers during a 213-second flight. The mission evaluated modifications made after the interrupted August test.",
+        "analysis": "The result provides the company with data to assess vehicle improvements and demonstrates the ability of Brazilian infrastructure to support commercial space testing campaigns. Researchers, aerospace companies and technology service providers stand to benefit.",
+        "counterpoint": "A successful suborbital test does not demonstrate satellite launch capability or guarantee new contracts. An operational window available until December 11 does not mean another launch has been confirmed.",
+        "slug": "south-korean-rocket-completes-successful-test-in-alcantara-2026-11-29"
+      },
+      "es": {
+        "category": "CIENCIA",
+        "title": "COHETE SURCOREANO COMPLETA CON ÉXITO UNA PRUEBA EN ALCÂNTARA",
+        "subtitle": "El SEBIT#2 alcanzó 28,6 km de altitud durante un vuelo experimental en Maranhão, según la Fuerza Aérea Brasileña.",
+        "facts": "La Fuerza Aérea Brasileña (FAB) confirmó que el cohete suborbital SEBIT#2 de la empresa surcoreana Innospace cumplió los objetivos de la prueba realizada el 29 de noviembre de 2026 en el Centro de Lanzamiento de Alcântara, en Maranhão, Brasil. Agência Brasil, citando datos de la FAB, informó que el vehículo alcanzó 28,6 kilómetros de altitud y recorrió 90,7 kilómetros durante un vuelo de 213 segundos. La misión evaluó modificaciones realizadas tras la prueba interrumpida de agosto.",
+        "analysis": "El resultado proporciona a la empresa datos para evaluar las mejoras del vehículo y demuestra la capacidad de la infraestructura brasileña para apoyar campañas comerciales de pruebas espaciales. La operación interesa a investigadores, empresas aeroespaciales y proveedores de servicios tecnológicos.",
+        "counterpoint": "El éxito de una prueba suborbital no demuestra capacidad para colocar satélites en órbita ni garantiza nuevos contratos. La ventana operativa disponible hasta el 11 de diciembre no significa que se haya confirmado otro lanzamiento.",
+        "slug": "cohete-surcoreano-completa-con-exito-una-prueba-en-alcantara-2026-11-29"
+      }
+    },
+    {
       "id": "santarem-emergencia-saude-fumaca-172-atendimentos-2026-11-29",
       "date": "2026-11-29",
       "category": "SAÚDE",
