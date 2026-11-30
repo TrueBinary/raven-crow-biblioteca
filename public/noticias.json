@@ -2,9 +2,45 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-11-30T04:00:24.764Z",
+  "updatedAt": "2026-11-30T05:04:33.911Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "santarem-emergencia-saude-fumaca-172-atendimentos-2026-11-29",
+      "date": "2026-11-29",
+      "category": "SAÚDE",
+      "title": "SANTARÉM DECRETA EMERGÊNCIA EM SAÚDE POR FUMAÇA DE QUEIMADAS",
+      "subtitle": "Município paraense registra 172 atendimentos por exposição à fumaça e estabelece emergência por 180 dias.",
+      "facts": "A prefeitura de Santarém, no Pará, decretou emergência sanitária em 27 de novembro de 2026 por causa da poluição provocada por incêndios florestais. Segundo a Agência Brasil, o município contabilizou pelo menos 172 atendimentos associados à fumaça até 28 de novembro; a CNN Brasil informou que o decreto vigora por 180 dias. A Universidade Federal do Oeste do Pará (Ufopa) classificou a qualidade do ar como muito ruim.",
+      "analysis": "A crise exige capacidade adicional de atendimento e coordenação regional, pois a fumaça atravessa limites municipais. Pessoas com doenças respiratórias e comunidades distantes dos centros de saúde merecem atenção especial.",
+      "counterpoint": "O decreto não elimina os incêndios nem garante melhora imediata do ar. A contagem de atendimentos não equivale necessariamente ao número de indivíduos distintos expostos.",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/santarem-tem-172-casos-de-intoxicacao-por-fumaca-e-decreta-emergencia"
+        },
+        {
+          "name": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/norte/pa/santarem-pa-decreta-emergencia-apos-172-casos-de-intoxicacao-por-fumaca/"
+        }
+      ],
+      "en": {
+        "category": "HEALTH",
+        "title": "SANTARÉM DECLARES HEALTH EMERGENCY OVER WILDFIRE SMOKE",
+        "subtitle": "The Brazilian municipality reports 172 smoke-related medical visits and declares a 180-day emergency.",
+        "facts": "The municipality of Santarém, in Pará, Brazil, declared a public health emergency on November 27, 2026, over wildfire pollution. Agência Brasil reported at least 172 smoke-related medical visits through November 28; CNN Brasil reported that the decree lasts 180 days. The Federal University of Western Pará (Ufopa) rated air quality as very poor.",
+        "analysis": "The crisis requires additional healthcare capacity and regional coordination because smoke crosses municipal boundaries. People with respiratory conditions and communities far from health centers warrant particular attention.",
+        "counterpoint": "The decree does not extinguish fires or guarantee immediate improvements in air quality. The number of medical visits does not necessarily equal the number of distinct people exposed."
+      },
+      "es": {
+        "category": "SALUD",
+        "title": "SANTARÉM DECLARA EMERGENCIA SANITARIA POR HUMO DE INCENDIOS",
+        "subtitle": "El municipio brasileño registra 172 atenciones relacionadas con el humo y declara una emergencia de 180 días.",
+        "facts": "El municipio de Santarém, en Pará, Brasil, declaró una emergencia sanitaria el 27 de noviembre de 2026 por la contaminación de incendios forestales. Según Agência Brasil, hubo al menos 172 atenciones relacionadas con el humo hasta el 28 de noviembre; CNN Brasil informó que el decreto dura 180 días. La Universidad Federal del Oeste de Pará (Ufopa) calificó la calidad del aire como muy mala.",
+        "analysis": "La crisis exige capacidad asistencial adicional y coordinación regional, pues el humo atraviesa límites municipales. Las personas con enfermedades respiratorias y las comunidades alejadas de centros sanitarios merecen especial atención.",
+        "counterpoint": "El decreto no extingue los incendios ni garantiza una mejora inmediata del aire. El número de atenciones no equivale necesariamente al número de personas distintas expuestas."
+      }
+    },
     {
       "id": "morre-eunicio-oliveira-ex-presidente-senado-2026-11-29",
       "date": "2026-11-29",
