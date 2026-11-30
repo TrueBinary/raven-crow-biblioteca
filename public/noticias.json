@@ -2,9 +2,45 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-11-30T12:58:09.000Z",
+  "updatedAt": "2026-11-30T13:55:59.162Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "governo-renova-subsidio-diesel-2026-11-28",
+      "date": "2026-11-28",
+      "category": "ECONOMIA",
+      "title": "GOVERNO PRORROGA SUBSÍDIO AO DIESEL POR 30 DIAS",
+      "subtitle": "Benefício de R$ 2,12 por litro continua em vigor, com custo adicional estimado em até R$ 10,5 bilhões.",
+      "facts": "O Ministério da Fazenda publicou em 27 de novembro de 2026 uma portaria que prolonga o subsídio ao diesel no Brasil a partir do dia 28. Conforme o UOL, a renovação mantém o benefício de R$ 2,12 por litro durante 30 dias. A Folha de S.Paulo informa que a despesa adicional estimada varia de R$ 8 bilhões a R$ 10,5 bilhões.",
+      "analysis": "A medida procura amortecer a transmissão das oscilações internacionais do combustível aos custos de frete e produção. Para transportadores e consumidores, o efeito depende do repasse ao longo da cadeia comercial. Para o orçamento público, a renovação representa um compromisso adicional de recursos.",
+      "counterpoint": "O custo informado é uma estimativa, não uma despesa já realizada. O subsídio pode reduzir pressões imediatas sobre preços, mas não elimina a exposição brasileira ao mercado internacional nem garante redução equivalente nas bombas.",
+      "sources": [
+        {
+          "name": "UOL",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/11/28/governo-prorroga-subsidio-de-r-212-ao-diesel-por-30-dias.ghtm"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/11/governo-federal-renova-subvencao-ao-diesel-por-mais-30-dias-com-custo-de-ate-r-105-bi.shtml"
+        }
+      ],
+      "en": {
+        "category": "ECONOMY",
+        "title": "BRAZIL EXTENDS DIESEL SUBSIDY FOR 30 DAYS",
+        "subtitle": "The R$2.12-per-liter subsidy remains in place, with an estimated additional cost of up to R$10.5 billion.",
+        "facts": "Brazil's Ministry of Finance issued an ordinance on November 27, 2026, extending the domestic diesel subsidy from November 28. According to UOL, the renewal maintains the R$2.12-per-liter benefit for 30 days. Folha de S.Paulo reports an estimated additional cost of R$8 billion to R$10.5 billion.",
+        "analysis": "The measure seeks to cushion the impact of international fuel price fluctuations on freight and production costs. For carriers and consumers, the effect depends on how the benefit passes through the supply chain. For the public budget, the extension represents an additional commitment of resources.",
+        "counterpoint": "The reported cost is an estimate, not expenditure already incurred. The subsidy may ease immediate price pressures but does not eliminate Brazil's exposure to international markets or guarantee an equivalent reduction at fuel stations."
+      },
+      "es": {
+        "category": "ECONOMÍA",
+        "title": "BRASIL PRORROGA EL SUBSIDIO AL DIÉSEL POR 30 DÍAS",
+        "subtitle": "La ayuda de 2,12 reales por litro sigue vigente, con un coste adicional estimado de hasta 10.500 millones de reales.",
+        "facts": "El Ministerio de Hacienda de Brasil publicó el 27 de noviembre de 2026 una orden que prolonga el subsidio al diésel desde el día 28. Según UOL, la renovación mantiene la ayuda de 2,12 reales por litro durante 30 días. Folha de S.Paulo informa de un coste adicional estimado de entre 8.000 y 10.500 millones de reales.",
+        "analysis": "La medida busca amortiguar el impacto de las fluctuaciones internacionales del combustible sobre los costes de transporte y producción. Para transportistas y consumidores, el efecto depende de la transmisión de la ayuda a través de la cadena comercial. Para el presupuesto público, la prórroga supone un compromiso adicional de recursos.",
+        "counterpoint": "El coste comunicado es una estimación, no un gasto ya ejecutado. El subsidio puede aliviar las presiones inmediatas sobre los precios, pero no elimina la exposición de Brasil al mercado internacional ni garantiza una reducción equivalente en las gasolineras."
+      }
+    },
     {
       "id": "bc-divida-bruta-837-pib-outubro-2026-11-30",
       "date": "2026-11-30",
