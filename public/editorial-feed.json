@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": "ibovespa-fecha-novembro-alta-621-dolar-2026-11-30",
+      "date": "2026-11-30",
+      "category": "ECONOMIA",
+      "title": "IBOVESPA SOBE 6,21% EM NOVEMBRO; DÓLAR TAMBÉM AVANÇA",
+      "subtitle": "Bolsa brasileira encerra novembro em alta de 6,21%, enquanto o dólar comercial termina o mês perto de R$ 5,57.",
+      "facts": "Em 30 de novembro de 2026, o Ibovespa encerrou o pregão em São Paulo perto de 178.348 pontos, acumulando ganho mensal de 6,21%, segundo Folha de S.Paulo e UOL. A Folha informou que o dólar comercial terminou a sessão a R$ 5,569, com valorização mensal de 2,24%. O UOL registrou cotação ligeiramente diferente, de R$ 5,568.",
+      "analysis": "A valorização simultânea da bolsa e do dólar mostra que ações e câmbio podem responder de maneiras diferentes às expectativas econômicas. A perspectiva de crédito menos caro pode beneficiar empresas dependentes de financiamento, enquanto a moeda americana mais forte pode elevar custos de importadores.",
+      "counterpoint": "O desempenho de um mês não assegura ganhos futuros. As expectativas sobre juros e política fiscal podem mudar, e as pequenas diferenças entre cotações divulgadas pelos veículos não devem ser confundidas com movimentos adicionais do mercado.",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/11/dolar-abre-em-alta-com-avanco-no-exterior-e-correcao-apos-efeito-trabuco.shtml"
+        },
+        {
+          "name": "UOL Economia",
+          "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/11/30/dolar-ibovespa-fechamento-30-novembro-2026.htm"
+        }
+      ],
+      "en": {
+        "category": "ECONOMY",
+        "title": "IBOVESPA GAINS 6.21% IN NOVEMBER AS DOLLAR ALSO RISES",
+        "subtitle": "Brazilian stocks end November up 6.21%, while the US dollar finishes the month near BRL 5.57.",
+        "facts": "On November 30, 2026, the Ibovespa closed in São Paulo near 178,348 points, gaining 6.21% for the month, according to Folha de S.Paulo and UOL. Folha reported that the US dollar ended the session at BRL 5.569, up 2.24% for the month. UOL reported a slightly different exchange rate of BRL 5.568.",
+        "analysis": "Simultaneous gains in stocks and the dollar show that equities and exchange rates can respond differently to economic expectations. Prospects of cheaper credit may benefit companies dependent on financing, while a stronger dollar may raise importers' costs.",
+        "counterpoint": "One month's performance does not guarantee future gains. Interest rate and fiscal expectations can change, and small differences between reported exchange rates should not be mistaken for additional market movements.",
+        "slug": "ibovespa-gains-6-21-in-november-as-dollar-also-rises-2026-11-30"
+      },
+      "es": {
+        "category": "ECONOMÍA",
+        "title": "EL IBOVESPA SUBE UN 6,21% EN NOVIEMBRE Y EL DÓLAR TAMBIÉN AVANZA",
+        "subtitle": "La bolsa brasileña cierra noviembre con un alza del 6,21%, mientras el dólar termina el mes cerca de 5,57 reales.",
+        "facts": "El 30 de noviembre de 2026, el Ibovespa cerró en São Paulo cerca de 178.348 puntos, con una ganancia mensual del 6,21%, según Folha de S.Paulo y UOL. Folha informó que el dólar terminó la sesión a 5,569 reales, con un avance mensual del 2,24%. UOL registró una cotización ligeramente distinta, de 5,568 reales.",
+        "analysis": "La subida simultánea de la bolsa y del dólar muestra que las acciones y el tipo de cambio pueden reaccionar de forma distinta a las expectativas económicas. La perspectiva de crédito más barato puede beneficiar a empresas dependientes de financiación, mientras un dólar más fuerte puede elevar los costes de los importadores.",
+        "counterpoint": "El rendimiento de un mes no garantiza ganancias futuras. Las expectativas sobre tipos de interés y política fiscal pueden cambiar, y las pequeñas diferencias entre cotizaciones publicadas no deben confundirse con movimientos adicionales del mercado.",
+        "slug": "el-ibovespa-sube-un-6-21-en-noviembre-y-el-dolar-tambien-avanza-2026-11-30"
+      },
+      "firstSeen": "2026-11-30T19:55:52-03:00"
+    },
+    {
       "id": "elac-agenda-digital-sao-paulo-2026-11-30",
       "date": "2026-11-30",
       "category": "TECNOLOGIA",
