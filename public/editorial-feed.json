@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": "cni-confianca-cai-29-setores-industriais-2026-11-27",
+      "date": "2026-11-30",
+      "category": "ECONOMIA",
+      "title": "CONFIANÇA RECUA NOS 29 SETORES INDUSTRIAIS PESQUISADOS PELA CNI",
+      "subtitle": "Levantamento de novembro aponta pessimismo em 28 segmentos e piora em todas as regiões brasileiras.",
+      "facts": "A Confederação Nacional da Indústria (CNI) divulgou em 27 de novembro de 2026 uma queda generalizada da confiança industrial no Brasil. Segundo a entidade, o Índice de Confiança do Empresário Industrial (ICEI) recuou nos 29 segmentos avaliados, dos quais 28 ficaram abaixo de 50 pontos. A pesquisa ouviu 1.645 empresas entre 3 e 12 de novembro. Apenas o segmento farmoquímico e farmacêutico permaneceu acima do limiar de confiança.",
+      "analysis": "A disseminação do pessimismo sugere maior cautela nas decisões de expansão, contratação e investimento. Fornecedores e trabalhadores podem sentir os efeitos caso as empresas adiem projetos.",
+      "counterpoint": "O indicador mede percepções empresariais, não a produção efetiva. A pesquisa não comprova uma contração futura nem identifica isoladamente suas causas.",
+      "sources": [
+        {
+          "name": "CNI — levantamento setorial",
+          "url": "https://imprensa.portaldaindustria.com.br/releases/indice-de-confianca-do-empresario-industrial-cai-em-todos-os-setores-em-novembro-aponta-cni/"
+        },
+        {
+          "name": "Brasil 61",
+          "url": "https://brasil61.com/n/confianca-da-industria-cai-em-todos-os-setores-regioes-e-portes-de-empresas-em-novembro-aponta-estudo-da-cni-pind264850"
+        }
+      ],
+      "en": {
+        "category": "ECONOMY",
+        "title": "CONFIDENCE FALLS ACROSS ALL 29 INDUSTRIAL SECTORS SURVEYED BY CNI",
+        "subtitle": "November survey shows pessimism in 28 industries and deteriorating confidence across every Brazilian region.",
+        "facts": "Brazil's National Confederation of Industry (CNI) reported a widespread decline in industrial confidence on November 27, 2026. Its Industrial Business Confidence Index (ICEI) fell across all 29 surveyed sectors, with 28 scoring below 50 points. The survey covered 1,645 companies between November 3 and 12. Only the pharmaceutical chemicals and pharmaceutical products sector remained above the confidence threshold.",
+        "analysis": "Widespread pessimism suggests greater caution over expansion, hiring and investment. Suppliers and workers may be affected if companies postpone projects.",
+        "counterpoint": "The index measures business perceptions rather than actual output. It does not establish a future contraction or isolate its causes.",
+        "slug": "confidence-falls-across-all-29-industrial-sectors-surveyed-by-cni-2026-11-27"
+      },
+      "es": {
+        "category": "ECONOMÍA",
+        "title": "CAE LA CONFIANZA EN LOS 29 SECTORES INDUSTRIALES ENCUESTADOS POR LA CNI",
+        "subtitle": "La encuesta de noviembre muestra pesimismo en 28 sectores y deterioro en todas las regiones brasileñas.",
+        "facts": "La Confederación Nacional de la Industria (CNI) de Brasil informó el 27 de noviembre de 2026 de una caída generalizada de la confianza industrial. Su Índice de Confianza del Empresario Industrial (ICEI) bajó en los 29 sectores evaluados, de los cuales 28 quedaron por debajo de 50 puntos. La encuesta abarcó 1.645 empresas entre el 3 y el 12 de noviembre. Solo el sector farmoquímico y farmacéutico permaneció por encima del umbral de confianza.",
+        "analysis": "La extensión del pesimismo sugiere mayor cautela en las decisiones de expansión, contratación e inversión. Los proveedores y trabajadores podrían verse afectados si las empresas aplazan proyectos.",
+        "counterpoint": "El índice mide percepciones empresariales, no la producción efectiva. No demuestra una contracción futura ni permite aislar sus causas.",
+        "slug": "cae-la-confianza-en-los-29-sectores-industriales-encuestados-por-la-cni-2026-11-27"
+      },
+      "firstSeen": "2026-11-30T09:00:44.000Z"
+    },
+    {
       "id": "aneel-bandeira-verde-dezembro-2026-11-27",
       "date": "2026-11-30",
       "category": "ECONOMIA",
