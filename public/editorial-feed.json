@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": "anvisa-moduclick-semaglutida-sintetica-obesidade-2026-11-30",
+      "date": "2026-11-30",
+      "category": "SAÚDE",
+      "title": "ANVISA APROVA PRIMEIRA SEMAGLUTIDA SINTÉTICA PARA CONTROLE DE PESO",
+      "subtitle": "Registro do Moduclick amplia as opções terapêuticas para adultos; preço e chegada às farmácias ainda não foram informados.",
+      "facts": "Em 30 de novembro de 2026, a Agência Nacional de Vigilância Sanitária (Anvisa) autorizou no Brasil o registro do Moduclick, da Althaia, primeiro produto de semaglutida sintética com indicação para controle de peso em adultos. Segundo a agência, o medicamento também é indicado para diabetes tipo 2 e esteato-hepatite, e terá três concentrações: 1,34, 2,27 e 3,2 mg/mL. A avaliação comparou o produto com Ozempic e Wegovy. A agência também registrou o Conlira, à base de liraglutida, para diabetes tipo 2.",
+      "analysis": "A decisão amplia as alternativas regulatórias para pacientes e profissionais de saúde e pode favorecer a concorrência entre fabricantes. O efeito sobre preços e acesso dependerá da comercialização e das condições de oferta.",
+      "counterpoint": "Registro sanitário não equivale à disponibilidade imediata nas farmácias nem à incorporação ao Sistema Único de Saúde. O comunicado não informa preço ou data de lançamento. O tratamento exige avaliação e acompanhamento médico.",
+      "sources": [
+        {
+          "name": "Anvisa",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-primeira-semaglutida-sintetica-para-perda-de-peso-1"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2026/11/30/anvisa-aprova-primeira-semaglutida-sintetica-para-perda-de-peso.ghtm"
+        }
+      ],
+      "en": {
+        "category": "HEALTH",
+        "title": "BRAZIL APPROVES FIRST SYNTHETIC SEMAGLUTIDE FOR WEIGHT MANAGEMENT",
+        "subtitle": "Moduclick expands treatment options for adults; pricing and pharmacy availability have not been announced.",
+        "facts": "On November 30, 2026, Brazil's National Health Surveillance Agency (Anvisa) approved Moduclick, made by Althaia, the first synthetic semaglutide product indicated for adult weight management in Brazil. According to the agency, it is also indicated for type 2 diabetes and steatohepatitis and will have three concentrations: 1.34, 2.27 and 3.2 mg/mL. The assessment compared the product with Ozempic and Wegovy. The agency also registered Conlira, a liraglutide product for type 2 diabetes.",
+        "analysis": "The decision expands regulatory treatment options for patients and clinicians and could encourage competition among manufacturers. Effects on prices and access depend on commercialization and supply.",
+        "counterpoint": "Regulatory approval does not mean immediate pharmacy availability or inclusion in Brazil's Unified Health System. The announcement gives no price or launch date. Treatment requires medical assessment and supervision.",
+        "slug": "brazil-approves-first-synthetic-semaglutide-for-weight-management-2026-11-30"
+      },
+      "es": {
+        "category": "SALUD",
+        "title": "BRASIL APRUEBA LA PRIMERA SEMAGLUTIDA SINTÉTICA PARA CONTROLAR EL PESO",
+        "subtitle": "El registro de Moduclick amplía las opciones terapéuticas para adultos; aún no se han anunciado precio ni disponibilidad.",
+        "facts": "El 30 de noviembre de 2026, la Agencia Nacional de Vigilancia Sanitaria de Brasil (Anvisa) aprobó el registro de Moduclick, de Althaia, el primer producto de semaglutida sintética indicado para el control del peso en adultos en Brasil. Según la agencia, también está indicado para diabetes tipo 2 y esteatohepatitis y tendrá tres concentraciones: 1,34, 2,27 y 3,2 mg/mL. La evaluación comparó el producto con Ozempic y Wegovy. La agencia también registró Conlira, a base de liraglutida, para diabetes tipo 2.",
+        "analysis": "La decisión amplía las alternativas regulatorias para pacientes y profesionales sanitarios y podría favorecer la competencia entre fabricantes. Los efectos sobre precios y acceso dependerán de la comercialización y la oferta.",
+        "counterpoint": "El registro sanitario no implica disponibilidad inmediata en farmacias ni incorporación al Sistema Único de Salud brasileño. El comunicado no indica precio ni fecha de lanzamiento. El tratamiento requiere evaluación y seguimiento médico.",
+        "slug": "brasil-aprueba-la-primera-semaglutida-sintetica-para-controlar-el-peso-2026-11-30"
+      },
+      "firstSeen": "2026-11-30T17:59:03.091Z"
+    },
+    {
       "id": "brasil-acordo-congresso-postal-upaep-2030-2026-11-30",
       "date": "2026-11-30",
       "category": "ECONOMIA",
