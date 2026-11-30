@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": "bc-divida-bruta-837-pib-outubro-2026-11-30",
+      "date": "2026-11-30",
+      "category": "ECONOMIA",
+      "title": "DÍVIDA BRUTA DO BRASIL ATINGE 83,7% DO PIB EM OUTUBRO",
+      "subtitle": "Endividamento chega a R$ 11,3 trilhões, apesar do superávit primário registrado no mês.",
+      "facts": "As estatísticas fiscais do Banco Central do Brasil (BC), divulgadas em 30 de novembro de 2026, mostram que a dívida bruta do governo geral brasileiro alcançou 83,7% do Produto Interno Bruto (PIB) em outubro. Segundo os dados do BC reproduzidos pela Folha de S.Paulo e pelo UOL, o estoque chegou a R$ 11,3 trilhões e os juros nominais somaram R$ 125 bilhões no mês. O setor público consolidado registrou superávit primário de R$ 49,1 bilhões.",
+      "analysis": "O custo dos juros ajuda a explicar por que a dívida pode aumentar mesmo quando receitas superam despesas primárias. Uma trajetória persistente de endividamento elevado pode dificultar o planejamento orçamentário e pressionar o custo de financiamento de empresas e famílias.",
+      "counterpoint": "O saldo primário mensal positivo representa uma melhora em relação a outubro de 2025, mas não inclui juros. A relação dívida/PIB também depende do crescimento nominal da economia e não determina isoladamente a sustentabilidade fiscal.",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/11/divida-bruta-do-brasil-sobe-a-837-do-pib-em-outubro-nivel-mais-alto-em-cinco-anos-mostra-bc.shtml"
+        },
+        {
+          "name": "UOL",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/11/30/setor-publico-registra-superavit-de-r-491-bilhoes-em-outubro.ghtm"
+        }
+      ],
+      "en": {
+        "category": "ECONOMY",
+        "title": "BRAZIL'S GROSS DEBT REACHES 83.7% OF GDP IN OCTOBER",
+        "subtitle": "Debt reaches R$11.3 trillion despite a primary surplus during the month.",
+        "facts": "Fiscal statistics from the Central Bank of Brazil (BC), released on November 30, 2026, show that Brazilian general government gross debt reached 83.7% of gross domestic product (GDP) in October. According to central bank figures reported by Folha de S.Paulo and UOL, debt reached R$11.3 trillion and nominal interest totaled R$125 billion during the month. The consolidated public sector recorded a primary surplus of R$49.1 billion.",
+        "analysis": "Interest costs help explain why debt can rise even when revenue exceeds primary expenditure. Persistently high debt could complicate budget planning and put pressure on financing costs for businesses and households.",
+        "counterpoint": "The monthly primary surplus improved compared with October 2025, but excludes interest. The debt-to-GDP ratio also depends on nominal economic growth and does not independently determine fiscal sustainability.",
+        "slug": "brazil-s-gross-debt-reaches-83-7-of-gdp-in-october-2026-11-30"
+      },
+      "es": {
+        "category": "ECONOMÍA",
+        "title": "LA DEUDA BRUTA DE BRASIL ALCANZA EL 83,7% DEL PIB EN OCTUBRE",
+        "subtitle": "La deuda llega a 11,3 billones de reales pese al superávit primario del mes.",
+        "facts": "Las estadísticas fiscales del Banco Central de Brasil (BC), publicadas el 30 de noviembre de 2026, muestran que la deuda bruta del gobierno general brasileño alcanzó el 83,7% del producto interno bruto (PIB) en octubre. Según los datos del BC difundidos por Folha de S.Paulo y UOL, la deuda llegó a 11,3 billones de reales y los intereses nominales sumaron 125.000 millones de reales durante el mes. El sector público consolidado registró un superávit primario de 49.100 millones de reales.",
+        "analysis": "El coste de los intereses ayuda a explicar por qué la deuda puede aumentar incluso cuando los ingresos superan los gastos primarios. Un endeudamiento persistentemente elevado podría dificultar la planificación presupuestaria y presionar los costes de financiación de empresas y hogares.",
+        "counterpoint": "El superávit primario mensual mejoró respecto a octubre de 2025, pero excluye los intereses. La relación deuda/PIB también depende del crecimiento nominal de la economía y no determina por sí sola la sostenibilidad fiscal.",
+        "slug": "la-deuda-bruta-de-brasil-alcanza-el-83-7-del-pib-en-octubre-2026-11-30"
+      },
+      "firstSeen": "2026-11-30T12:58:09.000Z"
+    },
+    {
       "id": "fgv-confianca-empresarial-quinta-queda-2026-11-30",
       "date": "2026-11-30",
       "category": "ECONOMIA",
