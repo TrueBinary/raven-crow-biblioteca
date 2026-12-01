@@ -1,6 +1,47 @@
 {
   "articles": [
     {
+      "id": "china-prorroga-isencao-visto-brasileiros-2028-2026-12-01",
+      "date": "2026-12-01",
+      "category": "MUNDO",
+      "title": "CHINA PRORROGA ISENÇÃO DE VISTO PARA BRASILEIROS ATÉ 2028",
+      "subtitle": "Brasileiros poderão continuar viajando à China sem visto por até 30 dias nas modalidades autorizadas.",
+      "facts": "O Ministério das Relações Exteriores da China anunciou em Pequim, em 1º de dezembro de 2026, a extensão da isenção unilateral de vistos. Segundo o comunicado oficial, a política contempla 49 países, incluindo o Brasil, até 31 de dezembro de 2028 e permite estadias de até 30 dias para turismo, negócios, visitas, intercâmbio e trânsito.",
+      "analysis": "A extensão reduz obstáculos administrativos para turistas e empresários brasileiros e facilita o planejamento de viagens e intercâmbios comerciais.",
+      "counterpoint": "A dispensa não abrange automaticamente trabalho remunerado ou estadias superiores ao limite. A prorrogação chinesa também não comprova por si só uma extensão equivalente das regras brasileiras.",
+      "sources": [
+        {
+          "name": "Ministério das Relações Exteriores da China",
+          "url": "https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html"
+        },
+        {
+          "name": "Centro de Solicitação de Vistos da China",
+          "url": "https://www.visaforchina.cn/BRN4_ZH/tongzhigonggao/587581209031348224.html"
+        },
+        {
+          "name": "Reuters / CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/china-prorroga-isencao-de-visto-para-49-paises-ate-fim-de-2028/"
+        }
+      ],
+      "en": {
+        "title": "CHINA EXTENDS VISA-FREE ENTRY FOR BRAZILIANS THROUGH 2028",
+        "subtitle": "Brazilians can continue visiting China without a visa for up to 30 days for eligible purposes.",
+        "facts": "China's Foreign Ministry announced in Beijing on December 1, 2026, an extension of its unilateral visa waiver. The official notice covers 49 countries, including Brazil, through December 31, 2028, allowing stays of up to 30 days for tourism, business, visits, exchanges and transit.",
+        "analysis": "The extension reduces administrative barriers for Brazilian tourists and business travelers and facilitates travel planning and commercial exchanges.",
+        "counterpoint": "The waiver does not automatically cover paid employment or longer stays. China's extension alone does not establish an equivalent extension of Brazilian rules.",
+        "slug": "china-extends-visa-free-entry-for-brazilians-through-2028-2026-12-01"
+      },
+      "es": {
+        "title": "CHINA PRORROGA LA EXENCIÓN DE VISADO PARA BRASILEÑOS HASTA 2028",
+        "subtitle": "Los brasileños podrán seguir viajando a China sin visado durante hasta 30 días para fines autorizados.",
+        "facts": "El Ministerio de Relaciones Exteriores de China anunció en Pekín, el 1 de diciembre de 2026, la prórroga de la exención unilateral de visados. Según el aviso oficial, la medida abarca 49 países, incluido Brasil, hasta el 31 de diciembre de 2028 y permite estancias de hasta 30 días por turismo, negocios, visitas, intercambios y tránsito.",
+        "analysis": "La prórroga reduce las barreras administrativas para turistas y empresarios brasileños y facilita la planificación de viajes e intercambios comerciales.",
+        "counterpoint": "La exención no cubre automáticamente el trabajo remunerado ni estancias superiores al límite. La prórroga china tampoco demuestra por sí sola una extensión equivalente de las normas brasileñas.",
+        "slug": "china-prorroga-la-exencion-de-visado-para-brasilenos-hasta-2028-2026-12-01"
+      },
+      "firstSeen": "2026-12-01T16:31:00.000Z"
+    },
+    {
       "id": "pmi-industrial-brasil-novembro-2026-12-01",
       "date": "2026-12-01",
       "category": "ECONOMIA",
