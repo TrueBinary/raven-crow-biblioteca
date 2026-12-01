@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-01T11:02:33.300Z",
+  "updatedAt": "2026-12-01T12:05:04.652Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "ibge-nova-cesta-ipca-inpc-2027-2026-11-30",
+      "date": "2026-11-30",
+      "category": "ECONOMIA",
+      "title": "IBGE MUDA CESTA DA INFLAÇÃO PARA 2027 E AMPLIA PESO DOS PLANOS DE SAÚDE",
+      "subtitle": "Vacinas e acessórios de celular entram no cálculo; telefonia fixa sai.",
+      "facts": "O Instituto Brasileiro de Geografia e Estatística (IBGE) anunciou em 30 de novembro de 2026, no Brasil, a revisão do Índice Nacional de Preços ao Consumidor Amplo (IPCA) e do Índice Nacional de Preços ao Consumidor (INPC), válida a partir de janeiro de 2027. Segundo dados do instituto divulgados pela Agência Brasil e pela Folha de S.Paulo, a cesta do IPCA passará de 377 para 353 subitens, enquanto os planos de saúde terão peso de 5,95% no índice. A atualização inclui vacinas e acessórios de celular e amplia a cobertura geográfica com Cuiabá.",
+      "analysis": "A revisão procura aproximar a medição da inflação dos hábitos atuais de consumo. Alterações nos preços dos planos de saúde terão maior influência sobre o indicador, utilizado na política monetária e como referência em contratos.",
+      "counterpoint": "A mudança de pesos não significa aumento imediato dos preços nem garante inflação menor. Cada família tem uma composição de despesas própria, que pode divergir da média nacional.",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/inflacao-vai-apurar-preco-de-vacina-acessorio-de-celular-e-energetico"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/11/ibge-inclui-acessorios-de-celular-e-vacina-no-ipca-correio-e-telefone-fixo-deixam-indice-de-inflacao.shtml"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL REVISES 2027 INFLATION BASKET AND INCREASES HEALTH PLAN WEIGHT",
+        "subtitle": "Vaccines and mobile phone accessories enter the index; landline services are removed.",
+        "facts": "Brazil's Institute of Geography and Statistics (IBGE) announced on November 30, 2026, a revision of the Broad National Consumer Price Index (IPCA) and National Consumer Price Index (INPC), effective January 2027. According to institute data reported by Agência Brasil and Folha de S.Paulo, the IPCA basket will shrink from 377 to 353 subitems, while health plans will account for 5.95% of the index. The update includes vaccines and mobile phone accessories and expands geographic coverage to Cuiabá.",
+        "analysis": "The revision aims to align inflation measurement with current spending habits. Health plan price changes will have greater influence on the indicator, which informs monetary policy and serves as a contractual benchmark.",
+        "counterpoint": "Changing weights does not immediately raise prices or guarantee lower inflation. Individual household spending patterns may differ from the national average."
+      },
+      "es": {
+        "title": "BRASIL REVISA LA CESTA DE INFLACIÓN PARA 2027 Y AUMENTA EL PESO DE LOS PLANES DE SALUD",
+        "subtitle": "Las vacunas y los accesorios de móviles entran en el índice; la telefonía fija queda fuera.",
+        "facts": "El Instituto Brasileño de Geografía y Estadística (IBGE) anunció el 30 de noviembre de 2026 una revisión del Índice Nacional de Precios al Consumidor Amplio (IPCA) y del Índice Nacional de Precios al Consumidor (INPC), vigente desde enero de 2027. Según datos del instituto difundidos por Agência Brasil y Folha de S.Paulo, la cesta del IPCA pasará de 377 a 353 subpartidas y los planes de salud tendrán un peso del 5,95% en el índice. La actualización incorpora vacunas y accesorios de móviles y amplía la cobertura geográfica a Cuiabá.",
+        "analysis": "La revisión busca adaptar la medición de la inflación a los hábitos actuales de consumo. Los cambios de precios de los planes de salud tendrán mayor influencia sobre el indicador, utilizado en política monetaria y como referencia contractual.",
+        "counterpoint": "Modificar las ponderaciones no implica un aumento inmediato de precios ni garantiza una inflación menor. Los gastos de cada hogar pueden diferir de la media nacional."
+      }
+    },
     {
       "id": "saude-lanca-sumario-internacional-paciente-2026-11-30",
       "date": "2026-11-30",
