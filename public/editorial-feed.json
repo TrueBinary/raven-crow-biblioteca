@@ -1,6 +1,49 @@
 {
   "articles": [
     {
+      "id": "stf-reforco-queimadas-para-maranhao-2026-11-30",
+      "date": "2026-11-30",
+      "category": "JUSTIÇA",
+      "title": "STF DÁ CINCO DIAS À UNIÃO PARA REFORÇAR COMBATE ÀS QUEIMADAS NO PARÁ E NO MARANHÃO",
+      "subtitle": "Decisão de Flávio Dino cobra mobilização federal e informações dos estados diante do avanço dos incêndios.",
+      "facts": "Em 30 de novembro de 2026, o ministro Flávio Dino, do Supremo Tribunal Federal (STF), determinou em Brasília que a União amplie o combate aos incêndios no Pará e no Maranhão em cinco dias. Segundo a Agência Brasil, dados do Instituto Nacional de Pesquisas Espaciais (Inpe) até 28 de novembro apontavam 13.234 focos no Pará e 7.029 no Maranhão. A decisão prevê apoio da Força Nacional, de bombeiros de outros estados e das Forças Armadas, conforme a necessidade. O Pará deve prestar esclarecimentos em 48 horas, segundo o SBT News.",
+      "analysis": "A determinação aumenta a pressão por coordenação entre governos e por recursos para municípios atingidos. A fumaça também afeta moradores de outros estados, tornando a resposta regional relevante para a saúde pública.",
+      "counterpoint": "A ordem judicial não comprova que o reforço já chegou aos municípios. Focos detectados por satélite não equivalem necessariamente a incêndios individuais nem medem diretamente a área queimada. A efetividade dependerá da execução e dos relatórios posteriores.",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-da-cinco-dias-para-governo-reforcar-combate-queimadas-no-para"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/dino-manda-governo-reforcar-combate-a-queimadas-no-pa-e-ma"
+        },
+        {
+          "name": "AFP / UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/11/30/stf-ordena-reforco-no-combate-a-incendios-na-amazonia.amp.htm"
+        }
+      ],
+      "en": {
+        "category": "JUSTICE",
+        "title": "BRAZIL'S SUPREME COURT GIVES FEDERAL GOVERNMENT FIVE DAYS TO BOOST FIREFIGHTING IN PARÁ AND MARANHÃO",
+        "subtitle": "Justice Flávio Dino orders federal support and requests state reports as wildfires intensify.",
+        "facts": "On November 30, 2026, Justice Flávio Dino of Brazil's Supreme Federal Court (STF) ordered the federal government in Brasília to expand firefighting efforts in Pará and Maranhão within five days. According to Agência Brasil, National Institute for Space Research (Inpe) data through November 28 showed 13,234 hotspots in Pará and 7,029 in Maranhão. The order provides for support from the National Force, firefighters from other states and the armed forces as needed. Pará must provide explanations within 48 hours, according to SBT News.",
+        "analysis": "The order increases pressure for coordination among governments and resources for affected municipalities. Smoke also affects residents of other states, making a regional response important for public health.",
+        "counterpoint": "The court order does not establish that reinforcements have already reached municipalities. Satellite hotspots do not necessarily correspond to individual fires or directly measure burned area. Effectiveness will depend on implementation and subsequent reports.",
+        "slug": "brazil-s-supreme-court-gives-federal-government-five-days-to-boost-firefighting-2026-11-30"
+      },
+      "es": {
+        "category": "JUSTICIA",
+        "title": "EL SUPREMO DE BRASIL DA CINCO DÍAS AL GOBIERNO PARA REFORZAR LA LUCHA CONTRA INCENDIOS EN PARÁ Y MARANHÃO",
+        "subtitle": "La decisión de Flávio Dino exige apoyo federal e informes estatales ante el avance de los incendios.",
+        "facts": "El 30 de noviembre de 2026, el magistrado Flávio Dino del Supremo Tribunal Federal (STF) de Brasil ordenó en Brasilia que el Gobierno federal amplíe la lucha contra los incendios en Pará y Maranhão en cinco días. Según Agência Brasil, los datos del Instituto Nacional de Investigaciones Espaciales (Inpe) hasta el 28 de noviembre mostraban 13.234 focos en Pará y 7.029 en Maranhão. La decisión prevé apoyo de la Fuerza Nacional, bomberos de otros estados y las Fuerzas Armadas según las necesidades. Pará debe presentar explicaciones en 48 horas, según SBT News.",
+        "analysis": "La decisión aumenta la presión para coordinar a los gobiernos y proporcionar recursos a los municipios afectados. El humo también afecta a habitantes de otros estados, por lo que la respuesta regional es importante para la salud pública.",
+        "counterpoint": "La orden judicial no demuestra que los refuerzos ya hayan llegado a los municipios. Los focos detectados por satélite no equivalen necesariamente a incendios individuales ni miden directamente la superficie quemada. La eficacia dependerá de la ejecución y de los informes posteriores.",
+        "slug": "el-supremo-de-brasil-da-cinco-dias-al-gobierno-para-reforzar-la-lucha-contra-2026-11-30"
+      },
+      "firstSeen": "2026-11-30T23:02:33-03:00"
+    },
+    {
       "id": "novo-caged-3271-empregos-outubro-2026-11-30",
       "date": "2026-11-30",
       "category": "ECONOMIA",
