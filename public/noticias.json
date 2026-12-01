@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-01T05:57:50.639Z",
+  "updatedAt": "2026-12-01T08:01:27.356Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "governo-titulacao-territorios-quilombolas-2026-11-30",
+      "date": "2026-11-30",
+      "category": "BRASIL",
+      "title": "GOVERNO ANUNCIA TITULAÇÃO DE 23 ÁREAS QUILOMBOLAS EM DEZ ESTADOS",
+      "subtitle": "Cerimônia em Brasília também apresentou contratação de 215 moradias para comunidades quilombolas.",
+      "facts": "Em 30 de novembro de 2026, o governo federal apresentou em Brasília a titulação de 23 áreas em 14 territórios quilombolas de dez estados. Segundo o Ministério da Igualdade Racial, a medida beneficia mais de 1.200 famílias e abrange cerca de 12 mil hectares. O governo também anunciou a contratação de 215 moradias pelo Minha Casa, Minha Vida, com investimento de R$ 20,9 milhões.",
+      "analysis": "A regularização pode ampliar a segurança jurídica das comunidades e facilitar o planejamento territorial. A contratação habitacional atende necessidades distintas da titulação e exige acompanhamento da execução das obras.",
+      "counterpoint": "Os anúncios não significam que todos os processos fundiários estejam concluídos ou que as moradias já tenham sido entregues. A execução deve ser acompanhada por território e município.",
+      "sources": [
+        {
+          "name": "Agência Gov — Ministério da Igualdade Racial",
+          "url": "https://agenciagov.ebc.com.br/noticias/202611/ato-brasil-pela-igualdade-racial-apresenta-entregas-para-comunidades-quilombolas-e-novas-politicas-de-combate-ao-racismo-1"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ANNOUNCES LAND TITLING FOR 23 QUILOMBOLA AREAS IN TEN STATES",
+        "subtitle": "A ceremony in Brasília also announced contracts for 215 homes for quilombola communities.",
+        "facts": "On November 30, 2026, Brazil's federal government presented land titling for 23 areas across 14 quilombola territories in ten states at a ceremony in Brasília. According to the Ministry of Racial Equality, the measure benefits more than 1,200 families and covers approximately 12,000 hectares. The government also announced contracts for 215 homes under Minha Casa, Minha Vida, with investment of R$20.9 million.",
+        "analysis": "Land regularization may improve legal certainty for communities and facilitate territorial planning. Housing contracts address needs distinct from land titling and require monitoring of construction.",
+        "counterpoint": "The announcements do not mean all land regularization proceedings are complete or that homes have already been delivered. Implementation should be monitored by territory and municipality."
+      },
+      "es": {
+        "title": "BRASIL ANUNCIA LA TITULACIÓN DE 23 ÁREAS QUILOMBOLAS EN DIEZ ESTADOS",
+        "subtitle": "Una ceremonia en Brasilia también anunció la contratación de 215 viviendas para comunidades quilombolas.",
+        "facts": "El 30 de noviembre de 2026, el gobierno federal brasileño presentó en Brasilia la titulación de 23 áreas en 14 territorios quilombolas de diez estados. Según el Ministerio de Igualdad Racial, la medida beneficia a más de 1.200 familias y abarca unas 12.000 hectáreas. El gobierno también anunció la contratación de 215 viviendas del programa Minha Casa, Minha Vida, con una inversión de R$ 20,9 millones.",
+        "analysis": "La regularización puede aumentar la seguridad jurídica de las comunidades y facilitar la planificación territorial. La contratación de viviendas responde a necesidades distintas de la titulación y requiere seguimiento de las obras.",
+        "counterpoint": "Los anuncios no significan que todos los trámites territoriales hayan concluido ni que las viviendas ya se hayan entregado. La ejecución debe supervisarse por territorio y municipio."
+      }
+    },
     {
       "id": "congresso-prorroga-mp-1395-subsidios-combustiveis-2026-11-30",
       "date": "2026-11-30",
