@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "tesouro-divida-publica-federal-95-trilhoes-outubro-2026-11-30",
+      "date": "2026-11-30",
+      "category": "ECONOMIA",
+      "title": "DÍVIDA PÚBLICA FEDERAL ATINGE R$ 9,5 TRILHÕES EM OUTUBRO",
+      "subtitle": "Tesouro Nacional registra alta nominal de 1,25% no mês, impulsionada principalmente pela incorporação de juros.",
+      "facts": "O Tesouro Nacional divulgou em 30 de novembro de 2026, no Brasil, o relatório de outubro da Dívida Pública Federal (DPF). Segundo o órgão, o estoque passou de R$ 9,383 trilhões para R$ 9,5 trilhões, avanço nominal de 1,25%. O relatório atribui R$ 113,16 bilhões à apropriação de juros e R$ 4,45 bilhões à emissão líquida. O custo médio acumulado em doze meses chegou a 12,72% ao ano.",
+      "analysis": "O predomínio dos juros na expansão mensal evidencia a sensibilidade do financiamento federal ao custo do crédito. A evolução interessa aos contribuintes, gestores públicos e investidores, pois o serviço da dívida disputa espaço no orçamento e influencia as condições de refinanciamento.",
+      "counterpoint": "O estoque nominal da DPF não equivale à dívida bruta do governo geral nem mede sozinho a sustentabilidade fiscal. É necessário considerar também o produto interno bruto, os resultados fiscais, os vencimentos e a capacidade de refinanciamento.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda — Tesouro Nacional",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/divida-publica-federal-totaliza-r-9-5-trilhoes-em-outubro-de-2026-mostra-relatorio-do-tesouro-nacional/"
+        },
+        {
+          "name": "Tesouro Nacional — Relatório Mensal da Dívida",
+          "url": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56354_1762166/Texto_RMD%20Outubro.pdf"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S FEDERAL PUBLIC DEBT REACHES R$ 9.5 TRILLION IN OCTOBER",
+        "subtitle": "The National Treasury reports a nominal monthly increase of 1.25%, driven mainly by accrued interest.",
+        "facts": "Brazil's National Treasury released its October Federal Public Debt (DPF) report on November 30, 2026. According to the Treasury, outstanding debt rose from R$ 9.383 trillion to R$ 9.5 trillion, a nominal increase of 1.25%. The report attributes R$ 113.16 billion to accrued interest and R$ 4.45 billion to net issuance. The average cost over twelve months reached 12.72% annually.",
+        "analysis": "The predominance of interest in monthly growth highlights the sensitivity of federal financing to borrowing costs. Taxpayers, public administrators and investors are affected because debt service competes for budget resources and influences refinancing conditions.",
+        "counterpoint": "Nominal federal public debt is not equivalent to general government gross debt and does not alone measure fiscal sustainability. GDP, fiscal balances, maturities and refinancing capacity must also be considered.",
+        "slug": "brazil-s-federal-public-debt-reaches-r-9-5-trillion-in-october-2026-11-30"
+      },
+      "es": {
+        "title": "LA DEUDA PÚBLICA FEDERAL DE BRASIL ALCANZA R$ 9,5 BILLONES EN OCTUBRE",
+        "subtitle": "El Tesoro Nacional registra un aumento nominal mensual del 1,25%, impulsado principalmente por los intereses devengados.",
+        "facts": "El Tesoro Nacional de Brasil divulgó el 30 de noviembre de 2026 su informe de octubre sobre la Deuda Pública Federal (DPF). Según el organismo, el saldo pasó de R$ 9,383 billones a R$ 9,5 billones, un aumento nominal del 1,25%. El informe atribuye R$ 113,16 mil millones a intereses devengados y R$ 4,45 mil millones a emisiones netas. El costo medio acumulado en doce meses alcanzó el 12,72% anual.",
+        "analysis": "El predominio de los intereses en el crecimiento mensual muestra la sensibilidad de la financiación federal al costo del crédito. La evolución afecta a contribuyentes, gestores públicos e inversores, porque el servicio de la deuda compite por recursos presupuestarios e influye en las condiciones de refinanciación.",
+        "counterpoint": "El saldo nominal de la deuda federal no equivale a la deuda bruta del gobierno general ni mide por sí solo la sostenibilidad fiscal. También deben considerarse el PIB, los resultados fiscales, los vencimientos y la capacidad de refinanciación.",
+        "slug": "la-deuda-publica-federal-de-brasil-alcanza-r-9-5-billones-en-octubre-2026-11-30"
+      }
+    },
+    {
       "id": "stf-reforco-queimadas-para-maranhao-2026-11-30",
       "date": "2026-11-30",
       "category": "JUSTIÇA",
