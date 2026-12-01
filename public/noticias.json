@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-01T01:02:33-03:00",
+  "updatedAt": "2026-12-01T05:57:50.639Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "congresso-prorroga-mp-1395-subsidios-combustiveis-2026-11-30",
+      "date": "2026-11-30",
+      "category": "ECONOMIA",
+      "title": "CONGRESSO PRORROGA MP DE R$ 7,52 BILHÕES PARA SUBSIDIAR COMBUSTÍVEIS",
+      "subtitle": "Medida recebe mais 60 dias de vigência; outro crédito extraordinário perdeu validade sem votação.",
+      "facts": "O Congresso Nacional brasileiro prorrogou a Medida Provisória (MP) 1.395/2026 por 60 dias, em ato publicado em 30 de novembro de 2026. Segundo a Agência Senado, o crédito extraordinário de R$ 7,52 bilhões reserva R$ 6,17 bilhões ao diesel rodoviário e R$ 1,35 bilhão aos demais derivados de petróleo. A MP 1.380/2026, de R$ 3,33 bilhões, expirou sem votação em 19 de novembro.",
+      "analysis": "A extensão mantém aberta a possibilidade de financiamento dos subsídios, relevantes para transportadores e empresas dependentes de frete. O custo fiscal e a efetividade do repasse aos consumidores merecem acompanhamento.",
+      "counterpoint": "Prorrogar a vigência não equivale a aprovar definitivamente a medida nem comprova que todo o crédito foi gasto. O efeito sobre os preços depende da execução e das condições do mercado.",
+      "sources": [
+        {
+          "name": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/11/30/mp-que-subsidia-diesel-e-prorrogada-medida-anterior-perde-a-validade"
+        },
+        {
+          "name": "Agência Senado — contexto orçamentário",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/10/09/medida-provisoria-libera-r-7-52-bilhoes-para-custear-subsidios-a-combustiveis"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN CONGRESS EXTENDS R$ 7.52 BILLION FUEL SUBSIDY MEASURE",
+        "subtitle": "The measure receives a 60-day extension; another extraordinary appropriation expired without a vote.",
+        "facts": "Brazil's National Congress extended Provisional Measure (MP) 1,395/2026 by 60 days in an act published on November 30, 2026. According to Senate News Agency, the R$ 7.52 billion extraordinary appropriation allocates R$ 6.17 billion to road diesel and R$ 1.35 billion to other petroleum products. MP 1,380/2026, worth R$ 3.33 billion, expired without a vote on November 19.",
+        "analysis": "The extension preserves the possibility of funding subsidies relevant to hauliers and businesses reliant on freight. Fiscal costs and the effectiveness of passing savings to consumers warrant monitoring.",
+        "counterpoint": "Extending validity is not final approval and does not establish that all funds were spent. Price effects depend on implementation and market conditions."
+      },
+      "es": {
+        "title": "EL CONGRESO BRASILEÑO PRORROGA MEDIDA DE R$ 7,52 MIL MILLONES PARA SUBSIDIAR COMBUSTIBLES",
+        "subtitle": "La medida recibe una prórroga de 60 días; otro crédito extraordinario caducó sin votación.",
+        "facts": "El Congreso Nacional de Brasil prorrogó la Medida Provisional (MP) 1.395/2026 por 60 días mediante un acto publicado el 30 de noviembre de 2026. Según la Agencia Senado, el crédito extraordinario de R$ 7,52 mil millones reserva R$ 6,17 mil millones al diésel de carretera y R$ 1,35 mil millones a otros derivados del petróleo. La MP 1.380/2026, de R$ 3,33 mil millones, caducó sin votación el 19 de noviembre.",
+        "analysis": "La prórroga mantiene la posibilidad de financiar subsidios relevantes para transportistas y empresas dependientes del transporte de mercancías. Conviene vigilar el costo fiscal y la eficacia del traslado del beneficio al consumidor.",
+        "counterpoint": "Prorrogar la vigencia no equivale a aprobar definitivamente la medida ni demuestra que se haya gastado todo el crédito. El efecto sobre los precios depende de la ejecución y del mercado."
+      }
+    },
     {
       "id": "tesouro-divida-publica-federal-95-trilhoes-outubro-2026-11-30",
       "date": "2026-11-30",
