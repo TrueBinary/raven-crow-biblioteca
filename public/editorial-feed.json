@@ -1,6 +1,49 @@
 {
   "articles": [
     {
+      "id": "novo-caged-3271-empregos-outubro-2026-11-30",
+      "date": "2026-11-30",
+      "category": "ECONOMIA",
+      "title": "BRASIL CRIA 3.271 EMPREGOS FORMAIS EM OUTUBRO, PIOR SALDO PARA O MÊS DESDE 2020",
+      "subtitle": "Novo Caged aponta desaceleração das contratações líquidas, com perdas na construção, indústria e agropecuária.",
+      "facts": "O Ministério do Trabalho e Emprego divulgou em Brasília, em 30 de novembro de 2026, os resultados de outubro do Novo Cadastro Geral de Empregados e Desempregados (Novo Caged). Segundo o ministério, o saldo nacional foi de 3.271 vagas, com 2.107.702 admissões e 2.104.431 desligamentos. A Agência Brasil informa que foi o menor saldo para outubro desde a adoção da metodologia atual, em 2020. Serviços e comércio tiveram saldo positivo, enquanto construção, indústria e agropecuária perderam postos.",
+      "analysis": "A proximidade entre admissões e desligamentos indica perda de impulso na expansão do emprego formal. Trabalhadores dos setores com saldo negativo enfrentam um ambiente de contratação mais difícil. O ministro Luiz Marinho apontou os juros elevados como possível fator de enfraquecimento da atividade.",
+      "counterpoint": "O saldo mensal permaneceu positivo e o estoque de vínculos formais atingiu cerca de 48,37 milhões, segundo o ministério. Um único mês não estabelece uma tendência de recessão. O Novo Caged mede movimentações de empregos formais, não a taxa de desemprego de toda a população.",
+      "sources": [
+        {
+          "name": "Ministério do Trabalho e Emprego — sumário executivo",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/novo-caged/2026/outubro/sumario-executivo_outubro-de-2026.pdf"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/11/brasil-registra-3271-novos-empregos-em-outubro-e-tem-pior-mes-em-serie-iniciada-em-2020.shtml"
+        }
+      ],
+      "en": {
+        "category": "ECONOMY",
+        "title": "BRAZIL ADDS 3,271 FORMAL JOBS IN OCTOBER, WORST OCTOBER RESULT SINCE 2020",
+        "subtitle": "New Caged data show weaker net hiring, with job losses in construction, manufacturing and agriculture.",
+        "facts": "Brazil's Ministry of Labor and Employment released October results from the New General Register of Employed and Unemployed Workers (Novo Caged) in Brasília on November 30, 2026. According to the ministry, the national net gain was 3,271 jobs, with 2,107,702 hires and 2,104,431 separations. Agência Brasil reports that this was the weakest October result since the current methodology was adopted in 2020. Services and retail posted net gains, while construction, industry and agriculture lost jobs.",
+        "analysis": "The narrow gap between hires and separations signals weakening formal employment growth. Workers in sectors with net losses face a more difficult hiring environment. Labor Minister Luiz Marinho identified high interest rates as a possible factor behind weaker activity.",
+        "counterpoint": "The monthly balance remained positive and active formal employment reached approximately 48.37 million positions, according to the ministry. A single month does not establish a recession trend. Novo Caged measures formal employment flows, not unemployment across the entire population.",
+        "slug": "brazil-adds-3-271-formal-jobs-in-october-worst-october-result-since-2020-2026-11-30"
+      },
+      "es": {
+        "category": "ECONOMÍA",
+        "title": "BRASIL CREA 3.271 EMPLEOS FORMALES EN OCTUBRE, EL PEOR OCTUBRE DESDE 2020",
+        "subtitle": "El Nuevo Caged muestra una desaceleración de la contratación neta, con pérdidas en construcción, industria y agricultura.",
+        "facts": "El Ministerio de Trabajo y Empleo de Brasil divulgó en Brasilia, el 30 de noviembre de 2026, los resultados de octubre del Nuevo Registro General de Empleados y Desempleados (Novo Caged). Según el ministerio, el saldo nacional fue de 3.271 puestos, con 2.107.702 contrataciones y 2.104.431 bajas. Agência Brasil informa que fue el menor saldo para octubre desde la adopción de la metodología actual en 2020. Los servicios y el comercio registraron ganancias netas, mientras que la construcción, la industria y la agricultura perdieron puestos.",
+        "analysis": "La escasa diferencia entre contrataciones y bajas indica una pérdida de impulso del empleo formal. Los trabajadores de los sectores con saldo negativo afrontan un entorno de contratación más difícil. El ministro Luiz Marinho señaló los tipos de interés elevados como posible factor de debilitamiento de la actividad.",
+        "counterpoint": "El saldo mensual siguió siendo positivo y el número de vínculos formales activos alcanzó unos 48,37 millones, según el ministerio. Un solo mes no establece una tendencia recesiva. El Novo Caged mide los movimientos del empleo formal, no la tasa de desempleo de toda la población.",
+        "slug": "brasil-crea-3-271-empleos-formales-en-octubre-el-peor-octubre-desde-2020-2026-11-30"
+      },
+      "firstSeen": "2026-11-30T21:00:12-03:00"
+    },
+    {
       "id": "ibovespa-fecha-novembro-alta-621-dolar-2026-11-30",
       "date": "2026-11-30",
       "category": "ECONOMIA",
