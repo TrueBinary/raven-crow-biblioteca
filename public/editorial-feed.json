@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "mgi-autoriza-124-nomeacoes-adicionais-cpnu-2-2026-12-01",
+      "date": "2026-12-02",
+      "category": "BRASIL",
+      "title": "GOVERNO AUTORIZA MAIS 124 NOMEAÇÕES NO CONCURSO NACIONAL UNIFICADO",
+      "subtitle": "Portaria contempla 62 analistas de desenvolvimento socioeconômico e 62 de justiça e defesa, além das vagas originais.",
+      "facts": "O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) autorizou, em 1º de dezembro de 2026, no Diário Oficial da União, novas nomeações para duas carreiras federais. A Portaria 9.776/2026 abrange 124 aprovados na segunda edição do Concurso Público Nacional Unificado (CPNU 2). Segundo o ministério, são 62 vagas para analistas técnicos de desenvolvimento socioeconômico e outras 62 para analistas técnicos de justiça e defesa; o concurso ofereceu inicialmente 250 vagas para cada carreira.",
+      "analysis": "A medida abre oportunidades para candidatos aprovados fora das vagas iniciais e permite reforçar equipes federais em áreas de planejamento, políticas públicas, justiça e defesa. A distribuição dos profissionais poderá atender às necessidades de diferentes órgãos.",
+      "counterpoint": "A autorização ainda não constitui nomeação individual ou posse. O preenchimento depende da disponibilidade dos cargos e da comprovação de adequação orçamentária e financeira. Os candidatos devem acompanhar os atos oficiais de nomeação.",
+      "sources": [
+        {
+          "name": "Ministério da Gestão e da Inovação em Serviços Públicos — Portal do Servidor",
+          "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/gestao-de-pessoas/concursos-publicos-e-provimento-de-pessoal/noticias/mgi-autoriza-nomeacao-adicional-de-mais-124-aprovados-no-cpnu-2-para-as-carreiras-de-atds-e-atjd"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL AUTHORIZES 124 MORE APPOINTMENTS FROM NATIONAL CIVIL SERVICE EXAM",
+        "subtitle": "The authorization covers 62 socioeconomic development analysts and 62 justice and defense analysts beyond the original vacancies.",
+        "facts": "On December 1, 2026, Brazil's Ministry of Management and Innovation in Public Services (MGI) authorized additional appointments to two federal career tracks in the Official Gazette. Ordinance 9,776/2026 covers 124 successful candidates from the second Unified National Public Service Examination (CPNU 2). According to the ministry, 62 positions are for socioeconomic development technical analysts and 62 for justice and defense technical analysts; the exam originally offered 250 positions in each career track.",
+        "analysis": "The measure creates opportunities for successful candidates outside the original vacancy allocation and could strengthen federal teams working on planning, public policy, justice and defense. Personnel may be assigned to meet the needs of different agencies.",
+        "counterpoint": "Authorization does not itself constitute an individual appointment or entry into office. Filling the positions depends on available vacancies and evidence of budgetary and financial compliance. Candidates should monitor official appointment notices.",
+        "slug": "brazil-authorizes-124-more-appointments-from-national-civil-service-exam-2026-12-01"
+      },
+      "es": {
+        "title": "BRASIL AUTORIZA OTROS 124 NOMBRAMIENTOS DEL CONCURSO NACIONAL UNIFICADO",
+        "subtitle": "La autorización incluye 62 analistas de desarrollo socioeconómico y 62 de justicia y defensa, además de las plazas originales.",
+        "facts": "El Ministerio de Gestión e Innovación en Servicios Públicos de Brasil (MGI) autorizó el 1 de diciembre de 2026, en el Diario Oficial de la Unión, nuevos nombramientos para dos carreras federales. La Ordenanza 9.776/2026 comprende a 124 aspirantes aprobados en la segunda edición del Concurso Público Nacional Unificado (CPNU 2). Según el ministerio, corresponden 62 plazas a analistas técnicos de desarrollo socioeconómico y 62 a analistas técnicos de justicia y defensa; el concurso ofreció inicialmente 250 plazas para cada carrera.",
+        "analysis": "La medida abre oportunidades para los aspirantes aprobados fuera de las plazas iniciales y puede reforzar los equipos federales de planificación, políticas públicas, justicia y defensa. Los profesionales podrán ser destinados según las necesidades de distintos organismos.",
+        "counterpoint": "La autorización no constituye por sí sola un nombramiento individual ni una toma de posesión. La cobertura de las plazas depende de su disponibilidad y de la acreditación de la adecuación presupuestaria y financiera. Los aspirantes deben consultar los actos oficiales de nombramiento.",
+        "slug": "brasil-autoriza-otros-124-nombramientos-del-concurso-nacional-unificado-2026-12-01"
+      },
+      "firstSeen": "2026-12-02T17:08:22.129Z"
+    },
+    {
       "id": "receita-consulta-publica-zona-franca-ipi-2027-2026-12-01",
       "date": "2026-12-01",
       "category": "ECONOMIA",
