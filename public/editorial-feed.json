@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "receita-consulta-publica-zona-franca-ipi-2027-2026-12-01",
+      "date": "2026-12-01",
+      "category": "ECONOMIA",
+      "title": "RECEITA ABRE CONSULTA SOBRE IPI E ZONA FRANCA DE MANAUS",
+      "subtitle": "Contribuições sobre produtos e alíquotas previstas para 2027 podem ser enviadas até 9 de dezembro.",
+      "facts": "A Receita Federal abriu, em 1º de dezembro de 2026, uma consulta pública no Brasil sobre produtos da Zona Franca de Manaus e alíquotas do Imposto sobre Produtos Industrializados (IPI). Segundo o órgão, o período de participação vai de 1º a 9 de dezembro de 2026 e trata das regras aplicáveis a partir de 2027.",
+      "analysis": "A consulta interessa a fabricantes instalados na Zona Franca e a concorrentes de outras regiões. A definição dos produtos e das alíquotas pode influenciar custos, preços e decisões de investimento durante a transição tributária.",
+      "counterpoint": "A abertura da consulta não significa que as alíquotas propostas já estejam em vigor. O efeito econômico dependerá das listas definitivas e da regulamentação aplicável.",
+      "sources": [
+        {
+          "name": "Receita Federal",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias"
+        },
+        {
+          "name": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL OPENS CONSULTATION ON INDUSTRIAL TAX AND MANAUS FREE TRADE ZONE",
+        "subtitle": "Comments on products and tax rates planned for 2027 can be submitted through December 9.",
+        "facts": "Brazil's Federal Revenue Service opened a public consultation on December 1, 2026, on products from the Manaus Free Trade Zone and rates of the Tax on Industrialized Products (IPI). According to the agency, submissions run from December 1 to 9, 2026, and concern rules applicable from 2027.",
+        "analysis": "The consultation matters to manufacturers in the free trade zone and competitors elsewhere. Product lists and tax rates may influence costs, prices and investment decisions during the tax transition.",
+        "counterpoint": "Opening a consultation does not mean proposed rates are already effective. Economic effects depend on final lists and applicable regulations.",
+        "slug": "brazil-opens-consultation-on-industrial-tax-and-manaus-free-trade-zone-2026-12-01"
+      },
+      "es": {
+        "title": "BRASIL ABRE CONSULTA SOBRE EL IPI Y LA ZONA FRANCA DE MANAOS",
+        "subtitle": "Las aportaciones sobre productos y tipos impositivos previstos para 2027 pueden enviarse hasta el 9 de diciembre.",
+        "facts": "La Receita Federal de Brasil abrió el 1 de diciembre de 2026 una consulta pública sobre productos de la Zona Franca de Manaos y tipos del Impuesto sobre Productos Industrializados (IPI). Según el organismo, el plazo de participación va del 1 al 9 de diciembre de 2026 y aborda las reglas aplicables desde 2027.",
+        "analysis": "La consulta interesa a fabricantes de la zona franca y a competidores de otras regiones. Las listas de productos y los tipos impositivos pueden influir en costes, precios e inversiones durante la transición tributaria.",
+        "counterpoint": "La apertura de la consulta no significa que los tipos propuestos estén vigentes. El efecto económico dependerá de las listas definitivas y la normativa aplicable.",
+        "slug": "brasil-abre-consulta-sobre-el-ipi-y-la-zona-franca-de-manaos-2026-12-01"
+      }
+    },
+    {
       "id": "china-prorroga-isencao-visto-brasileiros-2028-2026-12-01",
       "date": "2026-12-01",
       "category": "MUNDO",
