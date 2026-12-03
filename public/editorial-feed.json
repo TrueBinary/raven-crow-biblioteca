@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "credito-trabalhador-200-bilhoes-2026-12-01",
+      "date": "2026-12-03",
+      "category": "ECONOMIA",
+      "title": "CRÉDITO DO TRABALHADOR SUPERA R$ 200 BILHÕES EM CONTRATOS",
+      "subtitle": "Programa de consignado registra 16,2 milhões de beneficiários e juros médios de 3,48% ao mês nas operações ativas.",
+      "facts": "O programa federal Crédito do Trabalhador ultrapassou R$ 200 bilhões em empréstimos no Brasil em 1º de dezembro de 2026, somando contratos ativos e encerrados. Em balanço divulgado em 2 de dezembro, a Secretaria de Comunicação Social informou que 16,2 milhões de trabalhadores foram atendidos desde março de 2025. A carteira ativa totalizava R$ 135,1 bilhões, com juros médios de 3,48% ao mês.",
+      "analysis": "O consignado pode permitir a substituição de dívidas mais caras por crédito com desconto em folha. A expansão interessa a empregados do setor privado, mas também aumenta a importância de avaliar o custo total e o comprometimento da renda.",
+      "counterpoint": "O volume acumulado não representa dinheiro novo disponível nem comprova redução do endividamento das famílias. A taxa média não é uma oferta garantida e o desconto em folha reduz a renda disponível.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/programa-do-governo-federal-alcanca-r-200-bilhoes-em-emprestimos-para-trabalhadores"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S WORKER CREDIT PROGRAM SURPASSES R$200 BILLION IN CONTRACTS",
+        "subtitle": "The payroll loan program reports 16.2 million beneficiaries and average monthly interest of 3.48% on active loans.",
+        "facts": "Brazil's federal Worker Credit program surpassed R$200 billion in loans on December 1, 2026, including active and closed contracts. In a December 2 report, the Social Communication Secretariat said 16.2 million workers had been served since March 2025. Active loans totaled R$135.1 billion, with average monthly interest of 3.48%.",
+        "analysis": "Payroll loans may allow workers to replace more expensive debts with credit repaid through wage deductions. Expansion matters to private-sector employees, but also increases the importance of assessing total borrowing costs and income commitments.",
+        "counterpoint": "Cumulative lending does not represent newly available funds or prove that household debt has fallen. The average rate is not a guaranteed offer, and payroll deductions reduce disposable income.",
+        "slug": "brazil-s-worker-credit-program-surpasses-r-200-billion-in-contracts-2026-12-01"
+      },
+      "es": {
+        "title": "EL CRÉDITO DEL TRABAJADOR SUPERA R$ 200.000 MILLONES EN CONTRATOS",
+        "subtitle": "El programa de préstamos con descuento salarial registra 16,2 millones de beneficiarios e intereses medios del 3,48% mensual.",
+        "facts": "El programa federal Crédito del Trabajador superó los R$ 200.000 millones en préstamos en Brasil el 1 de diciembre de 2026, incluidos contratos activos y cerrados. En un balance del 2 de diciembre, la Secretaría de Comunicación Social informó que 16,2 millones de trabajadores habían sido atendidos desde marzo de 2025. La cartera activa ascendía a R$ 135.100 millones, con intereses medios del 3,48% mensual.",
+        "analysis": "Los préstamos con descuento salarial pueden permitir sustituir deudas más caras. La expansión interesa a los empleados del sector privado, pero aumenta la importancia de evaluar el costo total y el compromiso de los ingresos.",
+        "counterpoint": "El volumen acumulado no representa nuevos fondos disponibles ni demuestra una reducción del endeudamiento familiar. La tasa media no es una oferta garantizada y el descuento salarial reduce la renta disponible.",
+        "slug": "el-credito-del-trabajador-supera-r-200-000-millones-en-contratos-2026-12-01"
+      },
+      "firstSeen": "2026-12-03T09:57:48.221Z"
+    },
+    {
       "id": "sudene-fne-orcamento-2027-2026-12-01",
       "date": "2026-12-03",
       "category": "ECONOMIA",
