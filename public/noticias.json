@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-03T03:04:08.798Z",
+  "updatedAt": "2026-12-03T09:01:29.103Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "sudene-fne-orcamento-2027-2026-12-01",
+      "date": "2026-12-03",
+      "category": "ECONOMIA",
+      "title": "SUDENE APROVA R$ 60,9 BILHÕES EM CRÉDITO REGIONAL PARA 2027",
+      "subtitle": "Programação do fundo regional reserva R$ 30,5 bilhões ao Semiárido e prevê condições especiais para produtores rurais.",
+      "facts": "O conselho da Superintendência do Desenvolvimento do Nordeste (Sudene) aprovou em 1º de dezembro de 2026 a programação do Fundo Constitucional de Financiamento do Nordeste (FNE) para 2027. Segundo comunicado federal de 2 de dezembro, o orçamento previsto é de R$ 60,9 bilhões para 11 estados, dos quais R$ 30,5 bilhões são destinados ao Semiárido.",
+      "analysis": "A programação pode ampliar o acesso a financiamento produtivo e facilitar investimentos de adaptação climática no campo. Prazos maiores podem ajudar produtores a adequar o pagamento ao ciclo de suas atividades.",
+      "counterpoint": "A previsão orçamentária não equivale a desembolso realizado. A contratação depende das condições aplicáveis, da análise de crédito e da execução dos projetos.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social / Ministério da Integração e do Desenvolvimento Regional",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/fundo-constitucional-do-nordeste-contara-com-r-60-9-bilhoes-em-2027-e-apoio-a-resiliencia-climatica"
+        }
+      ],
+      "en": {
+        "title": "SUDENE APPROVES R$60.9 BILLION IN REGIONAL CREDIT FOR 2027",
+        "subtitle": "The regional fund earmarks R$30.5 billion for the semiarid region and provides special terms for rural producers.",
+        "facts": "On December 1, 2026, the council of Brazil's Northeast Development Superintendency (Sudene) approved the 2027 plan for the Northeast Constitutional Financing Fund (FNE). According to a federal statement on December 2, the projected budget is R$60.9 billion across 11 states, including R$30.5 billion for the semiarid region.",
+        "analysis": "The plan could expand access to productive financing and facilitate rural climate adaptation investments. Longer repayment periods may help producers align payments with their business cycles.",
+        "counterpoint": "A projected budget is not an actual disbursement. Lending depends on applicable terms, credit assessment and project implementation."
+      },
+      "es": {
+        "title": "SUDENE APRUEBA R$ 60.900 MILLONES EN CRÉDITO REGIONAL PARA 2027",
+        "subtitle": "El fondo regional reserva R$ 30.500 millones para el Semiárido y contempla condiciones especiales para productores rurales.",
+        "facts": "El consejo de la Superintendencia de Desarrollo del Nordeste de Brasil (Sudene) aprobó el 1 de diciembre de 2026 la programación del Fondo Constitucional de Financiación del Nordeste (FNE) para 2027. Según un comunicado federal del 2 de diciembre, el presupuesto previsto es de R$ 60.900 millones para 11 estados, incluidos R$ 30.500 millones para el Semiárido.",
+        "analysis": "La programación podría ampliar el acceso a financiación productiva y facilitar inversiones de adaptación climática en el campo. Los plazos más largos pueden ayudar a los productores a ajustar los pagos al ciclo de sus actividades.",
+        "counterpoint": "El presupuesto previsto no equivale a desembolsos realizados. La contratación depende de las condiciones aplicables, la evaluación crediticia y la ejecución de los proyectos."
+      }
+    },
     {
       "id": "receita-operacao-eh-spettro-fraude-tributaria-2026-12-02",
       "date": "2026-12-03",
