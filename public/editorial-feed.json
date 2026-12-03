@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "copa-feminina-2027-450-mil-ingressos-2026-12-01",
+      "date": "2026-12-03",
+      "category": "ESPORTE",
+      "title": "COPA FEMININA DE 2027 VENDE 450 MIL INGRESSOS EM TRÊS HORAS E MEIA",
+      "subtitle": "Balanço oficial registra compradores de 94 países e esgotamento do pacote da seleção brasileira em 90 minutos.",
+      "facts": "A venda de ingressos para a Copa do Mundo Feminina de 2027 começou no Brasil em 1º de dezembro de 2026. Segundo balanço da Secretaria de Comunicação Social divulgado no dia 2, cerca de 450 mil entradas foram adquiridas nas primeiras três horas e meia, por torcedores de 94 países. O pacote para os três jogos brasileiros da fase de grupos esgotou-se em 90 minutos. O torneio da Federação Internacional de Futebol (FIFA) está previsto para 24 de junho a 25 de julho de 2027.",
+      "analysis": "A procura inicial sinaliza demanda por partidas e pode orientar o planejamento de transporte, hospedagem e serviços nas cidades-sede. Para os torcedores, a venda antecipada permite organizar viagens, embora o calendário detalhado ainda dependa do sorteio.",
+      "counterpoint": "Ingressos vendidos não equivalem a espectadores únicos nem garantem ocupação efetiva dos estádios. O ritmo inicial também não permite projetar as vendas de todo o torneio.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/copa-do-mundo-feminina-2027-tem-450-mil-ingressos-negociados-nas-primeiras-3h30-de-venda-com-brasil-entre-os-paises-que-mais-compraram"
+        }
+      ],
+      "en": {
+        "title": "2027 WOMEN'S WORLD CUP SELLS 450,000 TICKETS IN THREE AND A HALF HOURS",
+        "subtitle": "Official figures show buyers from 94 countries and Brazil's team package selling out in 90 minutes.",
+        "facts": "Ticket sales for the 2027 Women's World Cup began in Brazil on December 1, 2026. According to figures released by the Social Communication Secretariat on December 2, fans from 94 countries purchased around 450,000 tickets in the first three and a half hours. The package covering Brazil's three group matches sold out in 90 minutes. The International Federation of Association Football (FIFA) tournament is scheduled for June 24 to July 25, 2027.",
+        "analysis": "Early demand may guide transport, accommodation and service planning in host cities. Advance sales allow fans to organize trips, although the detailed schedule still depends on the draw.",
+        "counterpoint": "Tickets sold do not equal unique spectators or guarantee actual stadium occupancy. The initial pace cannot establish total tournament sales.",
+        "slug": "2027-women-s-world-cup-sells-450-000-tickets-in-three-and-a-half-hours-2026-12-01"
+      },
+      "es": {
+        "title": "EL MUNDIAL FEMENINO DE 2027 VENDE 450.000 ENTRADAS EN TRES HORAS Y MEDIA",
+        "subtitle": "El balance oficial registra compradores de 94 países y el agotamiento del paquete de Brasil en 90 minutos.",
+        "facts": "La venta de entradas para el Mundial Femenino de 2027 comenzó en Brasil el 1 de diciembre de 2026. Según el balance de la Secretaría de Comunicación Social divulgado el día 2, aficionados de 94 países compraron unas 450.000 entradas en las primeras tres horas y media. El paquete de los tres partidos de Brasil en la fase de grupos se agotó en 90 minutos. El torneo de la Federación Internacional de Fútbol Asociación (FIFA) está previsto del 24 de junio al 25 de julio de 2027.",
+        "analysis": "La demanda inicial puede orientar la planificación del transporte, alojamiento y servicios en las ciudades sede. La venta anticipada permite organizar viajes, aunque el calendario detallado todavía depende del sorteo.",
+        "counterpoint": "Las entradas vendidas no equivalen a espectadores únicos ni garantizan la ocupación efectiva de los estadios. El ritmo inicial tampoco permite proyectar las ventas totales del torneo.",
+        "slug": "el-mundial-femenino-de-2027-vende-450-000-entradas-en-tres-horas-y-media-2026-12-01"
+      },
+      "firstSeen": "2026-12-03T13:02:44.817Z"
+    },
+    {
       "id": "credito-trabalhador-200-bilhoes-2026-12-01",
       "date": "2026-12-03",
       "category": "ECONOMIA",
