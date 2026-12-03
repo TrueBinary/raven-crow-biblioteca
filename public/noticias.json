@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-03T16:00:32.505Z",
+  "updatedAt": "2026-12-03T17:57:19.887Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "fundo-amazonia-938-milhoes-incendios-2026-12-01",
+      "date": "2026-12-03",
+      "category": "MEIO AMBIENTE",
+      "title": "FUNDO AMAZÔNIA DESTINA R$ 93,8 MILHÕES AO COMBATE A INCÊNDIOS",
+      "subtitle": "Projeto prevê reforço da proteção de 154 unidades de conservação federais e capacitação de equipes na Amazônia Legal.",
+      "facts": "O Fundo Amazônia anunciou em 1º de dezembro de 2026, durante uma missão federal ao Pará, financiamento de R$ 93,8 milhões para prevenir e combater incêndios na Amazônia Legal. O contrato foi firmado com o Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio). Segundo o Banco Nacional de Desenvolvimento Econômico e Social (BNDES), o projeto abrange 154 unidades de conservação e prevê R$ 52,2 milhões para operações aéreas.",
+      "analysis": "O investimento pode melhorar a chegada de equipes a áreas remotas e reduzir a exposição de comunidades à fumaça e à perda de recursos naturais. A combinação de prevenção e resposta operacional é especialmente relevante onde o acesso terrestre é limitado.",
+      "counterpoint": "O contrato não comprova que os recursos já foram integralmente desembolsados nem que os incêndios diminuíram. A avaliação dependerá da execução financeira, da disponibilidade das equipes e de indicadores ambientais ao longo do projeto.",
+      "sources": [
+        {
+          "name": "Agência BNDES de Notícias",
+          "url": "https://agenciadenoticias.bndes.gov.br/noticia/Fundo-Amazonia-destina-mais-R%24-938-milhoes-para-ampliar-combate-a-incendios-florestais-na-Amazonia/"
+        },
+        {
+          "name": "ICMBio",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/noticias/fundo-amazonia-anuncia-r-93-8-milhoes-para-ampliar-combate-a-incendios-florestais-na-amazonia"
+        }
+      ],
+      "en": {
+        "title": "AMAZON FUND ALLOCATES BRL 93.8 MILLION TO WILDFIRE RESPONSE",
+        "subtitle": "The project aims to strengthen protection across 154 federal conservation areas and train teams in Brazil's Legal Amazon.",
+        "facts": "On December 1, 2026, during a federal mission to Pará, the Amazon Fund announced BRL 93.8 million in funding to prevent and fight wildfires in Brazil's Legal Amazon. The contract was signed with the Chico Mendes Institute for Biodiversity Conservation (ICMBio). According to the Brazilian National Bank for Economic and Social Development (BNDES), the project covers 154 conservation areas and allocates BRL 52.2 million to aerial operations.",
+        "analysis": "The investment could improve access for teams in remote areas and reduce communities' exposure to smoke and loss of natural resources. Combining prevention with operational response is particularly relevant where ground access is limited.",
+        "counterpoint": "The contract does not establish that all funding has already been disbursed or that wildfires have declined. Evaluation will depend on financial implementation, team availability and environmental indicators throughout the project."
+      },
+      "es": {
+        "title": "FONDO AMAZONÍA DESTINA 93,8 MILLONES DE REALES A COMBATIR INCENDIOS",
+        "subtitle": "El proyecto prevé reforzar la protección de 154 áreas federales de conservación y capacitar equipos en la Amazonía Legal.",
+        "facts": "El Fondo Amazonía anunció el 1 de diciembre de 2026, durante una misión federal a Pará, financiación de 93,8 millones de reales para prevenir y combatir incendios en la Amazonía Legal brasileña. El contrato se firmó con el Instituto Chico Mendes de Conservación de la Biodiversidad (ICMBio). Según el Banco Nacional de Desarrollo Económico y Social (BNDES), el proyecto abarca 154 áreas de conservación y destina 52,2 millones de reales a operaciones aéreas.",
+        "analysis": "La inversión podría facilitar el acceso de los equipos a zonas remotas y reducir la exposición de las comunidades al humo y a la pérdida de recursos naturales. Combinar prevención y respuesta operativa es especialmente relevante donde el acceso terrestre es limitado.",
+        "counterpoint": "El contrato no demuestra que todos los recursos hayan sido desembolsados ni que los incendios hayan disminuido. La evaluación dependerá de la ejecución financiera, la disponibilidad de equipos y los indicadores ambientales durante el proyecto."
+      }
+    },
     {
       "id": "bolsa-familia-dezembro-pagamento-unificado-2026-12-02",
       "date": "2026-12-03",
