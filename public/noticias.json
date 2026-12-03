@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-03T20:01:16.658Z",
+  "updatedAt": "2026-12-03T21:02:58.481Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "tesouro-pronaf-financiamento-mulheres-2026-12-02",
+      "date": "2026-12-03",
+      "category": "ECONOMIA",
+      "title": "TESOURO APONTA AVANÇO DO CRÉDITO À AGRICULTURA FAMILIAR",
+      "subtitle": "Estudo destaca participação feminina e R$ 464,9 milhões financiados com recursos do Tesouro em 2025.",
+      "facts": "O Tesouro Nacional divulgou em 2 de dezembro de 2026 um estudo sobre a modalidade de financiamento do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf), no Brasil. Segundo o Ministério da Fazenda, o volume dessa modalidade com recursos do Tesouro chegou a R$ 464,9 milhões em 2025, ante R$ 164 milhões em 2024. Mulheres responderam por 54% do valor financiado no Norte e 57% no Sudeste em 2025.",
+      "analysis": "O levantamento ajuda a identificar a distribuição do crédito subsidiado e a participação das produtoras rurais. A expansão dos financiamentos pode favorecer investimentos nas propriedades, mas também exige acompanhamento do custo fiscal e da qualidade das operações.",
+      "counterpoint": "Os valores dizem respeito à modalidade estudada, não ao conjunto de todas as linhas do Pronaf. A participação no valor financiado não mede, por si só, renda, produtividade ou igualdade de acesso ao crédito.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-divulga-artigo-sobre-financiamentos-do-pronaf-e-destaca-protagonismo-das-mulheres-no-programa"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN TREASURY REPORTS GROWTH IN FAMILY FARM FINANCING",
+        "subtitle": "Study highlights women's participation and BRL 464.9 million financed with Treasury resources in 2025.",
+        "facts": "Brazil's National Treasury released a study on December 2, 2026, examining a financing modality of the National Program for Strengthening Family Agriculture (Pronaf). According to the Finance Ministry, Treasury-funded financing under this modality reached BRL 464.9 million in 2025, up from BRL 164 million in 2024. Women accounted for 54% of the financed value in the North and 57% in the Southeast in 2025.",
+        "analysis": "The study helps identify the distribution of subsidized credit and the participation of women farmers. Expanding financing may support farm investment, but also requires monitoring fiscal costs and loan quality.",
+        "counterpoint": "The figures cover the financing modality studied, not all Pronaf credit lines. Shares of financed value alone do not measure income, productivity or equal access to credit."
+      },
+      "es": {
+        "title": "EL TESORO BRASILEÑO REGISTRA UN AUMENTO DEL CRÉDITO A LA AGRICULTURA FAMILIAR",
+        "subtitle": "El estudio destaca la participación femenina y 464,9 millones de reales financiados con recursos del Tesoro en 2025.",
+        "facts": "El Tesoro Nacional de Brasil publicó el 2 de diciembre de 2026 un estudio sobre una modalidad de financiación del Programa Nacional de Fortalecimiento de la Agricultura Familiar (Pronaf). Según el Ministerio de Hacienda, la financiación de esta modalidad con recursos del Tesoro alcanzó 464,9 millones de reales en 2025, frente a 164 millones en 2024. Las mujeres representaron el 54% del valor financiado en el Norte y el 57% en el Sudeste en 2025.",
+        "analysis": "El estudio ayuda a identificar la distribución del crédito subsidiado y la participación de las productoras rurales. La expansión de la financiación puede favorecer la inversión en las explotaciones, pero exige vigilar el coste fiscal y la calidad de las operaciones.",
+        "counterpoint": "Las cifras corresponden a la modalidad estudiada, no a todas las líneas del Pronaf. La participación en el valor financiado no mide por sí sola los ingresos, la productividad ni la igualdad de acceso al crédito."
+      }
+    },
     {
       "id": "receita-apreensao-aduana-tancredo-neves-2026-12-01",
       "date": "2026-12-03",
