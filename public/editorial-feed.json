@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "bolsa-familia-dezembro-pagamento-unificado-2026-12-02",
+      "date": "2026-12-03",
+      "category": "ECONOMIA",
+      "title": "BOLSA FAMÍLIA ANTECIPA PAGAMENTO DE DEZEMBRO PARA O DIA 10",
+      "subtitle": "Calendário unificado substitui três datas de pagamento e antecipa o acesso de cerca de 15 milhões de famílias.",
+      "facts": "O Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS) anunciou em 2 de dezembro de 2026 a unificação do pagamento do Bolsa Família no Brasil para 10 de dezembro. A medida vale independentemente do final do Número de Identificação Social (NIS). Segundo o ministério, o calendário anterior tinha três datas, 10, 11 e 14 de dezembro, e aproximadamente 15 milhões de famílias estavam previstas para o último dia.",
+      "analysis": "A antecipação facilita o planejamento das despesas familiares e busca reduzir a pressão sobre os pontos de atendimento durante o fim de semana. Os beneficiários podem utilizar os canais digitais da Caixa sem precisar sacar o dinheiro.",
+      "counterpoint": "A mudança não aumenta o benefício nem acrescenta recursos ao orçamento, segundo o ministério. A concentração dos pagamentos em uma data exige capacidade operacional dos canais bancários.",
+      "sources": [
+        {
+          "name": "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome",
+          "url": "https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-pagamento-antecipado-para-10-de-dezembro"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL BRINGS FORWARD DECEMBER BOLSA FAMÍLIA PAYMENTS TO THE 10TH",
+        "subtitle": "A unified schedule replaces three payment dates and gives around 15 million families earlier access.",
+        "facts": "Brazil's Ministry of Development and Social Assistance, Family and Fight Against Hunger (MDS) announced on December 2, 2026 that December Bolsa Família payments nationwide would be unified on December 10. The measure applies regardless of the final digit of the Social Identification Number (NIS). According to the ministry, the previous schedule had three dates, December 10, 11 and 14, with approximately 15 million families scheduled for the last day.",
+        "analysis": "Earlier access helps households plan expenses and aims to ease pressure on service points over the weekend. Beneficiaries can use Caixa's digital channels without withdrawing cash.",
+        "counterpoint": "The change does not increase benefits or add budgetary resources, according to the ministry. Concentrating payments on one date requires sufficient banking capacity.",
+        "slug": "brazil-brings-forward-december-bolsa-familia-payments-to-the-10th-2026-12-02"
+      },
+      "es": {
+        "title": "BRASIL ADELANTA EL PAGO DE DICIEMBRE DE BOLSA FAMÍLIA AL DÍA 10",
+        "subtitle": "El calendario unificado sustituye tres fechas de pago y adelanta el acceso de unos 15 millones de familias.",
+        "facts": "El Ministerio de Desarrollo y Asistencia Social, Familia y Lucha contra el Hambre (MDS) anunció el 2 de diciembre de 2026 la unificación del pago de Bolsa Família en Brasil para el 10 de diciembre. La medida se aplica independientemente del último dígito del Número de Identificación Social (NIS). Según el ministerio, el calendario anterior tenía tres fechas, 10, 11 y 14 de diciembre, y aproximadamente 15 millones de familias tenían previsto cobrar el último día.",
+        "analysis": "El adelanto facilita la planificación de los gastos familiares y busca reducir la presión sobre los puntos de atención durante el fin de semana. Los beneficiarios pueden utilizar los canales digitales de Caixa sin retirar efectivo.",
+        "counterpoint": "El cambio no aumenta la prestación ni añade recursos presupuestarios, según el ministerio. Concentrar los pagos en una fecha exige capacidad operativa de los canales bancarios.",
+        "slug": "brasil-adelanta-el-pago-de-diciembre-de-bolsa-familia-al-dia-10-2026-12-02"
+      },
+      "firstSeen": "2026-12-03T16:00:32.505Z"
+    },
+    {
       "id": "copa-feminina-2027-450-mil-ingressos-2026-12-01",
       "date": "2026-12-03",
       "category": "ESPORTE",
