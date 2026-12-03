@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "pgfn-comprei-parcelamento-59-meses-2026-12-01",
+      "date": "2026-12-03",
+      "category": "ECONOMIA",
+      "title": "PROGRAMA COMPREI AMPLIA PARCELAMENTO PARA 59 MESES",
+      "subtitle": "Novas regras federais permitem prazo maior para aquisição de determinados bens a partir de R$ 100 mil.",
+      "facts": "Em 1º de dezembro de 2026, entraram em vigor no Brasil novas condições de venda pelo Comprei, plataforma da Procuradoria-Geral da Fazenda Nacional (PGFN). Conforme comunicado do Ministério da Fazenda de 2 de dezembro, o prazo de pagamento parcelado passou de 30 para 59 meses para imóveis, direitos, embarcações e aeronaves elegíveis de pelo menos R$ 100 mil, mantida a entrada de 25%.",
+      "analysis": "O prazo adicional pode ampliar o universo de compradores e facilitar a recuperação de créditos públicos. A mudança interessa também aos devedores cujos bens são vendidos e aos credores envolvidos nos processos.",
+      "counterpoint": "A extensão não equivale a desconto nem elimina a necessidade de entrada. Compradores devem avaliar o custo total, a situação jurídica do bem e as condições específicas da venda.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/novas-regras-do-programa-comprei-comecam-a-valer"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S COMPREI PROGRAM EXTENDS INSTALLMENT PERIOD TO 59 MONTHS",
+        "subtitle": "New federal rules allow longer payment terms for certain assets priced at BRL 100,000 or more.",
+        "facts": "New sales conditions took effect in Brazil on December 1, 2026, for Comprei, a platform run by the Office of the Attorney General of the National Treasury (PGFN). According to a December 2 Finance Ministry announcement, installment terms increased from 30 to 59 months for eligible real estate, rights, vessels and aircraft worth at least BRL 100,000, with the 25% down payment unchanged.",
+        "analysis": "The longer term may expand the pool of buyers and facilitate recovery of public debts. The change also matters to debtors whose assets are sold and creditors involved in proceedings.",
+        "counterpoint": "The extension is not a discount and does not remove the down payment requirement. Buyers should assess total costs, the legal status of the asset and the specific sale conditions.",
+        "slug": "brazil-s-comprei-program-extends-installment-period-to-59-months-2026-12-01"
+      },
+      "es": {
+        "title": "EL PROGRAMA COMPREI AMPLÍA EL PLAZO DE PAGO A 59 MESES",
+        "subtitle": "Las nuevas reglas federales permiten plazos mayores para determinados bienes de al menos 100.000 reales.",
+        "facts": "El 1 de diciembre de 2026 entraron en vigor en Brasil nuevas condiciones de venta en Comprei, plataforma de la Procuraduría General de la Hacienda Nacional (PGFN). Según un comunicado del Ministerio de Hacienda del 2 de diciembre, el plazo de pago pasó de 30 a 59 meses para inmuebles, derechos, embarcaciones y aeronaves elegibles de al menos 100.000 reales, con un anticipo del 25% sin cambios.",
+        "analysis": "El plazo adicional puede ampliar el número de compradores y facilitar la recuperación de créditos públicos. El cambio también afecta a los deudores cuyos bienes se venden y a los acreedores involucrados en los procedimientos.",
+        "counterpoint": "La ampliación no supone un descuento ni elimina el anticipo. Los compradores deben evaluar el coste total, la situación jurídica del bien y las condiciones específicas de la venta.",
+        "slug": "el-programa-comprei-amplia-el-plazo-de-pago-a-59-meses-2026-12-01"
+      },
+      "firstSeen": "2026-12-03T22:03:30.000Z"
+    },
+    {
       "id": "tesouro-pronaf-financiamento-mulheres-2026-12-02",
       "date": "2026-12-03",
       "category": "ECONOMIA",
