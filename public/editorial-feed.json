@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "primeiro-leilao-baterias-2173-mw-2026-12-02",
+      "date": "2026-12-03",
+      "category": "ECONOMIA",
+      "title": "PRIMEIRO LEILÃO DE BATERIAS CONTRATA 2,17 GW NO BRASIL",
+      "subtitle": "Certame reúne 69 projetos e prevê R$ 14,9 bilhões em investimentos para reforçar a rede elétrica.",
+      "facts": "Em 2 de dezembro de 2026, a Agência Nacional de Energia Elétrica (ANEEL) e a Câmara de Comercialização de Energia Elétrica realizaram em São Paulo o primeiro leilão brasileiro dedicado ao armazenamento em baterias. Segundo balanço da Empresa de Pesquisa Energética (EPE) divulgado em 3 de dezembro, foram selecionados 69 projetos, com 2.173 megawatts de potência disponível e investimentos previstos de R$ 14,9 bilhões. A ANEEL informou deságio médio de 53,58% e início de fornecimento previsto para agosto de 2028.",
+      "analysis": "As baterias poderão aproveitar excedentes de geração renovável e disponibilizar potência em horários de maior demanda. A contratação abre mercado para fornecedores de equipamentos e serviços de integração e pode melhorar a confiabilidade da rede.",
+      "counterpoint": "Investimentos anunciados não equivalem a instalações concluídas. O benefício depende da execução dos projetos, da conexão à rede e dos custos efetivos de operação. O deságio do leilão não representa redução imediata na conta de luz.",
+      "sources": [
+        {
+          "name": "EPE",
+          "url": "https://epe.gov.br/pt/imprensa/noticias/brasil-realiza-primeiro-leilao-de-armazenamento-de-energia-em-baterias-2026"
+        },
+        {
+          "name": "ANEEL",
+          "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/leilao-de-sistemas-de-armazenamento-negocia-mais-de-2-17-mil-mw-em-baterias-para-reforcar-o-abastecimento-de-energia-no-brasil"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S FIRST BATTERY AUCTION CONTRACTS 2.17 GW",
+        "subtitle": "The auction selects 69 projects with BRL 14.9 billion in planned investment to strengthen the power grid.",
+        "facts": "On December 2, 2026, Brazil's National Electric Energy Agency (ANEEL) and Electric Energy Trading Chamber held the country's first dedicated battery storage auction in São Paulo. According to a December 3 report from the Energy Research Office (EPE), 69 projects were selected, representing 2,173 megawatts of available capacity and BRL 14.9 billion in planned investment. ANEEL reported an average discount of 53.58% and expected supply to begin in August 2028.",
+        "analysis": "Batteries could store surplus renewable generation and provide capacity during peak demand. The contracts open a market for equipment and integration services and could improve grid reliability.",
+        "counterpoint": "Announced investments are not completed installations. Benefits depend on project delivery, grid connections and actual operating costs. The auction discount does not mean an immediate reduction in electricity bills.",
+        "slug": "brazil-s-first-battery-auction-contracts-2-17-gw-2026-12-02"
+      },
+      "es": {
+        "title": "BRASIL CONTRATA 2,17 GW EN SU PRIMERA SUBASTA DE BATERÍAS",
+        "subtitle": "La subasta selecciona 69 proyectos con inversiones previstas de 14.900 millones de reales para reforzar la red eléctrica.",
+        "facts": "El 2 de diciembre de 2026, la Agencia Nacional de Energía Eléctrica (ANEEL) y la Cámara de Comercialización de Energía Eléctrica realizaron en São Paulo la primera subasta brasileña dedicada al almacenamiento en baterías. Según el balance del 3 de diciembre de la Empresa de Investigación Energética (EPE), se seleccionaron 69 proyectos con 2.173 megavatios de potencia disponible e inversiones previstas de 14.900 millones de reales. La ANEEL informó de un descuento medio del 53,58% y un inicio de suministro previsto para agosto de 2028.",
+        "analysis": "Las baterías podrán almacenar excedentes de generación renovable y aportar potencia durante las horas de mayor demanda. La contratación abre un mercado para proveedores de equipos y servicios de integración y puede mejorar la fiabilidad de la red.",
+        "counterpoint": "Las inversiones anunciadas no equivalen a instalaciones terminadas. Los beneficios dependen de la ejecución de los proyectos, la conexión a la red y los costes reales de operación. El descuento de la subasta no supone una reducción inmediata de la factura eléctrica.",
+        "slug": "brasil-contrata-2-17-gw-en-su-primera-subasta-de-baterias-2026-12-02"
+      },
+      "firstSeen": "2026-12-03T23:01:38Z"
+    },
+    {
       "id": "pgfn-comprei-parcelamento-59-meses-2026-12-01",
       "date": "2026-12-03",
       "category": "ECONOMIA",
