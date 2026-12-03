@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "receita-apreensao-aduana-tancredo-neves-2026-12-01",
+      "date": "2026-12-03",
+      "category": "SEGURANÇA",
+      "title": "RECEITA APREENDE MERCADORIAS ESTIMADAS EM R$ 1 MILHÃO NA FRONTEIRA COM A ARGENTINA",
+      "subtitle": "Fiscalização ocorreu em Foz do Iguaçu menos de 24 horas após a abertura da nova aduana.",
+      "facts": "A Receita Federal apreendeu mercadorias transportadas irregularmente em um ônibus argentino em Foz do Iguaçu, no Paraná, em 1º de dezembro de 2026. Segundo comunicado do órgão de 2 de dezembro, a ação ocorreu menos de 24 horas após a inauguração da nova aduana da Ponte Tancredo Neves e a carga foi inicialmente avaliada em cerca de R$ 1 milhão. Entre os itens identificados estavam cosméticos, cigarros eletrônicos e sucata.",
+      "analysis": "A fiscalização aduaneira busca reduzir a circulação irregular de produtos e proteger comerciantes que cumprem as regras de importação. A atuação na fronteira também exige capacidade de inspeção sem comprometer desnecessariamente o trânsito regular.",
+      "counterpoint": "O valor divulgado é preliminar e depende da conferência dos bens. Uma apreensão isolada não permite medir a eficácia geral da nova estrutura nem estabelecer responsabilidade criminal definitiva.",
+      "sources": [
+        {
+          "name": "Receita Federal",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-realiza-primeira-grande-apreensao-na-nova-aduana-da-ponte-tancredo-neves-com-mercadorias-avaliadas-em-r-1-milhao"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN CUSTOMS SEIZES GOODS ESTIMATED AT BRL 1 MILLION ON ARGENTINE BORDER",
+        "subtitle": "The inspection took place in Foz do Iguaçu less than 24 hours after the new customs facility opened.",
+        "facts": "Brazil's Federal Revenue Service seized irregularly transported goods from an Argentine bus in Foz do Iguaçu, Paraná, on December 1, 2026. According to its December 2 statement, the operation occurred less than 24 hours after the new Tancredo Neves Bridge customs facility opened, and the cargo was initially valued at approximately BRL 1 million. Identified items included cosmetics, electronic cigarettes and scrap materials.",
+        "analysis": "Customs inspections aim to curb irregular trade and protect businesses that comply with import rules. Border enforcement also requires inspection capacity without unnecessarily disrupting legitimate traffic.",
+        "counterpoint": "The reported value is preliminary and depends on verification of the goods. A single seizure cannot establish the overall effectiveness of the new facility or definitive criminal liability.",
+        "slug": "brazilian-customs-seizes-goods-estimated-at-brl-1-million-on-argentine-border-2026-12-01"
+      },
+      "es": {
+        "title": "ADUANA BRASILEÑA INCAUTA MERCANCÍAS VALORADAS EN UN MILLÓN DE REALES EN LA FRONTERA ARGENTINA",
+        "subtitle": "La inspección ocurrió en Foz do Iguaçu menos de 24 horas después de la apertura de la nueva aduana.",
+        "facts": "La Receita Federal de Brasil incautó mercancías transportadas irregularmente en un autobús argentino en Foz do Iguaçu, Paraná, el 1 de diciembre de 2026. Según su comunicado del 2 de diciembre, la operación ocurrió menos de 24 horas después de inaugurarse la nueva aduana del puente Tancredo Neves y la carga fue valorada inicialmente en cerca de un millón de reales. Entre los artículos identificados había cosméticos, cigarrillos electrónicos y chatarra.",
+        "analysis": "La fiscalización aduanera busca reducir el comercio irregular y proteger a los comerciantes que cumplen las normas de importación. La vigilancia fronteriza también exige capacidad de inspección sin perjudicar innecesariamente el tránsito regular.",
+        "counterpoint": "El valor divulgado es preliminar y depende de la verificación de los bienes. Una sola incautación no permite medir la eficacia general de la nueva infraestructura ni establecer responsabilidad penal definitiva.",
+        "slug": "aduana-brasilena-incauta-mercancias-valoradas-en-un-millon-de-reales-en-la-2026-12-01"
+      },
+      "firstSeen": "2026-12-03T20:01:16.658Z"
+    },
+    {
       "id": "fundo-amazonia-938-milhoes-incendios-2026-12-01",
       "date": "2026-12-03",
       "category": "MEIO AMBIENTE",
