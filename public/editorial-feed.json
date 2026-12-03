@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "receita-operacao-eh-spettro-fraude-tributaria-2026-12-02",
+      "date": "2026-12-03",
+      "category": "JUSTIÇA",
+      "title": "RECEITA INVESTIGA FRAUDE TRIBUTÁRIA SUPERIOR A R$ 1,2 BILHÃO",
+      "subtitle": "Operação Eh Spettro apura compensações irregulares envolvendo 879 contribuintes em 347 municípios.",
+      "facts": "Em 2 de dezembro de 2026, a Receita Federal, a Polícia Federal (PF) e o Ministério Público Federal (MPF) iniciaram uma operação conjunta no Brasil contra suspeitas de fraude fiscal. A Receita estima perdas superiores a R$ 1,2 bilhão e identifica 879 contribuintes em 347 municípios.",
+      "analysis": "O caso evidencia o risco financeiro de contratar serviços de redução de tributos sem verificar a validade jurídica dos créditos oferecidos. Empresas podem enfrentar cobranças adicionais e dificuldades para manter a regularidade fiscal.",
+      "counterpoint": "Os valores são estimativas divulgadas pelas autoridades investigadoras. A operação não equivale a condenação judicial nem estabelece automaticamente a responsabilidade individual dos contribuintes.",
+      "sources": [
+        {
+          "name": "Receita Federal",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-pf-e-mpf-deflagram-operacao-contra-esquema-que-causou-prejuizo-superior-a-r-1-2-bilhao"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL INVESTIGATES SUSPECTED TAX FRAUD EXCEEDING R$1.2 BILLION",
+        "subtitle": "Operation Eh Spettro examines irregular tax offsets involving 879 taxpayers across 347 municipalities.",
+        "facts": "On December 2, 2026, Brazil's Federal Revenue Service, Federal Police (PF) and Federal Public Prosecutor's Office (MPF) launched a joint operation targeting suspected tax fraud. The revenue authority estimates losses exceeding R$1.2 billion and identifies 879 taxpayers across 347 municipalities.",
+        "analysis": "The case highlights the financial risk of hiring tax reduction services without verifying the legal validity of the credits offered. Businesses may face additional tax bills and difficulties maintaining tax compliance.",
+        "counterpoint": "The figures are estimates released by investigating authorities. The operation is not a judicial conviction and does not automatically establish individual taxpayer liability.",
+        "slug": "brazil-investigates-suspected-tax-fraud-exceeding-r-1-2-billion-2026-12-02"
+      },
+      "es": {
+        "title": "BRASIL INVESTIGA UN PRESUNTO FRAUDE FISCAL SUPERIOR A R$ 1.200 MILLONES",
+        "subtitle": "La operación Eh Spettro investiga compensaciones irregulares que involucran a 879 contribuyentes en 347 municipios.",
+        "facts": "El 2 de diciembre de 2026, la Receita Federal, la Policía Federal (PF) y el Ministerio Público Federal (MPF) iniciaron una operación conjunta en Brasil contra un presunto fraude fiscal. La autoridad tributaria estima pérdidas superiores a R$ 1.200 millones e identifica a 879 contribuyentes en 347 municipios.",
+        "analysis": "El caso pone de relieve el riesgo financiero de contratar servicios de reducción de impuestos sin verificar la validez jurídica de los créditos ofrecidos. Las empresas pueden afrontar cobros adicionales y dificultades para mantener su regularidad fiscal.",
+        "counterpoint": "Las cifras son estimaciones difundidas por las autoridades investigadoras. La operación no equivale a una condena judicial ni establece automáticamente la responsabilidad individual de los contribuyentes.",
+        "slug": "brasil-investiga-un-presunto-fraude-fiscal-superior-a-r-1-200-millones-2026-12-02"
+      },
+      "firstSeen": "2026-12-03T03:04:08.798Z"
+    },
+    {
       "id": "mgi-autoriza-124-nomeacoes-adicionais-cpnu-2-2026-12-01",
       "date": "2026-12-02",
       "category": "BRASIL",
