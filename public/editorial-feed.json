@@ -404,6 +404,42 @@
       "firstSeen": "2026-12-02T17:08:22.129Z"
     },
     {
+      "id": "westjet-rota-sao-paulo-calgary-2026-12-01",
+      "date": "2026-12-01",
+      "category": "ECONOMIA",
+      "title": "WESTJET APRESENTA ROTA DIRETA ENTRE SÃO PAULO E CALGARY",
+      "subtitle": "Ligação sazonal com o oeste canadense terá três frequências semanais e estreia em dezembro.",
+      "facts": "Em 1º de dezembro de 2026, a WestJet e parceiros apresentaram em São Paulo a ligação aérea direta com Calgary, no Canadá. Segundo a Panrotas, a estreia está prevista para 15 de dezembro no sentido Canadá–Brasil e para 16 de dezembro no sentido inverso. A Aeroin informa que serão três frequências semanais com aeronaves de 320 lugares.",
+      "analysis": "A ligação reduz a necessidade de conexões para passageiros com destino à província de Alberta e amplia as alternativas para estudantes, famílias e empresas de turismo. A distribuição de passageiros por aeroportos parceiros pode beneficiar também outros destinos.",
+      "counterpoint": "A operação inicial é sazonal, prevista até fevereiro de 2027. Sua continuidade depende da demanda e de decisões comerciais; o lançamento não representa garantia de serviço permanente.",
+      "sources": [
+        {
+          "name": "Panrotas",
+          "url": "https://www.panrotas.com.br/aviacao/novas-rotas/2026/12/westjet-celebra-rota-sao-paulo-calgary-e-estuda-manter-voos-em-2027_234145.html"
+        },
+        {
+          "name": "Aeroin",
+          "url": "https://aeroin.net/aerea-canadense-vai-inaugurar-rota-para-sao-paulo-o-qual-sera-o-voo-regular-mais-longo-da-sua-historia/"
+        }
+      ],
+      "en": {
+        "title": "WESTJET PRESENTS NONSTOP SÃO PAULO–CALGARY ROUTE",
+        "subtitle": "The seasonal link to western Canada will offer three weekly flights starting in December.",
+        "facts": "On December 1, 2026, WestJet and its partners presented the nonstop connection to Calgary, Canada, in São Paulo. According to Panrotas, service is scheduled to begin on December 15 from Canada to Brazil and December 16 in the opposite direction. Aeroin reports three weekly frequencies using 320-seat aircraft.",
+        "analysis": "The link reduces the need for connections for travelers heading to Alberta and expands options for students, families and tourism businesses. Passenger connections through partner airports may also benefit other destinations.",
+        "counterpoint": "The initial service is seasonal and planned through February 2027. Continuation depends on demand and commercial decisions; the launch does not guarantee permanent service.",
+        "slug": "westjet-presents-nonstop-sao-paulocalgary-route-2026-12-01"
+      },
+      "es": {
+        "title": "WESTJET PRESENTA UNA RUTA DIRECTA ENTRE SÃO PAULO Y CALGARY",
+        "subtitle": "La conexión estacional con el oeste canadiense tendrá tres frecuencias semanales desde diciembre.",
+        "facts": "El 1 de diciembre de 2026, WestJet y sus socios presentaron en São Paulo la conexión aérea directa con Calgary, Canadá. Según Panrotas, el inicio está previsto para el 15 de diciembre desde Canadá hacia Brasil y para el 16 en sentido contrario. Aeroin informa de tres frecuencias semanales con aviones de 320 plazas.",
+        "analysis": "La conexión reduce la necesidad de escalas para viajeros con destino a Alberta y amplía las opciones para estudiantes, familias y empresas turísticas. Las conexiones mediante aeropuertos asociados también pueden beneficiar a otros destinos.",
+        "counterpoint": "El servicio inicial es estacional y está previsto hasta febrero de 2027. Su continuidad depende de la demanda y de decisiones comerciales; el lanzamiento no garantiza un servicio permanente.",
+        "slug": "westjet-presenta-una-ruta-directa-entre-sao-paulo-y-calgary-2026-12-01"
+      }
+    },
+    {
       "id": "receita-consulta-publica-zona-franca-ipi-2027-2026-12-01",
       "date": "2026-12-01",
       "category": "ECONOMIA",
