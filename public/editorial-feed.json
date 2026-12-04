@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "sicar-federal-acre-rondonia-bahia-2026-12-03",
+      "date": "2026-12-03",
+      "category": "MEIO AMBIENTE",
+      "title": "ACRE E RONDÔNIA MIGRAM PARA O CADASTRO AMBIENTAL RURAL FEDERAL",
+      "subtitle": "Bahia deve aderir em 17 de dezembro; plataforma permite cadastro e atualização de imóveis rurais pelo navegador.",
+      "facts": "O Ministério da Gestão e da Inovação em Serviços Públicos anunciou em 3 de dezembro de 2026 a ampliação do Sistema do Cadastro Ambiental Rural (SICAR) federal no Brasil. Segundo o ministério, Acre e Rondônia passaram a utilizar a plataforma em 30 de novembro, enquanto a Bahia tem transição prevista para 17 de dezembro. Os três estados poderão utilizar também uma ferramenta de análise em escala desenvolvida em 2021 pelo Serviço Florestal Brasileiro. O cadastro digital permite aproveitar informações de bases federais.",
+      "analysis": "A integração pode diminuir a necessidade de manter sistemas estaduais separados e facilitar a atualização de informações por proprietários e possuidores rurais. A administração estadual poderá concentrar recursos em outras atividades ambientais.",
+      "counterpoint": "A migração tecnológica não garante a aprovação dos cadastros nem comprova redução efetiva de custos. As orientações federais alertam que arquivos não enviados produzidos nos antigos módulos estaduais são incompatíveis com o novo módulo.",
+      "sources": [
+        {
+          "name": "Ministério da Gestão e da Inovação em Serviços Públicos",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/sicar-federal-amplia-abrangencia-com-a-integracao-do-acre-de-rondonia-e-da-bahia"
+        },
+        {
+          "name": "Portal do Cadastro Ambiental Rural",
+          "url": "https://www.gov.br/car/pt-br/assuntos/sicar-federal-orientacoes-de-uso"
+        }
+      ],
+      "en": {
+        "title": "ACRE AND RONDÔNIA MOVE TO FEDERAL RURAL ENVIRONMENTAL REGISTRY",
+        "subtitle": "Bahia is due to join on December 17; the platform supports online registration and updates of rural properties.",
+        "facts": "Brazil's Ministry of Management and Innovation in Public Services announced the expansion of the federal Rural Environmental Registry System (SICAR) on December 3, 2026. According to the ministry, Acre and Rondônia began using the platform on November 30, while Bahia is scheduled to transition on December 17. All three states will also be able to use a large-scale analysis tool developed in 2021 by the Brazilian Forest Service. Digital registration can draw on federal databases.",
+        "analysis": "Integration may reduce the need to maintain separate state systems and make it easier for rural owners and holders to update information. State administrations may redirect resources to other environmental activities.",
+        "counterpoint": "The technological migration does not guarantee registration approval or demonstrate actual cost savings. Federal guidance warns that unsubmitted files created in former state modules are incompatible with the new module.",
+        "slug": "acre-and-rondonia-move-to-federal-rural-environmental-registry-2026-12-03"
+      },
+      "es": {
+        "title": "ACRE Y RONDÔNIA MIGRAN AL REGISTRO AMBIENTAL RURAL FEDERAL",
+        "subtitle": "Bahía prevé incorporarse el 17 de diciembre; la plataforma permite registrar y actualizar inmuebles rurales en línea.",
+        "facts": "El Ministerio de Gestión e Innovación en Servicios Públicos de Brasil anunció el 3 de diciembre de 2026 la ampliación del Sistema del Registro Ambiental Rural (SICAR) federal. Según el ministerio, Acre y Rondônia comenzaron a utilizar la plataforma el 30 de noviembre, mientras que Bahía tiene prevista su transición para el 17 de diciembre. Los tres estados también podrán utilizar una herramienta de análisis a gran escala desarrollada en 2021 por el Servicio Forestal Brasileño. El registro digital permite aprovechar información de bases federales.",
+        "analysis": "La integración puede reducir la necesidad de mantener sistemas estatales separados y facilitar la actualización de datos por propietarios y poseedores rurales. Las administraciones estatales podrán destinar recursos a otras actividades ambientales.",
+        "counterpoint": "La migración tecnológica no garantiza la aprobación de los registros ni demuestra ahorros efectivos. Las orientaciones federales advierten que los archivos no enviados creados en los antiguos módulos estatales son incompatibles con el nuevo módulo.",
+        "slug": "acre-y-rondonia-migran-al-registro-ambiental-rural-federal-2026-12-03"
+      }
+    },
+    {
       "id": "contrata-brasil-100-milhoes-2026-12-03",
       "date": "2026-12-03",
       "category": "ECONOMIA",
