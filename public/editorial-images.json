@@ -28,6 +28,7 @@
     "2026-11-07-liberdade-negativa-positiva-brand-v2"
   ],
   "covers": {
+    "mte-portaria-2141-jornada-telemarketing-regimes-especiais-2026-12-04": "editorial/covers/mte-portaria-2141-jornada-telemarketing-regimes-especiais-2026-12-04.svg",
     "saude-nuvem-governo-42-orgaos-2026-12-01": "editorial/covers/saude-nuvem-governo-42-orgaos-2026-12-01.svg",
     "mais-medicos-especialistas-2036-2026-12-02": "editorial/covers/mais-medicos-especialistas-2036-2026-12-02.svg",
     "sus-vacina-hpv-sem-limite-idade-hiv-prep-2026-12-01": "editorial/covers/sus-vacina-hpv-sem-limite-idade-hiv-prep-2026-12-01.svg",
@@ -632,7 +633,8 @@
     "brasil-fluxo-cambial-negativo-novembro-2026-11-25": "editorial/photos/brasil-fluxo-cambial-negativo-novembro-2026-11-25.jpg",
     "governo-reduz-contencao-orcamento-34-bilhoes-2026-11-25": "editorial/photos/governo-reduz-contencao-orcamento-34-bilhoes-2026-11-25.jpg",
     "bndes-desembolsa-2664-bilhoes-latam-2026-11-27": "editorial/photos/bndes-desembolsa-2664-bilhoes-latam-2026-11-27.jpg",
-    "ibge-expectativa-de-vida-brasil-76-9-anos-2025-2026-11-27": "editorial/photos/ibge-expectativa-de-vida-brasil-76-9-anos-2025-2026-11-27.jpg"
+    "ibge-expectativa-de-vida-brasil-76-9-anos-2025-2026-11-27": "editorial/photos/ibge-expectativa-de-vida-brasil-76-9-anos-2025-2026-11-27.jpg",
+    "mte-portaria-2141-jornada-telemarketing-regimes-especiais-2026-12-04": "editorial/photos/mte-portaria-2141-jornada-telemarketing-regimes-especiais-2026-12-04.jpg"
   },
   "photoVariants": {
     "cmo-creditos-roraima-regra-de-ouro-2026": {
@@ -2350,6 +2352,12 @@
       "srcset": "editorial/photos/ibge-expectativa-de-vida-brasil-76-9-anos-2025-2026-11-27-320.webp 320w, editorial/photos/ibge-expectativa-de-vida-brasil-76-9-anos-2025-2026-11-27-640.webp 640w, editorial/photos/ibge-expectativa-de-vida-brasil-76-9-anos-2025-2026-11-27-960.webp 960w",
       "width": 960,
       "height": 720
+    },
+    "mte-portaria-2141-jornada-telemarketing-regimes-especiais-2026-12-04": {
+      "src": "editorial/photos/mte-portaria-2141-jornada-telemarketing-regimes-especiais-2026-12-04-960.webp",
+      "srcset": "editorial/photos/mte-portaria-2141-jornada-telemarketing-regimes-especiais-2026-12-04-320.webp 320w, editorial/photos/mte-portaria-2141-jornada-telemarketing-regimes-especiais-2026-12-04-640.webp 640w, editorial/photos/mte-portaria-2141-jornada-telemarketing-regimes-especiais-2026-12-04-960.webp 960w",
+      "width": 960,
+      "height": 716
     }
   }
 }
