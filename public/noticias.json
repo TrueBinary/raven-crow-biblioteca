@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-03T23:01:38Z",
+  "updatedAt": "2026-12-04T00:01:39Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "mapa-do-turismo-3-mil-municipios-2026-12-03",
+      "date": "2026-12-03",
+      "category": "ECONOMIA",
+      "title": "MAPA DO TURISMO SUPERA 3 MIL MUNICÍPIOS BRASILEIROS",
+      "subtitle": "Em novembro, 15 cidades ingressaram na plataforma federal e 331 renovaram seus cadastros.",
+      "facts": "Em 3 de dezembro de 2026, a Secretaria de Comunicação Social da Presidência da República informou que o Mapa do Turismo Brasileiro ultrapassou 3 mil municípios no país. Segundo o comunicado oficial, 15 cidades ingressaram na plataforma do Ministério do Turismo em novembro e 331 renovaram seus registros.",
+      "analysis": "O cadastro ajuda a identificar destinos e organizar políticas públicas de turismo. Para municípios menores, a participação pode facilitar a articulação regional e o planejamento de iniciativas que beneficiem empresas locais e trabalhadores do setor.",
+      "counterpoint": "A inclusão no mapa não garante repasses financeiros nem aumento de visitantes. Os resultados dependem da infraestrutura, da demanda e da execução de projetos locais.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026?b_start%3Aint=1260"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S TOURISM MAP EXCEEDS 3,000 MUNICIPALITIES",
+        "subtitle": "In November, 15 cities joined the federal platform and 331 renewed their registrations.",
+        "facts": "On December 3, 2026, Brazil's presidential communications secretariat reported that the Brazilian Tourism Map had surpassed 3,000 municipalities nationwide. According to the official announcement, 15 cities joined the Ministry of Tourism platform in November and 331 renewed their registrations.",
+        "analysis": "Registration helps identify destinations and organize public tourism policies. For smaller municipalities, participation may facilitate regional coordination and planning initiatives that benefit local businesses and tourism workers.",
+        "counterpoint": "Inclusion on the map does not guarantee funding or more visitors. Results depend on infrastructure, demand and implementation of local projects."
+      },
+      "es": {
+        "title": "EL MAPA TURÍSTICO DE BRASIL SUPERA LOS 3.000 MUNICIPIOS",
+        "subtitle": "En noviembre, 15 ciudades ingresaron en la plataforma federal y 331 renovaron su registro.",
+        "facts": "El 3 de diciembre de 2026, la Secretaría de Comunicación Social de la Presidencia de Brasil informó que el Mapa del Turismo Brasileño superó los 3.000 municipios del país. Según el comunicado oficial, 15 ciudades ingresaron en la plataforma del Ministerio de Turismo en noviembre y 331 renovaron sus registros.",
+        "analysis": "El registro ayuda a identificar destinos y organizar políticas públicas de turismo. Para los municipios pequeños, la participación puede facilitar la coordinación regional y la planificación de iniciativas que beneficien a empresas locales y trabajadores del sector.",
+        "counterpoint": "La inclusión en el mapa no garantiza financiación ni más visitantes. Los resultados dependen de la infraestructura, la demanda y la ejecución de proyectos locales."
+      }
+    },
     {
       "id": "primeiro-leilao-baterias-2173-mw-2026-12-02",
       "date": "2026-12-03",
