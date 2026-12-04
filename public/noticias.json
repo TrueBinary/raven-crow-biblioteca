@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-04T14:00:10.598Z",
+  "updatedAt": "2026-12-04T15:00:11.449Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "mais-medicos-especialistas-2036-2026-12-02",
+      "date": "2026-12-02",
+      "category": "SAÚDE",
+      "title": "MAIS MÉDICOS ESPECIALISTAS ALCANÇA 2.036 PROFISSIONAIS NO SUS",
+      "subtitle": "Balanço do Ministério da Saúde aponta presença de especialistas em 425 municípios brasileiros.",
+      "facts": "O Ministério da Saúde informou em 2 de dezembro de 2026 que o projeto Mais Médicos Especialistas alcançou 2.036 médicos em atividade no Sistema Único de Saúde (SUS) no Brasil, após a terceira chamada. Segundo a pasta, os profissionais atendem em 730 unidades de saúde de 425 municípios, superando a meta anual de 2 mil médicos. O Nordeste reúne 1.239 profissionais.",
+      "analysis": "A distribuição de especialistas pode ampliar a oferta local de exames e cirurgias e reduzir deslocamentos de pacientes, sobretudo fora das capitais.",
+      "counterpoint": "O número de profissionais não mede diretamente a redução das filas. Para avaliar o resultado, é necessário acompanhar tempos de espera, produção assistencial e permanência dos médicos.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mais-medicos-especialistas-supera-meta-de-2026-e-alcanca-mais-de-2-mil-profissionais-atendendo-pelo-sus/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S SPECIALIST DOCTOR PROGRAM REACHES 2,036 PHYSICIANS",
+        "subtitle": "Health Ministry figures show specialists working in 425 Brazilian municipalities.",
+        "facts": "On December 2, 2026, Brazil's Health Ministry reported that the Mais Médicos Especialistas project had reached 2,036 practicing physicians in the Unified Health System (SUS) after its third recruitment round. According to the ministry, they work at 730 health facilities in 425 municipalities, exceeding the annual target of 2,000 doctors. The Northeast has 1,239 participants.",
+        "analysis": "Distributing specialists may increase local access to tests and surgery and reduce patient travel, especially outside state capitals.",
+        "counterpoint": "Physician counts do not directly measure reductions in waiting lists. Evaluation requires tracking waiting times, services delivered and physician retention."
+      },
+      "es": {
+        "title": "EL PROGRAMA BRASILEÑO DE MÉDICOS ESPECIALISTAS ALCANZA 2.036 PROFESIONALES",
+        "subtitle": "El balance del Ministerio de Salud registra especialistas en 425 municipios brasileños.",
+        "facts": "El Ministerio de Salud de Brasil informó el 2 de diciembre de 2026 que el proyecto Mais Médicos Especialistas alcanzó 2.036 médicos en actividad en el Sistema Único de Salud (SUS), tras su tercera convocatoria. Según el ministerio, trabajan en 730 centros sanitarios de 425 municipios, superando la meta anual de 2.000 médicos. El Nordeste reúne a 1.239 profesionales.",
+        "analysis": "La distribución de especialistas puede ampliar la oferta local de pruebas y cirugías y reducir los desplazamientos de pacientes, especialmente fuera de las capitales.",
+        "counterpoint": "El número de médicos no mide directamente la reducción de las listas de espera. Es necesario evaluar los tiempos de espera, los servicios prestados y la permanencia de los profesionales."
+      }
+    },
     {
       "id": "sus-vacina-hpv-sem-limite-idade-hiv-prep-2026-12-01",
       "date": "2026-12-01",
