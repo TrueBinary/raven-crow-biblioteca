@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-03T22:56:30-03:00",
+  "updatedAt": "2026-12-04T04:04:10Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "pib-brasil-recua-04-terceiro-trimestre-2026-12-02",
+      "date": "2026-12-02",
+      "category": "ECONOMIA",
+      "title": "PIB BRASILEIRO RECUA 0,4% NO TERCEIRO TRIMESTRE",
+      "subtitle": "Economia perde força na comparação trimestral, mas cresce 1,1% frente ao mesmo período de 2025.",
+      "facts": "Em nota divulgada em 2 de dezembro de 2026, o Ministério da Fazenda apresentou os resultados do Produto Interno Bruto (PIB) brasileiro referentes ao terceiro trimestre, com dados do Instituto Brasileiro de Geografia e Estatística (IBGE). A economia encolheu 0,4% frente ao trimestre anterior, com ajuste sazonal, mas avançou 1,1% na comparação anual. Segundo a nota, os serviços recuaram 0,4% na comparação trimestral, enquanto a indústria cresceu 1,0%.",
+      "analysis": "A perda de ritmo dos serviços indica dificuldades para empresas dependentes da demanda doméstica. A expansão industrial mostra que o desempenho não foi uniforme entre setores.",
+      "counterpoint": "Um trimestre negativo não basta para caracterizar uma recessão técnica. Os dados estão sujeitos a revisões e a comparação anual permanece positiva.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda — nota informativa do PIB",
+          "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/estudos-economicos/2026/nota_informativa_pib-3t2026.pdf"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN GDP FALLS 0.4% IN THIRD QUARTER",
+        "subtitle": "The economy loses momentum quarter on quarter but grows 1.1% from the same period in 2025.",
+        "facts": "In a note released on December 2, 2026, Brazil’s Ministry of Finance presented third-quarter gross domestic product (GDP) results based on data from the Brazilian Institute of Geography and Statistics (IBGE). The economy contracted 0.4% from the previous quarter on a seasonally adjusted basis but grew 1.1% year on year. According to the note, services fell 0.4% quarter on quarter while industry grew 1.0%.",
+        "analysis": "Slower services activity signals difficulties for businesses reliant on domestic demand. Industrial growth shows that performance was uneven across sectors.",
+        "counterpoint": "One negative quarter is insufficient to establish a technical recession. The data are subject to revision and annual growth remains positive."
+      },
+      "es": {
+        "title": "EL PIB BRASILEÑO CAE UN 0,4% EN EL TERCER TRIMESTRE",
+        "subtitle": "La economía pierde impulso frente al trimestre anterior, pero crece un 1,1% respecto al mismo período de 2025.",
+        "facts": "En una nota publicada el 2 de diciembre de 2026, el Ministerio de Hacienda de Brasil presentó los resultados del producto interno bruto (PIB) del tercer trimestre con datos del Instituto Brasileño de Geografía y Estadística (IBGE). La economía se contrajo un 0,4% respecto al trimestre anterior, con ajuste estacional, pero creció un 1,1% interanual. Según la nota, los servicios cayeron un 0,4% trimestral, mientras la industria creció un 1,0%.",
+        "analysis": "La desaceleración de los servicios indica dificultades para las empresas dependientes de la demanda interna. El crecimiento industrial muestra un desempeño desigual entre sectores.",
+        "counterpoint": "Un trimestre negativo no basta para establecer una recesión técnica. Los datos pueden revisarse y el crecimiento interanual sigue siendo positivo."
+      }
+    },
     {
       "id": "westjet-rota-sao-paulo-calgary-2026-12-01",
       "date": "2026-12-01",
