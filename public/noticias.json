@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-04T18:22:44.484Z",
+  "updatedAt": "2026-12-04T18:24:16.743Z",
   "tz": "America/Sao_Paulo",
   "articles": [
     {
@@ -25,15 +25,32 @@
         "subtitle": "The ordinance details phased reductions in call center hours and compensatory rest for workers away from their base.",
         "facts": "Brazil's Ministry of Labor and Employment (MTE) published Ordinance 2,141/2026 in the Official Gazette on December 3, 2026, and explained it the following day. The measure supplements Brazilian rules for special working schedules. According to the ministry, collective bargaining may allow telemarketing schedules of up to 36 hours a week from December 16, 2026, through December 15, 2027, and 34 hours the following year, with two weekly rest days. From December 16, 2028, actual activity will be limited to 30 hours a week, including breaks, without a pay cut.",
         "analysis": "Call center employers will need to adapt schedules and ergonomic measures. The ordinance also governs deferred rest in certain occupations requiring prolonged absence from the home base, including long-distance transport and offshore work.",
-        "counterpoint": "Compensation depends on collective bargaining and occupation-specific conditions. It does not eliminate statutory breaks or permit transferring outstanding rest between separate work cycles."
+        "counterpoint": "Compensation depends on collective bargaining and occupation-specific conditions. It does not eliminate statutory breaks or permit transferring outstanding rest between separate work cycles.",
+        "photo_captions": {
+          "1": "FILE PHOTO (December 23, 2012): worker at a call center in São Paulo. Carlos Ebert / Wikimedia Commons, CC BY 2.0, resized. This photo does not depict the 2026 ordinance."
+        }
       },
       "es": {
         "title": "BRASIL DEFINE JORNADAS PARA TELEMARKETING Y REGÍMENES ESPECIALES",
         "subtitle": "La norma detalla la reducción gradual de jornada en telemarketing y la compensación de descansos fuera de la base.",
         "facts": "El Ministerio de Trabajo y Empleo de Brasil (MTE) publicó la Ordenanza 2.141/2026 en el Diario Oficial de la Unión el 3 de diciembre de 2026 y explicó la medida al día siguiente. La norma complementa la regulación brasileña de las jornadas especiales. Según el ministerio, mediante negociación colectiva, el telemarketing podrá tener jornadas de hasta 36 horas semanales del 16 de diciembre de 2026 al 15 de diciembre de 2027 y de 34 horas el año siguiente, con dos días de descanso semanal. Desde el 16 de diciembre de 2028, la actividad efectiva se limitará a 30 horas semanales, incluidas las pausas, sin reducción salarial.",
         "analysis": "Las empresas de atención telefónica tendrán que adaptar turnos y medidas ergonómicas. La ordenanza también regula el aplazamiento de descansos en determinadas actividades que exigen una ausencia prolongada de la base, como el transporte de larga distancia y el trabajo en alta mar.",
-        "counterpoint": "La compensación depende de la negociación colectiva y de las condiciones específicas de la actividad. No elimina las pausas legales ni permite trasladar descansos pendientes entre ciclos de trabajo distintos."
-      }
+        "counterpoint": "La compensación depende de la negociación colectiva y de las condiciones específicas de la actividad. No elimina las pausas legales ni permite trasladar descansos pendientes entre ciclos de trabajo distintos.",
+        "photo_captions": {
+          "1": "FOTO DE ARCHIVO (23/12/2012): trabajadora en un centro de atención telefónica en São Paulo. Carlos Ebert / Wikimedia Commons, CC BY 2.0, versión reducida. No corresponde a la ordenanza de 2026."
+        }
+      },
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Call_center_%288301487524%29.jpg/960px-Call_center_%288301487524%29.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/",
+          "credit": "Carlos Ebert / Wikimedia Commons",
+          "source_article": "https://commons.wikimedia.org/wiki/File:Call_center_(8301487524).jpg",
+          "caption": "FOTO DE ARQUIVO (23/12/2012): trabalhadora em central de atendimento em São Paulo. Carlos Ebert / Wikimedia Commons, CC BY 2.0, versão reduzida. Não retrata a portaria de 2026."
+        }
+      ]
     },
     {
       "id": "saude-nuvem-governo-42-orgaos-2026-12-01",
