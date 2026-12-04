@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "cpnu-1-convoca-1388-lista-espera-2026-12-03",
+      "date": "2026-12-03",
+      "category": "BRASIL",
+      "title": "GOVERNO CONVOCA 1.388 CANDIDATOS DA LISTA DE ESPERA DO PRIMEIRO CONCURSO UNIFICADO",
+      "subtitle": "Sexta chamada contempla 122 cargos em 18 órgãos e entidades federais.",
+      "facts": "O governo federal anunciou em 3 de dezembro de 2026, no Brasil, a convocação de 1.388 candidatos da lista de espera da primeira edição do Concurso Público Nacional Unificado (CPNU). Segundo a Secretaria de Comunicação Social, a sexta chamada abrange 122 cargos em 18 órgãos e entidades. São 1.333 vagas remanescentes e 55 adicionais destinadas ao Ministério da Saúde.",
+      "analysis": "A convocação permite preencher postos que permaneceram vagos após chamadas anteriores. Para os candidatos, representa uma nova oportunidade de ingresso no serviço público; para os órgãos, pode reduzir lacunas de pessoal.",
+      "counterpoint": "A convocação não equivale à posse efetiva. O preenchimento depende do cumprimento das exigências do edital e dos procedimentos administrativos. O impacto sobre a qualidade dos serviços dependerá da distribuição e da atuação dos novos servidores.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/governo-convoca-1-388-aprovados-da-lista-de-espera-do-cpnu-1-e-autoriza-nomeacao-de-124-do-cpnu-2"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL CALLS 1,388 WAITLISTED CANDIDATES FROM FIRST UNIFIED CIVIL SERVICE EXAM",
+        "subtitle": "The sixth call covers 122 job categories across 18 federal bodies.",
+        "facts": "Brazil's federal government announced on December 3, 2026, that it was calling 1,388 waitlisted candidates from the first National Unified Civil Service Examination (CPNU). According to the government's communications secretariat, the sixth call covers 122 job categories across 18 federal bodies. It includes 1,333 remaining vacancies and 55 additional positions for the Ministry of Health.",
+        "analysis": "The call allows agencies to fill positions left vacant after previous rounds. It offers candidates another opportunity to enter public service and may help agencies address staffing gaps.",
+        "counterpoint": "A call does not mean candidates have taken office. Filling positions depends on meeting the notice requirements and completing administrative procedures. Effects on service quality will depend on how new staff are assigned and perform.",
+        "slug": "brazil-calls-1-388-waitlisted-candidates-from-first-unified-civil-service-exam-2026-12-03"
+      },
+      "es": {
+        "title": "BRASIL CONVOCA A 1.388 CANDIDATOS EN LISTA DE ESPERA DEL PRIMER CONCURSO UNIFICADO",
+        "subtitle": "La sexta convocatoria abarca 122 cargos en 18 organismos y entidades federales.",
+        "facts": "El gobierno federal de Brasil anunció el 3 de diciembre de 2026 la convocatoria de 1.388 candidatos en lista de espera de la primera edición del Concurso Público Nacional Unificado (CPNU). Según la Secretaría de Comunicación Social, la sexta convocatoria abarca 122 cargos en 18 organismos y entidades federales. Incluye 1.333 vacantes remanentes y 55 adicionales para el Ministerio de Salud.",
+        "analysis": "La convocatoria permite cubrir puestos que quedaron vacantes tras rondas anteriores. Ofrece a los candidatos otra oportunidad de ingresar al servicio público y puede ayudar a los organismos a reducir carencias de personal.",
+        "counterpoint": "La convocatoria no equivale a la toma de posesión. La cobertura depende del cumplimiento de los requisitos y trámites administrativos. El impacto sobre la calidad de los servicios dependerá de la distribución y el desempeño del nuevo personal.",
+        "slug": "brasil-convoca-a-1-388-candidatos-en-lista-de-espera-del-primer-concurso-2026-12-03"
+      }
+    },
+    {
       "id": "operacao-renorcrim-402-prisoes-2026-12-03",
       "date": "2026-12-03",
       "category": "SEGURANÇA",
