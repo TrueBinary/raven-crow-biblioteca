@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "operacao-renorcrim-402-prisoes-2026-12-03",
+      "date": "2026-12-03",
+      "category": "SEGURANÇA",
+      "title": "OPERAÇÃO RENORCRIM REGISTRA 402 PRISÕES NO BRASIL",
+      "subtitle": "Balanço federal estima impacto financeiro de R$ 52,46 milhões sobre organizações criminosas.",
+      "facts": "O Ministério da Justiça e Segurança Pública apresentou em Brasília, em 3 de dezembro de 2026, os resultados da Operação Renorcrim, realizada de 2 a 26 de novembro. A mobilização reuniu polícias civis de 23 unidades da Federação e registrou 402 prisões, segundo o ministério. O balanço estima impacto financeiro de R$ 52,46 milhões e contabiliza 1.882,37 kg de drogas apreendidas.",
+      "analysis": "A cooperação entre estados permite compartilhar informações e investigar redes que ultrapassam fronteiras estaduais. A atuação patrimonial busca limitar os recursos disponíveis às organizações criminosas.",
+      "counterpoint": "Os valores divulgados são estimativas operacionais, não necessariamente recursos definitivamente recuperados. Prisões não equivalem a condenações, e o balanço não demonstra isoladamente uma redução duradoura da criminalidade.",
+      "sources": [
+        {
+          "name": "Ministério da Justiça e Segurança Pública",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/operacao-renorcrim-gera-prejuizo-estimado-de-r-52-46-milhoes-ao-crime-organizado-e-resulta-em-402-prisoes/"
+        },
+        {
+          "name": "Polícia Civil do Amazonas",
+          "url": "https://www.policiacivil.am.gov.br/?p=34173"
+        }
+      ],
+      "en": {
+        "title": "OPERATION RENORCRIM RECORDS 402 ARRESTS IN BRAZIL",
+        "subtitle": "Federal authorities estimate a financial impact of R$52.46 million on criminal organizations.",
+        "facts": "Brazil's Ministry of Justice and Public Security presented the results of Operation Renorcrim in Brasília on December 3, 2026. Conducted from November 2 to 26, the operation involved civil police forces from 23 federal units and recorded 402 arrests, according to the ministry. Authorities estimated a financial impact of R$52.46 million and reported seizures of 1,882.37 kg of drugs.",
+        "analysis": "Interstate cooperation enables information sharing and investigations into networks operating across state boundaries. Financial investigations seek to restrict the resources available to criminal organizations.",
+        "counterpoint": "The reported amounts are operational estimates, not necessarily assets permanently recovered. Arrests do not constitute convictions, and the figures alone do not establish a lasting decline in crime.",
+        "slug": "operation-renorcrim-records-402-arrests-in-brazil-2026-12-03"
+      },
+      "es": {
+        "title": "LA OPERACIÓN RENORCRIM REGISTRA 402 DETENCIONES EN BRASIL",
+        "subtitle": "El balance federal estima un impacto financiero de 52,46 millones de reales sobre organizaciones criminales.",
+        "facts": "El Ministerio de Justicia y Seguridad Pública de Brasil presentó en Brasilia, el 3 de diciembre de 2026, los resultados de la Operación Renorcrim, realizada del 2 al 26 de noviembre. Participaron policías civiles de 23 unidades federativas y se registraron 402 detenciones, según el ministerio. El balance estima un impacto financiero de 52,46 millones de reales y contabiliza 1.882,37 kg de drogas incautadas.",
+        "analysis": "La cooperación interestatal facilita el intercambio de información y la investigación de redes que operan más allá de las fronteras estatales. Las investigaciones patrimoniales buscan limitar los recursos de las organizaciones criminales.",
+        "counterpoint": "Los importes publicados son estimaciones operativas, no necesariamente activos recuperados definitivamente. Las detenciones no equivalen a condenas y las cifras por sí solas no demuestran una reducción duradera de la delincuencia.",
+        "slug": "la-operacion-renorcrim-registra-402-detenciones-en-brasil-2026-12-03"
+      }
+    },
+    {
       "id": "sicar-federal-acre-rondonia-bahia-2026-12-03",
       "date": "2026-12-03",
       "category": "MEIO AMBIENTE",
