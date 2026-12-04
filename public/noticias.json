@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-04T11:04:07.860Z",
+  "updatedAt": "2026-12-04T12:58:40.596Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "presiq-industria-quimica-3-bilhoes-2026-12-03",
+      "date": "2026-12-03",
+      "category": "ECONOMIA",
+      "title": "GOVERNO REGULAMENTA INCENTIVOS DE R$ 3 BILHÕES ANUAIS À INDÚSTRIA QUÍMICA",
+      "subtitle": "Programa começa em janeiro de 2027 e exige contrapartidas de inovação e emprego.",
+      "facts": "O governo brasileiro publicou em 3 de dezembro de 2026 o Decreto nº 13.196, que regulamenta o Programa Especial de Sustentabilidade da Indústria Química (Presiq). Segundo o Ministério do Desenvolvimento, Indústria, Comércio e Serviços, estão previstos R$ 3 bilhões anuais em créditos financeiros, sendo R$ 2,5 bilhões para insumos industriais e R$ 500 milhões para investimentos. O programa começa em 1º de janeiro de 2027.",
+      "analysis": "A medida pode reduzir custos de produção e incentivar a modernização das fábricas. A exigência de pesquisa e manutenção de empregos procura vincular o benefício público a resultados produtivos.",
+      "counterpoint": "O teto de créditos não representa desembolso automático nem garante novos empregos. Os resultados dependerão da adesão das empresas, da fiscalização das contrapartidas e da avaliação do custo fiscal.",
+      "sources": [
+        {
+          "name": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/decreto-regulamenta-programa-que-amplia-competitividade-da-industria-quimica-brasileira/"
+        },
+        {
+          "name": "Presidência da República",
+          "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13196.htm"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL REGULATES BRL 3 BILLION IN ANNUAL CHEMICAL INDUSTRY INCENTIVES",
+        "subtitle": "The program starts in January 2027 and requires commitments to innovation and employment.",
+        "facts": "Brazil published Decree No. 13,196 on December 3, 2026, regulating the Special Chemical Industry Sustainability Program (Presiq). According to the Ministry of Development, Industry, Trade and Services, annual financial credits total BRL 3 billion, with BRL 2.5 billion for industrial inputs and BRL 500 million for investment. The program starts on January 1, 2027.",
+        "analysis": "The measure could reduce production costs and encourage factory modernization. Research and employment retention requirements seek to link public benefits to productive outcomes.",
+        "counterpoint": "The credit ceiling does not mean automatic spending or guarantee new jobs. Outcomes depend on company participation, enforcement of conditions and assessment of fiscal costs."
+      },
+      "es": {
+        "title": "BRASIL REGLAMENTA INCENTIVOS ANUALES DE 3.000 MILLONES DE REALES PARA LA INDUSTRIA QUÍMICA",
+        "subtitle": "El programa comienza en enero de 2027 y exige compromisos de innovación y empleo.",
+        "facts": "Brasil publicó el 3 de diciembre de 2026 el Decreto n.º 13.196, que reglamenta el Programa Especial de Sostenibilidad de la Industria Química (Presiq). Según el Ministerio de Desarrollo, Industria, Comercio y Servicios, se prevén créditos financieros anuales de 3.000 millones de reales, de los cuales 2.500 millones corresponden a insumos industriales y 500 millones a inversiones. El programa comienza el 1 de enero de 2027.",
+        "analysis": "La medida podría reducir los costes de producción e impulsar la modernización de las fábricas. Las exigencias de investigación y mantenimiento del empleo buscan vincular los beneficios públicos a resultados productivos.",
+        "counterpoint": "El límite de créditos no implica desembolso automático ni garantiza nuevos empleos. Los resultados dependerán de la participación empresarial, la fiscalización de las condiciones y la evaluación del coste fiscal."
+      }
+    },
     {
       "id": "cpnu-1-convoca-1388-lista-espera-2026-12-03",
       "date": "2026-12-03",
