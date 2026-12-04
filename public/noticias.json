@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-04T12:58:40.596Z",
+  "updatedAt": "2026-12-04T14:00:10.598Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "sus-vacina-hpv-sem-limite-idade-hiv-prep-2026-12-01",
+      "date": "2026-12-01",
+      "category": "SAÚDE",
+      "title": "SUS RETIRA LIMITE DE IDADE PARA VACINA CONTRA HPV EM GRUPOS ESPECÍFICOS",
+      "subtitle": "Pessoas com HIV e usuários de profilaxia pré-exposição acima de 45 anos passam a ter acesso à vacinação gratuita.",
+      "facts": "O Ministério da Saúde anunciou em 1º de dezembro de 2026, no Brasil, a ampliação da vacinação contra o papilomavírus humano (HPV) pelo Sistema Único de Saúde (SUS). A medida inclui pessoas com o vírus da imunodeficiência humana (HIV) e usuários da profilaxia pré-exposição (PrEP) acima de 45 anos que não completaram a vacinação. Segundo o governo, cerca de 494 mil pessoas com HIV e mais de 20,6 mil usuários de PrEP estão nessa faixa etária. O esquema prevê três doses.",
+      "analysis": "A ampliação pode reduzir o risco de novas infecções pelos tipos de HPV cobertos pelo imunizante e facilitar a prevenção nos serviços que já acompanham esses grupos.",
+      "counterpoint": "Os números populacionais não equivalem ao total de pessoas elegíveis. O histórico vacinal e os critérios clínicos precisam ser considerados; a vacinação não substitui o rastreamento indicado.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/sus-amplia-vacina-contra-hpv-para-pessoas-com-hiv-sem-limite-de-idade"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL REMOVES HPV VACCINATION AGE LIMIT FOR SPECIFIC GROUPS",
+        "subtitle": "People with HIV and users of pre-exposure prophylaxis over 45 gain access to free vaccination.",
+        "facts": "Brazil's Ministry of Health announced on December 1, 2026, expanded human papillomavirus (HPV) vaccination through the Unified Health System (SUS). It includes people with human immunodeficiency virus (HIV) and users of pre-exposure prophylaxis (PrEP) over 45 who have not completed vaccination. Government figures identify approximately 494,000 people with HIV and more than 20,600 PrEP users in this age group. The schedule comprises three doses.",
+        "analysis": "The expansion could reduce the risk of new infections with vaccine-covered HPV types and facilitate prevention in services already caring for these groups.",
+        "counterpoint": "Population figures are not equivalent to the number eligible. Vaccination history and clinical criteria matter; vaccination does not replace recommended screening."
+      },
+      "es": {
+        "title": "BRASIL ELIMINA EL LÍMITE DE EDAD PARA LA VACUNACIÓN CONTRA EL VPH EN GRUPOS ESPECÍFICOS",
+        "subtitle": "Las personas con VIH y los usuarios de profilaxis preexposición mayores de 45 años acceden a la vacunación gratuita.",
+        "facts": "El Ministerio de Salud de Brasil anunció el 1 de diciembre de 2026 la ampliación de la vacunación contra el virus del papiloma humano (VPH) mediante el Sistema Único de Salud (SUS). Incluye a personas con el virus de la inmunodeficiencia humana (VIH) y usuarios de profilaxis preexposición (PrEP) mayores de 45 años que no hayan completado la vacunación. Según el Gobierno, unas 494.000 personas con VIH y más de 20.600 usuarios de PrEP pertenecen a ese grupo de edad. El esquema consta de tres dosis.",
+        "analysis": "La ampliación podría reducir el riesgo de nuevas infecciones por los tipos de VPH cubiertos por la vacuna y facilitar la prevención en los servicios que ya atienden a estos grupos.",
+        "counterpoint": "Las cifras poblacionales no equivalen al número de personas elegibles. Deben considerarse los antecedentes de vacunación y los criterios clínicos; la vacuna no sustituye las pruebas de detección recomendadas."
+      }
+    },
     {
       "id": "presiq-industria-quimica-3-bilhoes-2026-12-03",
       "date": "2026-12-03",
