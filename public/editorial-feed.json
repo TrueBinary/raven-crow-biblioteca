@@ -676,6 +676,38 @@
       "firstSeen": "2026-12-02T17:08:22.129Z"
     },
     {
+      "id": "saude-nuvem-governo-42-orgaos-2026-12-01",
+      "date": "2026-12-01",
+      "category": "TECNOLOGIA",
+      "title": "MINISTÉRIO DA SAÚDE INICIA OPERAÇÃO DE SISTEMAS NA NUVEM DE GOVERNO",
+      "subtitle": "Migração começou em agosto; 42 órgãos federais já transferiram dados para a infraestrutura pública.",
+      "facts": "Em 1º de dezembro de 2026, em Brasília, o Ministério da Gestão e da Inovação em Serviços Públicos (MGI) anunciou que sistemas do Ministério da Saúde já operam na Nuvem de Governo. Segundo a pasta, a migração da Saúde começou em agosto de 2026 e 42 órgãos federais já transferiram dados para essa infraestrutura, definida por norma de 2023.",
+      "analysis": "A infraestrutura pública pode ampliar o controle sobre dados sensíveis e sobre a operação de serviços essenciais do Sistema Único de Saúde (SUS). Pacientes e equipes de saúde dependem da disponibilidade desses sistemas, inclusive na área de transplantes.",
+      "counterpoint": "A entrada na nuvem não comprova que toda a migração terminou nem elimina riscos de interrupção ou dependência tecnológica. Segurança, redundância, auditoria e recuperação de desastres precisam ser avaliadas continuamente.",
+      "sources": [
+        {
+          "name": "Ministério da Gestão e da Inovação em Serviços Públicos",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/estrategia-de-soberania-digital-do-mgi-avanca-com-a-adesao-do-ministerio-da-saude-a-nuvem-de-governo/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S HEALTH MINISTRY BEGINS OPERATING SYSTEMS IN THE GOVERNMENT CLOUD",
+        "subtitle": "Migration began in August; 42 federal agencies have already transferred data to the public infrastructure.",
+        "facts": "On December 1, 2026, in Brasília, Brazil's Ministry of Management and Innovation in Public Services (MGI) announced that Health Ministry systems were already operating in the Government Cloud. According to the ministry, the health migration began in August 2026 and 42 federal agencies have transferred data to the infrastructure established under a 2023 regulation.",
+        "analysis": "Public infrastructure may improve control over sensitive data and essential services in the Unified Health System (SUS). Patients and healthcare teams depend on these systems remaining available, including for transplants.",
+        "counterpoint": "Moving to the cloud does not establish that the entire migration is complete or eliminate outages and technological dependency. Security, redundancy, auditing and disaster recovery require ongoing evaluation.",
+        "slug": "brazil-s-health-ministry-begins-operating-systems-in-the-government-cloud-2026-12-01"
+      },
+      "es": {
+        "title": "EL MINISTERIO DE SALUD DE BRASIL COMIENZA A OPERAR SISTEMAS EN LA NUBE GUBERNAMENTAL",
+        "subtitle": "La migración comenzó en agosto; 42 organismos federales ya transfirieron datos a la infraestructura pública.",
+        "facts": "El 1 de diciembre de 2026, en Brasilia, el Ministerio de Gestión e Innovación en Servicios Públicos (MGI) anunció que sistemas del Ministerio de Salud ya operan en la nube gubernamental. Según el ministerio, la migración sanitaria comenzó en agosto de 2026 y 42 organismos federales ya transfirieron datos a esta infraestructura definida por una norma de 2023.",
+        "analysis": "La infraestructura pública puede mejorar el control de datos sensibles y servicios esenciales del Sistema Único de Salud (SUS). Pacientes y equipos sanitarios dependen de la disponibilidad de estos sistemas, incluso para trasplantes.",
+        "counterpoint": "La incorporación a la nube no demuestra que toda la migración haya terminado ni elimina interrupciones o dependencia tecnológica. La seguridad, redundancia, auditoría y recuperación ante desastres requieren evaluación continua.",
+        "slug": "el-ministerio-de-salud-de-brasil-comienza-a-operar-sistemas-en-la-nube-2026-12-01"
+      }
+    },
+    {
       "id": "sus-vacina-hpv-sem-limite-idade-hiv-prep-2026-12-01",
       "date": "2026-12-01",
       "category": "SAÚDE",
