@@ -371,6 +371,42 @@
       "firstSeen": "2026-12-03T03:04:08.798Z"
     },
     {
+      "id": "telecom-tecnologia-receitas-internacionais-724-milhoes-2026-12-02",
+      "date": "2026-12-02",
+      "category": "ECONOMIA",
+      "title": "RECEITAS INTERNACIONAIS DE TELECOM E TECNOLOGIA ATINGEM RECORDE",
+      "subtitle": "Setores brasileiros registraram US$ 724,1 milhões em outubro, alta anual de 19,9%.",
+      "facts": "O Ministério das Comunicações divulgou em 2 de dezembro de 2026 um balanço dos fluxos internacionais de telecomunicações, computação e informação no Brasil, com dados do Banco Central. Segundo o ministério, as receitas de outubro atingiram US$ 724,1 milhões, ante US$ 604,1 milhões um ano antes. Entre janeiro e outubro, chegaram a US$ 6,33 bilhões, avanço anual de 9,3%.",
+      "analysis": "O avanço sugere maior demanda internacional pelos serviços digitais brasileiros e pode favorecer fornecedores de tecnologia e conectividade. A continuidade desse desempenho depende da competitividade das empresas e da capacidade de atender clientes externos.",
+      "counterpoint": "O comunicado usa tanto o termo investimentos quanto receitas. Os valores não devem ser interpretados automaticamente como investimento estrangeiro direto em infraestrutura, nem demonstram por si só criação de empregos.",
+      "sources": [
+        {
+          "name": "Ministério das Comunicações",
+          "url": "https://www.gov.br/mcom/pt-br/noticias/2026/novembro/brasil-registra-recorde-de-us-724-milhoes-em-investimentos-internacionais-de-telecomunicacoes-e-tecnologia-em-outubro"
+        },
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/investimentos-internacionais-de-telecomunicacoes-e-tecnologia-batem-recorde-em-outubro-e-chegam-a-us-724-milhoes"
+        }
+      ],
+      "en": {
+        "title": "INTERNATIONAL TELECOM AND TECHNOLOGY REVENUE HITS RECORD",
+        "subtitle": "Brazilian sectors recorded US$724.1 million in October, up 19.9% year on year.",
+        "facts": "On December 2, 2026, Brazil's Ministry of Communications released figures on international flows in telecommunications, computing and information, using Central Bank data. According to the ministry, October revenue reached US$724.1 million, compared with US$604.1 million a year earlier. January–October revenue reached US$6.33 billion, up 9.3% year on year.",
+        "analysis": "The increase suggests stronger international demand for Brazilian digital services and may benefit technology and connectivity suppliers. Sustained performance depends on business competitiveness and the ability to serve foreign customers.",
+        "counterpoint": "The release uses both investment and revenue terminology. These figures should not automatically be interpreted as foreign direct investment in infrastructure, nor do they independently establish job creation.",
+        "slug": "international-telecom-and-technology-revenue-hits-record-2026-12-02"
+      },
+      "es": {
+        "title": "LOS INGRESOS INTERNACIONALES DE TELECOMUNICACIONES Y TECNOLOGÍA MARCAN UN RÉCORD",
+        "subtitle": "Los sectores brasileños registraron US$724,1 millones en octubre, un 19,9% más interanual.",
+        "facts": "El Ministerio de Comunicaciones de Brasil publicó el 2 de diciembre de 2026 un balance de los flujos internacionales de telecomunicaciones, informática e información, con datos del Banco Central. Según el ministerio, los ingresos de octubre alcanzaron US$724,1 millones, frente a US$604,1 millones un año antes. Entre enero y octubre llegaron a US$6.330 millones, un aumento interanual del 9,3%.",
+        "analysis": "El avance sugiere una mayor demanda internacional de servicios digitales brasileños y puede favorecer a proveedores de tecnología y conectividad. La continuidad depende de la competitividad empresarial y de la capacidad de atender a clientes extranjeros.",
+        "counterpoint": "El comunicado utiliza tanto el término inversiones como ingresos. Las cifras no deben interpretarse automáticamente como inversión extranjera directa en infraestructura ni demuestran por sí solas la creación de empleo.",
+        "slug": "los-ingresos-internacionales-de-telecomunicaciones-y-tecnologia-marcan-un-record-2026-12-02"
+      }
+    },
+    {
       "id": "pib-brasil-recua-04-terceiro-trimestre-2026-12-02",
       "date": "2026-12-02",
       "category": "ECONOMIA",
