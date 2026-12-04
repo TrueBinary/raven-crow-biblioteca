@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-04T05:04:45.000Z",
+  "updatedAt": "2026-12-04T06:04:46.773Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "contrata-brasil-100-milhoes-2026-12-03",
+      "date": "2026-12-03",
+      "category": "ECONOMIA",
+      "title": "CONTRATA+BRASIL SUPERA R$ 100 MILHÕES EM COMPRAS PÚBLICAS",
+      "subtitle": "Plataforma reúne cerca de 45 mil fornecedores e 3 mil instituições públicas, segundo balanço federal.",
+      "facts": "O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) divulgou em 3 de dezembro de 2026 um balanço nacional do Contrata+Brasil. Segundo o órgão, até outubro a plataforma havia ultrapassado R$ 100 milhões em contratações, com aproximadamente 45 mil fornecedores e 3 mil instituições públicas cadastrados. O sistema permite que microempreendedores individuais (MEIs) e agricultores familiares disputem oportunidades de fornecimento ao poder público.",
+      "analysis": "A concentração de oportunidades em um ambiente digital pode reduzir custos de busca e facilitar o acesso de pequenos fornecedores a clientes públicos. Para municípios, a ferramenta pode ampliar a concorrência em serviços locais.",
+      "counterpoint": "Os valores são acumulados até outubro, e não representam contratações realizadas em dezembro. Cadastro não garante contrato, e o balanço ministerial não demonstra isoladamente economia de recursos ou aumento líquido de renda.",
+      "sources": [
+        {
+          "name": "Ministério da Gestão e da Inovação em Serviços Públicos",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/o-governo-tambem-e-cliente-do-pequeno-negocio-contrata-brasil-supera-r-100-milhoes-em-contratacoes"
+        }
+      ],
+      "en": {
+        "title": "CONTRATA+BRASIL EXCEEDS R$100 MILLION IN PUBLIC PROCUREMENT",
+        "subtitle": "The platform has around 45,000 registered suppliers and 3,000 public institutions, according to a federal report.",
+        "facts": "Brazil's Ministry of Management and Innovation in Public Services (MGI) released a nationwide assessment of Contrata+Brasil on December 3, 2026. According to the ministry, by October the platform had exceeded R$100 million in contracts, with approximately 45,000 suppliers and 3,000 public institutions registered. The system allows individual microentrepreneurs and family farmers to compete for public procurement opportunities.",
+        "analysis": "Bringing opportunities together in a digital environment may reduce search costs and improve small suppliers' access to public customers. For municipalities, the tool may increase competition for local services.",
+        "counterpoint": "The figures are cumulative through October and do not represent contracts awarded in December. Registration does not guarantee a contract, and the ministry's report alone does not establish cost savings or net income growth."
+      },
+      "es": {
+        "title": "CONTRATA+BRASIL SUPERA LOS R$ 100 MILLONES EN COMPRAS PÚBLICAS",
+        "subtitle": "La plataforma reúne unos 45.000 proveedores y 3.000 instituciones públicas, según un balance federal.",
+        "facts": "El Ministerio de Gestión e Innovación en Servicios Públicos (MGI) de Brasil publicó el 3 de diciembre de 2026 un balance nacional de Contrata+Brasil. Según el organismo, hasta octubre la plataforma había superado los R$ 100 millones en contrataciones, con aproximadamente 45.000 proveedores y 3.000 instituciones públicas registrados. El sistema permite a microempresarios individuales y agricultores familiares competir por oportunidades de suministro al sector público.",
+        "analysis": "Reunir oportunidades en un entorno digital puede reducir los costes de búsqueda y facilitar el acceso de pequeños proveedores a clientes públicos. Para los municipios, la herramienta puede ampliar la competencia en servicios locales.",
+        "counterpoint": "Las cifras son acumuladas hasta octubre y no representan contratos adjudicados en diciembre. El registro no garantiza contratos y el balance ministerial no demuestra por sí solo ahorros ni aumentos netos de ingresos."
+      }
+    },
     {
       "id": "telecom-tecnologia-receitas-internacionais-724-milhoes-2026-12-02",
       "date": "2026-12-02",
