@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-05T12:02:27.078Z",
+  "updatedAt": "2026-12-05T13:55:59Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-mp-1404-credito-setor-aereo-2026-12-04",
+      "date": "2026-12-04",
+      "category": "ECONOMIA",
+      "title": "GOVERNO AUTORIZA ATÉ R$ 3 BILHÕES EM CRÉDITO PARA COMPANHIAS AÉREAS",
+      "subtitle": "Medida provisória prevê financiamento em 2027, adiamento de tarifas e manutenção de imposto reduzido sobre leasing.",
+      "facts": "O governo federal publicou em 4 de dezembro de 2026, em Brasília, a Medida Provisória (MP) nº 1.404, destinada à aviação regular. O texto autoriza até R$ 3 bilhões em financiamento reembolsável para capital de giro em 2027. Segundo o Ministério do Turismo, o limite anterior era de R$ 1 bilhão em 2026. A medida mantém em 3% a alíquota do Imposto sobre a Renda Retido na Fonte (IRRF) sobre operações elegíveis de arrendamento de aeronaves e motores em 2027.",
+      "analysis": "O crédito e o adiamento de tarifas podem aliviar a pressão sobre o caixa das transportadoras e ajudar a preservar a oferta de voos. Empresas, passageiros e negócios dependentes do turismo podem ser afetados.",
+      "counterpoint": "O teto autorizado não representa desembolso imediato nem garante passagens mais baratas. Os adiamentos dependem do cumprimento de obrigações anteriores, e a medida provisória está sujeita à apreciação do Congresso.",
+      "sources": [
+        {
+          "name": "Planalto — MP 1.404",
+          "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1404.htm"
+        },
+        {
+          "name": "Ministério do Turismo",
+          "url": "https://www.gov.br/turismo/pt-br/assuntos/noticias/sem-aviacao-forte-nao-ha-turismo-forte-destaca-gustavo-feliciano-no-anuncio-de-mp-de-apoio-ao-setor-aereo"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL AUTHORIZES UP TO BRL 3 BILLION IN AIRLINE FINANCING",
+        "subtitle": "Provisional measure provides for financing in 2027, deferred fees and continued reduced tax on leasing.",
+        "facts": "Brazil's federal government published Provisional Measure No. 1,404 in Brasília on December 4, 2026, targeting scheduled aviation. It authorizes up to BRL 3 billion in repayable working capital financing in 2027. According to the Ministry of Tourism, the previous limit was BRL 1 billion in 2026. The measure retains a 3% withholding income tax rate on eligible aircraft and engine leases in 2027.",
+        "analysis": "Financing and deferred fees may ease cash pressure on carriers and help preserve flight availability. Companies, passengers and tourism-dependent businesses may be affected.",
+        "counterpoint": "The authorized ceiling does not mean immediate disbursement or guarantee cheaper fares. Deferrals depend on meeting prior obligations, and the provisional measure is subject to congressional review."
+      },
+      "es": {
+        "title": "BRASIL AUTORIZA HASTA 3.000 MILLONES DE REALES EN CRÉDITO PARA AEROLÍNEAS",
+        "subtitle": "La medida provisional prevé financiación en 2027, aplazamiento de tasas y un impuesto reducido sobre arrendamientos.",
+        "facts": "El Gobierno federal de Brasil publicó en Brasilia el 4 de diciembre de 2026 la Medida Provisional n.º 1.404, destinada a la aviación regular. Autoriza hasta 3.000 millones de reales en financiación reembolsable para capital circulante en 2027. Según el Ministerio de Turismo, el límite anterior era de 1.000 millones de reales en 2026. La medida mantiene en el 3% la retención del impuesto sobre la renta en arrendamientos elegibles de aeronaves y motores en 2027.",
+        "analysis": "El crédito y el aplazamiento de tasas pueden aliviar la presión de liquidez de las aerolíneas y ayudar a preservar la oferta de vuelos. Las empresas, los pasajeros y los negocios turísticos pueden verse afectados.",
+        "counterpoint": "El límite autorizado no implica un desembolso inmediato ni garantiza billetes más baratos. Los aplazamientos dependen del cumplimiento de obligaciones previas y la medida está sujeta a revisión del Congreso."
+      }
+    },
     {
       "id": "brasil-balanca-comercial-novembro-2026-12-04",
       "date": "2026-12-04",
