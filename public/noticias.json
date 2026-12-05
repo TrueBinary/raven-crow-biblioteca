@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-04T18:24:16.743Z",
+  "updatedAt": "2026-12-05T12:02:27.078Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-balanca-comercial-novembro-2026-12-04",
+      "date": "2026-12-04",
+      "category": "ECONOMIA",
+      "title": "BRASIL REGISTRA SUPERÁVIT COMERCIAL DE US$ 7,66 BILHÕES EM NOVEMBRO",
+      "subtitle": "Exportações avançaram 24,4% em relação a novembro de 2025, mas saldo ficou abaixo da expectativa de economistas.",
+      "facts": "O Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) divulgou em Brasília, em 4 de dezembro de 2026, o resultado consolidado do comércio exterior brasileiro de novembro. O saldo positivo atingiu US$ 7,66 bilhões, ante US$ 5,76 bilhões um ano antes. Segundo o ministério, as exportações alcançaram US$ 35,04 bilhões e as importações, US$ 27,37 bilhões.",
+      "analysis": "O aumento das vendas externas favorece a entrada de divisas e a atividade de empresas exportadoras. A expansão da indústria extrativa, especialmente do petróleo, ajuda a explicar o desempenho.",
+      "counterpoint": "O resultado ficou abaixo dos US$ 8,626 bilhões esperados pelos economistas consultados pela Reuters. Um superávit de bens não garante valorização do real nem crescimento generalizado da renda.",
+      "sources": [
+        {
+          "name": "MDIC — dados consolidados",
+          "url": "https://balanca.economia.gov.br/balanca/pg_principal_bc/principais_resultados.html"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://economia.uol.com.br/noticias/reuters/2026/12/04/brasil-tem-superavit-comercial-de-us7664-bi-em-novembro-abaixo-do-esperado.htm"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL POSTS $7.66 BILLION TRADE SURPLUS IN NOVEMBER",
+        "subtitle": "Exports rose 24.4% from November 2025, but the surplus fell short of economists' expectations.",
+        "facts": "Brazil's Ministry of Development, Industry, Trade and Services (MDIC) released consolidated November trade figures in Brasília on December 4, 2026. The surplus reached $7.66 billion, up from $5.76 billion a year earlier. According to the ministry, exports reached $35.04 billion and imports $27.37 billion.",
+        "analysis": "Higher overseas sales support foreign currency inflows and exporters' activity. Growth in extractive industries, particularly oil, helps explain the performance.",
+        "counterpoint": "The result fell short of the $8.626 billion expected by economists polled by Reuters. A goods trade surplus does not guarantee currency appreciation or broad income growth."
+      },
+      "es": {
+        "title": "BRASIL REGISTRA UN SUPERÁVIT COMERCIAL DE 7.660 MILLONES DE DÓLARES EN NOVIEMBRE",
+        "subtitle": "Las exportaciones aumentaron un 24,4% frente a noviembre de 2025, pero el saldo quedó por debajo de las previsiones.",
+        "facts": "El Ministerio de Desarrollo, Industria, Comercio y Servicios de Brasil (MDIC) publicó en Brasilia el 4 de diciembre de 2026 los datos consolidados del comercio exterior de noviembre. El superávit alcanzó 7.660 millones de dólares, frente a 5.760 millones un año antes. Según el ministerio, las exportaciones sumaron 35.040 millones de dólares y las importaciones 27.370 millones.",
+        "analysis": "El aumento de las ventas externas favorece la entrada de divisas y la actividad de las empresas exportadoras. La expansión de la industria extractiva, especialmente del petróleo, ayuda a explicar el resultado.",
+        "counterpoint": "El saldo quedó por debajo de los 8.626 millones de dólares previstos por los economistas consultados por Reuters. Un superávit de bienes no garantiza la apreciación del real ni un crecimiento generalizado de los ingresos."
+      }
+    },
     {
       "id": "mte-portaria-2141-jornada-telemarketing-regimes-especiais-2026-12-04",
       "date": "2026-12-04",
