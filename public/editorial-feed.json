@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "sp-furp-fornecimento-antirretrovirais-hiv-2026-12-04",
+      "date": "2026-12-04",
+      "category": "SAÚDE",
+      "title": "SÃO PAULO PREVÊ FORNECER 47,6 MILHÕES DE COMPRIMIDOS CONTRA HIV AO SUS",
+      "subtitle": "Fornecimento previsto até junho de 2027 pode reduzir despesas federais com antirretrovirais.",
+      "facts": "O governo paulista anunciou em 4 de dezembro de 2026 que a Fundação para o Remédio Popular (FURP) prevê abastecer o Sistema Único de Saúde (SUS) em todo o Brasil com 47,6 milhões de comprimidos contra o vírus da imunodeficiência humana (HIV). Segundo o estado, a aquisição está estimada em R$ 200 milhões e pode economizar mais de R$ 13 milhões. As entregas são previstas entre dezembro e junho de 2027. O medicamento combina dolutegravir e lamivudina.",
+      "analysis": "A compra pública pode reduzir custos e diversificar o abastecimento nacional. A transferência de tecnologia também pode ampliar a capacidade industrial brasileira e beneficiar pacientes que dependem da continuidade do tratamento.",
+      "counterpoint": "Os volumes e a economia são projeções oficiais, não entregas ou economias já realizadas. A fabricação integral pela fundação depende da conclusão da transferência de tecnologia.",
+      "sources": [
+        {
+          "name": "Casa Civil do Estado de São Paulo",
+          "url": "https://www.casacivil.sp.gov.br/sec_casa_civil/noticias/comprimidoscontrahiv"
+        }
+      ],
+      "en": {
+        "title": "SÃO PAULO EXPECTS TO SUPPLY 47.6 MILLION HIV TABLETS TO BRAZIL'S PUBLIC HEALTH SYSTEM",
+        "subtitle": "Deliveries planned through June 2027 could reduce federal spending on antiretroviral drugs.",
+        "facts": "On December 4, 2026, São Paulo's government announced that its public pharmaceutical foundation (FURP) expects to supply Brazil's Unified Health System (SUS) with 47.6 million tablets to treat human immunodeficiency virus (HIV). The state estimates the purchase at BRL 200 million, with potential savings exceeding BRL 13 million. Deliveries are planned from December through June 2027. The medicine combines dolutegravir and lamivudine.",
+        "analysis": "Public procurement could lower costs and diversify national supply. Technology transfer could also expand Brazilian manufacturing capacity and benefit patients who rely on uninterrupted treatment.",
+        "counterpoint": "Volumes and savings are official projections, not completed deliveries or realized savings. Full manufacturing by the foundation depends on completion of technology transfer.",
+        "slug": "sao-paulo-expects-to-supply-47-6-million-hiv-tablets-to-brazil-s-public-health-2026-12-04"
+      },
+      "es": {
+        "title": "SÃO PAULO PREVÉ SUMINISTRAR 47,6 MILLONES DE COMPRIMIDOS CONTRA EL VIH AL SUS",
+        "subtitle": "Las entregas previstas hasta junio de 2027 podrían reducir el gasto federal en antirretrovirales.",
+        "facts": "El Gobierno de São Paulo anunció el 4 de diciembre de 2026 que su fundación farmacéutica pública (FURP) prevé suministrar al Sistema Único de Salud (SUS) de Brasil 47,6 millones de comprimidos contra el virus de la inmunodeficiencia humana (VIH). El estado estima la compra en 200 millones de reales, con un ahorro potencial superior a 13 millones. Las entregas están previstas entre diciembre y junio de 2027. El medicamento combina dolutegravir y lamivudina.",
+        "analysis": "La compra pública podría reducir costes y diversificar el abastecimiento nacional. La transferencia tecnológica también podría ampliar la capacidad industrial brasileña y beneficiar a pacientes que dependen de la continuidad del tratamiento.",
+        "counterpoint": "Los volúmenes y el ahorro son proyecciones oficiales, no entregas ni ahorros realizados. La fabricación integral por la fundación depende de completar la transferencia tecnológica.",
+        "slug": "sao-paulo-preve-suministrar-47-6-millones-de-comprimidos-contra-el-vih-al-sus-2026-12-04"
+      }
+    },
+    {
       "id": "brasil-mp-1404-credito-setor-aereo-2026-12-04",
       "date": "2026-12-04",
       "category": "ECONOMIA",
