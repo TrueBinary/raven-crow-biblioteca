@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-06T12:56:18.297Z",
+  "updatedAt": "2026-12-06T18:00:30.216Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "santarem-inaugura-ubs-resiliente-2026-12-03",
+      "date": "2026-12-06",
+      "category": "SAÚDE",
+      "title": "SANTARÉM INAUGURA UNIDADE DE SAÚDE ADAPTADA AO CLIMA",
+      "subtitle": "Unidade integra programa que prevê 273 postos resilientes na Região Norte.",
+      "facts": "Em 3 de dezembro de 2026, o Ministério da Saúde inaugurou a Unidade Básica de Saúde (UBS) Ipanema/Cambuquira em Santarém, no Pará, com aporte federal de R$ 1,9 milhão. A Casa Civil informou em 4 de dezembro que o Novo Programa de Aceleração do Crescimento (PAC) prevê 273 unidades resilientes na Região Norte. Os projetos de referência incluem aproveitamento de água e energia solar.",
+      "analysis": "A ampliação da atenção primária pode facilitar o atendimento de moradores expostos à fumaça das queimadas e reduzir deslocamentos para consultas de rotina. A adaptação das instalações também pode melhorar as condições de trabalho durante períodos de calor.",
+      "counterpoint": "A inauguração de uma unidade não significa que todas as 273 estejam prontas. O resultado depende de equipes, manutenção, insumos e acesso efetivo das comunidades.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/santarem-pa-recebe-nova-unidade-basica-de-saude-para-fortalecer-assistencia-diante-das-queimadas"
+        },
+        {
+          "name": "Casa Civil",
+          "url": "https://www.gov.br/casacivil/pt-br/assuntos/noticias/2026/dezembro/regiao-norte-tera-273-ubs-resilientes-pelo-novo-pac-para-ampliar-atendimento-e-preparar-o-sus-para-mudancas-climaticas"
+        }
+      ],
+      "en": {
+        "title": "SANTARÉM OPENS CLIMATE-ADAPTED HEALTH CLINIC",
+        "subtitle": "The clinic is part of a program planning 273 resilient facilities in northern Brazil.",
+        "facts": "On December 3, 2026, Brazil's Health Ministry opened the Ipanema/Cambuquira primary care clinic in Santarém, Pará, with BRL 1.9 million in federal funding. On December 4, the presidential chief of staff's office said the new Growth Acceleration Program (PAC) plans 273 resilient clinics in northern Brazil. Reference designs include water reuse and solar power.",
+        "analysis": "Expanded primary care may improve access for residents exposed to wildfire smoke and reduce travel for routine appointments. Adapted facilities may also improve working conditions during hot periods.",
+        "counterpoint": "Opening one clinic does not mean all 273 are ready. Outcomes depend on staffing, maintenance, supplies and effective community access."
+      },
+      "es": {
+        "title": "SANTARÉM INAUGURA UN CENTRO DE SALUD ADAPTADO AL CLIMA",
+        "subtitle": "El centro forma parte de un programa que prevé 273 instalaciones resilientes en el norte de Brasil.",
+        "facts": "El 3 de diciembre de 2026, el Ministerio de Salud de Brasil inauguró el centro de atención primaria Ipanema/Cambuquira en Santarém, Pará, con financiación federal de 1,9 millones de reales. El 4 de diciembre, la Casa Civil informó que el nuevo Programa de Aceleración del Crecimiento (PAC) prevé 273 centros resilientes en el norte de Brasil. Los diseños de referencia incluyen reutilización de agua y energía solar.",
+        "analysis": "La ampliación de la atención primaria puede facilitar el acceso de residentes expuestos al humo de incendios y reducir desplazamientos para consultas rutinarias. Las instalaciones adaptadas también pueden mejorar las condiciones laborales durante períodos de calor.",
+        "counterpoint": "La apertura de un centro no significa que los 273 estén listos. Los resultados dependen del personal, el mantenimiento, los suministros y el acceso efectivo de las comunidades."
+      }
+    },
     {
       "id": "receita-flexibiliza-validacao-nfe-reforma-tributaria-2026-12-04",
       "date": "2026-12-06",
