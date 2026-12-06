@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "internet-alta-velocidade-213-instituicoes-ensino-2026-12-03",
+      "date": "2026-12-06",
+      "category": "EDUCAÇÃO",
+      "title": "BRASIL PREVÊ INTERNET RÁPIDA PARA 213 INSTITUIÇÕES DE ENSINO",
+      "subtitle": "Projeto anunciado em 3 de dezembro prevê atender 87 instituições em 11 estados na primeira etapa.",
+      "facts": "Em 3 de dezembro de 2026, o Ministério das Comunicações e a Agência Nacional de Telecomunicações (Anatel) anunciaram um projeto para conectar 213 instituições públicas brasileiras à Rede Nacional de Ensino e Pesquisa (RNP). Segundo o ministério, a primeira etapa abrange 65 universidades públicas e 22 institutos federais em 11 unidades da Federação. A operadora Claro financiará a conexão.",
+      "analysis": "A expansão pode facilitar o acesso a recursos acadêmicos e a transferência de grandes conjuntos de dados entre pesquisadores. Instituições com infraestrutura insuficiente poderão participar de projetos colaborativos com menos limitações técnicas.",
+      "counterpoint": "O anúncio não equivale à entrega das conexões. Os comunicados consultados não detalham o calendário completo de implantação nem a velocidade contratada por instituição. O impacto dependerá da execução e da qualidade efetiva do serviço.",
+      "sources": [
+        {
+          "name": "Ministério das Comunicações",
+          "url": "https://www.gov.br/mcom/pt-br/noticias/2026/dezembro/conexao-de-alta-velocidade-vai-beneficiar-213-instituicoes-publicas-de-ensino-em-todo-o-pais"
+        },
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/governo-federal-amplia-acesso-a-internet-de-alta-velocidade-para-213-instituicoes-publicas-de-ensino/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL PLANS HIGH-SPEED INTERNET FOR 213 EDUCATIONAL INSTITUTIONS",
+        "subtitle": "The project announced on December 3 initially covers 87 institutions across 11 states.",
+        "facts": "On December 3, 2026, Brazil's Ministry of Communications and National Telecommunications Agency (Anatel) announced a project to connect 213 public educational institutions to the National Education and Research Network (RNP). According to the ministry, the first phase covers 65 public universities and 22 federal institutes across 11 federal units. Telecom operator Claro will finance the connections.",
+        "analysis": "The expansion could improve access to academic resources and facilitate transfers of large datasets between researchers. Institutions with inadequate infrastructure could participate in collaborative projects with fewer technical constraints.",
+        "counterpoint": "The announcement does not mean connections have been delivered. The statements reviewed do not specify a complete deployment schedule or contracted speeds for each institution. Impact will depend on implementation and actual service quality.",
+        "slug": "brazil-plans-high-speed-internet-for-213-educational-institutions-2026-12-03"
+      },
+      "es": {
+        "title": "BRASIL PREVÉ INTERNET RÁPIDO PARA 213 INSTITUCIONES EDUCATIVAS",
+        "subtitle": "El proyecto anunciado el 3 de diciembre contempla inicialmente 87 instituciones en 11 estados.",
+        "facts": "El 3 de diciembre de 2026, el Ministerio de Comunicaciones y la Agencia Nacional de Telecomunicaciones (Anatel) de Brasil anunciaron un proyecto para conectar 213 instituciones educativas públicas a la Red Nacional de Enseñanza e Investigación (RNP). Según el ministerio, la primera etapa abarca 65 universidades públicas y 22 institutos federales en 11 unidades federativas. La operadora Claro financiará las conexiones.",
+        "analysis": "La expansión podría facilitar el acceso a recursos académicos y la transferencia de grandes conjuntos de datos entre investigadores. Las instituciones con infraestructura insuficiente podrían participar en proyectos colaborativos con menos limitaciones técnicas.",
+        "counterpoint": "El anuncio no equivale a la entrega de las conexiones. Los comunicados consultados no detallan el calendario completo de instalación ni las velocidades contratadas por institución. El impacto dependerá de la ejecución y de la calidad efectiva del servicio.",
+        "slug": "brasil-preve-internet-rapido-para-213-instituciones-educativas-2026-12-03"
+      },
+      "firstSeen": "2026-12-06T23:04:02.000Z"
+    },
+    {
       "id": "operacao-404-balanco-pirataria-digital-2026-12-04",
       "date": "2026-12-06",
       "category": "SEGURANÇA",
