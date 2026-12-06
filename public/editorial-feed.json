@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "pgfn-encerramento-145-mil-execucoes-fiscais-2026-12-04",
+      "date": "2026-12-06",
+      "category": "ECONOMIA",
+      "title": "PGFN PREVÊ ENCERRAR 145 MIL EXECUÇÕES FISCAIS NA JUSTIÇA ESTADUAL",
+      "subtitle": "Medida alcança processos de cerca de R$ 135 bilhões, sem extinguir automaticamente as dívidas.",
+      "facts": "A Procuradoria-Geral da Fazenda Nacional (PGFN) anunciou em 4 de dezembro de 2026 a regulamentação da desistência de execuções fiscais residuais da União na Justiça Estadual. Segundo o Ministério da Fazenda, a medida alcança aproximadamente 145 mil processos, envolvendo R$ 135 bilhões e uma duração média de 18 anos.",
+      "analysis": "A iniciativa pode liberar capacidade dos tribunais e concentrar recursos públicos em cobranças com maior perspectiva de recuperação. Para os devedores, o encerramento processual não equivale à quitação.",
+      "counterpoint": "Processos com garantias úteis ou perspectiva de recuperação podem continuar. A cobrança extrajudicial permanece possível dentro dos prazos legais; o valor envolvido não representa receita recuperada.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-encerra-145-mil-acoes-de-cobranca-de-dividas-da-uniao-na-justica-estadual"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S PGFN PLANS TO END 145,000 STATE COURT TAX ENFORCEMENT CASES",
+        "subtitle": "The measure covers cases worth about BRL 135 billion without automatically extinguishing debts.",
+        "facts": "Brazil's Office of the Attorney General for the National Treasury (PGFN) announced rules on December 4, 2026, for withdrawing remaining federal tax enforcement cases in state courts. According to the Finance Ministry, the measure covers approximately 145,000 cases involving BRL 135 billion, with an average duration of 18 years.",
+        "analysis": "The initiative could free court capacity and focus public resources on claims with better recovery prospects. For debtors, closing a case does not amount to repayment.",
+        "counterpoint": "Cases with useful collateral or recovery prospects may continue. Out-of-court collection remains possible within statutory deadlines; the amount involved is not recovered revenue.",
+        "slug": "brazil-s-pgfn-plans-to-end-145-000-state-court-tax-enforcement-cases-2026-12-04"
+      },
+      "es": {
+        "title": "LA PGFN DE BRASIL PREVÉ CERRAR 145.000 EJECUCIONES FISCALES EN TRIBUNALES ESTATALES",
+        "subtitle": "La medida abarca procesos por unos 135.000 millones de reales sin extinguir automáticamente las deudas.",
+        "facts": "La Procuraduría General de la Hacienda Nacional de Brasil (PGFN) anunció el 4 de diciembre de 2026 las reglas para desistir de ejecuciones fiscales federales pendientes en tribunales estatales. Según el Ministerio de Hacienda, la medida abarca unos 145.000 procesos por 135.000 millones de reales, con una duración media de 18 años.",
+        "analysis": "La iniciativa podría liberar capacidad judicial y concentrar recursos públicos en cobros con mejores perspectivas de recuperación. Para los deudores, cerrar un proceso no equivale a saldar la deuda.",
+        "counterpoint": "Los procesos con garantías útiles o perspectivas de recuperación pueden continuar. El cobro extrajudicial sigue siendo posible dentro de los plazos legales; el importe involucrado no representa ingresos recuperados.",
+        "slug": "la-pgfn-de-brasil-preve-cerrar-145-000-ejecuciones-fiscales-en-tribunales-2026-12-04"
+      },
+      "firstSeen": "2026-12-06T11:01:06.520Z"
+    },
+    {
       "id": "cemaden-risco-alagamentos-deslizamentos-sp-2026-12-06",
       "date": "2026-12-06",
       "category": "MEIO AMBIENTE",
