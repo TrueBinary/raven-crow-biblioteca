@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-06T11:01:06.520Z",
+  "updatedAt": "2026-12-06T12:56:18.297Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "receita-flexibiliza-validacao-nfe-reforma-tributaria-2026-12-04",
+      "date": "2026-12-06",
+      "category": "ECONOMIA",
+      "title": "RECEITA FLEXIBILIZA VALIDAÇÕES DA NOTA FISCAL ELETRÔNICA NA REFORMA TRIBUTÁRIA",
+      "subtitle": "Ajustes técnicos buscam reduzir rejeições de documentos durante a adaptação das empresas aos novos tributos.",
+      "facts": "A Receita Federal anunciou em 4 de dezembro de 2026, no Brasil, ajustes nas regras da Nota Fiscal eletrônica (NF-e), detalhados na Nota Técnica 2025.002. Segundo o Ministério da Fazenda, as mudanças facilitam a transição para dois tributos, a Contribuição sobre Bens e Serviços (CBS) e o Imposto sobre Bens e Serviços (IBS), com exceções para devoluções e tolerâncias de cálculo.",
+      "analysis": "A flexibilização pode reduzir interrupções no faturamento e retrabalho para empresas e fornecedores de software fiscal. A adaptação gradual permite testar sistemas antes das verificações mais exigentes.",
+      "counterpoint": "A medida não elimina as obrigações tributárias nem garante que todos os documentos serão aceitos. Empresas ainda precisam acompanhar as especificações técnicas e os prazos aplicáveis.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL EASES ELECTRONIC INVOICE VALIDATION RULES DURING TAX REFORM",
+        "subtitle": "Technical adjustments aim to reduce document rejections as businesses adapt to new taxes.",
+        "facts": "Brazil's Federal Revenue Service announced adjustments to electronic invoice (NF-e) rules on December 4, 2026, detailed in Technical Note 2025.002. According to the Finance Ministry, the changes ease the transition to two taxes, the Contribution on Goods and Services (CBS) and the Tax on Goods and Services (IBS), with exceptions for returns and calculation tolerances.",
+        "analysis": "The changes may reduce billing interruptions and rework for businesses and tax software providers. Gradual adaptation allows systems to be tested before stricter checks.",
+        "counterpoint": "The measure does not remove tax obligations or guarantee acceptance of every document. Businesses must still monitor technical specifications and applicable deadlines."
+      },
+      "es": {
+        "title": "BRASIL FLEXIBILIZA LA VALIDACIÓN DE FACTURAS ELECTRÓNICAS DURANTE LA REFORMA TRIBUTARIA",
+        "subtitle": "Los ajustes técnicos buscan reducir rechazos de documentos mientras las empresas se adaptan a los nuevos tributos.",
+        "facts": "La Receita Federal de Brasil anunció el 4 de diciembre de 2026 ajustes en las reglas de la factura electrónica (NF-e), detallados en la Nota Técnica 2025.002. Según el Ministerio de Hacienda, los cambios facilitan la transición a dos tributos, la Contribución sobre Bienes y Servicios (CBS) y el Impuesto sobre Bienes y Servicios (IBS), con excepciones para devoluciones y tolerancias de cálculo.",
+        "analysis": "Los cambios pueden reducir interrupciones de facturación y trabajo adicional para empresas y proveedores de software fiscal. La adaptación gradual permite probar los sistemas antes de controles más estrictos.",
+        "counterpoint": "La medida no elimina las obligaciones tributarias ni garantiza la aceptación de todos los documentos. Las empresas deben seguir las especificaciones técnicas y los plazos aplicables."
+      }
+    },
     {
       "id": "pgfn-encerramento-145-mil-execucoes-fiscais-2026-12-04",
       "date": "2026-12-06",
