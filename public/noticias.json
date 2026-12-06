@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-05T16:59:30.937Z",
+  "updatedAt": "2026-12-06T09:01:28.996Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "cemaden-risco-alagamentos-deslizamentos-sp-2026-12-06",
+      "date": "2026-12-06",
+      "category": "MEIO AMBIENTE",
+      "title": "CEMADEN APONTA RISCO DE ALAGAMENTOS E DESLIZAMENTOS EM SÃO PAULO",
+      "subtitle": "Boletim para domingo indica risco hidrológico moderado em cinco regiões paulistas e geológico em duas.",
+      "facts": "O Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden) divulgou em 5 de dezembro de 2026 a previsão de riscos para domingo, dia 6, no estado de São Paulo. O órgão classificou como moderado o risco hidrológico em cinco regiões intermediárias: Araraquara, Bauru, Campinas, São Paulo e Sorocaba. Duas delas, São Paulo e Campinas, também apresentam risco moderado de deslizamentos. A previsão considera pancadas localizadas de chuva.",
+      "analysis": "Moradores de áreas baixas e encostas vulneráveis devem acompanhar os avisos da Defesa Civil. A capacidade de drenagem urbana e as condições locais do solo influenciam os impactos das chuvas.",
+      "counterpoint": "A classificação regional indica possibilidade de ocorrência, não confirmação de desastre nem previsão de que todos os municípios serão atingidos. O cenário pode mudar conforme novas observações.",
+      "sources": [
+        {
+          "name": "Cemaden — previsão de riscos para 6 de dezembro",
+          "url": "https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/06-12-2026-previsao-de-riscos-geo-hidrologicos"
+        }
+      ],
+      "en": {
+        "title": "CEMADEN FLAGS FLOOD AND LANDSLIDE RISKS IN SÃO PAULO",
+        "subtitle": "Sunday's outlook identifies moderate hydrological risk in five regions and geological risk in two.",
+        "facts": "Brazil's National Center for Monitoring and Early Warning of Natural Disasters (Cemaden) issued its risk outlook on December 5, 2026, for Sunday, December 6, in São Paulo state. It classified hydrological risk as moderate in five intermediate regions: Araraquara, Bauru, Campinas, São Paulo and Sorocaba. Two of them, São Paulo and Campinas, also face moderate landslide risk. The forecast accounts for localized rain showers.",
+        "analysis": "Residents of low-lying areas and vulnerable slopes should follow civil defense notices. Urban drainage capacity and local soil conditions influence rainfall impacts.",
+        "counterpoint": "The regional classification indicates a possibility, not a confirmed disaster or a prediction that every municipality will be affected. Conditions may change as new observations become available."
+      },
+      "es": {
+        "title": "CEMADEN ADVIERTE DEL RIESGO DE INUNDACIONES Y DESLIZAMIENTOS EN SÃO PAULO",
+        "subtitle": "El pronóstico del domingo indica riesgo hidrológico moderado en cinco regiones y geológico en dos.",
+        "facts": "El Centro Nacional de Monitoreo y Alertas de Desastres Naturales de Brasil (Cemaden) publicó el 5 de diciembre de 2026 su previsión de riesgos para el domingo 6 en el estado de São Paulo. Clasificó como moderado el riesgo hidrológico en cinco regiones intermedias: Araraquara, Bauru, Campinas, São Paulo y Sorocaba. Dos de ellas, São Paulo y Campinas, también presentan riesgo moderado de deslizamientos. El pronóstico contempla lluvias localizadas.",
+        "analysis": "Los habitantes de zonas bajas y laderas vulnerables deben seguir los avisos de protección civil. La capacidad del drenaje urbano y las condiciones locales del suelo influyen en los efectos de las lluvias.",
+        "counterpoint": "La clasificación regional indica una posibilidad, no un desastre confirmado ni una previsión de que todos los municipios resultarán afectados. El escenario puede cambiar con nuevas observaciones."
+      }
+    },
     {
       "id": "sp-furp-fornecimento-antirretrovirais-hiv-2026-12-04",
       "date": "2026-12-04",
