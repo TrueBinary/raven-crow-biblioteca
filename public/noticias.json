@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-06T18:00:30.216Z",
+  "updatedAt": "2026-12-06T18:59:40.646Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "operacao-404-balanco-pirataria-digital-2026-12-04",
+      "date": "2026-12-06",
+      "category": "SEGURANÇA",
+      "title": "OPERAÇÃO 404 BLOQUEIA 2.715 SITES E DOMÍNIOS",
+      "subtitle": "Balanço de 4 de dezembro aponta 12 prisões e 77 mandados cumpridos em ação internacional contra a pirataria.",
+      "facts": "Em 4 de dezembro de 2026, o Ministério da Justiça e Segurança Pública (MJSP) divulgou o balanço da nona fase da Operação 404, iniciada no dia anterior no Brasil e no exterior. Segundo a pasta, foram bloqueados 2.715 sites e domínios, cumpridos 77 mandados de busca e efetuadas 12 prisões. A edição anterior havia registrado 535 bloqueios.",
+      "analysis": "A cooperação internacional pode reduzir a disponibilidade de serviços que distribuem obras sem autorização e proteger receitas de produtores e titulares de direitos. A efetividade depende também da investigação das estruturas financeiras e da capacidade de impedir a reincidência.",
+      "counterpoint": "O número de bloqueios não mede diretamente a redução do consumo de conteúdo ilegal nem os prejuízos evitados. Prisões não equivalem a condenações, e medidas de bloqueio devem respeitar o devido processo.",
+      "sources": [
+        {
+          "name": "Ministério da Justiça e Segurança Pública",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/operacao-404-registra-crescimento-de-407-5-nos-bloqueios-de-sites-ilegais-e-alcanca-recordes-historicos-na-nona-fase/"
+        }
+      ],
+      "en": {
+        "title": "OPERATION 404 BLOCKS 2,715 WEBSITES AND DOMAINS",
+        "subtitle": "The December 4 report records 12 arrests and 77 executed search warrants in an international anti-piracy operation.",
+        "facts": "On December 4, 2026, Brazil's Ministry of Justice and Public Security (MJSP) released results from the ninth phase of Operation 404, launched the previous day in Brazil and abroad. The ministry reported 2,715 blocked websites and domains, 77 executed search warrants and 12 arrests. The previous edition recorded 535 blocks.",
+        "analysis": "International cooperation may reduce access to services distributing works without authorization and protect revenue for producers and rights holders. Effectiveness also depends on investigating financial structures and preventing repeat offenses.",
+        "counterpoint": "Block counts do not directly measure reductions in illegal content consumption or losses prevented. Arrests are not convictions, and blocking measures must respect due process."
+      },
+      "es": {
+        "title": "OPERACIÓN 404 BLOQUEA 2.715 SITIOS Y DOMINIOS",
+        "subtitle": "El balance del 4 de diciembre registra 12 detenciones y 77 órdenes de registro ejecutadas en una operación internacional contra la piratería.",
+        "facts": "El 4 de diciembre de 2026, el Ministerio de Justicia y Seguridad Pública de Brasil (MJSP) publicó el balance de la novena fase de la Operación 404, iniciada el día anterior en Brasil y en el extranjero. Según el ministerio, se bloquearon 2.715 sitios y dominios, se ejecutaron 77 órdenes de registro y se realizaron 12 detenciones. La edición anterior registró 535 bloqueos.",
+        "analysis": "La cooperación internacional puede reducir el acceso a servicios que distribuyen obras sin autorización y proteger los ingresos de productores y titulares de derechos. La eficacia también depende de investigar las estructuras financieras y prevenir la reincidencia.",
+        "counterpoint": "El número de bloqueos no mide directamente la reducción del consumo ilegal ni las pérdidas evitadas. Las detenciones no equivalen a condenas y los bloqueos deben respetar el debido proceso."
+      }
+    },
     {
       "id": "santarem-inaugura-ubs-resiliente-2026-12-03",
       "date": "2026-12-06",
