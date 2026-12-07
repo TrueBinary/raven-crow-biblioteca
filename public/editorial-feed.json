@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "lei-proibe-bisfenol-a-mamadeiras-chupetas-2026-12-04",
+      "date": "2026-12-06",
+      "category": "SAÚDE",
+      "title": "BRASIL SANCIONA LEI CONTRA BISFENOL A EM MAMADEIRAS E CHUPETAS",
+      "subtitle": "Lei publicada em 4 de dezembro prevê proibição de venda e oferta dos produtos com a substância após 180 dias.",
+      "facts": "A Lei nº 15.566, sancionada em 3 de dezembro de 2026 e publicada no Diário Oficial da União em 4 de dezembro, estabelece no Brasil a proibição da venda e da distribuição gratuita de mamadeiras, bicos e chupetas que contenham bisfenol A (BPA). A norma altera a Lei nº 11.265, de 2006, e entra em vigor 180 dias após a publicação. A Agência Nacional de Vigilância Sanitária (Anvisa) já havia ampliado em 2012 a restrição do BPA a utensílios de alimentação destinados a crianças de até três anos.",
+      "analysis": "A mudança incorpora a restrição à legislação federal e interessa a fabricantes, importadores, comerciantes e famílias. Empresas devem verificar a composição dos produtos e a conformidade de seus fornecedores durante o período de adaptação.",
+      "counterpoint": "A nova lei não proíbe todos os plásticos nem todos os usos do BPA. Restrições sanitárias anteriores continuam aplicáveis; o prazo da nova lei não significa autorização para comercializar produtos já proibidos por outras normas.",
+      "sources": [
+        {
+          "name": "Presidência da República — Lei nº 15.566",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15566.htm"
+        },
+        {
+          "name": "Anvisa — Bisfenol A",
+          "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/alimentos/bisfenol-a"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ENACTS LAW AGAINST BISPHENOL A IN BABY BOTTLES AND PACIFIERS",
+        "subtitle": "The law published on December 4 bans sales and distribution of products containing the substance after 180 days.",
+        "facts": "Law No. 15,566, signed on December 3, 2026 and published in Brazil's Official Gazette on December 4, prohibits sales and free distribution of baby bottles, teats and pacifiers containing bisphenol A (BPA). It amends Law No. 11,265 of 2006 and takes effect 180 days after publication. Brazil's National Health Surveillance Agency (Anvisa) had already expanded BPA restrictions in 2012 to feeding utensils intended for children up to three years old.",
+        "analysis": "The change incorporates the restriction into federal legislation and affects manufacturers, importers, retailers and families. Businesses should verify product composition and supplier compliance during the transition.",
+        "counterpoint": "The new law does not ban all plastics or all uses of BPA. Earlier sanitary restrictions remain applicable; the transition does not authorize sales of products already prohibited under other rules.",
+        "slug": "brazil-enacts-law-against-bisphenol-a-in-baby-bottles-and-pacifiers-2026-12-04"
+      },
+      "es": {
+        "title": "BRASIL SANCIONA LEY CONTRA EL BISFENOL A EN BIBERONES Y CHUPETES",
+        "subtitle": "La ley publicada el 4 de diciembre prohíbe la venta y distribución de productos con la sustancia tras 180 días.",
+        "facts": "La Ley n.º 15.566, sancionada el 3 de diciembre de 2026 y publicada en el Diario Oficial de la Unión el 4 de diciembre, prohíbe en Brasil la venta y distribución gratuita de biberones, tetinas y chupetes que contengan bisfenol A (BPA). Modifica la Ley n.º 11.265 de 2006 y entra en vigor 180 días después de su publicación. La Agencia Nacional de Vigilancia Sanitaria (Anvisa) ya había ampliado en 2012 las restricciones al BPA en utensilios de alimentación destinados a menores de hasta tres años.",
+        "analysis": "El cambio incorpora la restricción a la legislación federal y afecta a fabricantes, importadores, comerciantes y familias. Las empresas deben verificar la composición de los productos y el cumplimiento de sus proveedores durante la transición.",
+        "counterpoint": "La nueva ley no prohíbe todos los plásticos ni todos los usos del BPA. Las restricciones sanitarias anteriores siguen vigentes; el plazo no autoriza la venta de productos ya prohibidos por otras normas.",
+        "slug": "brasil-sanciona-ley-contra-el-bisfenol-a-en-biberones-y-chupetes-2026-12-04"
+      }
+    },
+    {
       "id": "internet-alta-velocidade-213-instituicoes-ensino-2026-12-03",
       "date": "2026-12-06",
       "category": "EDUCAÇÃO",
