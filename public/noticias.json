@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-07T04:58:24.288Z",
+  "updatedAt": "2026-12-07T07:02:16.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "unesco-ritual-yaokwa-2026-12-03",
+      "date": "2026-12-07",
+      "category": "CULTURA",
+      "title": "UNESCO RECONHECE RITUAL YAOKWA COMO PATRIMÔNIO DA HUMANIDADE",
+      "subtitle": "Celebração indígena de Mato Grosso passa à lista representativa internacional após decisão na China.",
+      "facts": "Em 3 de dezembro de 2026, em Xiamen, na China, a Organização das Nações Unidas para a Educação, a Ciência e a Cultura (Unesco) aprovou a transferência do ritual Yaokwa, do povo Enawenê Nawê de Mato Grosso, para sua lista representativa de patrimônio cultural imaterial. Segundo o Instituto do Patrimônio Histórico e Artístico Nacional (Iphan), a celebração recebeu reconhecimento brasileiro em 2010 e entrou na lista internacional de salvaguarda urgente em 2011. O ciclo ritual dura cerca de sete meses.",
+      "analysis": "A mudança reconhece os esforços da comunidade para manter e transmitir suas práticas. A continuidade da celebração depende também das condições dos rios e do território, essenciais à pesca tradicional.",
+      "counterpoint": "A transferência não significa que os riscos ambientais desapareceram. O reconhecimento internacional precisa ser acompanhado por medidas concretas de proteção e pelo protagonismo da comunidade.",
+      "sources": [
+        {
+          "name": "Iphan",
+          "url": "https://www.gov.br/iphan/pt-br/assuntos/noticias/ritual-indigena-yaokwa-e-declarado-patrimonio-cultural-da-humanidade"
+        }
+      ],
+      "en": {
+        "title": "UNESCO RECOGNIZES YAOKWA RITUAL AS INTANGIBLE CULTURAL HERITAGE",
+        "subtitle": "The Indigenous celebration from Mato Grosso joins the international representative list following a decision in China.",
+        "facts": "On December 3, 2026, in Xiamen, China, the United Nations Educational, Scientific and Cultural Organization (UNESCO) approved the transfer of the Yaokwa ritual of the Enawenê Nawê people of Mato Grosso to its representative list of intangible cultural heritage. According to Brazil's National Institute of Historic and Artistic Heritage (Iphan), the celebration received national recognition in 2010 and entered the international urgent safeguarding list in 2011. The ritual cycle lasts around seven months.",
+        "analysis": "The change recognizes the community's efforts to maintain and transmit its practices. The celebration also depends on the condition of rivers and territory essential to traditional fishing.",
+        "counterpoint": "The transfer does not mean environmental risks have disappeared. International recognition must be accompanied by concrete protection measures and community leadership."
+      },
+      "es": {
+        "title": "LA UNESCO RECONOCE EL RITUAL YAOKWA COMO PATRIMONIO CULTURAL INMATERIAL",
+        "subtitle": "La celebración indígena de Mato Grosso pasa a la lista representativa internacional tras una decisión en China.",
+        "facts": "El 3 de diciembre de 2026, en Xiamen, China, la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura (Unesco) aprobó el traslado del ritual Yaokwa del pueblo Enawenê Nawê de Mato Grosso a su lista representativa del patrimonio cultural inmaterial. Según el Instituto del Patrimonio Histórico y Artístico Nacional de Brasil (Iphan), la celebración obtuvo reconocimiento nacional en 2010 e ingresó en la lista internacional de salvaguardia urgente en 2011. El ciclo ritual dura aproximadamente siete meses.",
+        "analysis": "El cambio reconoce los esfuerzos de la comunidad para mantener y transmitir sus prácticas. La continuidad de la celebración depende también del estado de los ríos y del territorio, esenciales para la pesca tradicional.",
+        "counterpoint": "El traslado no significa que hayan desaparecido los riesgos ambientales. El reconocimiento internacional debe ir acompañado de medidas concretas de protección y del protagonismo de la comunidad."
+      }
+    },
     {
       "id": "amazonia-2038-brigadistas-2026-12-03",
       "date": "2026-12-07",
