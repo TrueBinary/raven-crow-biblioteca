@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "rd-saude-340-360-farmacias-2027-2026-12-07",
+      "date": "2026-12-07",
+      "category": "ECONOMIA",
+      "title": "RD SAÚDE PREVÊ ABRIR ATÉ 360 FARMÁCIAS EM 2027",
+      "subtitle": "Rede mantém previsão de 330 a 350 inaugurações em 2026 e projeta expansão no próximo ano.",
+      "facts": "Em 7 de dezembro de 2026, em São Paulo, a RD Saúde, controladora de Raia e Drogasil, divulgou sua previsão de expansão no Brasil em comunicado à Comissão de Valores Mobiliários (CVM). Segundo Reuters e Folha, a companhia planeja inaugurar entre 340 e 360 farmácias em 2027 e mantém a estimativa de 330 a 350 aberturas brutas em 2026. A Folha informou que a rede encerrou o terceiro trimestre com 3.770 unidades.",
+      "analysis": "A expansão pode ampliar a concorrência no varejo farmacêutico e a demanda por profissionais, imóveis comerciais e serviços logísticos. A distribuição geográfica das novas unidades será relevante para avaliar o impacto sobre o acesso dos consumidores.",
+      "counterpoint": "A previsão não representa inaugurações garantidas nem crescimento líquido da rede, pois não desconta eventuais fechamentos. A execução depende de capital, pontos comerciais adequados e capacidade operacional.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://economia.uol.com.br/noticias/reuters/2026/12/07/rd-saude-preve-abrir-de-340-a-360-farmacias-em-2027.htm"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://c-level.folha.uol.com.br/negocios/2026/12/rd-saude-eleva-meta-de-lojas-para-2027-e-projeta-abertura-de-ate-360-unidades.shtml"
+        }
+      ],
+      "en": {
+        "title": "RD SAÚDE EXPECTS TO OPEN UP TO 360 PHARMACIES IN 2027",
+        "subtitle": "The chain maintains its forecast of 330 to 350 openings in 2026 and projects further expansion next year.",
+        "facts": "On December 7, 2026, in São Paulo, RD Saúde, the owner of Raia and Drogasil, disclosed its Brazilian expansion forecast in a filing with the Brazilian Securities and Exchange Commission (CVM). According to Reuters and Folha, the company plans to open 340 to 360 pharmacies in 2027 and maintains its forecast of 330 to 350 gross openings in 2026. Folha reported that the chain ended the third quarter with 3,770 stores.",
+        "analysis": "Expansion could increase competition in pharmacy retail and demand for workers, commercial properties and logistics services. The geographic distribution of new stores will matter when assessing the impact on consumer access.",
+        "counterpoint": "The forecast does not guarantee openings or represent net network growth, since it excludes potential closures. Execution depends on capital, suitable retail locations and operational capacity.",
+        "slug": "rd-saude-expects-to-open-up-to-360-pharmacies-in-2027-2026-12-07"
+      },
+      "es": {
+        "title": "RD SAÚDE PREVÉ ABRIR HASTA 360 FARMACIAS EN 2027",
+        "subtitle": "La cadena mantiene su previsión de 330 a 350 aperturas en 2026 y proyecta una expansión el próximo año.",
+        "facts": "El 7 de diciembre de 2026, en São Paulo, RD Saúde, propietaria de Raia y Drogasil, divulgó su previsión de expansión en Brasil mediante un comunicado a la Comisión de Valores Mobiliarios (CVM). Según Reuters y Folha, la empresa planea inaugurar entre 340 y 360 farmacias en 2027 y mantiene su estimación de 330 a 350 aperturas brutas en 2026. Folha informó que la cadena cerró el tercer trimestre con 3.770 establecimientos.",
+        "analysis": "La expansión podría aumentar la competencia en el comercio farmacéutico y la demanda de trabajadores, locales comerciales y servicios logísticos. La distribución geográfica de las nuevas tiendas será relevante para evaluar el impacto sobre el acceso de los consumidores.",
+        "counterpoint": "La previsión no garantiza las aperturas ni representa un crecimiento neto de la red, pues no descuenta posibles cierres. La ejecución depende del capital, de locales adecuados y de la capacidad operativa.",
+        "slug": "rd-saude-preve-abrir-hasta-360-farmacias-en-2027-2026-12-07"
+      },
+      "firstSeen": "2026-12-07T15:57:41.515Z"
+    },
+    {
       "id": "senai-mapa-trabalho-industrial-2027-2030-2026-12-07",
       "date": "2026-12-07",
       "category": "EDUCAÇÃO",
