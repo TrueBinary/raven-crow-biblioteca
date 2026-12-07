@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-07T10:04:06.259Z",
+  "updatedAt": "2026-12-07T14:56:21.892Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "senai-mapa-trabalho-industrial-2027-2030-2026-12-07",
+      "date": "2026-12-07",
+      "category": "EDUCAÇÃO",
+      "title": "SENAI PROJETA DEMANDA POR QUALIFICAÇÃO DE 20,3 MILHÕES DE TRABALHADORES",
+      "subtitle": "Estudo estima que a maior parte da demanda até 2030 será por atualização de profissionais já empregados.",
+      "facts": "Em 7 de dezembro de 2026, o Serviço Nacional de Aprendizagem Industrial (SENAI) divulgou uma projeção de formação profissional para a indústria brasileira e atividades relacionadas entre 2027 e 2030. Segundo o levantamento, 20,3 milhões de trabalhadores precisarão de qualificação: 17,3 milhões de pessoas já empregadas e 3 milhões que necessitarão de formação inicial.",
+      "analysis": "A predominância da atualização profissional indica que empresas e escolas técnicas precisam considerar também quem já trabalha, e não apenas novos candidatos. Cursos compatíveis com a jornada de trabalho podem ajudar a reduzir barreiras de acesso.",
+      "counterpoint": "A estimativa não equivale a 20,3 milhões de novas vagas. Trata-se de uma projeção dependente da evolução econômica e das necessidades de formação das empresas, não de contratações garantidas.",
+      "sources": [
+        {
+          "name": "Agência de Notícias da Indústria",
+          "url": "https://noticias.portaldaindustria.com.br/noticias/mercado-de-trabalho/industria-precisa-qualificar-203-milhoes-de-trabalhadores-ate-2030-no-brasil-aponta-senai/"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/carreira/industria-precisa-qualificar-203-milhoes-de-trabalhadores-ate-2030-veja-as-areas-mais-demandadas/"
+        }
+      ],
+      "en": {
+        "title": "SENAI PROJECTS TRAINING DEMAND FOR 20.3 MILLION WORKERS",
+        "subtitle": "The study estimates that most demand through 2030 will involve upskilling people who already have jobs.",
+        "facts": "On December 7, 2026, Brazil's National Industrial Training Service (SENAI) released a vocational training forecast for Brazilian industry and related activities from 2027 to 2030. According to the study, 20.3 million workers will need training: 17.3 million already employed and 3 million requiring initial training.",
+        "analysis": "The predominance of upskilling suggests that companies and technical schools need to consider existing workers as well as new applicants. Courses compatible with working hours may help reduce access barriers.",
+        "counterpoint": "The estimate does not represent 20.3 million new jobs. It is a forecast dependent on economic developments and companies' training needs, not guaranteed hiring."
+      },
+      "es": {
+        "title": "EL SENAI PROYECTA UNA DEMANDA DE FORMACIÓN PARA 20,3 MILLONES DE TRABAJADORES",
+        "subtitle": "El estudio estima que la mayor parte de la demanda hasta 2030 será de actualización de profesionales ya empleados.",
+        "facts": "El 7 de diciembre de 2026, el Servicio Nacional de Aprendizaje Industrial (SENAI) divulgó una proyección de formación profesional para la industria brasileña y actividades relacionadas entre 2027 y 2030. Según el estudio, 20,3 millones de trabajadores necesitarán formación: 17,3 millones ya empleados y 3 millones que requerirán formación inicial.",
+        "analysis": "El predominio de la actualización profesional indica que las empresas y escuelas técnicas deben considerar tanto a quienes ya trabajan como a los nuevos candidatos. Los cursos compatibles con la jornada laboral pueden ayudar a reducir las barreras de acceso.",
+        "counterpoint": "La estimación no equivale a 20,3 millones de nuevos empleos. Es una proyección que depende de la evolución económica y de las necesidades de formación de las empresas, no de contrataciones garantizadas."
+      }
+    },
     {
       "id": "td-impacta-seis-solucoes-2026-12-04",
       "date": "2026-12-07",
