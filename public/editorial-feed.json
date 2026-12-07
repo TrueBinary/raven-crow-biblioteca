@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "turismo-negocios-recorde-2026-12-07",
+      "date": "2026-12-07",
+      "category": "ECONOMIA",
+      "title": "TURISMO DE NEGÓCIOS FATURA R$ 12,44 BILHÕES ATÉ OUTUBRO",
+      "subtitle": "Receita das viagens corporativas cresce 6,79% em relação ao mesmo período de 2025, segundo levantamento setorial.",
+      "facts": "Em 4 de dezembro de 2026, o Ministério do Turismo divulgou dados sobre viagens corporativas no Brasil, repercutidos pela imprensa em 7 de dezembro. O levantamento da Associação Brasileira de Agências de Viagens Corporativas (Abracorp) registrou R$ 12,44 bilhões de faturamento entre janeiro e outubro, avanço de 6,79% sobre 2025. Em outubro, a receita foi de R$ 1,37 bilhão. A aviação respondeu por 60,15% do total acumulado.",
+      "analysis": "O resultado indica expansão da receita das empresas que atendem viajantes corporativos, com oportunidades para hotéis, transportadoras e organizadores de eventos. A concentração na aviação também evidencia a importância dos custos de deslocamento para os orçamentos empresariais.",
+      "counterpoint": "O levantamento acompanha segmentos monitorados pela associação e não representa necessariamente todo o mercado. O crescimento do faturamento nominal não demonstra, isoladamente, aumento equivalente no número de viagens, na rentabilidade ou no emprego.",
+      "sources": [
+        {
+          "name": "Ministério do Turismo",
+          "url": "https://www.gov.br/turismo/pt-br/assuntos/noticias/turismo-de-negocios-dispara-no-brasil-rompe-marca-de-r-12-4-bi-e-tem-melhor-ano-da-historia"
+        },
+        {
+          "name": "Times Brasil",
+          "url": "https://timesbrasil.com.br/brasil/turismo-de-negocios-dispara-no-brasil-e-bate-recorde-de-r-124-bilhoes-em-receitas/"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN BUSINESS TRAVEL REVENUE REACHES BRL 12.44 BILLION THROUGH OCTOBER",
+        "subtitle": "Corporate travel revenue rose 6.79% from the same period in 2025, according to an industry survey.",
+        "facts": "On December 4, 2026, Brazil's Ministry of Tourism released corporate travel figures that were covered by the press on December 7. The Brazilian Association of Corporate Travel Agencies (Abracorp) reported BRL 12.44 billion in revenue from January through October, up 6.79% from 2025. October revenue reached BRL 1.37 billion. Aviation accounted for 60.15% of cumulative revenue.",
+        "analysis": "The figures indicate growing revenue for businesses serving corporate travelers, creating opportunities for hotels, transport providers and event organizers. The concentration in aviation also highlights the importance of transportation costs in corporate budgets.",
+        "counterpoint": "The survey covers segments monitored by the association and does not necessarily represent the entire market. Nominal revenue growth alone does not demonstrate equivalent increases in trip volumes, profitability or employment.",
+        "slug": "brazilian-business-travel-revenue-reaches-brl-12-44-billion-through-october-2026-12-07"
+      },
+      "es": {
+        "title": "EL TURISMO DE NEGOCIOS EN BRASIL FACTURA 12.440 MILLONES DE REALES HASTA OCTUBRE",
+        "subtitle": "Los ingresos de los viajes corporativos aumentaron un 6,79% frente al mismo período de 2025, según un estudio sectorial.",
+        "facts": "El 4 de diciembre de 2026, el Ministerio de Turismo de Brasil divulgó datos sobre viajes corporativos que la prensa difundió el 7 de diciembre. La Asociación Brasileña de Agencias de Viajes Corporativos (Abracorp) registró ingresos de 12.440 millones de reales entre enero y octubre, un aumento del 6,79% respecto de 2025. En octubre, los ingresos alcanzaron 1.370 millones de reales. La aviación representó el 60,15% del total acumulado.",
+        "analysis": "El resultado indica un aumento de los ingresos de las empresas que atienden a viajeros corporativos, con oportunidades para hoteles, transportistas y organizadores de eventos. La concentración en la aviación también destaca la importancia de los costos de transporte en los presupuestos empresariales.",
+        "counterpoint": "El estudio abarca los segmentos supervisados por la asociación y no representa necesariamente todo el mercado. El crecimiento nominal de los ingresos no demuestra por sí solo aumentos equivalentes del número de viajes, la rentabilidad o el empleo.",
+        "slug": "el-turismo-de-negocios-en-brasil-factura-12-440-millones-de-reales-hasta-octubre-2026-12-07"
+      },
+      "firstSeen": "2026-12-07T23:04:29.102Z"
+    },
+    {
       "id": "funasa-150-estacoes-agua-el-nino-2026-12-07",
       "date": "2026-12-07",
       "category": "SAÚDE",
