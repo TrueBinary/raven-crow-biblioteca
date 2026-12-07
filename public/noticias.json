@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-07T00:02:39.381Z",
+  "updatedAt": "2026-12-07T04:58:24.288Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "amazonia-2038-brigadistas-2026-12-03",
+      "date": "2026-12-07",
+      "category": "MEIO AMBIENTE",
+      "title": "RECURSOS FEDERAIS VIABILIZAM 2.038 BRIGADISTAS NA AMAZÔNIA",
+      "subtitle": "Pará, Amazonas e Amapá recebem reforço temporário contra incêndios florestais e 2.335 kits de proteção.",
+      "facts": "Em 3 de dezembro de 2026, o Ministério da Integração e do Desenvolvimento Regional (MIDR) informou que repasses federais permitiram contratar 2.038 brigadistas no Pará, Amazonas e Amapá. O balanço também registra a aquisição de 2.335 kits de equipamentos de proteção individual (EPIs). Segundo o ministério, são 1.048 profissionais no Pará, 870 no Amazonas e 120 no Amapá, com contratos de 30 dias.",
+      "analysis": "O reforço amplia a capacidade de resposta dos municípios diante das queimadas e pode beneficiar comunidades expostas à fumaça. A contratação local exige coordenação com as equipes estaduais e disponibilidade de transporte e equipamentos.",
+      "counterpoint": "O número de contratados não mede a redução da área queimada nem comprova que todas as equipes estejam simultaneamente em campo. A duração limitada dos contratos exige acompanhamento da evolução dos incêndios.",
+      "sources": [
+        {
+          "name": "Ministério da Integração e do Desenvolvimento Regional",
+          "url": "https://www.gov.br/mdr/pt-br/noticias/recursos-do-midr-viabilizam-contratacao-de-2-038-brigadistas-no-para-amazonas-e-amapa/"
+        },
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/recursos-do-governo-federal-ja-garantiram-a-contratacao-de-2-038-brigadistas-no-para-amazonas-e-amapa"
+        }
+      ],
+      "en": {
+        "title": "FEDERAL FUNDING ENABLES HIRING OF 2,038 AMAZON FIREFIGHTERS",
+        "subtitle": "Pará, Amazonas and Amapá receive temporary wildfire reinforcements and 2,335 protective equipment kits.",
+        "facts": "On December 3, 2026, Brazil's Ministry of Integration and Regional Development (MIDR) reported that federal transfers enabled the hiring of 2,038 wildfire firefighters in Pará, Amazonas and Amapá. The report also records the purchase of 2,335 personal protective equipment (PPE) kits. According to the ministry, Pará has 1,048 workers, Amazonas 870 and Amapá 120, on 30-day contracts.",
+        "analysis": "The reinforcements expand municipal response capacity and may benefit communities exposed to smoke. Local hiring requires coordination with state teams and access to transport and equipment.",
+        "counterpoint": "Hiring figures do not measure reductions in burned area or establish that all teams are deployed simultaneously. The limited contract duration requires monitoring of fire conditions."
+      },
+      "es": {
+        "title": "RECURSOS FEDERALES PERMITEN CONTRATAR A 2.038 BRIGADISTAS EN LA AMAZONÍA",
+        "subtitle": "Pará, Amazonas y Amapá reciben refuerzos temporales contra incendios y 2.335 kits de protección.",
+        "facts": "El 3 de diciembre de 2026, el Ministerio de Integración y Desarrollo Regional (MIDR) de Brasil informó que las transferencias federales permitieron contratar a 2.038 brigadistas en Pará, Amazonas y Amapá. El balance también registra la compra de 2.335 kits de equipos de protección individual (EPI). Según el ministerio, Pará cuenta con 1.048 profesionales, Amazonas con 870 y Amapá con 120, con contratos de 30 días.",
+        "analysis": "El refuerzo amplía la capacidad de respuesta municipal y puede beneficiar a las comunidades expuestas al humo. La contratación local requiere coordinación con los equipos estatales y disponibilidad de transporte y equipos.",
+        "counterpoint": "La cifra de contratados no mide la reducción de la superficie quemada ni demuestra que todos los equipos estén desplegados simultáneamente. La duración limitada de los contratos exige seguir la evolución de los incendios."
+      }
+    },
     {
       "id": "lei-proibe-bisfenol-a-mamadeiras-chupetas-2026-12-04",
       "date": "2026-12-06",
