@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "para-forca-nacional-sus-86-aldeias-2026-12-06",
+      "date": "2026-12-07",
+      "category": "SAÚDE",
+      "title": "FORÇA NACIONAL DO SUS PREVÊ REFORÇO EM 86 ALDEIAS NO PARÁ",
+      "subtitle": "Mobilização anunciada em Santarém prevê duas etapas de assistência indígena diante da estiagem e das queimadas.",
+      "facts": "Em 6 de dezembro de 2026, representantes federais reunidos em Santarém, no Pará, anunciaram o planejamento de reforço da Força Nacional do Sistema Único de Saúde (SUS) para comunidades indígenas do oeste paraense. Segundo a Secretaria de Comunicação Social, a mobilização está prevista para 7 a 21 de dezembro e 5 a 19 de janeiro de 2027, abrangendo 86 aldeias em Santarém, Belterra e Óbidos. O governo estima que 3.928 dos 9.961 indígenas da área atendida estejam sob risco de desassistência, em 28 aldeias.",
+      "analysis": "A medida busca reduzir interrupções no atendimento em localidades afetadas pela seca e pela fumaça. A integração com os serviços indígenas locais será importante para manter a assistência entre as etapas.",
+      "counterpoint": "O anúncio estabelece um cronograma previsto, não comprova que as equipes já chegaram às aldeias. A execução e a continuidade do atendimento precisam ser acompanhadas.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/em-reuniao-em-santarem-pa-neste-domingo-6-12-representantes-do-governo-federal-alinham-as-proximas-acoes-de-apoio-ao-para"
+        },
+        {
+          "name": "Ministério do Meio Ambiente e Mudança do Clima",
+          "url": "https://www.gov.br/mma/pt-br/noticias/em-reuniao-em-santarem-pa-neste-domingo-6-12-representantes-do-governo-federal-alinham-as-proximas-acoes-de-apoio-ao-para"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL PLANS NATIONAL HEALTH FORCE SUPPORT FOR 86 VILLAGES IN PARÁ",
+        "subtitle": "A two-stage deployment announced in Santarém aims to support Indigenous communities affected by drought and wildfires.",
+        "facts": "On December 6, 2026, federal representatives meeting in Santarém, Pará, announced plans to reinforce Indigenous healthcare in western Pará through the National Force of Brazil's Unified Health System (SUS). According to the government's communications secretariat, the deployment is scheduled for December 7–21 and January 5–19, 2027, covering 86 villages in Santarém, Belterra and Óbidos. The government estimates that 3,928 of the 9,961 Indigenous residents in the service area are at risk of losing access to care, across 28 villages.",
+        "analysis": "The measure aims to reduce disruptions to healthcare in communities affected by drought and smoke. Coordination with local Indigenous health services will be important to maintain care between deployment periods.",
+        "counterpoint": "The announcement sets a planned schedule but does not establish that teams have already reached the villages. Implementation and continuity of care require monitoring.",
+        "slug": "brazil-plans-national-health-force-support-for-86-villages-in-para-2026-12-06"
+      },
+      "es": {
+        "title": "BRASIL PREVÉ REFUERZO SANITARIO NACIONAL EN 86 ALDEAS DE PARÁ",
+        "subtitle": "La movilización anunciada en Santarém contempla dos etapas de asistencia indígena ante la sequía y los incendios.",
+        "facts": "El 6 de diciembre de 2026, representantes federales reunidos en Santarém, Pará, anunciaron planes para reforzar la asistencia indígena en el oeste del estado mediante la Fuerza Nacional del Sistema Único de Salud (SUS) de Brasil. Según la Secretaría de Comunicación Social, la movilización está prevista del 7 al 21 de diciembre y del 5 al 19 de enero de 2027, con cobertura de 86 aldeas de Santarém, Belterra y Óbidos. El gobierno estima que 3.928 de los 9.961 indígenas de la zona atendida corren riesgo de quedarse sin asistencia, en 28 aldeas.",
+        "analysis": "La medida busca reducir las interrupciones de la atención sanitaria en localidades afectadas por la sequía y el humo. La coordinación con los servicios indígenas locales será importante para mantener la asistencia entre las etapas.",
+        "counterpoint": "El anuncio establece un calendario previsto, pero no demuestra que los equipos ya hayan llegado a las aldeas. Es necesario supervisar la ejecución y la continuidad de la atención.",
+        "slug": "brasil-preve-refuerzo-sanitario-nacional-en-86-aldeas-de-para-2026-12-06"
+      },
+      "firstSeen": "2026-12-07T09:01:13.000Z"
+    },
+    {
       "id": "unesco-ritual-yaokwa-2026-12-03",
       "date": "2026-12-07",
       "category": "CULTURA",
