@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-07T15:57:41.515Z",
+  "updatedAt": "2026-12-07T17:56:49.446Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "funasa-150-estacoes-agua-el-nino-2026-12-07",
+      "date": "2026-12-07",
+      "category": "SAÚDE",
+      "title": "FUNASA CONTRATA 150 SISTEMAS DE TRATAMENTO DE ÁGUA",
+      "subtitle": "Acordo de R$ 35,4 milhões prevê atendimento a comunidades afetadas pela seca no Norte e Nordeste.",
+      "facts": "Em 7 de dezembro de 2026, em Juazeiro (BA), a Fundação Nacional de Saúde (Funasa) anunciou a contratação de 150 sistemas coletivos de tratamento de água para enfrentar a estiagem. Segundo a Secretaria de Comunicação Social, o acordo com a Universidade Federal do Vale do São Francisco prevê R$ 35,4 milhões, dos quais R$ 9,5 milhões correspondem à primeira etapa, prioritariamente no Norte. A previsão oficial é instalar pelo menos 15 unidades na região amazônica até fevereiro.",
+      "analysis": "O tratamento local pode reduzir a exposição a água contaminada em comunidades rurais e ribeirinhas. A prioridade inicial no Norte direciona recursos a localidades onde a seca dificulta o abastecimento.",
+      "counterpoint": "A contratação não significa que os 150 equipamentos já estejam funcionando. O benefício dependerá da instalação, da disponibilidade de água bruta, da manutenção e do monitoramento da qualidade da água.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/governo-federal-contrata-a-instalacao-de-150-mini-estacoes-de-tratamento-de-agua-para-enfrentar-seca-do-el-nino"
+        }
+      ],
+      "en": {
+        "title": "FUNASA CONTRACTS 150 WATER TREATMENT SYSTEMS",
+        "subtitle": "A BRL 35.4 million agreement targets drought-affected communities in northern and northeastern Brazil.",
+        "facts": "On December 7, 2026, in Juazeiro, Bahia, Brazil's National Health Foundation (Funasa) announced a contract for 150 community water treatment systems to address drought. According to the Secretariat for Social Communication, the agreement with the Federal University of the São Francisco Valley totals BRL 35.4 million, including BRL 9.5 million for the first stage, primarily in the North. The official plan calls for at least 15 units in the Amazon region by February.",
+        "analysis": "Local treatment could reduce exposure to contaminated water in rural and riverside communities. The initial focus on northern Brazil directs resources to places where drought makes water supply difficult.",
+        "counterpoint": "The contract does not mean all 150 systems are already operating. Benefits will depend on installation, raw water availability, maintenance and water quality monitoring."
+      },
+      "es": {
+        "title": "FUNASA CONTRATA 150 SISTEMAS DE TRATAMIENTO DE AGUA",
+        "subtitle": "Un acuerdo de 35,4 millones de reales busca atender a comunidades afectadas por la sequía en el norte y nordeste de Brasil.",
+        "facts": "El 7 de diciembre de 2026, en Juazeiro, Bahía, la Fundación Nacional de Salud de Brasil (Funasa) anunció la contratación de 150 sistemas comunitarios de tratamiento de agua para afrontar la sequía. Según la Secretaría de Comunicación Social, el acuerdo con la Universidad Federal del Valle del São Francisco asciende a 35,4 millones de reales, de los cuales 9,5 millones corresponden a la primera etapa, prioritariamente en el norte. El plan oficial prevé instalar al menos 15 unidades en la región amazónica hasta febrero.",
+        "analysis": "El tratamiento local podría reducir la exposición al agua contaminada en comunidades rurales y ribereñas. La prioridad inicial en el norte dirige recursos a localidades donde la sequía dificulta el abastecimiento.",
+        "counterpoint": "La contratación no significa que los 150 sistemas ya estén funcionando. Los beneficios dependerán de la instalación, la disponibilidad de agua sin tratar, el mantenimiento y el control de su calidad."
+      }
+    },
     {
       "id": "rd-saude-340-360-farmacias-2027-2026-12-07",
       "date": "2026-12-07",
