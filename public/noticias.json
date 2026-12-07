@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-07T09:01:13.000Z",
+  "updatedAt": "2026-12-07T10:04:06.259Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "td-impacta-seis-solucoes-2026-12-04",
+      "date": "2026-12-07",
+      "category": "EDUCAÇÃO",
+      "title": "TESOURO E B3 CONTRATAM SEIS PROJETOS DE EDUCAÇÃO FINANCEIRA",
+      "subtitle": "Programa TD Impacta amplia iniciativas voltadas a estudantes, professores e novos investidores.",
+      "facts": "Em 4 de dezembro de 2026, o Tesouro Nacional e a B3 anunciaram no Brasil a contratação de seis iniciativas de educação financeira pelo programa TD Impacta. Segundo o Tesouro, desde 2024 o programa disponibilizou mais de R$ 13 milhões para mais de 50 projetos. Entre as iniciativas contratadas estão Teachy, Matific Brasil, Estante Mágica, Emy Education, Instituto Brasil Solidário e Me Poupe!.",
+      "analysis": "A combinação de ferramentas digitais e atividades escolares pode ampliar o acesso a conhecimentos sobre orçamento, poupança e planejamento. Professores e estudantes estão entre os públicos prioritários.",
+      "counterpoint": "O valor divulgado corresponde ao histórico do programa, não ao custo dos seis contratos. A contratação não demonstra, por si só, ganhos de aprendizagem; resultados e alcance efetivo precisam ser avaliados.",
+      "sources": [
+        {
+          "name": "Tesouro Nacional",
+          "url": "https://www.gov.br/tesouronacional/pt-br/noticias/td-impacta-iniciativa-do-tesouro-anuncia-seis-solucoes-para-ampliacao-da-educacao-financeira"
+        },
+        {
+          "name": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/programa-td-impacta-iniciativa-do-tesouro-anuncia-seis-solucoes-para-ampliar-educacao-financeira"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN TREASURY AND B3 CONTRACT SIX FINANCIAL EDUCATION PROJECTS",
+        "subtitle": "The TD Impacta program expands initiatives for students, teachers and new investors.",
+        "facts": "On December 4, 2026, Brazil's National Treasury and B3 announced contracts for six financial education initiatives under TD Impacta. According to the Treasury, since 2024 the program has made more than R$13 million available to over 50 projects. The selected initiatives include Teachy, Matific Brasil, Estante Mágica, Emy Education, Instituto Brasil Solidário and Me Poupe!.",
+        "analysis": "Combining digital tools and school activities may broaden access to budgeting, saving and planning skills. Teachers and students are among the priority audiences.",
+        "counterpoint": "The disclosed amount covers the program's history, not the cost of the six contracts. Contracting alone does not establish learning gains; outcomes and actual reach need evaluation."
+      },
+      "es": {
+        "title": "EL TESORO BRASILEÑO Y B3 CONTRATAN SEIS PROYECTOS DE EDUCACIÓN FINANCIERA",
+        "subtitle": "El programa TD Impacta amplía iniciativas para estudiantes, docentes y nuevos inversores.",
+        "facts": "El 4 de diciembre de 2026, el Tesoro Nacional de Brasil y B3 anunciaron la contratación de seis iniciativas de educación financiera mediante TD Impacta. Según el Tesoro, desde 2024 el programa ha puesto a disposición más de 13 millones de reales para más de 50 proyectos. Entre las iniciativas figuran Teachy, Matific Brasil, Estante Mágica, Emy Education, Instituto Brasil Solidário y Me Poupe!.",
+        "analysis": "La combinación de herramientas digitales y actividades escolares puede ampliar el acceso a conocimientos sobre presupuesto, ahorro y planificación. Los docentes y estudiantes figuran entre los públicos prioritarios.",
+        "counterpoint": "La cifra divulgada corresponde al historial del programa, no al coste de los seis contratos. La contratación por sí sola no demuestra mejoras de aprendizaje; deben evaluarse los resultados y el alcance efectivo."
+      }
+    },
     {
       "id": "para-forca-nacional-sus-86-aldeias-2026-12-06",
       "date": "2026-12-07",
