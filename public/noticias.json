@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-08T02:03:46.104Z",
+  "updatedAt": "2026-12-08T03:01:01.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "receita-federal-contrata-fgv-concurso-146-vagas-2026-12-07",
+      "date": "2026-12-07",
+      "category": "ECONOMIA",
+      "title": "RECEITA FEDERAL CONTRATA FGV PARA CONCURSO COM 146 VAGAS",
+      "subtitle": "Contrato formalizado prevê 30 vagas de auditor-fiscal e 116 de analista-tributário; edital ainda será elaborado.",
+      "facts": "Em 7 de dezembro de 2026, no Brasil, a Receita Federal anunciou a contratação da Fundação Getulio Vargas (FGV) para organizar seu próximo concurso da carreira tributária e aduaneira. O extrato do contrato 34/2026 foi publicado no Diário Oficial da União. Segundo o órgão, são 146 vagas, divididas entre 30 de auditor-fiscal e 116 de analista-tributário.",
+      "analysis": "A contratação da banca representa uma etapa concreta para a seleção de novos servidores. Para candidatos, a definição da organizadora permite direcionar a preparação, enquanto o eventual ingresso de profissionais poderá reforçar a capacidade de fiscalização e atendimento.",
+      "counterpoint": "A assinatura do contrato não equivale à abertura das inscrições. O edital ainda será elaborado e deverá definir requisitos, calendário e regras das provas; as vagas anunciadas não significam nomeações imediatas.",
+      "sources": [
+        {
+          "name": "Receita Federal",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira"
+        },
+        {
+          "name": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S FEDERAL REVENUE SERVICE HIRES FGV FOR RECRUITMENT WITH 146 VACANCIES",
+        "subtitle": "The contract covers 30 tax auditor and 116 tax analyst positions; the recruitment notice is still pending.",
+        "facts": "On December 7, 2026, in Brazil, the Federal Revenue Service announced it had hired Fundação Getulio Vargas (FGV) to organize its next tax and customs recruitment examination. An extract of contract 34/2026 was published in the federal official gazette. The agency reported 146 vacancies: 30 tax auditors and 116 tax analysts.",
+        "analysis": "Hiring the examination organizer is a concrete step toward recruiting new civil servants. Candidates can focus their preparation, while eventual appointments could strengthen enforcement and public services.",
+        "counterpoint": "Signing the contract does not open applications. The recruitment notice must still establish requirements, dates and examination rules; announced vacancies do not mean immediate appointments."
+      },
+      "es": {
+        "title": "LA RECEITA FEDERAL DE BRASIL CONTRATA A FGV PARA UN CONCURSO CON 146 PLAZAS",
+        "subtitle": "El contrato contempla 30 plazas de auditor fiscal y 116 de analista tributario; la convocatoria aún está pendiente.",
+        "facts": "El 7 de diciembre de 2026, en Brasil, la Receita Federal anunció la contratación de la Fundação Getulio Vargas (FGV) para organizar su próximo concurso de la carrera tributaria y aduanera. El extracto del contrato 34/2026 se publicó en el diario oficial federal. Según el organismo, hay 146 plazas: 30 de auditor fiscal y 116 de analista tributario.",
+        "analysis": "La contratación de la entidad organizadora supone un paso concreto hacia la incorporación de funcionarios. Los aspirantes pueden orientar su preparación, mientras que las futuras incorporaciones podrían reforzar la fiscalización y la atención al público.",
+        "counterpoint": "La firma del contrato no abre las inscripciones. La convocatoria todavía debe establecer requisitos, fechas y reglas de las pruebas; las plazas anunciadas no implican nombramientos inmediatos."
+      }
+    },
     {
       "id": "operacao-ultima-chamada-terceira-fase-celulares-2026-12-07",
       "date": "2026-12-07",
