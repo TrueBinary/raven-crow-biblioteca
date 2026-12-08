@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-08T10:57:26.000Z",
+  "updatedAt": "2026-12-08T14:56:44.239Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "fazenda-consultas-mercado-carbono-2026-12-07",
+      "date": "2026-12-07",
+      "category": "ECONOMIA",
+      "title": "FAZENDA ABRE DUAS CONSULTAS SOBRE O MERCADO DE CARBONO",
+      "subtitle": "Propostas de regulamentação recebem contribuições até 5 de fevereiro de 2027.",
+      "facts": "Em 7 de dezembro de 2026, o Ministério da Fazenda abriu no Brasil duas consultas sobre decretos do Sistema Brasileiro de Comércio de Emissões (SBCE). Segundo a pasta, as contribuições serão recebidas até 5 de fevereiro de 2027. O monitoramento alcança grandes emissores a partir de 10 mil toneladas anuais de CO₂ equivalente; limites para instalações acima de 25 mil toneladas estão previstos a partir de 2030.",
+      "analysis": "A padronização da medição pode facilitar a comparação entre empresas e a fiscalização. A proposta de compensação também pode abrir oportunidades para projetos que comprovem reduções de emissões.",
+      "counterpoint": "As minutas ainda estão em consulta. Os custos efetivos e a qualidade dos créditos dependerão das regras definitivas e da fiscalização.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-abre-consultas-publicas-sobre-regras-do-mercado-regulado-de-carbono"
+        },
+        {
+          "name": "Brasil Participativo",
+          "url": "https://brasilparticipativo.presidencia.gov.br/processes/PBCE"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL OPENS TWO CONSULTATIONS ON CARBON MARKET RULES",
+        "subtitle": "Comments on the proposed regulations are open until February 5, 2027.",
+        "facts": "On December 7, 2026, Brazil's Finance Ministry opened two consultations on decrees governing the Brazilian Emissions Trading System (SBCE). The ministry says comments are due by February 5, 2027. Monitoring covers major emitters starting at 10,000 tonnes of CO₂ equivalent annually; limits for facilities exceeding 25,000 tonnes are planned from 2030.",
+        "analysis": "Standardized measurement could facilitate comparisons between companies and oversight. The offset proposal could also create opportunities for projects demonstrating emissions reductions.",
+        "counterpoint": "The drafts remain open for consultation. Actual costs and credit quality will depend on final rules and enforcement."
+      },
+      "es": {
+        "title": "BRASIL ABRE DOS CONSULTAS SOBRE LAS REGLAS DEL MERCADO DE CARBONO",
+        "subtitle": "Las propuestas de reglamentación reciben aportes hasta el 5 de febrero de 2027.",
+        "facts": "El 7 de diciembre de 2026, el Ministerio de Hacienda de Brasil abrió dos consultas sobre decretos del Sistema Brasileño de Comercio de Emisiones (SBCE). Según el ministerio, los aportes se recibirán hasta el 5 de febrero de 2027. El monitoreo abarca grandes emisores a partir de 10.000 toneladas anuales de CO₂ equivalente; se prevén límites desde 2030 para instalaciones que superen las 25.000 toneladas.",
+        "analysis": "La medición estandarizada podría facilitar la comparación entre empresas y la fiscalización. La propuesta de compensación también podría abrir oportunidades para proyectos que demuestren reducciones de emisiones.",
+        "counterpoint": "Los borradores siguen en consulta. Los costos efectivos y la calidad de los créditos dependerán de las reglas definitivas y la fiscalización."
+      }
+    },
     {
       "id": "bndes-mme-climatizacao-escolas-rio-doce-2026-12-07",
       "date": "2026-12-07",
