@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-07T23:04:29.102Z",
+  "updatedAt": "2026-12-08T00:58:22.730Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "governo-segunda-etapa-plano-fiscal-2026-12-07",
+      "date": "2026-12-07",
+      "category": "ECONOMIA",
+      "title": "GOVERNO DETALHA SEGUNDA ETAPA DO PLANO FISCAL COM IMPACTO ESTIMADO DE R$ 100 BILHÕES",
+      "subtitle": "Propostas combinam contenção de despesas e mudanças tributárias, ainda sujeitas a aprovação e regulamentação.",
+      "facts": "Em 7 de dezembro de 2026, o Ministério da Fazenda divulgou a segunda etapa do plano fiscal brasileiro. A pasta estima impacto adicional de R$ 100 bilhões, ante até R$ 60 bilhões atribuídos à etapa anterior. A proposta de emenda à Constituição (PEC) prevê redução de 30% em determinadas despesas caso a dívida cresça em relação ao Produto Interno Bruto (PIB). Entre as medidas tributárias está a elevação da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos de 20% para 25%.",
+      "analysis": "O pacote distribui o esforço de ajuste entre despesas públicas e receitas tributárias. A vinculação de parte da economia a investimentos pode ampliar a capacidade produtiva, mas reduz a parcela imediatamente disponível para melhorar o resultado primário. Bancos, fornecedores públicos e beneficiários de emendas poderão sentir efeitos distintos.",
+      "counterpoint": "As cifras são projeções oficiais, não resultados realizados. A aprovação parlamentar, a regulamentação e a execução das medidas determinarão o efeito efetivo sobre a dívida e o orçamento.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nova-etapa-de-plano-fiscal-equilibra-contas-e-amplia-investimentos-sem-cortar-direitos/"
+        },
+        {
+          "name": "Ministério do Planejamento",
+          "url": "https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/nova-etapa-de-plano-fiscal-equilibra-contas-e-amplia-investimentos-sem-cortar-direitos"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL DETAILS SECOND STAGE OF FISCAL PLAN WITH ESTIMATED BRL 100 BILLION IMPACT",
+        "subtitle": "Proposals combine spending restraint and tax changes, still subject to approval and regulation.",
+        "facts": "On December 7, 2026, Brazil's Ministry of Finance released the second stage of its fiscal plan. The ministry estimates an additional BRL 100 billion impact, compared with up to BRL 60 billion attributed to the previous stage. The proposed constitutional amendment provides for a 30% reduction in certain expenditures if debt rises relative to gross domestic product (GDP). Tax measures include raising the Social Contribution on Net Profit (CSLL) for banks from 20% to 25%.",
+        "analysis": "The package distributes the adjustment between public spending and tax revenue. Allocating some savings to investment could expand productive capacity but reduces the share immediately available to improve the primary balance. Banks, government suppliers and recipients of parliamentary appropriations may experience different effects.",
+        "counterpoint": "The figures are official projections, not realized results. Parliamentary approval, regulation and implementation will determine the actual effects on debt and the budget."
+      },
+      "es": {
+        "title": "BRASIL DETALLA LA SEGUNDA ETAPA DEL PLAN FISCAL CON IMPACTO ESTIMADO DE 100.000 MILLONES DE REALES",
+        "subtitle": "Las propuestas combinan contención del gasto y cambios tributarios, aún sujetos a aprobación y reglamentación.",
+        "facts": "El 7 de diciembre de 2026, el Ministerio de Hacienda de Brasil divulgó la segunda etapa de su plan fiscal. El ministerio estima un impacto adicional de 100.000 millones de reales, frente a los hasta 60.000 millones atribuidos a la etapa anterior. La propuesta de enmienda constitucional contempla una reducción del 30% de determinados gastos si la deuda aumenta respecto al producto interno bruto (PIB). Las medidas tributarias incluyen elevar la Contribución Social sobre el Beneficio Neto (CSLL) de los bancos del 20% al 25%.",
+        "analysis": "El paquete distribuye el ajuste entre el gasto público y los ingresos tributarios. Destinar parte del ahorro a inversiones podría ampliar la capacidad productiva, pero reduce la proporción disponible inmediatamente para mejorar el saldo primario. Los bancos, proveedores públicos y beneficiarios de asignaciones parlamentarias podrían experimentar efectos distintos.",
+        "counterpoint": "Las cifras son proyecciones oficiales, no resultados materializados. La aprobación parlamentaria, la reglamentación y la ejecución determinarán los efectos reales sobre la deuda y el presupuesto."
+      }
+    },
     {
       "id": "turismo-negocios-recorde-2026-12-07",
       "date": "2026-12-07",
