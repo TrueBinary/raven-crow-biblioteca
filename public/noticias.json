@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-08T00:58:22.730Z",
+  "updatedAt": "2026-12-08T02:03:46.104Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "operacao-ultima-chamada-terceira-fase-celulares-2026-12-07",
+      "date": "2026-12-07",
+      "category": "SEGURANÇA",
+      "title": "OPERAÇÃO ÚLTIMA CHAMADA RECUPERA E APREENDE 18.763 CELULARES",
+      "subtitle": "Balanço nacional da terceira fase registra 162 prisões e 5.705 aparelhos devolvidos às vítimas.",
+      "facts": "Em Brasília, em 7 de dezembro de 2026, o Ministério da Justiça e Segurança Pública (MJSP) divulgou o balanço nacional da terceira fase da Operação Última Chamada, realizada de 11 de novembro a 2 de dezembro. Segundo a pasta, foram recuperados 8.748 celulares e apreendidos outros 10.015 em fiscalizações. O balanço registra 5.705 aparelhos devolvidos aos proprietários e 162 prisões.",
+      "analysis": "A recuperação de aparelhos pode reduzir prejuízos de vítimas que dependem do celular para trabalhar e acessar serviços. A fiscalização do comércio de usados também busca reduzir a demanda por produtos de origem ilícita.",
+      "counterpoint": "O balanço mede resultados operacionais, não demonstra por si só uma redução sustentada de roubos e furtos. Apreensões não equivalem necessariamente a devoluções, e prisões não equivalem a condenações.",
+      "sources": [
+        {
+          "name": "Ministério da Justiça e Segurança Pública",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/operacao-ultima-chamada-recupera-e-apreende-mais-de-18-7-mil-celulares-na-terceira-fase"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S LAST CALL OPERATION RECOVERS AND SEIZES 18,763 MOBILE PHONES",
+        "subtitle": "The nationwide third-phase report records 162 arrests and 5,705 phones returned to victims.",
+        "facts": "In Brasília on December 7, 2026, Brazil's Ministry of Justice and Public Security (MJSP) released nationwide results for the third phase of Operation Last Call, conducted from November 11 to December 2. The ministry reported 8,748 phones recovered and another 10,015 seized during inspections. The report records 5,705 phones returned to owners and 162 arrests.",
+        "analysis": "Recovering phones can reduce losses for victims who rely on them for work and access to services. Inspections of secondhand retailers also seek to reduce demand for illicit goods.",
+        "counterpoint": "The report measures operational results and does not itself demonstrate a sustained decline in robbery or theft. Seizures do not necessarily mean returns, and arrests do not mean convictions."
+      },
+      "es": {
+        "title": "OPERACIÓN ÚLTIMA LLAMADA RECUPERA E INCAUTA 18.763 TELÉFONOS MÓVILES EN BRASIL",
+        "subtitle": "El balance nacional de la tercera fase registra 162 detenciones y 5.705 teléfonos devueltos a las víctimas.",
+        "facts": "En Brasilia, el 7 de diciembre de 2026, el Ministerio de Justicia y Seguridad Pública (MJSP) divulgó el balance nacional de la tercera fase de la Operación Última Llamada, realizada del 11 de noviembre al 2 de diciembre. Según el ministerio, se recuperaron 8.748 teléfonos y se incautaron otros 10.015 durante inspecciones. El balance registra 5.705 dispositivos devueltos a sus propietarios y 162 detenciones.",
+        "analysis": "La recuperación de teléfonos puede reducir las pérdidas de víctimas que dependen de ellos para trabajar y acceder a servicios. La fiscalización del comercio de segunda mano también busca reducir la demanda de productos ilícitos.",
+        "counterpoint": "El balance mide resultados operativos y no demuestra por sí solo una reducción sostenida de robos y hurtos. Las incautaciones no equivalen necesariamente a devoluciones y las detenciones no equivalen a condenas."
+      }
+    },
     {
       "id": "governo-segunda-etapa-plano-fiscal-2026-12-07",
       "date": "2026-12-07",
