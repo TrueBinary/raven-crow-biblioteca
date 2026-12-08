@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "brasil-ia-controle-qualidade-carteira-identidade-2026-12-08",
+      "date": "2026-12-08",
+      "category": "TECNOLOGIA",
+      "title": "BRASIL USA IA PARA CONTROLAR QUALIDADE DA CARTEIRA DE IDENTIDADE NACIONAL",
+      "subtitle": "Ferramenta desenvolvida pelo ITI e pela UnB acelera a avaliação dos padrões técnicos do documento.",
+      "facts": "Em 8 de dezembro de 2026, o Ministério da Gestão e da Inovação em Serviços Públicos anunciou o uso de inteligência artificial no controle de qualidade da Carteira de Identidade Nacional no Brasil. Segundo a pasta, a solução desenvolvida pelo Instituto Nacional de Tecnologia da Informação (ITI) em parceria com a Universidade de Brasília (UnB) reduz o tempo de análise dos padrões técnicos de mais de 30 minutos para menos de cinco minutos.",
+      "analysis": "A redução do tempo de análise pode liberar capacidade técnica para fiscalizar a conformidade dos documentos e identificar inconsistências. O benefício para o cidadão dependerá da integração dessa etapa ao processo de emissão.",
+      "counterpoint": "A redução anunciada se refere à análise técnica, não ao prazo total de emissão da carteira. A precisão do sistema e a necessidade de revisão humana também devem ser avaliadas.",
+      "sources": [
+        {
+          "name": "Ministério da Gestão e da Inovação em Serviços Públicos",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL USES AI TO CHECK NATIONAL ID CARD QUALITY",
+        "subtitle": "A tool developed by ITI and the University of Brasília speeds up technical compliance checks.",
+        "facts": "On December 8, 2026, Brazil's Ministry of Management and Innovation in Public Services announced the use of artificial intelligence to check the quality of the national identity card. According to the ministry, the tool developed by the National Institute of Information Technology (ITI) and the University of Brasília (UnB) reduces technical standards assessment time from over 30 minutes to under five.",
+        "analysis": "Faster assessments could free technical capacity to check document compliance and identify inconsistencies. Benefits for citizens will depend on how this step is integrated into the issuance process.",
+        "counterpoint": "The announced reduction concerns technical assessment, not the overall time required to issue a card. System accuracy and the need for human review should also be evaluated.",
+        "slug": "brazil-uses-ai-to-check-national-id-card-quality-2026-12-08"
+      },
+      "es": {
+        "title": "BRASIL UTILIZA IA PARA CONTROLAR LA CALIDAD DEL DOCUMENTO NACIONAL DE IDENTIDAD",
+        "subtitle": "Una herramienta del ITI y la Universidad de Brasilia acelera la evaluación de las normas técnicas.",
+        "facts": "El 8 de diciembre de 2026, el Ministerio de Gestión e Innovación en Servicios Públicos de Brasil anunció el uso de inteligencia artificial para controlar la calidad del documento nacional de identidad. Según el ministerio, la herramienta desarrollada por el Instituto Nacional de Tecnología de la Información (ITI) y la Universidad de Brasilia (UnB) reduce el tiempo de evaluación técnica de más de 30 minutos a menos de cinco.",
+        "analysis": "Una evaluación más rápida podría liberar capacidad técnica para verificar la conformidad de los documentos y detectar inconsistencias. El beneficio para los ciudadanos dependerá de la integración de esta etapa en el proceso de expedición.",
+        "counterpoint": "La reducción anunciada corresponde a la evaluación técnica, no al plazo total de expedición. También deben evaluarse la precisión del sistema y la necesidad de revisión humana.",
+        "slug": "brasil-utiliza-ia-para-controlar-la-calidad-del-documento-nacional-de-identidad-2026-12-08"
+      },
+      "firstSeen": "2026-12-08T22:04:49.605Z"
+    },
+    {
       "id": "minha-casa-minha-vida-rural-2080-moradias-2026-12-07",
       "date": "2026-12-07",
       "category": "BRASIL",
