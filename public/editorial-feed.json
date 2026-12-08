@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "tupancireta-repasse-estadual-energia-2026-12-07",
+      "date": "2026-12-07",
+      "category": "CIDADES",
+      "title": "RIO GRANDE DO SUL AUTORIZA R$ 3 MILHÕES PARA RECUPERAR REDE ELÉTRICA EM TUPANCIRETÃ",
+      "subtitle": "Verba estadual financiará a substituição de postes danificados pelo temporal de novembro.",
+      "facts": "Em 7 de dezembro de 2026, o governo do Rio Grande do Sul autorizou R$ 3 milhões para a recuperação da infraestrutura elétrica de Tupanciretã, atingida pelo temporal de 20 de novembro. Segundo a Defesa Civil estadual, o dinheiro financiará postes e serviços de instalação. O estado já havia transferido R$ 2,1 milhões para materiais de cobertura de imóveis.",
+      "analysis": "A recuperação da rede elétrica é importante para a retomada das atividades comerciais e dos serviços essenciais. A transferência direta entre fundos de defesa civil permite financiar a execução municipal.",
+      "counterpoint": "A autorização do repasse não significa que as obras estejam concluídas. O prazo de recuperação depende da aquisição de materiais, da instalação e da coordenação com os responsáveis pela rede.",
+      "sources": [
+        {
+          "name": "Governo do Rio Grande do Sul",
+          "url": "https://estado.rs.gov.br/governo-do-estado-destina-r-3-milhoes-a-tupancireta-para-restabelecer-o-fornecimento-de-energia-eletrica"
+        },
+        {
+          "name": "Defesa Civil do Rio Grande do Sul",
+          "url": "https://www3.defesacivil.rs.gov.br/governo-do-estado-destina-r-3-milhoes-para-tupancireta-para-restabelecimento-do-fornecimento-de-energia-eletrica"
+        }
+      ],
+      "en": {
+        "title": "RIO GRANDE DO SUL AUTHORIZES BRL 3 MILLION TO RESTORE TUPANCIRETA POWER NETWORK",
+        "subtitle": "State funding will replace utility poles damaged by the November storm.",
+        "facts": "On December 7, 2026, the government of Rio Grande do Sul authorized BRL 3 million to restore electrical infrastructure in Tupanciretã, hit by a storm on November 20. According to the state civil defense agency, the money will fund utility poles and installation services. The state had previously transferred BRL 2.1 million for roofing materials.",
+        "analysis": "Restoring the power network is important for businesses and essential services to resume operations. Direct transfers between civil defense funds can finance municipal implementation.",
+        "counterpoint": "Funding authorization does not mean work is complete. Recovery depends on procurement, installation and coordination with network operators.",
+        "slug": "rio-grande-do-sul-authorizes-brl-3-million-to-restore-tupancireta-power-network-2026-12-07"
+      },
+      "es": {
+        "title": "RIO GRANDE DO SUL AUTORIZA 3 MILLONES DE REALES PARA RECUPERAR LA RED ELÉCTRICA DE TUPANCIRETÃ",
+        "subtitle": "Los recursos estatales financiarán la sustitución de postes dañados por el temporal de noviembre.",
+        "facts": "El 7 de diciembre de 2026, el gobierno de Rio Grande do Sul autorizó 3 millones de reales para recuperar la infraestructura eléctrica de Tupanciretã, afectada por el temporal del 20 de noviembre. Según la Defensa Civil estatal, los recursos financiarán postes y servicios de instalación. El estado ya había transferido 2,1 millones de reales para materiales de techado.",
+        "analysis": "La recuperación de la red eléctrica es importante para reanudar las actividades comerciales y los servicios esenciales. Las transferencias directas entre fondos de defensa civil permiten financiar la ejecución municipal.",
+        "counterpoint": "La autorización de los recursos no significa que las obras hayan concluido. La recuperación depende de la compra de materiales, la instalación y la coordinación con los responsables de la red.",
+        "slug": "rio-grande-do-sul-autoriza-3-millones-de-reales-para-recuperar-la-red-electrica-2026-12-07"
+      }
+    },
+    {
       "id": "brasil-comercio-exterior-primeira-semana-dezembro-2026-12-07",
       "date": "2026-12-07",
       "category": "ECONOMIA",
