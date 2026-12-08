@@ -635,6 +635,38 @@
       "firstSeen": "2026-12-06T09:01:28.996Z"
     },
     {
+      "id": "leilao-baterias-balanco-3-gw-2026-12-04",
+      "date": "2026-12-04",
+      "category": "ECONOMIA",
+      "title": "LEILÃO DE BATERIAS CHEGA A 3 GW E R$ 20 BILHÕES EM INVESTIMENTOS",
+      "subtitle": "Balanço do Ministério de Minas e Energia aponta 93 projetos vencedores e contratos de 15 anos.",
+      "facts": "Em 4 de dezembro de 2026, o Ministério de Minas e Energia (MME) divulgou o balanço dos leilões de armazenamento de energia no Brasil. Segundo o ministério, foram contratados 3 gigawatts (GW), com 93 empreendimentos vencedores e investimentos superiores a R$ 20 bilhões. Os contratos têm duração de 15 anos e o fornecimento está previsto para agosto de 2028.",
+      "analysis": "As baterias poderão absorver excedentes de geração e devolver energia à rede nos horários de maior demanda, favorecendo a integração de fontes renováveis.",
+      "counterpoint": "Os investimentos anunciados não representam capacidade já instalada. A entrega depende da execução dos projetos e da conexão à rede.",
+      "sources": [
+        {
+          "name": "Ministério de Minas e Energia",
+          "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/com-alta-competitividade-leilao-de-baterias-contrata-3-gw-e-garante-r-20-bilhoes-em-investimentos/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S BATTERY AUCTION REACHES 3 GW AND BRL 20 BILLION IN INVESTMENT",
+        "subtitle": "The energy ministry reports 93 winning projects and 15-year contracts.",
+        "facts": "On December 4, 2026, Brazil's Ministry of Mines and Energy (MME) released its battery storage auction results. It reported 3 gigawatts (GW) of contracted capacity, 93 winning projects and investment exceeding BRL 20 billion. Contracts last 15 years, with supply scheduled for August 2028.",
+        "analysis": "Batteries could absorb surplus generation and return electricity to the grid during peak demand, helping integrate renewables.",
+        "counterpoint": "Announced investment does not represent installed capacity. Delivery depends on project execution and grid connection.",
+        "slug": "brazil-s-battery-auction-reaches-3-gw-and-brl-20-billion-in-investment-2026-12-04"
+      },
+      "es": {
+        "title": "LA SUBASTA DE BATERÍAS DE BRASIL ALCANZA 3 GW Y 20.000 MILLONES DE REALES",
+        "subtitle": "El Ministerio de Minas y Energía informa de 93 proyectos ganadores y contratos de 15 años.",
+        "facts": "El 4 de diciembre de 2026, el Ministerio de Minas y Energía (MME) de Brasil divulgó el balance de las subastas de almacenamiento. Informó de 3 gigavatios (GW) contratados, 93 proyectos ganadores e inversiones superiores a 20.000 millones de reales. Los contratos duran 15 años y el suministro está previsto para agosto de 2028.",
+        "analysis": "Las baterías podrán almacenar excedentes de generación y devolver electricidad a la red en horas de máxima demanda, facilitando la integración de renovables.",
+        "counterpoint": "Las inversiones anunciadas no equivalen a capacidad instalada. La entrega depende de la ejecución de los proyectos y su conexión a la red.",
+        "slug": "la-subasta-de-baterias-de-brasil-alcanza-3-gw-y-20-000-millones-de-reales-2026-12-04"
+      }
+    },
+    {
       "id": "sp-furp-fornecimento-antirretrovirais-hiv-2026-12-04",
       "date": "2026-12-04",
       "category": "SAÚDE",
