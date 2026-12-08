@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "bndes-mme-climatizacao-escolas-rio-doce-2026-12-07",
+      "date": "2026-12-07",
+      "category": "EDUCAÇÃO",
+      "title": "BNDES E MME ABREM EDITAL DE R$ 100 MILHÕES PARA ESCOLAS DO RIO DOCE",
+      "subtitle": "Projeto prevê climatização e eficiência energética em pelo menos 3 mil salas de aula de Minas Gerais e Espírito Santo.",
+      "facts": "Em 7 de dezembro de 2026, o Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e o Ministério de Minas e Energia (MME) abriram uma seleção para melhorar a infraestrutura energética de escolas municipais na Bacia do Rio Doce. Segundo o banco, o edital destina R$ 100 milhões a pelo menos 3 mil salas de aula: 1.995 em Minas Gerais e 1.005 no Espírito Santo. As inscrições terminam em 5 de fevereiro de 2027.",
+      "analysis": "A combinação de climatização, geração solar e gestão de energia pode melhorar as condições de estudo e reduzir a pressão sobre as despesas elétricas municipais. O financiamento integra a reparação pelo rompimento da barragem de Fundão.",
+      "counterpoint": "A abertura do edital não significa que os equipamentos já foram instalados. Os resultados dependem da seleção das instituições, da execução das obras e da manutenção dos sistemas.",
+      "sources": [
+        {
+          "name": "Agência BNDES de Notícias",
+          "url": "https://agenciadenoticias.bndes.gov.br/noticia/BNDES-e-MME-lancam-edital-de-R%24-100-mi-para-climatizacao-e-eficiencia-energetica-de-escolas-publicas-da-Bacia-do-Rio-Doce/"
+        },
+        {
+          "name": "BNDES — Edital PERRIDOCE",
+          "url": "https://www.bndes.gov.br/wps/vanityurl/chamadaperridoce"
+        }
+      ],
+      "en": {
+        "title": "BNDES AND ENERGY MINISTRY OPEN BRL 100 MILLION CALL FOR RIO DOCE SCHOOLS",
+        "subtitle": "The project targets cooling and energy efficiency in at least 3,000 classrooms in Minas Gerais and Espírito Santo.",
+        "facts": "On December 7, 2026, Brazil's National Bank for Economic and Social Development (BNDES) and Ministry of Mines and Energy (MME) opened a call to improve energy infrastructure in municipal schools in the Rio Doce basin. The bank says BRL 100 million will target at least 3,000 classrooms: 1,995 in Minas Gerais and 1,005 in Espírito Santo. Applications close on February 5, 2027.",
+        "analysis": "Cooling, solar generation and energy management could improve learning conditions and ease pressure on municipal electricity expenses. Funding forms part of the Fundão dam collapse reparation effort.",
+        "counterpoint": "Opening the call does not mean equipment has been installed. Results depend on institutional selection, construction and system maintenance.",
+        "slug": "bndes-and-energy-ministry-open-brl-100-million-call-for-rio-doce-schools-2026-12-07"
+      },
+      "es": {
+        "title": "BNDES Y EL MINISTERIO DE ENERGÍA ABREN CONVOCATORIA DE 100 MILLONES DE REALES PARA ESCUELAS DEL RÍO DOCE",
+        "subtitle": "El proyecto prevé climatización y eficiencia energética en al menos 3.000 aulas de Minas Gerais y Espírito Santo.",
+        "facts": "El 7 de diciembre de 2026, el Banco Nacional de Desarrollo Económico y Social (BNDES) y el Ministerio de Minas y Energía (MME) de Brasil abrieron una convocatoria para mejorar la infraestructura energética de escuelas municipales de la cuenca del río Doce. Según el banco, se destinarán 100 millones de reales a por lo menos 3.000 aulas: 1.995 en Minas Gerais y 1.005 en Espírito Santo. Las inscripciones cierran el 5 de febrero de 2027.",
+        "analysis": "La climatización, la generación solar y la gestión energética podrían mejorar las condiciones de estudio y aliviar los gastos municipales de electricidad. La financiación forma parte de la reparación por el colapso de la presa de Fundão.",
+        "counterpoint": "La apertura de la convocatoria no implica que los equipos estén instalados. Los resultados dependen de la selección de instituciones, la ejecución de las obras y el mantenimiento.",
+        "slug": "bndes-y-el-ministerio-de-energia-abren-convocatoria-de-100-millones-de-reales-2026-12-07"
+      }
+    },
+    {
       "id": "receita-federal-contrata-fgv-concurso-146-vagas-2026-12-07",
       "date": "2026-12-07",
       "category": "ECONOMIA",
