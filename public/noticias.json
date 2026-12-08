@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-08T22:04:49.605Z",
+  "updatedAt": "2026-12-08T23:05:01.684Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "seminario-governo-povo-participacao-social-2026-12-08",
+      "date": "2026-12-08",
+      "category": "POLÍTICA",
+      "title": "SEMINÁRIO EM BRASÍLIA DEBATE PARTICIPAÇÃO SOCIAL NO GOVERNO",
+      "subtitle": "Encontro reúne mais de 1.300 participantes e discute como integrar contribuições sociais ao orçamento público.",
+      "facts": "A Secretaria-Geral da Presidência da República iniciou em Brasília, em 8 de dezembro de 2026, o Seminário Governo do Povo, previsto para terminar no dia 9. Segundo a pasta, mais de 1.300 pessoas participam do encontro, que inclui um estudo do Instituto de Pesquisa Econômica Aplicada (Ipea) sobre a retomada de mais de 60 colegiados.",
+      "analysis": "O debate sobre a ligação entre consultas sociais e orçamento interessa a organizações civis e gestores públicos. A transparência sobre quais propostas são acolhidas e quanto custam pode facilitar o controle das decisões.",
+      "counterpoint": "A realização do seminário e a retomada de colegiados não demonstram, por si sós, que as propostas serão implementadas ou que haverá melhora nos serviços públicos. É necessário acompanhar decisões, recursos e resultados.",
+      "sources": [
+        {
+          "name": "Secretaria-Geral da Presidência da República",
+          "url": "https://www.gov.br/secretariageral/pt-br/noticias/2026/dezembro/comeca-o-seminario-governo-do-povo/"
+        },
+        {
+          "name": "Secretaria-Geral da Presidência da República — balanço do seminário",
+          "url": "https://www.gov.br/secretariageral/pt-br/noticias/2026/dezembro/governo-e-movimentos-sociais-avaliam-retomada-e-projetam-avancos-da-participacao-social-1"
+        }
+      ],
+      "en": {
+        "title": "BRASÍLIA SEMINAR DISCUSSES PUBLIC PARTICIPATION IN GOVERNMENT",
+        "subtitle": "The meeting brings together over 1,300 participants and discusses how public input can inform the government budget.",
+        "facts": "Brazil's General Secretariat of the Presidency opened the Government of the People seminar in Brasília on December 8, 2026, with the event scheduled to end on December 9. According to the secretariat, more than 1,300 people are attending, and the agenda includes a study by the Institute for Applied Economic Research (Ipea) on the restoration of over 60 advisory bodies.",
+        "analysis": "The relationship between public consultations and budgeting matters to civil society organizations and public administrators. Transparency about which proposals are accepted and their costs could improve oversight.",
+        "counterpoint": "Holding a seminar and restoring advisory bodies do not themselves demonstrate that proposals will be implemented or public services improved. Decisions, funding and outcomes need to be monitored."
+      },
+      "es": {
+        "title": "SEMINARIO EN BRASILIA DEBATE LA PARTICIPACIÓN SOCIAL EN EL GOBIERNO",
+        "subtitle": "El encuentro reúne a más de 1.300 participantes y analiza cómo integrar las aportaciones sociales al presupuesto público.",
+        "facts": "La Secretaría General de la Presidencia de Brasil inauguró en Brasilia, el 8 de diciembre de 2026, el Seminario Gobierno del Pueblo, previsto hasta el día 9. Según la secretaría, participan más de 1.300 personas y el programa incluye un estudio del Instituto de Investigación Económica Aplicada (Ipea) sobre la reactivación de más de 60 órganos colegiados.",
+        "analysis": "La relación entre las consultas sociales y el presupuesto interesa a las organizaciones civiles y a los gestores públicos. La transparencia sobre las propuestas aceptadas y sus costes podría facilitar la fiscalización.",
+        "counterpoint": "La celebración del seminario y la reactivación de órganos colegiados no demuestran por sí solas que las propuestas se ejecutarán ni que mejorarán los servicios públicos. Es necesario seguir las decisiones, los recursos y los resultados."
+      }
+    },
     {
       "id": "brasil-ia-controle-qualidade-carteira-identidade-2026-12-08",
       "date": "2026-12-08",
