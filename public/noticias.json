@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-08T14:56:44.239Z",
+  "updatedAt": "2026-12-08T16:59:56.882Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-comercio-exterior-primeira-semana-dezembro-2026-12-07",
+      "date": "2026-12-07",
+      "category": "ECONOMIA",
+      "title": "BRASIL REGISTRA SUPERÁVIT COMERCIAL DE US$ 1,3 BILHÃO NA PRIMEIRA SEMANA DE DEZEMBRO",
+      "subtitle": "Exportações e importações somaram US$ 10,8 bilhões no período.",
+      "facts": "Em 7 de dezembro de 2026, a Secretaria de Comércio Exterior do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) divulgou os dados da primeira semana do mês no Brasil. O saldo comercial foi positivo em US$ 1,3 bilhão, com fluxo total de US$ 10,8 bilhões. Segundo o órgão, as médias diárias de exportações e importações cresceram 8% e 22,8%, respectivamente, frente a dezembro de 2025.",
+      "analysis": "O crescimento mais rápido das compras externas merece atenção de exportadores e importadores, pois pode reduzir o saldo comercial caso persista. O aumento do fluxo também pode refletir maior demanda por insumos e bens.",
+      "counterpoint": "Uma semana não determina o resultado mensal. Os valores dependem de preços, volumes, calendário de embarques e demanda externa.",
+      "sources": [
+        {
+          "name": "MDIC",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/corrente-de-comercio-brasileira-chega-a-us-10-8-bi-na-primeira-semana-de-dezembro/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL POSTS US$1.3 BILLION TRADE SURPLUS IN FIRST WEEK OF DECEMBER",
+        "subtitle": "Exports and imports totaled US$10.8 billion during the period.",
+        "facts": "On December 7, 2026, the Foreign Trade Secretariat of Brazil’s Ministry of Development, Industry, Trade and Services (MDIC) released figures for the first week of the month. The trade surplus reached US$1.3 billion, with total trade of US$10.8 billion. According to the ministry, average daily exports and imports rose 8% and 22.8%, respectively, compared with December 2025.",
+        "analysis": "Faster import growth warrants attention from exporters and importers because it could narrow the surplus if sustained. Higher trade flows may also reflect stronger demand for inputs and goods.",
+        "counterpoint": "One week does not determine the monthly outcome. Values depend on prices, volumes, shipping schedules and external demand."
+      },
+      "es": {
+        "title": "BRASIL REGISTRA SUPERÁVIT COMERCIAL DE US$ 1.300 MILLONES EN LA PRIMERA SEMANA DE DICIEMBRE",
+        "subtitle": "Las exportaciones e importaciones sumaron US$ 10.800 millones durante el período.",
+        "facts": "El 7 de diciembre de 2026, la Secretaría de Comercio Exterior del Ministerio de Desarrollo, Industria, Comercio y Servicios (MDIC) de Brasil divulgó los datos de la primera semana del mes. El superávit comercial alcanzó US$ 1.300 millones y el intercambio total fue de US$ 10.800 millones. Según el ministerio, los promedios diarios de exportaciones e importaciones crecieron un 8% y un 22,8%, respectivamente, frente a diciembre de 2025.",
+        "analysis": "El mayor crecimiento de las importaciones merece atención de exportadores e importadores, pues podría reducir el superávit si persiste. El aumento del intercambio también puede reflejar mayor demanda de insumos y bienes.",
+        "counterpoint": "Una semana no determina el resultado mensual. Los valores dependen de precios, volúmenes, calendarios de embarque y demanda externa."
+      }
+    },
     {
       "id": "fazenda-consultas-mercado-carbono-2026-12-07",
       "date": "2026-12-07",
