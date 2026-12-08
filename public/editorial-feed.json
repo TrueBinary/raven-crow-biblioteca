@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "minha-casa-minha-vida-rural-2080-moradias-2026-12-07",
+      "date": "2026-12-07",
+      "category": "BRASIL",
+      "title": "MINHA CASA, MINHA VIDA RURAL TEM 2.080 MORADIAS APTAS PARA CONTRATAÇÃO",
+      "subtitle": "Novas propostas abrangem oito unidades da Federação, com maior concentração no Maranhão.",
+      "facts": "Em 7 de dezembro de 2026, o governo federal anunciou a habilitação de 2.080 moradias rurais para contratação pelo Minha Casa, Minha Vida. Segundo a Secretaria de Comunicação Social, 1.270 unidades estão previstas no Maranhão, 300 no Ceará e 148 em Mato Grosso do Sul. As demais ficam no Pará, Paraná, Acre, Bahia e Distrito Federal. As portarias correspondentes foram assinadas em 3 de dezembro.",
+      "analysis": "A seleção pode ampliar o acesso à habitação de agricultores familiares e comunidades tradicionais. A concentração no Maranhão representa cerca de 61% das unidades anunciadas. A Caixa Econômica Federal analisa e operacionaliza as contratações.",
+      "counterpoint": "A habilitação das propostas não equivale à entrega das casas. A execução depende da contratação, das condições dos projetos e do andamento das obras.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/minha-casa-minha-vida-rural-preve-mais-2-080-moradias-em-oito-estados"
+        },
+        {
+          "name": "Ministério das Cidades",
+          "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/programa-minha-casa-minha-vida/minha-casa-minha-vida-rural/propostas-aptas-para-a-contratacao-ou-contatadas/propostas-aptas-para-a-contratacao-ou-contatadas"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S RURAL HOUSING PROGRAM CLEARS 2,080 HOMES FOR CONTRACTING",
+        "subtitle": "New proposals cover eight federal units, with the largest share in Maranhão.",
+        "facts": "On December 7, 2026, Brazil's federal government announced that 2,080 rural homes were eligible for contracting under the Minha Casa, Minha Vida housing program. According to the government communications secretariat, 1,270 units are planned in Maranhão, 300 in Ceará and 148 in Mato Grosso do Sul. The remainder are in Pará, Paraná, Acre, Bahia and the Federal District. The corresponding ordinances were signed on December 3.",
+        "analysis": "The selection could expand housing access for family farmers and traditional communities. Maranhão accounts for about 61% of the announced units. Caixa Econômica Federal assesses and administers the contracts.",
+        "counterpoint": "Eligibility does not mean the homes have been delivered. Implementation depends on contracting, project conditions and construction progress.",
+        "slug": "brazil-s-rural-housing-program-clears-2-080-homes-for-contracting-2026-12-07"
+      },
+      "es": {
+        "title": "EL PROGRAMA BRASILEÑO DE VIVIENDA RURAL HABILITA 2.080 CASAS PARA CONTRATACIÓN",
+        "subtitle": "Las nuevas propuestas abarcan ocho unidades federativas, con mayor concentración en Maranhão.",
+        "facts": "El 7 de diciembre de 2026, el gobierno federal brasileño anunció la habilitación de 2.080 viviendas rurales para contratación mediante el programa Minha Casa, Minha Vida. Según la Secretaría de Comunicación Social, se prevén 1.270 unidades en Maranhão, 300 en Ceará y 148 en Mato Grosso do Sul. Las restantes se sitúan en Pará, Paraná, Acre, Bahía y el Distrito Federal. Las ordenanzas correspondientes se firmaron el 3 de diciembre.",
+        "analysis": "La selección puede ampliar el acceso a la vivienda de agricultores familiares y comunidades tradicionales. Maranhão concentra alrededor del 61% de las unidades anunciadas. Caixa Econômica Federal analiza y gestiona las contrataciones.",
+        "counterpoint": "La habilitación no equivale a la entrega de las viviendas. La ejecución depende de la contratación, las condiciones de los proyectos y el avance de las obras.",
+        "slug": "el-programa-brasileno-de-vivienda-rural-habilita-2-080-casas-para-contratacion-2026-12-07"
+      }
+    },
+    {
       "id": "tupancireta-repasse-estadual-energia-2026-12-07",
       "date": "2026-12-07",
       "category": "CIDADES",
