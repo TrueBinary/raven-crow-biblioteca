@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-09T06:05:38.690Z",
+  "updatedAt": "2026-12-09T07:05:03.153Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "bahia-encontros-estudantis-27-territorios-2026-12-08",
+      "date": "2026-12-08",
+      "category": "EDUCAÇÃO",
+      "title": "BAHIA MOBILIZA 27 TERRITÓRIOS COM ENCONTROS ESTUDANTIS",
+      "subtitle": "Rede estadual promove atividades de ciência, cultura e esporte, com programação em 17 territórios nesta semana.",
+      "facts": "A Secretaria da Educação da Bahia informou em 8 de dezembro que os encontros estudantis da rede estadual abrangem os 27 Territórios de Identidade do estado. Segundo a pasta, 17 territórios têm atividades na semana de 7 a 12 de dezembro, incluindo apresentações artísticas, competições esportivas e a 14ª feira estadual de ciências e inovação.",
+      "analysis": "A distribuição regional das atividades pode facilitar a participação de famílias e o intercâmbio entre escolas, além de dar visibilidade a projetos científicos desenvolvidos pelos alunos.",
+      "counterpoint": "A abrangência anunciada não demonstra, por si só, a participação efetiva de todos os estudantes nem melhorias na aprendizagem. Alguns locais ainda estavam por confirmar na programação divulgada.",
+      "sources": [
+        {
+          "name": "Secretaria da Educação da Bahia",
+          "url": "https://www.ba.gov.br/educacao/noticias/2026-12/3811/encontros-estudantis-mobilizam-territorios-de-identidade-da-bahia-com-arte"
+        }
+      ],
+      "en": {
+        "title": "BAHIA MOBILIZES 27 REGIONS THROUGH STUDENT EVENTS",
+        "subtitle": "State schools organize science, culture and sports activities, with events in 17 regions this week.",
+        "facts": "Bahia's education department reported on December 8 that its state school student events cover all 27 of the state's identity territories. According to the department, 17 territories have activities scheduled for December 7–12, including artistic performances, sports competitions and the 14th state science and innovation fair.",
+        "analysis": "Holding activities regionally could make family participation and exchanges between schools easier while showcasing student science projects.",
+        "counterpoint": "The announced coverage does not establish actual participation by all students or improvements in learning. Some venues were still unconfirmed in the published schedule."
+      },
+      "es": {
+        "title": "BAHÍA MOVILIZA 27 TERRITORIOS CON ENCUENTROS ESTUDIANTILES",
+        "subtitle": "La red estatal organiza actividades científicas, culturales y deportivas en 17 territorios esta semana.",
+        "facts": "La Secretaría de Educación de Bahía informó el 8 de diciembre que los encuentros estudiantiles de la red estatal abarcan los 27 territorios de identidad del estado. Según la secretaría, 17 territorios tienen actividades programadas del 7 al 12 de diciembre, incluidas presentaciones artísticas, competiciones deportivas y la 14.ª feria estatal de ciencia e innovación.",
+        "analysis": "La distribución regional puede facilitar la participación familiar y el intercambio entre escuelas, además de dar visibilidad a los proyectos científicos de los alumnos.",
+        "counterpoint": "La cobertura anunciada no demuestra por sí sola la participación efectiva de todos los estudiantes ni mejoras en el aprendizaje. Algunos lugares aún estaban pendientes de confirmación en el programa divulgado."
+      }
+    },
     {
       "id": "politica-nacional-borracha-natural-2026-12-08",
       "date": "2026-12-08",
