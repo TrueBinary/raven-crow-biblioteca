@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "politica-nacional-borracha-natural-2026-12-08",
+      "date": "2026-12-08",
+      "category": "ECONOMIA",
+      "title": "BRASIL INSTITUI POLÍTICA NACIONAL PARA A BORRACHA NATURAL",
+      "subtitle": "Decreto prevê plano setorial em 45 dias para fortalecer produtores e reduzir a dependência de importações.",
+      "facts": "O governo federal instituiu no Brasil uma política de incentivo à produção de borracha natural por meio do Decreto nº 13.198, publicado em 8 de dezembro. O Ministério da Agricultura e Pecuária coordenará o plano Borracha+Verde, que deverá ser elaborado em 45 dias e revisto pelo menos a cada cinco anos, conforme o decreto.",
+      "analysis": "A iniciativa pode aproximar produtores rurais, extrativistas e fabricantes, favorecendo investimentos na oferta doméstica de matéria-prima. A competitividade dependerá de custos, produtividade e acesso ao mercado.",
+      "counterpoint": "O decreto estabelece diretrizes, mas não garante aumento imediato da produção nem redução das importações. A execução dependerá das medidas concretas do plano e dos recursos disponíveis.",
+      "sources": [
+        {
+          "name": "Presidência da República — Decreto nº 13.198",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13198.htm"
+        },
+        {
+          "name": "Ministério da Agricultura e Pecuária",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/governo-federal-institui-politica-nacional-de-fomento-da-borracha-natural-brasileira"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ESTABLISHES NATIONAL NATURAL RUBBER POLICY",
+        "subtitle": "The decree calls for a sector plan within 45 days to strengthen producers and reduce reliance on imports.",
+        "facts": "Brazil's federal government established a natural rubber production policy through Decree No. 13,198, published on December 8. The Ministry of Agriculture and Livestock will coordinate the Borracha+Verde plan, which must be prepared within 45 days and reviewed at least every five years under the decree.",
+        "analysis": "The initiative could bring farmers, extractive producers and manufacturers closer together, encouraging investment in domestic raw material supplies. Competitiveness will depend on costs, productivity and market access.",
+        "counterpoint": "The decree sets guidelines but does not guarantee an immediate rise in output or a decline in imports. Implementation will depend on concrete measures and available resources.",
+        "slug": "brazil-establishes-national-natural-rubber-policy-2026-12-08"
+      },
+      "es": {
+        "title": "BRASIL ESTABLECE UNA POLÍTICA NACIONAL PARA EL CAUCHO NATURAL",
+        "subtitle": "El decreto prevé un plan sectorial en 45 días para fortalecer a los productores y reducir la dependencia de las importaciones.",
+        "facts": "El Gobierno federal brasileño estableció una política de fomento de la producción de caucho natural mediante el Decreto n.º 13.198, publicado el 8 de diciembre. El Ministerio de Agricultura y Ganadería coordinará el plan Borracha+Verde, que deberá elaborarse en 45 días y revisarse al menos cada cinco años, según el decreto.",
+        "analysis": "La iniciativa podría acercar a agricultores, productores extractivos y fabricantes, favoreciendo la inversión en el suministro nacional de materias primas. La competitividad dependerá de los costes, la productividad y el acceso al mercado.",
+        "counterpoint": "El decreto establece directrices, pero no garantiza un aumento inmediato de la producción ni una reducción de las importaciones. La ejecución dependerá de las medidas concretas y los recursos disponibles.",
+        "slug": "brasil-establece-una-politica-nacional-para-el-caucho-natural-2026-12-08"
+      }
+    },
+    {
       "id": "portal-unico-comercio-exterior-entrega-2026-12-08",
       "date": "2026-12-08",
       "category": "ECONOMIA",
