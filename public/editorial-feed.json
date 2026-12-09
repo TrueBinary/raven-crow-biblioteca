@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "bipolo-nordeste-ii-leilao-transmissao-2026-12-07",
+      "date": "2026-12-08",
+      "category": "ECONOMIA",
+      "title": "BRASIL PREPARA LEILÃO DE TRANSMISSÃO DO BIPOLO NORDESTE II",
+      "subtitle": "Projeto de ligação entre Rio Grande do Norte e São Paulo prevê 3 GW de capacidade e leilão em outubro de 2027.",
+      "facts": "Em 7 de dezembro, o Ministério de Minas e Energia (MME) detalhou o projeto Bipolo Nordeste II e informou o envio da documentação técnica à Agência Nacional de Energia Elétrica (Aneel). A ligação planejada entre Rio Grande do Norte e São Paulo terá cerca de 2.600 quilômetros e capacidade de 3 gigawatts (GW), segundo o ministério. O leilão está previsto para outubro de 2027.",
+      "analysis": "A ampliação da transmissão pode reduzir restrições ao aproveitamento da geração renovável nordestina e melhorar a integração regional. O estudo da Empresa de Pesquisa Energética (EPE) prevê capacidade de exportação nordestina de 24 GW após a entrada das obras planejadas em operação.",
+      "counterpoint": "O empreendimento ainda não foi contratado. Cronograma, custos efetivos, licenciamento e desempenho dependerão das etapas posteriores; a capacidade projetada não equivale a energia já disponível.",
+      "sources": [
+        {
+          "name": "Ministério de Minas e Energia",
+          "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/bipolo-nordeste-ii-preve-tecnologia-inedita-para-transmissao-de-energia-no-brasil"
+        },
+        {
+          "name": "Empresa de Pesquisa Energética",
+          "url": "https://www.epe.gov.br/sites-pt/publicacoes-dados-abertos/publicacoes/EstudosPlanejamentoTransmissao/EPE-DEE-RE-071-2025-rev1.pdf"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL PREPARES NORDESTE II TRANSMISSION AUCTION",
+        "subtitle": "The planned link between Rio Grande do Norte and São Paulo has a capacity of 3 GW, with an auction expected in October 2027.",
+        "facts": "On December 7, Brazil’s Ministry of Mines and Energy (MME) detailed the Nordeste II bipole project and reported sending technical documentation to the National Electric Energy Agency (Aneel). The planned link between Rio Grande do Norte and São Paulo will span about 2,600 kilometers and have a capacity of 3 gigawatts (GW), according to the ministry. The auction is scheduled for October 2027.",
+        "analysis": "Expanding transmission could ease constraints on northeastern renewable generation and improve regional integration. The Energy Research Office (EPE) study projects northeastern export capacity of 24 GW once the planned works enter service.",
+        "counterpoint": "The project has not yet been awarded. Timing, actual costs, permits and performance depend on later stages; projected capacity is not electricity already available.",
+        "slug": "brazil-prepares-nordeste-ii-transmission-auction-2026-12-07"
+      },
+      "es": {
+        "title": "BRASIL PREPARA LA SUBASTA DE TRANSMISIÓN DEL BIPOLO NORDESTE II",
+        "subtitle": "La conexión prevista entre Rio Grande do Norte y São Paulo tendrá 3 GW de capacidad y una subasta prevista para octubre de 2027.",
+        "facts": "El 7 de diciembre, el Ministerio de Minas y Energía de Brasil (MME) detalló el proyecto Bipolo Nordeste II e informó del envío de documentación técnica a la Agencia Nacional de Energía Eléctrica (Aneel). La conexión prevista entre Rio Grande do Norte y São Paulo tendrá unos 2.600 kilómetros y una capacidad de 3 gigavatios (GW), según el ministerio. La subasta está prevista para octubre de 2027.",
+        "analysis": "La ampliación de la transmisión podría reducir las restricciones al aprovechamiento de la generación renovable del nordeste y mejorar la integración regional. El estudio de la Empresa de Investigación Energética (EPE) prevé una capacidad de exportación del nordeste de 24 GW cuando entren en servicio las obras previstas.",
+        "counterpoint": "El proyecto aún no ha sido adjudicado. El calendario, los costes reales, los permisos y el rendimiento dependerán de las etapas posteriores; la capacidad proyectada no equivale a electricidad ya disponible.",
+        "slug": "brasil-prepara-la-subasta-de-transmision-del-bipolo-nordeste-ii-2026-12-07"
+      }
+    },
+    {
       "id": "seminario-governo-povo-participacao-social-2026-12-08",
       "date": "2026-12-08",
       "category": "POLÍTICA",
