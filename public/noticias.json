@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-09T15:04:00.135Z",
+  "updatedAt": "2026-12-09T12:57:17-03:00",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-exportacoes-pescado-boletins-2026-12-07",
+      "date": "2026-12-07",
+      "category": "ECONOMIA",
+      "title": "BOLETINS APONTAM US$ 448,79 MILHÕES EM EXPORTAÇÕES DE PESCADO",
+      "subtitle": "Lagosta lidera receitas entre os dez recursos pesqueiros analisados pelo governo brasileiro.",
+      "facts": "O Ministério da Pesca e Aquicultura apresentou quatro boletins setoriais em Brasília em 7 de dezembro de 2026. Segundo comunicado federal de 8 de dezembro, as exportações dos dez principais recursos pesqueiros somaram US$ 448,79 milhões, dos quais US$ 82,66 milhões corresponderam à lagosta. Os Estados Unidos responderam por 42% da receita informada.",
+      "analysis": "Os indicadores ajudam produtores e exportadores a identificar mercados e avaliar investimentos em processamento e logística. A concentração das vendas em um destino também expõe empresas a mudanças comerciais naquele mercado.",
+      "counterpoint": "O valor divulgado cobre dez recursos pesqueiros, não necessariamente todas as exportações do setor. Receita de exportação tampouco representa lucro ou renda individual dos pescadores.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/pesca-e-aquicultura-brasileiras-movimentam-us-448-79-milhoes-em-exportacoes/"
+        }
+      ],
+      "en": {
+        "title": "REPORTS SHOW US$448.79 MILLION IN BRAZILIAN FISHERY EXPORTS",
+        "subtitle": "Lobster leads revenue among the ten fishery resources assessed by Brazil's government.",
+        "facts": "Brazil's Ministry of Fisheries and Aquaculture presented four sector reports in Brasília on December 7, 2026. According to a federal statement issued December 8, exports of the ten leading fishery resources totaled US$448.79 million, including US$82.66 million from lobster. The United States accounted for 42% of reported revenue.",
+        "analysis": "The figures help producers and exporters identify markets and assess investments in processing and logistics. Concentration in one destination also exposes businesses to changes in that market's trade conditions.",
+        "counterpoint": "The reported value covers ten fishery resources, not necessarily all sector exports. Export revenue does not represent profit or individual fishers' income."
+      },
+      "es": {
+        "title": "BOLETINES CIFRAN EN US$ 448,79 MILLONES LAS EXPORTACIONES PESQUERAS",
+        "subtitle": "La langosta lidera los ingresos entre los diez recursos pesqueros analizados por el Gobierno brasileño.",
+        "facts": "El Ministerio de Pesca y Acuicultura de Brasil presentó cuatro boletines sectoriales en Brasilia el 7 de diciembre de 2026. Según un comunicado federal del 8 de diciembre, las exportaciones de los diez principales recursos pesqueros sumaron US$ 448,79 millones, incluidos US$ 82,66 millones de langosta. Estados Unidos representó el 42% de los ingresos informados.",
+        "analysis": "Los indicadores ayudan a productores y exportadores a identificar mercados y evaluar inversiones en procesamiento y logística. La concentración en un destino también expone a las empresas a cambios comerciales en ese mercado.",
+        "counterpoint": "El importe divulgado abarca diez recursos pesqueros, no necesariamente todas las exportaciones del sector. Los ingresos por exportación tampoco equivalen a beneficios ni a ingresos individuales de los pescadores."
+      }
+    },
     {
       "id": "brasil-panda-bonds-emissao-china-2026-12-08",
       "date": "2026-12-08",
