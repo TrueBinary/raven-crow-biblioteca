@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-09T07:05:03.153Z",
+  "updatedAt": "2026-12-09T15:04:00.135Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-panda-bonds-emissao-china-2026-12-08",
+      "date": "2026-12-08",
+      "category": "ECONOMIA",
+      "title": "BRASIL ANUNCIA ESTREIA NO MERCADO CHINÊS DE TÍTULOS PÚBLICOS",
+      "subtitle": "Tesouro planeja captar até 5 bilhões de yuans em papéis com vencimentos de três e cinco anos.",
+      "facts": "O Tesouro Nacional anunciou em 8 de dezembro de 2026 sua primeira oferta de títulos soberanos no mercado doméstico da China, conhecidos como Panda Bonds. Segundo o Ministério da Fazenda, a operação prevê até 5 bilhões de yuans, em duas séries com prazos de três e cinco anos. A coleta de ordens está prevista para 10 de dezembro e a liquidação para 17 de dezembro.",
+      "analysis": "A operação pode diversificar os credores e as moedas da dívida federal, além de criar uma referência de juros para futuras captações brasileiras na China.",
+      "counterpoint": "O anúncio não equivale à captação concluída. O custo efetivo dependerá das condições finais da oferta e da gestão do risco cambial.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/brasil-anuncia-emissao-de-titulos-no-mercado-domestico-chines/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ANNOUNCES DEBUT IN CHINA'S SOVEREIGN BOND MARKET",
+        "subtitle": "The Treasury plans to raise up to 5 billion yuan through three- and five-year bonds.",
+        "facts": "Brazil's National Treasury announced on December 8, 2026, its first sovereign bond offering in China's domestic market, known as Panda Bonds. According to the Finance Ministry, the transaction envisages up to 5 billion yuan in two tranches with three- and five-year maturities. Order collection is scheduled for December 10 and settlement for December 17.",
+        "analysis": "The transaction could diversify federal debt creditors and currencies and establish a yield benchmark for future Brazilian borrowing in China.",
+        "counterpoint": "The announcement does not mean fundraising is complete. Actual costs will depend on final offering terms and currency risk management."
+      },
+      "es": {
+        "title": "BRASIL ANUNCIA SU DEBUT EN EL MERCADO CHINO DE BONOS SOBERANOS",
+        "subtitle": "El Tesoro prevé captar hasta 5.000 millones de yuanes con bonos a tres y cinco años.",
+        "facts": "El Tesoro Nacional de Brasil anunció el 8 de diciembre de 2026 su primera oferta de bonos soberanos en el mercado interno chino, conocidos como bonos Panda. Según el Ministerio de Hacienda, la operación contempla hasta 5.000 millones de yuanes en dos tramos a tres y cinco años. La recepción de órdenes está prevista para el 10 de diciembre y la liquidación para el 17 de diciembre.",
+        "analysis": "La operación podría diversificar los acreedores y las monedas de la deuda federal y establecer una referencia de rendimientos para futuras emisiones brasileñas en China.",
+        "counterpoint": "El anuncio no significa que la captación haya concluido. El coste efectivo dependerá de las condiciones finales y de la gestión del riesgo cambiario."
+      }
+    },
     {
       "id": "bahia-encontros-estudantis-27-territorios-2026-12-08",
       "date": "2026-12-08",
