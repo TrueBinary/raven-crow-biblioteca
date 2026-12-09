@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "brasil-pacto-feminicidio-300-dias-2026-12-09",
+      "date": "2026-12-09",
+      "category": "SEGURANÇA",
+      "title": "GOVERNO APRESENTA BALANÇO DE 300 DIAS DO PACTO CONTRA O FEMINICÍDIO",
+      "subtitle": "Ministério da Justiça informa redução no prazo médio de concessão de medidas protetivas.",
+      "facts": "Em Brasília, o governo federal apresentou um balanço do pacto entre os três Poderes para combater o feminicídio, divulgado em 9 de dezembro de 2026. Segundo o Ministério da Justiça e Segurança Pública, após 300 dias de iniciativas, o prazo médio de concessão de medidas protetivas passou de 16 dias para 48 horas. O Ministério da Saúde também informou ações de atendimento remoto em saúde mental.",
+      "analysis": "Uma resposta judicial mais rápida pode reduzir o período em que mulheres ameaçadas permanecem sem proteção formal. A efetividade depende também da execução das decisões e da articulação entre serviços de saúde, polícia e Justiça.",
+      "counterpoint": "Os números são divulgados pelo próprio governo. A redução do prazo médio não demonstra, isoladamente, queda no número de feminicídios nem garante atendimento uniforme em todas as regiões.",
+      "sources": [
+        {
+          "name": "Ministério da Justiça e Segurança Pública",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias"
+        },
+        {
+          "name": "Ministério da Saúde",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/padilha-participa-de-cerimonia-que-marca-os-300-dias-do-pacto-brasil-entre-os-tres-poderes-para-o-enfrentamento-do-feminicidio/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL REPORTS PROGRESS AFTER 300 DAYS OF ANTI-FEMICIDE PACT",
+        "subtitle": "The Justice Ministry reports a shorter average wait for protective orders.",
+        "facts": "In Brasília, the federal government presented a review of the pact among the three branches of government to combat femicide, released on December 9, 2026. According to the Ministry of Justice and Public Security, after 300 days of initiatives, the average wait for protective orders fell from 16 days to 48 hours. The Health Ministry also reported remote mental health services.",
+        "analysis": "Faster judicial responses may shorten the period during which threatened women lack formal protection. Effectiveness also depends on enforcement and coordination among health services, police and courts.",
+        "counterpoint": "The figures come from the government itself. A shorter average wait alone does not establish a decline in femicides or guarantee uniform access across regions.",
+        "slug": "brazil-reports-progress-after-300-days-of-anti-femicide-pact-2026-12-09"
+      },
+      "es": {
+        "title": "BRASIL PRESENTA BALANCE DE 300 DÍAS DEL PACTO CONTRA EL FEMINICIDIO",
+        "subtitle": "El Ministerio de Justicia informa de una reducción del plazo medio para conceder medidas de protección.",
+        "facts": "En Brasilia, el Gobierno federal presentó un balance del pacto entre los tres poderes para combatir el feminicidio, divulgado el 9 de diciembre de 2026. Según el Ministerio de Justicia y Seguridad Pública, tras 300 días de iniciativas, el plazo medio para conceder medidas de protección pasó de 16 días a 48 horas. El Ministerio de Salud también informó de servicios remotos de salud mental.",
+        "analysis": "Una respuesta judicial más rápida puede reducir el tiempo durante el cual las mujeres amenazadas carecen de protección formal. La eficacia también depende del cumplimiento de las decisiones y de la coordinación entre los servicios sanitarios, la policía y la justicia.",
+        "counterpoint": "Las cifras proceden del propio Gobierno. La reducción del plazo medio no demuestra por sí sola una caída de los feminicidios ni garantiza una atención uniforme en todas las regiones.",
+        "slug": "brasil-presenta-balance-de-300-dias-del-pacto-contra-el-feminicidio-2026-12-09"
+      },
+      "firstSeen": "2026-12-09T21:59:34.821Z"
+    },
+    {
       "id": "aneel-teto-subsidios-cde-2027-2026-12-08",
       "date": "2026-12-08",
       "category": "ECONOMIA",
