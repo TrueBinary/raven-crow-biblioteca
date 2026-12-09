@@ -38,6 +38,38 @@
       "firstSeen": "2026-12-09T21:59:34.821Z"
     },
     {
+      "id": "enel-rio-renovacao-concessao-2056-2026-12-08",
+      "date": "2026-12-08",
+      "category": "ECONOMIA",
+      "title": "ENEL RIO TEM CONCESSÃO RENOVADA ATÉ 2056",
+      "subtitle": "Contrato prevê investimentos de R$ 5,94 bilhões até 2030 e novas metas de qualidade.",
+      "facts": "O Ministério de Minas e Energia assinou em 8 de dezembro de 2026 a renovação da concessão da Enel Distribuição Rio, responsável pelo fornecimento de eletricidade em parte do estado do Rio de Janeiro. Segundo o ministério, o contrato foi prorrogado por 30 anos, até 9 de dezembro de 2056, e a empresa prevê investir R$ 5,94 bilhões até 2030. A distribuidora atende 3,1 milhões de unidades consumidoras em 66 municípios fluminenses.",
+      "analysis": "As novas obrigações de recuperação do serviço após eventos climáticos extremos e de transparência sobre interrupções podem facilitar a fiscalização pelos consumidores e pelo regulador. O investimento previsto deverá ser acompanhado pela execução efetiva das obras.",
+      "counterpoint": "A renovação e a previsão de investimentos não garantem melhora imediata do fornecimento. O resultado dependerá do cumprimento das metas e da fiscalização regulatória.",
+      "sources": [
+        {
+          "name": "Ministério de Minas e Energia",
+          "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-renova-concessao-da-enel-distribuicao-rio-por-mais-30-anos-com-novas-exigencias-de-qualidade-e-atendimento-ao-consumidor/"
+        }
+      ],
+      "en": {
+        "title": "ENEL RIO POWER DISTRIBUTION CONCESSION EXTENDED TO 2056",
+        "subtitle": "The contract envisages BRL 5.94 billion in investment by 2030 and new quality targets.",
+        "facts": "Brazil's Ministry of Mines and Energy signed the renewal of Enel Distribuição Rio's electricity distribution concession on December 8, 2026, covering part of Rio de Janeiro state. According to the ministry, the contract was extended by 30 years to December 9, 2056, and the company expects to invest BRL 5.94 billion by 2030. The distributor serves 3.1 million customer accounts in 66 municipalities in the state.",
+        "analysis": "New obligations to restore service after extreme weather and disclose outage information may improve oversight by consumers and regulators. The planned investment will need to be matched by actual construction and upgrades.",
+        "counterpoint": "The renewal and investment plans do not guarantee immediate improvements in supply. Results will depend on compliance with targets and regulatory enforcement.",
+        "slug": "enel-rio-power-distribution-concession-extended-to-2056-2026-12-08"
+      },
+      "es": {
+        "title": "ENEL RIO RENUEVA SU CONCESIÓN ELÉCTRICA HASTA 2056",
+        "subtitle": "El contrato prevé inversiones de 5.940 millones de reales hasta 2030 y nuevas metas de calidad.",
+        "facts": "El Ministerio de Minas y Energía de Brasil firmó el 8 de diciembre de 2026 la renovación de la concesión de distribución eléctrica de Enel Distribuição Rio, que abastece parte del estado de Río de Janeiro. Según el ministerio, el contrato se prorrogó 30 años, hasta el 9 de diciembre de 2056, y la empresa prevé invertir 5.940 millones de reales hasta 2030. La distribuidora atiende 3,1 millones de unidades consumidoras en 66 municipios del estado.",
+        "analysis": "Las nuevas obligaciones de restablecer el servicio tras fenómenos meteorológicos extremos y divulgar información sobre cortes pueden facilitar la supervisión por consumidores y reguladores. La inversión prevista deberá traducirse en obras efectivas.",
+        "counterpoint": "La renovación y los planes de inversión no garantizan una mejora inmediata del suministro. Los resultados dependerán del cumplimiento de las metas y de la fiscalización regulatoria.",
+        "slug": "enel-rio-renueva-su-concesion-electrica-hasta-2056-2026-12-08"
+      }
+    },
+    {
       "id": "aneel-teto-subsidios-cde-2027-2026-12-08",
       "date": "2026-12-08",
       "category": "ECONOMIA",
