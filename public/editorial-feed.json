@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "fortaleza-base-regional-forca-nacional-sus-2026-12-08",
+      "date": "2026-12-08",
+      "category": "SAÚDE",
+      "title": "FORTALEZA RECEBE OITAVA BASE REGIONAL DA FORÇA NACIONAL DO SUS",
+      "subtitle": "Unidade atenderá Ceará, Piauí e Maranhão em emergências, com mobilização de reforços prevista em até 72 horas.",
+      "facts": "O Ministério da Saúde inaugurou em Fortaleza, em 8 de dezembro, a oitava base regional da Força Nacional do Sistema Único de Saúde (FN-SUS). A estrutura atenderá três estados: Ceará, Piauí e Maranhão. Segundo o ministério, o planejamento prevê mobilização de reforços em até 72 horas e uma nona base, no Recife, até o fim de 2026.",
+      "analysis": "A descentralização pode reduzir a distância entre recursos federais e municípios afetados por secas, enchentes e outras emergências. A medida também pode facilitar a coordenação com as redes locais de saúde.",
+      "counterpoint": "O prazo anunciado é uma previsão de mobilização, não uma garantia de chegada a todos os municípios. A efetividade dependerá de equipes disponíveis, logística e integração com autoridades locais.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-inaugura-base-regional-da-forca-nacional-do-sus-em-fortaleza-ce"
+        }
+      ],
+      "en": {
+        "title": "FORTALEZA RECEIVES EIGHTH REGIONAL BASE OF BRAZIL'S NATIONAL HEALTH FORCE",
+        "subtitle": "The unit will serve Ceará, Piauí and Maranhão during emergencies, with reinforcements expected to mobilize within 72 hours.",
+        "facts": "Brazil’s Ministry of Health inaugurated the eighth regional base of the National Force of the Unified Health System (FN-SUS) in Fortaleza on December 8. The facility will serve three states: Ceará, Piauí and Maranhão. According to the ministry, plans call for mobilizing reinforcements within 72 hours and opening a ninth base in Recife by the end of 2026.",
+        "analysis": "Decentralization could bring federal resources closer to municipalities affected by droughts, floods and other emergencies. It could also improve coordination with local health networks.",
+        "counterpoint": "The announced timeframe is a mobilization target, not a guarantee of arrival in every municipality. Effectiveness will depend on staff availability, logistics and coordination with local authorities.",
+        "slug": "fortaleza-receives-eighth-regional-base-of-brazil-s-national-health-force-2026-12-08"
+      },
+      "es": {
+        "title": "FORTALEZA RECIBE LA OCTAVA BASE REGIONAL DE LA FUERZA NACIONAL DE SALUD DE BRASIL",
+        "subtitle": "La unidad atenderá Ceará, Piauí y Maranhão en emergencias, con movilización de refuerzos prevista en un máximo de 72 horas.",
+        "facts": "El Ministerio de Salud de Brasil inauguró en Fortaleza, el 8 de diciembre, la octava base regional de la Fuerza Nacional del Sistema Único de Salud (FN-SUS). La unidad atenderá tres estados: Ceará, Piauí y Maranhão. Según el ministerio, se prevé movilizar refuerzos en un máximo de 72 horas y abrir una novena base en Recife antes de finalizar 2026.",
+        "analysis": "La descentralización podría acercar los recursos federales a los municipios afectados por sequías, inundaciones y otras emergencias. También podría facilitar la coordinación con las redes sanitarias locales.",
+        "counterpoint": "El plazo anunciado es una previsión de movilización, no una garantía de llegada a todos los municipios. La eficacia dependerá de la disponibilidad de personal, la logística y la coordinación con las autoridades locales.",
+        "slug": "fortaleza-recibe-la-octava-base-regional-de-la-fuerza-nacional-de-salud-de-2026-12-08"
+      }
+    },
+    {
       "id": "bipolo-nordeste-ii-leilao-transmissao-2026-12-07",
       "date": "2026-12-08",
       "category": "ECONOMIA",
