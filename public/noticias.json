@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-09T02:00:46.881Z",
+  "updatedAt": "2026-12-09T04:01:45.960Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "portal-unico-comercio-exterior-entrega-2026-12-08",
+      "date": "2026-12-08",
+      "category": "ECONOMIA",
+      "title": "BRASIL ENTREGA PORTAL ÚNICO DE COMÉRCIO EXTERIOR",
+      "subtitle": "Plataforma integra 18 órgãos federais e tem economia anual estimada pelo governo em R$ 40 bilhões.",
+      "facts": "O governo federal realizou em Brasília, em 8 de dezembro, a entrega oficial do Portal Único de Comércio Exterior. Segundo o Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), a plataforma encerra 12 anos de desenvolvimento e pode gerar economia anual de R$ 40 bilhões. O Ministério da Agricultura e Pecuária informa que o sistema integra 18 órgãos envolvidos nas operações comerciais.",
+      "analysis": "A integração pode reduzir a repetição de procedimentos administrativos e facilitar o planejamento de importadores e exportadores. Empresas menores também podem se beneficiar de processos mais previsíveis.",
+      "counterpoint": "A economia anunciada é uma estimativa, não um resultado anual já comprovado. Os ganhos efetivos dependem da adoção do sistema, da estabilidade tecnológica e da coordenação entre os órgãos.",
+      "sources": [
+        {
+          "name": "MDIC",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/brasil-registra-recordes-na-corrente-de-comercio-no-superavit-e-nas-exportacoes-em-2026-destaca-marcio-elias-rosa/"
+        },
+        {
+          "name": "Ministério da Agricultura e Pecuária",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-participa-da-entrega-do-portal-unico-de-comercio-exterior/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL DELIVERS FOREIGN TRADE SINGLE WINDOW",
+        "subtitle": "The platform integrates 18 federal agencies and is expected by the government to save BRL 40 billion annually.",
+        "facts": "Brazil's federal government officially delivered its foreign trade single window in Brasília on December 8. According to the Ministry of Development, Industry, Trade and Services (MDIC), the platform completes 12 years of development and could save BRL 40 billion annually. The Ministry of Agriculture and Livestock says it integrates 18 agencies involved in trade operations.",
+        "analysis": "Integration could reduce repeated administrative procedures and improve planning for importers and exporters. Smaller companies could also benefit from more predictable processes.",
+        "counterpoint": "The announced savings are an estimate, not a demonstrated annual outcome. Actual gains depend on adoption, technological reliability and coordination between agencies."
+      },
+      "es": {
+        "title": "BRASIL ENTREGA LA VENTANILLA ÚNICA DE COMERCIO EXTERIOR",
+        "subtitle": "La plataforma integra 18 organismos federales y el Gobierno estima un ahorro anual de 40.000 millones de reales.",
+        "facts": "El Gobierno federal brasileño entregó oficialmente en Brasilia, el 8 de diciembre, la ventanilla única de comercio exterior. Según el Ministerio de Desarrollo, Industria, Comercio y Servicios (MDIC), la plataforma culmina 12 años de desarrollo y podría ahorrar 40.000 millones de reales al año. El Ministerio de Agricultura y Ganadería informa que integra 18 organismos involucrados en las operaciones comerciales.",
+        "analysis": "La integración podría reducir la repetición de trámites administrativos y facilitar la planificación de importadores y exportadores. Las empresas pequeñas también podrían beneficiarse de procesos más previsibles.",
+        "counterpoint": "El ahorro anunciado es una estimación, no un resultado anual demostrado. Los beneficios reales dependen de la adopción, la estabilidad tecnológica y la coordinación institucional."
+      }
+    },
     {
       "id": "fortaleza-base-regional-forca-nacional-sus-2026-12-08",
       "date": "2026-12-08",
