@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-09T12:57:17-03:00",
+  "updatedAt": "2026-12-09T17:01:59.583Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "aneel-teto-subsidios-cde-2027-2026-12-08",
+      "date": "2026-12-08",
+      "category": "ECONOMIA",
+      "title": "ANEEL REGULAMENTA TETO DE R$ 48,7 BILHÕES PARA SUBSÍDIOS DE ENERGIA",
+      "subtitle": "Novo mecanismo transfere parte dos custos excedentes aos beneficiários a partir de 2027.",
+      "facts": "A Agência Nacional de Energia Elétrica (Aneel) regulamentou em 8 de dezembro de 2026 o limite de despesas da Conta de Desenvolvimento Energético (CDE) no Brasil. Segundo comunicado federal de 9 de dezembro, o teto previsto é de R$ 48,7 bilhões, e R$ 6,3 bilhões em custos de determinados incentivos poderão ser atribuídos aos beneficiários em 2027. A regra começa em janeiro e preserva exceções legais para políticas sociais.",
+      "analysis": "A mudança altera quem financia parte dos incentivos do setor elétrico. Consumidores que não recebem esses benefícios podem enfrentar menor pressão tarifária, enquanto projetos incentivados precisarão considerar os encargos adicionais em seus cálculos financeiros.",
+      "counterpoint": "O teto não garante redução nominal da conta de luz. Outros componentes tarifários continuam sujeitos a variações, e os valores divulgados são previsões, não despesas já realizadas.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/ministerio-de-minas-e-energia-aprova-teto-de-r-48-7-bilhoes-para-subsidios-na-conta-de-luz"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN REGULATOR SETS BRL 48.7 BILLION CAP ON POWER SUBSIDIES",
+        "subtitle": "A new mechanism shifts some excess costs to subsidy recipients starting in 2027.",
+        "facts": "Brazil's National Electric Energy Agency (Aneel) regulated the spending cap for the Energy Development Account (CDE) on December 8, 2026. A federal statement issued December 9 puts the projected cap at BRL 48.7 billion and estimates that BRL 6.3 billion in certain incentive costs may be assigned to recipients in 2027. The rule starts in January and retains statutory exceptions for social policies.",
+        "analysis": "The change reallocates part of the cost of electricity incentives. Consumers who do not receive these benefits may face less tariff pressure, while subsidized projects will need to account for additional charges in financial planning.",
+        "counterpoint": "The cap does not guarantee a nominal reduction in electricity bills. Other tariff components remain variable, and the announced amounts are projections rather than actual expenditure."
+      },
+      "es": {
+        "title": "BRASIL REGULA UN TOPE DE 48.700 MILLONES DE REALES PARA SUBSIDIOS ELÉCTRICOS",
+        "subtitle": "Un nuevo mecanismo traslada parte de los costes excedentes a los beneficiarios desde 2027.",
+        "facts": "La Agencia Nacional de Energía Eléctrica (Aneel) reguló el 8 de diciembre de 2026 el límite de gastos de la Cuenta de Desarrollo Energético (CDE) en Brasil. Según un comunicado federal del 9 de diciembre, el tope previsto es de 48.700 millones de reales y 6.300 millones de costes de determinados incentivos podrían asignarse a los beneficiarios en 2027. La norma comienza en enero y mantiene las excepciones legales para políticas sociales.",
+        "analysis": "La medida redistribuye parte del coste de los incentivos eléctricos. Los consumidores que no reciben esos beneficios podrían afrontar menor presión tarifaria, mientras los proyectos subvencionados deberán incorporar cargos adicionales a su planificación financiera.",
+        "counterpoint": "El tope no garantiza una reducción nominal de la factura eléctrica. Otros componentes tarifarios siguen sujetos a variaciones y las cifras anunciadas son previsiones, no gastos ejecutados."
+      }
+    },
     {
       "id": "brasil-exportacoes-pescado-boletins-2026-12-07",
       "date": "2026-12-07",
