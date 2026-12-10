@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-09T23:55:53.349Z",
+  "updatedAt": "2026-12-10T05:02:30.813Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-leiloes-creditos-fiscais-hidrogenio-2026-12-09",
+      "date": "2026-12-09",
+      "category": "ECONOMIA",
+      "title": "BRASIL PREPARA LEILÕES DE CRÉDITOS FISCAIS PARA HIDROGÊNIO",
+      "subtitle": "Programa prevê teto de R$ 18,3 bilhões em incentivos entre 2030 e 2034.",
+      "facts": "O Ministério da Fazenda informou em 8 e 9 de dezembro de 2026 avanços na preparação dos leilões do Programa de Desenvolvimento do Hidrogênio de Baixa Emissão de Carbono (PHBC), após encontro técnico em São Paulo. Segundo a pasta, o limite de créditos fiscais é de R$ 18,3 bilhões entre 2030 e 2034, com primeiro leilão previsto para 2027. A consulta pública do edital é esperada no primeiro semestre de 2027.",
+      "analysis": "A competição por incentivos pode reduzir o custo público por unidade produzida e favorecer projetos industriais em setores como fertilizantes e siderurgia. Para investidores, regras claras de seleção podem reduzir a incerteza regulatória.",
+      "counterpoint": "O teto legal não representa desembolso garantido. A efetiva concessão depende do orçamento, das metas fiscais e das regras finais; os benefícios ambientais também dependem das emissões reais dos projetos.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda — 8 de dezembro",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-banco-mundial-avancam-no-desenho-de-leiloes-de-ate-r-18-3-bilhoes-em-creditos-fiscais-para-o-hidrogenio-de-baixa-emissao-de-carbono"
+        },
+        {
+          "name": "Ministério da Fazenda — 9 de dezembro",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-banco-mundial-realizam-workshop-sobre-leiloes-do-phbc-com-apoio-tecnico-da-psr"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL PREPARES HYDROGEN TAX CREDIT AUCTIONS",
+        "subtitle": "The program sets a ceiling of BRL 18.3 billion in incentives between 2030 and 2034.",
+        "facts": "Brazil's Finance Ministry reported progress on December 8 and 9, 2026, in preparing auctions under the Low-Carbon Hydrogen Development Program (PHBC), following a technical meeting in São Paulo. The ministry says tax credits are capped at BRL 18.3 billion between 2030 and 2034, with the first auction expected in 2027. Public consultation on the auction rules is expected in the first half of 2027.",
+        "analysis": "Competition for incentives could lower public costs per unit produced and support industrial projects in sectors such as fertilizers and steelmaking. Clear selection rules could reduce regulatory uncertainty for investors.",
+        "counterpoint": "The statutory ceiling is not guaranteed spending. Actual awards depend on the budget, fiscal targets and final rules; environmental benefits also depend on actual project emissions."
+      },
+      "es": {
+        "title": "BRASIL PREPARA SUBASTAS DE CRÉDITOS FISCALES PARA EL HIDRÓGENO",
+        "subtitle": "El programa fija un límite de 18.300 millones de reales en incentivos entre 2030 y 2034.",
+        "facts": "El Ministerio de Hacienda de Brasil informó los días 8 y 9 de diciembre de 2026 sobre avances en la preparación de las subastas del Programa de Desarrollo del Hidrógeno de Baja Emisión de Carbono (PHBC), tras una reunión técnica en São Paulo. Según el ministerio, el límite de créditos fiscales es de 18.300 millones de reales entre 2030 y 2034, con la primera subasta prevista para 2027. La consulta pública de las bases se espera para el primer semestre de 2027.",
+        "analysis": "La competencia por incentivos podría reducir el coste público por unidad producida y favorecer proyectos industriales en sectores como fertilizantes y siderurgia. Unas reglas claras de selección podrían reducir la incertidumbre regulatoria para los inversores.",
+        "counterpoint": "El límite legal no garantiza el gasto. La concesión efectiva depende del presupuesto, las metas fiscales y las reglas definitivas; los beneficios ambientales también dependen de las emisiones reales de los proyectos."
+      }
+    },
     {
       "id": "enel-rio-renovacao-concessao-2056-2026-12-08",
       "date": "2026-12-08",
