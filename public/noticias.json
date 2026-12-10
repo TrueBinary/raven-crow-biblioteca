@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-10T12:05:40.819Z",
+  "updatedAt": "2026-12-10T16:02:04.301Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-abono-salarial-2027-calendario-2026-12-09",
+      "date": "2026-12-09",
+      "category": "ECONOMIA",
+      "title": "ABONO SALARIAL DE 2027 PREVÊ R$ 33,3 BILHÕES PARA 25,4 MILHÕES DE TRABALHADORES",
+      "subtitle": "Pagamentos começam em 15 de fevereiro; consulta individual estará disponível a partir de 5 de fevereiro.",
+      "facts": "O Ministério do Trabalho e Emprego divulgou em 9 de dezembro de 2026 o calendário brasileiro do Abono Salarial de 2027, referente ao trabalho em 2025. A pasta estima 25,4 milhões de beneficiários e desembolsos de R$ 33,3 bilhões. O limite de remuneração média mensal no ano-base é de R$ 2.874. Os pagamentos começam em 15 de fevereiro, e os valores ficam disponíveis até 30 de dezembro de 2027.",
+      "analysis": "O calendário permite que trabalhadores elegíveis planejem despesas e consultem antecipadamente o benefício pela Carteira de Trabalho Digital. A distribuição ao longo do ano pode apoiar o consumo das famílias.",
+      "counterpoint": "A estimativa não representa pagamentos já realizados. O direito depende dos requisitos legais e dos dados prestados pelo empregador; o valor individual varia conforme os meses trabalhados.",
+      "sources": [
+        {
+          "name": "Ministério do Trabalho e Emprego",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/abono-salarial-2027-comeca-a-ser-pago-em-15-de-fevereiro-a-25-4-milhoes-de-trabalhadores/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL EXPECTS R$33.3 BILLION IN 2027 WAGE BENEFITS FOR 25.4 MILLION WORKERS",
+        "subtitle": "Payments begin on February 15; individual benefit information becomes available on February 5.",
+        "facts": "Brazil's Ministry of Labor and Employment announced the 2027 wage benefit schedule on December 9, 2026, covering employment in 2025. The ministry estimates 25.4 million recipients and R$33.3 billion in payments. The average monthly earnings ceiling for the reference year is R$2,874. Payments begin on February 15 and funds remain available until December 30, 2027.",
+        "analysis": "The schedule allows eligible workers to plan expenses and check their benefit in advance through the digital employment record app. Distribution throughout the year may support household consumption.",
+        "counterpoint": "The estimate does not represent completed payments. Eligibility depends on legal requirements and employer-reported data; individual amounts vary with months worked."
+      },
+      "es": {
+        "title": "BRASIL PREVÉ R$ 33.300 MILLONES EN ABONOS SALARIALES PARA 25,4 MILLONES DE TRABAJADORES EN 2027",
+        "subtitle": "Los pagos comienzan el 15 de febrero; la consulta individual estará disponible desde el 5 de febrero.",
+        "facts": "El Ministerio de Trabajo y Empleo de Brasil anunció el 9 de diciembre de 2026 el calendario del abono salarial de 2027, correspondiente al trabajo en 2025. El ministerio estima 25,4 millones de beneficiarios y desembolsos de R$ 33.300 millones. El límite de remuneración media mensual del año de referencia es de R$ 2.874. Los pagos comienzan el 15 de febrero y los fondos estarán disponibles hasta el 30 de diciembre de 2027.",
+        "analysis": "El calendario permite a los trabajadores elegibles planificar gastos y consultar anticipadamente el beneficio mediante la aplicación digital de registro laboral. La distribución durante el año puede apoyar el consumo de los hogares.",
+        "counterpoint": "La estimación no representa pagos ya realizados. El derecho depende de los requisitos legales y los datos declarados por el empleador; el importe individual varía según los meses trabajados."
+      }
+    },
     {
       "id": "brasil-antecipa-12-termeletricas-el-nino-2027-2026-12-09",
       "date": "2026-12-09",
