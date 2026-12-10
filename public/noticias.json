@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-10T16:02:04.301Z",
+  "updatedAt": "2026-12-10T21:05:24.450Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-gas-do-povo-46-milhoes-vales-2026-12-10",
+      "date": "2026-12-10",
+      "category": "ECONOMIA",
+      "title": "GÁS DO POVO LIBERA 4,6 MILHÕES DE VALES PARA RECARGA DE BOTIJÕES",
+      "subtitle": "Novo ciclo inclui 131,6 mil famílias recém-selecionadas, segundo o governo federal.",
+      "facts": "O Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS) anunciou nesta quinta-feira, 10 de dezembro, a liberação de 4,6 milhões de vales do Gás do Povo no Brasil. Segundo a pasta, 131,6 mil são destinados a novos beneficiários. O governo informa que o programa acumula 38,6 milhões de recargas e aproximadamente R$ 6 bilhões em investimentos.",
+      "analysis": "A gratuidade da recarga pode aliviar despesas essenciais de famílias de baixa renda. O modelo depende de revendas credenciadas e da atualização dos dados familiares, com seleção automatizada pelo Cadastro Único.",
+      "counterpoint": "A liberação de vales não equivale à realização das recargas. A inclusão de novos beneficiários depende de disponibilidade orçamentária e o alcance efetivo exige acompanhamento da utilização e da rede de distribuição.",
+      "sources": [
+        {
+          "name": "Ministério do Desenvolvimento e Assistência Social",
+          "url": "https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/gas-do-povo-disponibiliza-4-6-milhoes-de-vales-nesta-quinta-feira-10-12/"
+        },
+        {
+          "name": "MDS — Programa Gás do Povo",
+          "url": "https://www.gov.br/mds/pt-br/acoes-e-programas/gas-do-povo/gas-do-povo"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL RELEASES 4.6 MILLION COOKING GAS REFILL VOUCHERS",
+        "subtitle": "The new cycle includes 131,600 newly selected households, according to the federal government.",
+        "facts": "Brazil's Ministry of Development and Social Assistance, Family and Fight Against Hunger (MDS) announced the release of 4.6 million cooking gas vouchers on Thursday, December 10. The ministry says 131,600 are intended for new beneficiaries. The government reports 38.6 million refills and approximately R$6 billion in cumulative investment.",
+        "analysis": "Free refills may reduce essential expenses for low-income households. The model relies on accredited retailers and current household records, with automated selection through the national social registry.",
+        "counterpoint": "Issuing vouchers does not mean refills have taken place. Adding beneficiaries depends on budget availability, and effective coverage requires monitoring redemption and the distribution network."
+      },
+      "es": {
+        "title": "BRASIL LIBERA 4,6 MILLONES DE VALES PARA RECARGAS DE GAS DE COCINA",
+        "subtitle": "El nuevo ciclo incluye a 131.600 hogares recién seleccionados, según el Gobierno federal.",
+        "facts": "El Ministerio de Desarrollo y Asistencia Social, Familia y Lucha contra el Hambre (MDS) de Brasil anunció este jueves 10 de diciembre la liberación de 4,6 millones de vales de gas de cocina. Según el ministerio, 131.600 se destinan a nuevos beneficiarios. El Gobierno informa de 38,6 millones de recargas y una inversión acumulada de aproximadamente R$ 6.000 millones.",
+        "analysis": "La recarga gratuita puede aliviar gastos esenciales de hogares de bajos ingresos. El modelo depende de distribuidores acreditados y de datos familiares actualizados, con selección automatizada mediante el registro social nacional.",
+        "counterpoint": "La emisión de vales no equivale a recargas realizadas. La incorporación de beneficiarios depende de la disponibilidad presupuestaria y la cobertura efectiva requiere supervisar el uso y la red de distribución."
+      }
+    },
     {
       "id": "brasil-abono-salarial-2027-calendario-2026-12-09",
       "date": "2026-12-09",
