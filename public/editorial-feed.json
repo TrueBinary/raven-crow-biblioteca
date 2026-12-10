@@ -412,6 +412,38 @@
       "firstSeen": "2026-12-08T22:04:49.605Z"
     },
     {
+      "id": "tupancireta-saque-calamidade-fgts-2026-12-07",
+      "date": "2026-12-07",
+      "category": "ECONOMIA",
+      "title": "TUPANCIRETÃ: CERCA DE 10 MIL TRABALHADORES PODEM SACAR FGTS APÓS TEMPORAL",
+      "subtitle": "Retirada pode chegar a R$ 6.220 por conta, conforme o saldo disponível, com pedidos até fevereiro de 2027.",
+      "facts": "Em 7 de dezembro de 2026, o Ministério do Trabalho e Emprego detalhou medidas de apoio aos trabalhadores de Tupanciretã (RS), após reunião realizada no dia 3 sobre os efeitos do temporal de novembro. Segundo a pasta, cerca de 10 mil pessoas podem solicitar a retirada emergencial do Fundo de Garantia do Tempo de Serviço (FGTS), com saldo agregado estimado em R$ 17,2 milhões. O limite individual por conta é de R$ 6.220, condicionado ao saldo, e o prazo termina em 19 de fevereiro de 2027.",
+      "analysis": "O acesso antecipado aos recursos próprios pode ajudar famílias a financiar reparos e despesas imediatas. A medida também pode sustentar parte do consumo local durante a reconstrução.",
+      "counterpoint": "O saldo estimado não equivale a pagamentos efetivos. A retirada depende dos requisitos de elegibilidade e reduz a reserva individual disponível para necessidades futuras.",
+      "sources": [
+        {
+          "name": "Ministério do Trabalho e Emprego",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/mte-orienta-trabalhadores-e-empregadores-de-tupancireta-sobre-medidas-de-apoio-apos-tempestade/"
+        }
+      ],
+      "en": {
+        "title": "TUPANCIRETÃ: AROUND 10,000 WORKERS CAN WITHDRAW FGTS FUNDS AFTER STORM",
+        "subtitle": "Withdrawals may reach BRL 6,220 per account, subject to available balances, with applications open until February 2027.",
+        "facts": "On December 7, 2026, Brazil's Ministry of Labor and Employment detailed support measures for workers in Tupanciretã, Rio Grande do Sul, following a December 3 meeting on the effects of November's storm. According to the ministry, around 10,000 people can request emergency withdrawals from the Severance Indemnity Fund (FGTS), with an estimated combined balance of BRL 17.2 million. The limit is BRL 6,220 per account, subject to available balances, and applications close on February 19, 2027.",
+        "analysis": "Early access to workers' own funds may help families finance repairs and immediate expenses. It may also support local consumption during reconstruction.",
+        "counterpoint": "Estimated balances are not actual payments. Withdrawals depend on eligibility requirements and reduce individual reserves available for future needs.",
+        "slug": "tupancireta-around-10-000-workers-can-withdraw-fgts-funds-after-storm-2026-12-07"
+      },
+      "es": {
+        "title": "TUPANCIRETÃ: UNOS 10.000 TRABAJADORES PUEDEN RETIRAR FONDOS DEL FGTS TRAS EL TEMPORAL",
+        "subtitle": "El retiro puede alcanzar 6.220 reales por cuenta, según el saldo disponible, con solicitudes hasta febrero de 2027.",
+        "facts": "El 7 de diciembre de 2026, el Ministerio de Trabajo y Empleo de Brasil detalló medidas de apoyo a los trabajadores de Tupanciretã, Rio Grande do Sul, tras una reunión del día 3 sobre los efectos del temporal de noviembre. Según el ministerio, unas 10.000 personas pueden solicitar retiros de emergencia del Fondo de Garantía por Tiempo de Servicio (FGTS), con un saldo conjunto estimado de 17,2 millones de reales. El límite es de 6.220 reales por cuenta, sujeto al saldo disponible, y el plazo termina el 19 de febrero de 2027.",
+        "analysis": "El acceso anticipado a recursos propios puede ayudar a las familias a financiar reparaciones y gastos inmediatos. También puede sostener parte del consumo local durante la reconstrucción.",
+        "counterpoint": "El saldo estimado no equivale a pagos efectivos. Los retiros dependen de los requisitos de elegibilidad y reducen las reservas individuales disponibles para necesidades futuras.",
+        "slug": "tupancireta-unos-10-000-trabajadores-pueden-retirar-fondos-del-fgts-tras-el-2026-12-07"
+      }
+    },
+    {
       "id": "brasil-exportacoes-pescado-boletins-2026-12-07",
       "date": "2026-12-07",
       "category": "ECONOMIA",
