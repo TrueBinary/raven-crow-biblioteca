@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-10T08:00:32.927Z",
+  "updatedAt": "2026-12-10T12:05:40.819Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-antecipa-12-termeletricas-el-nino-2027-2026-12-09",
+      "date": "2026-12-09",
+      "category": "ECONOMIA",
+      "title": "BRASIL ANTECIPA CONTRATOS DE 12 TERMELÉTRICAS PARA REFORÇAR ABASTECIMENTO EM 2027",
+      "subtitle": "Medida prevê quase 1,8 GW adicionais a partir de agosto de 2027 diante dos riscos associados ao El Niño.",
+      "facts": "Em 9 de dezembro de 2026, o Comitê de Monitoramento do Setor Elétrico (CMSE) aprovou no Brasil a antecipação de contratos de 12 usinas a gás natural. Segundo o Ministério de Minas e Energia, a medida prevê acrescentar 1.797,3 megawatts ao Sistema Interligado Nacional (SIN) a partir de agosto de 2027. Onze usinas tinham início de suprimento previsto para outubro de 2028 e uma para agosto de 2029.",
+      "analysis": "A antecipação amplia a capacidade disponível para atender picos de demanda e reduzir a dependência da geração hidrelétrica em condições desfavoráveis. Consumidores e empresas podem se beneficiar de maior segurança de abastecimento.",
+      "counterpoint": "Capacidade contratada não equivale a geração efetiva. A entrada das usinas depende da execução dos projetos, e o uso de gás natural pode elevar custos operacionais e emissões. A medida não garante redução das tarifas.",
+      "sources": [
+        {
+          "name": "Ministério de Minas e Energia",
+          "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/cmse-reforca-medidas-contra-impacto-do-el-nino-para-garantir-da-seguranca-eletroenergetica-do-pais-em-2027/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL BRINGS FORWARD 12 GAS POWER PLANT CONTRACTS TO STRENGTHEN SUPPLY IN 2027",
+        "subtitle": "The measure anticipates nearly 1.8 GW of additional capacity from August 2027 amid El Niño-related risks.",
+        "facts": "On December 9, 2026, Brazil's Electricity Sector Monitoring Committee (CMSE) approved bringing forward contracts for 12 natural gas power plants. According to the Ministry of Mines and Energy, the measure is expected to add 1,797.3 megawatts to the National Interconnected System (SIN) from August 2027. Eleven plants were originally scheduled to start supplying power in October 2028 and one in August 2029.",
+        "analysis": "Earlier availability expands capacity to meet peak demand and reduce dependence on hydropower under unfavorable conditions. Consumers and businesses may benefit from improved supply security.",
+        "counterpoint": "Contracted capacity is not actual generation. Plant availability depends on project execution, and natural gas use may increase operating costs and emissions. The measure does not guarantee lower electricity tariffs."
+      },
+      "es": {
+        "title": "BRASIL ADELANTA CONTRATOS DE 12 CENTRALES TÉRMICAS PARA REFORZAR EL SUMINISTRO EN 2027",
+        "subtitle": "La medida prevé casi 1,8 GW adicionales desde agosto de 2027 ante los riesgos asociados a El Niño.",
+        "facts": "El 9 de diciembre de 2026, el Comité de Monitoreo del Sector Eléctrico (CMSE) de Brasil aprobó adelantar los contratos de 12 centrales de gas natural. Según el Ministerio de Minas y Energía, la medida prevé añadir 1.797,3 megavatios al Sistema Interconectado Nacional (SIN) desde agosto de 2027. Once centrales tenían previsto iniciar el suministro en octubre de 2028 y una en agosto de 2029.",
+        "analysis": "El adelanto amplía la capacidad disponible para atender picos de demanda y reducir la dependencia de la generación hidroeléctrica en condiciones desfavorables. Los consumidores y las empresas pueden beneficiarse de una mayor seguridad de suministro.",
+        "counterpoint": "La capacidad contratada no equivale a generación efectiva. La disponibilidad depende de la ejecución de los proyectos y el uso de gas natural puede aumentar los costes operativos y las emisiones. La medida no garantiza tarifas más bajas."
+      }
+    },
     {
       "id": "tupancireta-saque-calamidade-fgts-2026-12-07",
       "date": "2026-12-07",
