@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-11T00:03:05.369Z",
+  "updatedAt": "2026-12-11T02:03:34.666Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-india-estudo-comercio-oportunidades-2026-12-10",
+      "date": "2026-12-10",
+      "category": "ECONOMIA",
+      "title": "ESTUDO APONTA OPORTUNIDADES PARA AMPLIAR COMÉRCIO ENTRE BRASIL E ÍNDIA",
+      "subtitle": "Levantamento divulgado em dezembro identifica espaço para diversificar exportações brasileiras ao mercado indiano.",
+      "facts": "O Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) divulgou em 10 de dezembro de 2026 um estudo sobre oportunidades comerciais entre Brasil e Índia. O levantamento aponta comércio bilateral de US$ 15,2 bilhões em 2025, com crescimento de 25,4%. Em comunicado anterior, de 31 de agosto, o ministério informou que as trocas somaram US$ 10,1 bilhões entre janeiro e julho de 2026, alta de 32,9% no período.",
+      "analysis": "A identificação de novos mercados pode ajudar exportadores brasileiros a diversificar compradores e reduzir a dependência de destinos tradicionais. O estudo oferece subsídios para decisões comerciais, enquanto as negociações bilaterais sobre acesso a mercados podem influenciar a viabilidade dessas oportunidades.",
+      "counterpoint": "Os números de 2026 abrangem apenas sete meses e não representam o fechamento anual. O levantamento não garante contratos nem redução imediata de tarifas; custos logísticos, exigências regulatórias e concorrência continuam relevantes.",
+      "sources": [
+        {
+          "name": "MDIC — divulgação do estudo, 10 de dezembro",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/comercio-exterior/noticias"
+        },
+        {
+          "name": "MDIC — dados bilaterais de agosto",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/agosto/brasil-e-india-avancam-para-ampliar-comercio-e-investimentos/"
+        }
+      ],
+      "en": {
+        "title": "STUDY IDENTIFIES OPPORTUNITIES TO EXPAND BRAZIL-INDIA TRADE",
+        "subtitle": "A December report identifies scope for diversifying Brazilian exports to the Indian market.",
+        "facts": "Brazil's Ministry of Development, Industry, Trade and Services (MDIC) released a study on trade opportunities between Brazil and India on December 10, 2026. The report puts bilateral trade at US$15.2 billion in 2025, up 25.4%. In an earlier statement on August 31, the ministry reported US$10.1 billion in trade between January and July 2026, an increase of 32.9% over the period.",
+        "analysis": "Identifying new markets may help Brazilian exporters diversify their buyers and reduce reliance on traditional destinations. The study can inform business decisions, while bilateral market-access negotiations may influence the feasibility of these opportunities.",
+        "counterpoint": "The 2026 figures cover only seven months and do not represent full-year results. The study guarantees neither contracts nor immediate tariff reductions; logistics costs, regulatory requirements and competition remain relevant."
+      },
+      "es": {
+        "title": "ESTUDIO IDENTIFICA OPORTUNIDADES PARA AMPLIAR EL COMERCIO ENTRE BRASIL E INDIA",
+        "subtitle": "Un informe divulgado en diciembre identifica posibilidades de diversificar las exportaciones brasileñas al mercado indio.",
+        "facts": "El Ministerio de Desarrollo, Industria, Comercio y Servicios de Brasil (MDIC) divulgó el 10 de diciembre de 2026 un estudio sobre oportunidades comerciales entre Brasil e India. El informe sitúa el comercio bilateral en 15.200 millones de dólares en 2025, con un crecimiento del 25,4%. En un comunicado anterior, del 31 de agosto, el ministerio informó de intercambios por 10.100 millones de dólares entre enero y julio de 2026, un aumento del 32,9% en el período.",
+        "analysis": "Identificar nuevos mercados puede ayudar a los exportadores brasileños a diversificar sus compradores y reducir la dependencia de destinos tradicionales. El estudio aporta información para decisiones empresariales, mientras las negociaciones bilaterales de acceso a mercados pueden influir en la viabilidad de esas oportunidades.",
+        "counterpoint": "Las cifras de 2026 abarcan solo siete meses y no representan el cierre anual. El estudio no garantiza contratos ni reducciones arancelarias inmediatas; los costes logísticos, los requisitos regulatorios y la competencia siguen siendo relevantes."
+      }
+    },
     {
       "id": "brasil-panda-bonds-resultado-45-bilhoes-yuans-2026-12-10",
       "date": "2026-12-10",
