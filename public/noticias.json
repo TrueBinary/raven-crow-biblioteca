@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-11T02:03:34.666Z",
+  "updatedAt": "2026-12-11T09:00:53.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "para-embargos-chapadao-140-mil-hectares-2026-12-10",
+      "date": "2026-12-10",
+      "category": "MEIO AMBIENTE",
+      "title": "GOVERNO EMBARGA 140,2 MIL HECTARES NO OESTE DO PARÁ",
+      "subtitle": "Medidas de fiscalização em três municípios elevam a área embargada na região prioritária em 2026.",
+      "facts": "O governo federal aplicou embargos ambientais em 140,2 mil hectares no oeste do Pará em 9 e 10 de dezembro de 2026, abrangendo Mojuí dos Campos, Uruará e Santarém. Segundo balanço oficial divulgado no dia 10, o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) contabilizou 176,7 mil hectares embargados em 2026 nos 17 municípios prioritários da região, ante 41,6 mil em 2025.",
+      "analysis": "A restrição à exploração econômica das áreas embargadas busca reduzir o incentivo financeiro à ocupação irregular e ao desmatamento. A fiscalização também afeta cadeias produtivas que precisam verificar a regularidade ambiental de seus fornecedores.",
+      "counterpoint": "A extensão dos embargos não mede diretamente a recuperação da vegetação nem comprova o pagamento das multas. O resultado ambiental dependerá da fiscalização continuada, do cumprimento das medidas e da restauração das áreas.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social — 10/12/2026",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/governo-federal-embarga-140-mil-hectares-em-dois-dias-na-regiao-do-chapadao-no-oeste-do-para"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL IMPOSES ENVIRONMENTAL RESTRICTIONS ON 140,200 HECTARES IN WESTERN PARÁ",
+        "subtitle": "Enforcement measures in three municipalities increase the area subject to restrictions in the priority region in 2026.",
+        "facts": "Brazil's federal government imposed environmental restrictions on 140,200 hectares in western Pará on December 9 and 10, 2026, covering Mojuí dos Campos, Uruará and Santarém. According to an official report released on December 10, the Brazilian Institute of Environment and Renewable Natural Resources (Ibama) recorded 176,700 hectares under restrictions in 2026 across the region's 17 priority municipalities, compared with 41,600 in 2025.",
+        "analysis": "Restricting economic activity on affected land seeks to reduce financial incentives for irregular occupation and deforestation. Enforcement also affects supply chains that need to verify their suppliers' environmental compliance.",
+        "counterpoint": "The extent of restrictions does not directly measure vegetation recovery or establish that fines have been paid. Environmental outcomes will depend on continued enforcement, compliance and land restoration."
+      },
+      "es": {
+        "title": "BRASIL IMPONE RESTRICCIONES AMBIENTALES A 140.200 HECTÁREAS EN EL OESTE DE PARÁ",
+        "subtitle": "Las medidas de fiscalización en tres municipios amplían la superficie restringida en la región prioritaria en 2026.",
+        "facts": "El Gobierno federal de Brasil impuso restricciones ambientales a 140.200 hectáreas en el oeste de Pará los días 9 y 10 de diciembre de 2026, en Mojuí dos Campos, Uruará y Santarém. Según el balance oficial divulgado el día 10, el Instituto Brasileño del Medio Ambiente y de los Recursos Naturales Renovables (Ibama) contabilizó 176.700 hectáreas restringidas en 2026 en los 17 municipios prioritarios de la región, frente a 41.600 en 2025.",
+        "analysis": "La restricción de la explotación económica de las zonas afectadas busca reducir los incentivos financieros para la ocupación irregular y la deforestación. La fiscalización también afecta a las cadenas productivas que necesitan verificar el cumplimiento ambiental de sus proveedores.",
+        "counterpoint": "La extensión de las restricciones no mide directamente la recuperación de la vegetación ni demuestra el pago de las multas. Los resultados ambientales dependerán de la fiscalización continua, el cumplimiento de las medidas y la restauración de las áreas."
+      }
+    },
     {
       "id": "brasil-india-estudo-comercio-oportunidades-2026-12-10",
       "date": "2026-12-10",
