@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-11T09:00:53.000Z",
+  "updatedAt": "2026-12-11T11:58:47.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "inmetro-amplia-selo-digital-sete-categorias-2026-12-10",
+      "date": "2026-12-10",
+      "category": "ECONOMIA",
+      "title": "INMETRO AMPLIA SELO DIGITAL PARA SETE CATEGORIAS DE PRODUTOS",
+      "subtitle": "Portaria amplia autenticação pelo celular e estabelece prazos de adaptação para fabricantes e importadores.",
+      "facts": "O Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro) ampliou seu programa de autenticação digital de selos por meio da Portaria 715, de 8 de dezembro de 2026, anunciada em Duque de Caxias (RJ). Em comunicado de 10 de dezembro, o Ministério do Desenvolvimento, Indústria, Comércio e Serviços informou que sete categorias serão incorporadas às três já atendidas. A norma prevê adequação da fabricação e importação a partir de 1º de julho de 2027 e da comercialização por fabricantes e importadores a partir de 31 de julho de 2028, com prazos próprios para iluminação LED.",
+      "analysis": "A conferência pelo aplicativo oficial pode ajudar compradores a identificar selos falsificados e facilitar denúncias. Para empresas regulares, a medida pode reduzir a concorrência desleal, embora exija adaptação dos processos de identificação e registro.",
+      "counterpoint": "A autenticação de um selo não substitui a fiscalização física nem garante por si só a segurança de cada unidade. O efeito sobre fraudes dependerá da adesão dos fornecedores, do acesso dos consumidores à ferramenta e da fiscalização.",
+      "sources": [
+        {
+          "name": "MDIC — 10/12/2026",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/governo-amplia-selo-digital-do-inmetro-para-mais-sete-categorias-de-produtos-e-facilita-combate-a-falsificacoes"
+        },
+        {
+          "name": "Inmetro — 08/12/2026",
+          "url": "https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/noticias/2026/plenaria-da-rede-brasileira-de-metrologia-legal-e-qualidade-do-inmetro-2026-sera-realizada-no-rio-de-janeiro"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL EXPANDS DIGITAL CERTIFICATION LABELS TO SEVEN PRODUCT CATEGORIES",
+        "subtitle": "New rules expand smartphone authentication and set compliance deadlines for manufacturers and importers.",
+        "facts": "Brazil’s National Institute of Metrology, Quality and Technology (Inmetro) expanded its digital label authentication program through Ordinance 715 of December 8, 2026, announced in Duque de Caxias, Rio de Janeiro state. On December 10, the Ministry of Development, Industry, Trade and Services reported that seven categories would join the three already covered. Manufacturing and import compliance is scheduled from July 1, 2027, and sales by manufacturers and importers from July 31, 2028, with separate deadlines for LED lighting.",
+        "analysis": "Verification through the official app may help buyers detect counterfeit labels and report suspected fraud. Compliant businesses may face less unfair competition, although identification and registration processes will require adjustments.",
+        "counterpoint": "Label authentication does not replace physical inspections or independently guarantee the safety of each unit. Fraud reduction will depend on supplier participation, consumer access and enforcement."
+      },
+      "es": {
+        "title": "BRASIL AMPLÍA EL SELLO DIGITAL A SIETE CATEGORÍAS DE PRODUCTOS",
+        "subtitle": "La norma amplía la autenticación por celular y fija plazos de adaptación para fabricantes e importadores.",
+        "facts": "El Instituto Nacional de Metrología, Calidad y Tecnología (Inmetro) de Brasil amplió su programa de autenticación digital mediante la Ordenanza 715 del 8 de diciembre de 2026, anunciada en Duque de Caxias, estado de Río de Janeiro. El 10 de diciembre, el Ministerio de Desarrollo, Industria, Comercio y Servicios informó que siete categorías se añadirán a las tres existentes. La adaptación de la fabricación e importación se prevé desde el 1 de julio de 2027 y la comercialización por fabricantes e importadores desde el 31 de julio de 2028, con plazos específicos para iluminación LED.",
+        "analysis": "La verificación mediante la aplicación oficial puede ayudar a detectar sellos falsificados y denunciar fraudes. Las empresas que cumplen las normas podrían afrontar menos competencia desleal, aunque deberán adaptar sus procesos de identificación y registro.",
+        "counterpoint": "La autenticación del sello no sustituye las inspecciones físicas ni garantiza por sí sola la seguridad de cada unidad. La reducción del fraude dependerá de la participación de proveedores, el acceso de consumidores y la fiscalización."
+      }
+    },
     {
       "id": "para-embargos-chapadao-140-mil-hectares-2026-12-10",
       "date": "2026-12-10",
