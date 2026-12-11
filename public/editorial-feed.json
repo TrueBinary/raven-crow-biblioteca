@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "sus-financiamento-514-bilhoes-2024-2026-12-10",
+      "date": "2026-12-10",
+      "category": "SAÚDE",
+      "title": "FINANCIAMENTO DO SUS CHEGA A R$ 514,5 BILHÕES EM 2024",
+      "subtitle": "Relatório divulgado em Brasília aponta alta real de 10,35% nos recursos do sistema público de saúde.",
+      "facts": "O Ministério da Saúde apresentou em Brasília, em 10 de dezembro de 2026, um balanço das contas de saúde de 2023 e 2024. Segundo a pasta, o Sistema Único de Saúde (SUS) recebeu R$ 514,5 bilhões em 2024, avanço de 10,35% descontada a inflação. As despesas correntes de saúde de todo o país atingiram R$ 1,19 trilhão, incluindo gastos públicos e privados.",
+      "analysis": "O levantamento ajuda gestores a identificar prioridades de investimento e a avaliar quanto do custo dos tratamentos recai sobre as famílias. A expansão dos recursos públicos pode ampliar a capacidade de atendimento se acompanhada de planejamento e execução eficientes.",
+      "counterpoint": "O aumento do financiamento não demonstra, isoladamente, redução das filas ou melhoria dos resultados clínicos. Os dados se referem a 2024, não ao orçamento executado em 2026, e precisam ser avaliados juntamente com indicadores de acesso e qualidade.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde — 10/12/2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/governo-do-brasil-aumenta-financiamento-do-sus-pelo-segundo-ano-consecutivo/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S PUBLIC HEALTH SYSTEM FUNDING REACHES R$514.5 BILLION IN 2024",
+        "subtitle": "A report released in Brasília shows a 10.35% inflation-adjusted increase in public health system funding.",
+        "facts": "Brazil's Ministry of Health presented a review of health accounts for 2023 and 2024 in Brasília on December 10, 2026. According to the ministry, the Unified Health System (SUS) received R$514.5 billion in 2024, a 10.35% increase after inflation. Nationwide current health expenditure reached R$1.19 trillion, including public and private spending.",
+        "analysis": "The report helps administrators identify investment priorities and assess how much of treatment costs falls on households. Increased public funding may expand service capacity if accompanied by effective planning and implementation.",
+        "counterpoint": "Higher funding alone does not demonstrate shorter waiting lists or improved clinical outcomes. The figures concern 2024, not actual expenditure in 2026, and should be assessed alongside access and quality indicators.",
+        "slug": "brazil-s-public-health-system-funding-reaches-r-514-5-billion-in-2024-2026-12-10"
+      },
+      "es": {
+        "title": "LA FINANCIACIÓN DEL SUS DE BRASIL ALCANZA R$ 514.500 MILLONES EN 2024",
+        "subtitle": "Un informe presentado en Brasilia muestra un aumento real del 10,35% en los recursos del sistema público de salud.",
+        "facts": "El Ministerio de Salud de Brasil presentó en Brasilia, el 10 de diciembre de 2026, un balance de las cuentas sanitarias de 2023 y 2024. Según el ministerio, el Sistema Único de Salud (SUS) recibió R$ 514.500 millones en 2024, un aumento del 10,35% descontada la inflación. El gasto corriente nacional en salud alcanzó R$ 1,19 billones, incluidos los gastos públicos y privados.",
+        "analysis": "El informe ayuda a los gestores a identificar prioridades de inversión y evaluar qué parte del coste de los tratamientos recae sobre los hogares. El aumento de los recursos públicos puede ampliar la capacidad asistencial si va acompañado de una planificación y ejecución eficaces.",
+        "counterpoint": "El aumento de la financiación por sí solo no demuestra una reducción de las listas de espera ni mejores resultados clínicos. Los datos corresponden a 2024, no al gasto ejecutado en 2026, y deben evaluarse junto con indicadores de acceso y calidad.",
+        "slug": "la-financiacion-del-sus-de-brasil-alcanza-r-514-500-millones-en-2024-2026-12-10"
+      }
+    },
+    {
       "id": "inmetro-amplia-selo-digital-sete-categorias-2026-12-10",
       "date": "2026-12-10",
       "category": "ECONOMIA",
