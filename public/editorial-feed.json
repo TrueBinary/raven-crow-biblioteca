@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "brasil-panda-bonds-resultado-45-bilhoes-yuans-2026-12-10",
+      "date": "2026-12-10",
+      "category": "ECONOMIA",
+      "title": "BRASIL CAPTA 4,5 BILHÕES DE YUANS EM ESTREIA NO MERCADO CHINÊS",
+      "subtitle": "Resultado da emissão soberana confirma duas séries de títulos, com vencimentos em 2029 e 2031.",
+      "facts": "O Tesouro Nacional divulgou em 10 de dezembro de 2026 o resultado da primeira emissão soberana brasileira no mercado doméstico chinês. Segundo o Ministério da Fazenda, foram captados 3,9 bilhões de yuans em títulos de três anos, com juros anuais de 2,60%, e 600 milhões em títulos de cinco anos, a 2,99%. A liquidação está prevista para 17 de dezembro.",
+      "analysis": "A operação amplia as alternativas de financiamento externo do governo e cria referências de preço para possíveis emissões de empresas brasileiras na China. O resultado concretiza a oferta anunciada em 8 de dezembro, cujo teto era de 5 bilhões de yuans.",
+      "counterpoint": "Os juros nominais em moeda chinesa não são diretamente comparáveis aos juros em reais. O custo efetivo depende também do câmbio, de despesas da operação e de eventual proteção cambial.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda — resultado",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/brasil-anuncia-resultado-de-sua-primeira-emissao-no-mercado-domestico-chines-1"
+        },
+        {
+          "name": "Tesouro Nacional — anúncio inicial",
+          "url": "https://www.gov.br/tesouronacional/pt-br/noticias/brasil-anuncia-emissao-de-titulos-no-mercado-domestico-chines"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL RAISES 4.5 BILLION YUAN IN CHINESE MARKET DEBUT",
+        "subtitle": "The sovereign bond sale confirms two tranches maturing in 2029 and 2031.",
+        "facts": "Brazil's National Treasury announced the results of its first sovereign bond sale in China's domestic market on December 10, 2026. The Finance Ministry reported 3.9 billion yuan in three-year bonds paying 2.60% annually and 600 million yuan in five-year bonds paying 2.99%. Settlement is scheduled for December 17.",
+        "analysis": "The transaction broadens the government's external funding options and establishes pricing references for potential Brazilian corporate bond sales in China. It follows the December 8 offering announcement, which set a ceiling of 5 billion yuan.",
+        "counterpoint": "Nominal interest rates in Chinese currency are not directly comparable with rates in Brazilian reais. Effective costs also depend on exchange rates, transaction expenses and any currency hedging.",
+        "slug": "brazil-raises-4-5-billion-yuan-in-chinese-market-debut-2026-12-10"
+      },
+      "es": {
+        "title": "BRASIL CAPTA 4.500 MILLONES DE YUANES EN SU DEBUT EN EL MERCADO CHINO",
+        "subtitle": "La emisión soberana confirma dos tramos con vencimientos en 2029 y 2031.",
+        "facts": "El Tesoro Nacional de Brasil anunció el 10 de diciembre de 2026 el resultado de su primera emisión soberana en el mercado interno chino. Según el Ministerio de Hacienda, captó 3.900 millones de yuanes en bonos a tres años con intereses anuales del 2,60% y 600 millones en bonos a cinco años al 2,99%. La liquidación está prevista para el 17 de diciembre.",
+        "analysis": "La operación amplía las opciones de financiación externa del Gobierno y establece referencias de precios para posibles emisiones de empresas brasileñas en China. Concreta la oferta anunciada el 8 de diciembre, cuyo límite era de 5.000 millones de yuanes.",
+        "counterpoint": "Los intereses nominales en moneda china no son directamente comparables con los tipos en reales brasileños. El coste efectivo también depende del tipo de cambio, los gastos de la operación y las posibles coberturas cambiarias.",
+        "slug": "brasil-capta-4-500-millones-de-yuanes-en-su-debut-en-el-mercado-chino-2026-12-10"
+      }
+    },
+    {
       "id": "brasil-gas-do-povo-46-milhoes-vales-2026-12-10",
       "date": "2026-12-10",
       "category": "ECONOMIA",
