@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-11T11:58:47.000Z",
+  "updatedAt": "2026-12-11T13:56:12.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "anpd-guia-afericao-idade-prazo-marco-2027-2026-12-09",
+      "date": "2026-12-09",
+      "category": "TECNOLOGIA",
+      "title": "ANPD ESTENDE PRAZO PARA PLATAFORMAS ADAPTAREM VERIFICAÇÃO DE IDADE",
+      "subtitle": "Guia estabelece critérios proporcionais ao risco e prevê fiscalização a partir de março de 2027.",
+      "facts": "A Agência Nacional de Proteção de Dados (ANPD) publicou no Brasil, em 9 de dezembro de 2026, orientações sobre a aferição de idade em serviços digitais. Segundo comunicado federal de 10 de dezembro, fornecedores terão até 17 de março de 2027 para se adaptar, e a fiscalização começará em 18 de março. O guia distingue três níveis de risco e exige métodos confiáveis para acesso a serviços proibidos a menores.",
+      "analysis": "Redes sociais, lojas de aplicativos e outros fornecedores precisarão avaliar seus serviços e limitar a coleta de informações ao necessário. A comprovação de uma faixa etária sem revelar a identidade civil pode reduzir a exposição de dados pessoais.",
+      "counterpoint": "A eficácia dependerá da precisão dos métodos, da acessibilidade e da fiscalização. Sistemas que erram a idade podem excluir usuários legítimos, enquanto a coleta excessiva de dados pode criar novos riscos à privacidade.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social — 10/12/2026",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL EXTENDS DEADLINE FOR PLATFORMS TO ADAPT AGE CHECKS",
+        "subtitle": "Guidance sets risk-based criteria and schedules enforcement for March 2027.",
+        "facts": "Brazil's National Data Protection Authority (ANPD) issued guidance on age assurance in digital services on December 9, 2026. According to a federal statement on December 10, providers have until March 17, 2027 to adapt, with enforcement starting March 18. The guidance distinguishes three risk levels and requires reliable methods for access to services prohibited to minors.",
+        "analysis": "Social networks, app stores and other providers will need to assess their services and limit data collection to what is necessary. Establishing an age range without revealing civil identity may reduce personal data exposure.",
+        "counterpoint": "Effectiveness will depend on accuracy, accessibility and enforcement. Incorrect age assessments may exclude legitimate users, while excessive data collection may create new privacy risks."
+      },
+      "es": {
+        "title": "BRASIL AMPLÍA EL PLAZO PARA ADAPTAR LA VERIFICACIÓN DE EDAD",
+        "subtitle": "La guía establece criterios según el riesgo y prevé fiscalización desde marzo de 2027.",
+        "facts": "La Agencia Nacional de Protección de Datos (ANPD) de Brasil publicó el 9 de diciembre de 2026 orientaciones sobre la comprobación de edad en servicios digitales. Según un comunicado federal del 10 de diciembre, los proveedores tendrán hasta el 17 de marzo de 2027 para adaptarse y la fiscalización comenzará el 18 de marzo. La guía distingue tres niveles de riesgo y exige métodos fiables para acceder a servicios prohibidos a menores.",
+        "analysis": "Las redes sociales, tiendas de aplicaciones y otros proveedores deberán evaluar sus servicios y limitar la recopilación de datos a lo necesario. Comprobar una franja de edad sin revelar la identidad civil puede reducir la exposición de datos personales.",
+        "counterpoint": "La eficacia dependerá de la precisión, la accesibilidad y la fiscalización. Los errores de edad pueden excluir a usuarios legítimos, mientras que la recopilación excesiva puede generar nuevos riesgos para la privacidad."
+      }
+    },
     {
       "id": "inmetro-amplia-selo-digital-sete-categorias-2026-12-10",
       "date": "2026-12-10",
