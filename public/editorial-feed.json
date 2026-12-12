@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "recife-nona-base-forca-nacional-sus-2026-12-12",
+      "date": "2026-12-12",
+      "category": "SAÚDE",
+      "title": "RECIFE RECEBE NONA BASE REGIONAL DA FORÇA NACIONAL DO SUS",
+      "subtitle": "Unidade atenderá Pernambuco, Paraíba e Rio Grande do Norte e completa a rede regional prevista para 2026.",
+      "facts": "O Ministério da Saúde inaugurou neste sábado (12), em Recife, uma base regional da Força Nacional do Sistema Único de Saúde (SUS). Segundo a pasta, a entrega completa nove unidades regionais, implantadas com investimento federal total de R$ 31,5 milhões. A estrutura também atenderá Paraíba e Rio Grande do Norte, com previsão de mobilização de reforços em até 72 horas.",
+      "analysis": "A descentralização pode reduzir distâncias logísticas e facilitar o apoio às redes municipais durante enchentes, secas e outras emergências. A integração com os serviços locais será decisiva para transformar a infraestrutura em atendimento efetivo.",
+      "counterpoint": "O investimento informado corresponde ao conjunto das bases, não apenas à unidade de Recife. O prazo anunciado para mobilização não garante atendimento individual nesse intervalo; resultados dependem de pessoal, transporte e coordenação.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde — 12/12/2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-inaugura-base-da-forca-nacional-do-sus-em-recife-para-agilizar-resposta-a-emergencias-em-saude/"
+        }
+      ],
+      "en": {
+        "title": "RECIFE OPENS NINTH REGIONAL BASE OF BRAZIL'S NATIONAL HEALTH RESPONSE FORCE",
+        "subtitle": "The unit will serve Pernambuco, Paraíba and Rio Grande do Norte, completing the regional network planned for 2026.",
+        "facts": "Brazil's Health Ministry opened a regional base of the National Force of the Unified Health System (SUS) in Recife on Saturday, December 12. According to the ministry, the opening completes nine regional units established with total federal investment of BRL 31.5 million. The base will also serve Paraíba and Rio Grande do Norte, with reinforcements expected to be mobilized within 72 hours.",
+        "analysis": "Decentralization may shorten logistical distances and facilitate support for municipal health networks during floods, droughts and other emergencies. Integration with local services will be crucial to turning infrastructure into effective care.",
+        "counterpoint": "The reported investment covers all bases, not Recife alone. The announced mobilization window does not guarantee individual care within that period; outcomes depend on staffing, transport and coordination.",
+        "slug": "recife-opens-ninth-regional-base-of-brazil-s-national-health-response-force-2026-12-12"
+      },
+      "es": {
+        "title": "RECIFE INAUGURA LA NOVENA BASE REGIONAL DE LA FUERZA NACIONAL DEL SUS",
+        "subtitle": "La unidad atenderá Pernambuco, Paraíba y Rio Grande do Norte y completa la red regional prevista para 2026.",
+        "facts": "El Ministerio de Salud de Brasil inauguró el sábado 12 de diciembre en Recife una base regional de la Fuerza Nacional del Sistema Único de Salud (SUS). Según el ministerio, la apertura completa nueve unidades regionales implantadas con una inversión federal total de 31,5 millones de reales. La base también atenderá Paraíba y Rio Grande do Norte, con una previsión de movilización de refuerzos en hasta 72 horas.",
+        "analysis": "La descentralización puede acortar las distancias logísticas y facilitar el apoyo a las redes municipales durante inundaciones, sequías y otras emergencias. La integración con los servicios locales será decisiva para convertir la infraestructura en atención efectiva.",
+        "counterpoint": "La inversión anunciada corresponde al conjunto de las bases, no solo a Recife. El plazo de movilización no garantiza atención individual en ese intervalo; los resultados dependen del personal, el transporte y la coordinación.",
+        "slug": "recife-inaugura-la-novena-base-regional-de-la-fuerza-nacional-del-sus-2026-12-12"
+      },
+      "firstSeen": "2026-12-12T21:58:29.517Z"
+    },
+    {
       "id": "geminideas-pico-dezembro-2026-12-14",
       "date": "2026-12-12",
       "category": "CIÊNCIA",
