@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-12T02:03:01.749Z",
+  "updatedAt": "2026-12-12T09:01:21.405Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-recebe-vacinas-mpox-2026-12-10",
+      "date": "2026-12-10",
+      "category": "SAÚDE",
+      "title": "BRASIL RECEBE 25 MIL DOSES DE VACINA CONTRA MPOX",
+      "subtitle": "Lote reforça o estoque nacional e será destinado a grupos prioritários, segundo o Ministério da Saúde.",
+      "facts": "O Ministério da Saúde informou que o Brasil recebeu 25 mil doses de vacina contra mpox em 10 de dezembro de 2026, para abastecer o Sistema Único de Saúde (SUS). Segundo a pasta, a aplicação intradérmica permite alcançar mais de 60 mil pessoas com um esquema de duas doses. O ministério contabilizou 2.050 casos da doença em 2026.",
+      "analysis": "A chegada concretiza a aquisição anunciada em novembro. O reforço do estoque pode ampliar a proteção de pessoas mais vulneráveis, especialmente pacientes imunossuprimidos, desde que a distribuição e o atendimento local acompanhem a oferta.",
+      "counterpoint": "O potencial de cobertura não equivale ao número de pessoas efetivamente imunizadas. A Organização Mundial da Saúde recomenda vacinação direcionada a grupos de risco, e não uma campanha universal.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde — 10/12/2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-recebe-25-mil-doses-da-vacina-contra-a-mpox-para-reforcar-estoque-do-sus/"
+        },
+        {
+          "name": "Secretaria de Comunicação Social — 11/12/2026",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/governo-federal-recebe-25-mil-doses-da-vacina-contra-a-mpox-para-reforcar-estoque-do-sus"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL RECEIVES 25,000 MPOX VACCINE DOSES",
+        "subtitle": "The shipment replenishes national stocks and will target priority groups, according to the Health Ministry.",
+        "facts": "Brazil's Health Ministry reported that the country received 25,000 mpox vaccine doses on December 10, 2026, to replenish its Unified Health System (SUS). The ministry says intradermal administration could reach more than 60,000 people on a two-dose schedule. It recorded 2,050 cases in 2026.",
+        "analysis": "The delivery fulfills the purchase announced in November. Additional stocks could improve protection for vulnerable people, particularly immunocompromised patients, provided local distribution and services keep pace.",
+        "counterpoint": "Potential coverage is not the number of people actually vaccinated. The World Health Organization recommends targeted vaccination for risk groups rather than a universal campaign."
+      },
+      "es": {
+        "title": "BRASIL RECIBE 25.000 DOSIS DE VACUNA CONTRA LA MPOX",
+        "subtitle": "El lote refuerza las reservas nacionales y se destinará a grupos prioritarios, según el Ministerio de Salud.",
+        "facts": "El Ministerio de Salud informó que Brasil recibió 25.000 dosis de vacuna contra la mpox el 10 de diciembre de 2026 para abastecer el Sistema Único de Salud (SUS). Según el ministerio, la administración intradérmica permitiría alcanzar a más de 60.000 personas con dos dosis. La cartera registró 2.050 casos en 2026.",
+        "analysis": "La entrega concreta la compra anunciada en noviembre. Las reservas adicionales podrían mejorar la protección de las personas vulnerables, especialmente pacientes inmunodeprimidos, si la distribución y los servicios locales acompañan la oferta.",
+        "counterpoint": "La cobertura potencial no equivale al número de personas vacunadas. La Organización Mundial de la Salud recomienda vacunar a grupos de riesgo, no realizar una campaña universal."
+      }
+    },
     {
       "id": "senacon-diarias-67500-posse-presidencial-2026-12-11",
       "date": "2026-12-11",
