@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-12T09:01:21.405Z",
+  "updatedAt": "2026-12-12T11:02:16.622Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "inss-mutirao-pericias-avaliacoes-2026-12-12",
+      "date": "2026-12-12",
+      "category": "BRASIL",
+      "title": "INSS REALIZA MUTIRÃO DE ATENDIMENTOS NESTE FIM DE SEMANA",
+      "subtitle": "A programação de 12 e 13 de dezembro inclui perícias médicas e avaliações sociais em várias regiões do país.",
+      "facts": "O Instituto Nacional do Seguro Social (INSS) e o Ministério da Previdência Social programaram atendimentos extraordinários para 12 e 13 de dezembro de 2026 em diversas cidades brasileiras. O INSS anunciou 7.707 vagas, divididas entre 6.286 perícias médicas e 1.421 avaliações sociais. Em comunicado separado, o ministério informou 7.522 vagas de perícia, das quais 4.352 estavam disponíveis em 10 de dezembro.",
+      "analysis": "A ampliação temporária da capacidade pode reduzir a espera de requerentes de benefícios por incapacidade e assistenciais. Os interessados podem consultar o Meu INSS ou a Central 135 para agendar atendimento. A programação ministerial inclui perícias presenciais e remotas.",
+      "counterpoint": "Os quantitativos dos dois órgãos não coincidem e não devem ser somados. A disponibilidade divulgada em 10 de dezembro não garante vagas neste sábado, e a realização da avaliação não implica concessão automática do benefício.",
+      "sources": [
+        {
+          "name": "INSS — 10/12/2026",
+          "url": "https://www.gov.br/inss/pt-br/mutirao-de-atendimentos-do-inss-oferece-mais-de-7-mil-vagas-neste-fim-de-semana-12-e-13/"
+        },
+        {
+          "name": "Ministério da Previdência Social — 10/12/2026",
+          "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mutirao-de-atendimentos-da-pericia-medica-federal-oferece-mais-de-7-mil-vagas-neste-fim-de-semana-12-e-13/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S INSS HOLDS WEEKEND APPOINTMENT DRIVE",
+        "subtitle": "The December 12–13 program includes medical and social assessments across several regions.",
+        "facts": "Brazil's National Social Security Institute (INSS) and Ministry of Social Security scheduled extra appointments for December 12 and 13, 2026, in several Brazilian cities. INSS announced 7,707 slots: 6,286 medical assessments and 1,421 social assessments. In a separate statement, the ministry reported 7,522 medical assessment slots, of which 4,352 were available on December 10.",
+        "analysis": "The temporary capacity increase could shorten waits for disability and social assistance benefit applicants. Applicants can check Meu INSS or call 135 to book an appointment. The ministry's program includes in-person and remote medical assessments.",
+        "counterpoint": "The figures from the two agencies differ and should not be added together. Availability reported on December 10 does not guarantee slots on Saturday, and completing an assessment does not automatically grant a benefit."
+      },
+      "es": {
+        "title": "EL INSS DE BRASIL REALIZA UNA JORNADA EXTRAORDINARIA DE ATENCIÓN",
+        "subtitle": "El programa del 12 y 13 de diciembre incluye evaluaciones médicas y sociales en varias regiones.",
+        "facts": "El Instituto Nacional del Seguro Social (INSS) y el Ministerio de Previsión Social de Brasil programaron citas extraordinarias para el 12 y 13 de diciembre de 2026 en varias ciudades brasileñas. El INSS anunció 7.707 plazas: 6.286 evaluaciones médicas y 1.421 sociales. En un comunicado separado, el ministerio informó de 7.522 plazas de evaluación médica, de las cuales 4.352 estaban disponibles el 10 de diciembre.",
+        "analysis": "El aumento temporal de capacidad podría reducir la espera de solicitantes de prestaciones por incapacidad y asistencia social. Los interesados pueden consultar Meu INSS o llamar al 135 para reservar una cita. El programa ministerial incluye evaluaciones médicas presenciales y remotas.",
+        "counterpoint": "Las cifras de ambos organismos difieren y no deben sumarse. La disponibilidad anunciada el 10 de diciembre no garantiza plazas el sábado, y realizar la evaluación no implica la concesión automática de una prestación."
+      }
+    },
     {
       "id": "brasil-recebe-vacinas-mpox-2026-12-10",
       "date": "2026-12-10",
