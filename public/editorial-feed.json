@@ -38,6 +38,42 @@
       "firstSeen": "2026-12-12T11:02:16.622Z"
     },
     {
+      "id": "ipca-novembro-036-inflacao-2026-12-11",
+      "date": "2026-12-11",
+      "category": "ECONOMIA",
+      "title": "INFLAÇÃO ACELERA PARA 0,36% EM NOVEMBRO E CHEGA A 4,82% EM 12 MESES",
+      "subtitle": "Alimentos pressionam o índice oficial, que havia registrado alta de 0,14% em outubro.",
+      "facts": "O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou em 11 de dezembro de 2026 os dados nacionais do Índice Nacional de Preços ao Consumidor Amplo (IPCA). A inflação mensal passou de 0,14% em outubro para 0,36% em novembro, com pressão de alimentação e bebidas. Segundo o Ministério da Fazenda, o acumulado no ano atingiu 4,47% e o de 12 meses, 4,82%.",
+      "analysis": "A aceleração dos preços reduz o poder de compra quando a renda não acompanha o custo de vida. O resultado também integra o conjunto de indicadores observados nas decisões de política monetária.",
+      "counterpoint": "Um único mês não determina a trajetória futura da inflação. A experiência de cada família depende da composição de seus gastos, e a taxa mensal ficou ligeiramente abaixo da mediana de 0,37% das expectativas citadas pela Fazenda.",
+      "sources": [
+        {
+          "name": "IBGE — 11/12/2026",
+          "url": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256"
+        },
+        {
+          "name": "Ministério da Fazenda — atualizado em 11/12/2026",
+          "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/inflacao/2026/informativo-ipca-nov2026.html/view"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S INFLATION ACCELERATES TO 0.36% IN NOVEMBER, REACHES 4.82% OVER 12 MONTHS",
+        "subtitle": "Food prices put pressure on the official index, which rose 0.14% in October.",
+        "facts": "The Brazilian Institute of Geography and Statistics (IBGE) released national Broad Consumer Price Index (IPCA) figures on December 11, 2026. Monthly inflation rose from 0.14% in October to 0.36% in November, driven in part by food and beverages. According to the Finance Ministry, year-to-date inflation reached 4.47% and the 12-month rate reached 4.82%.",
+        "analysis": "Faster price increases reduce purchasing power when incomes fail to keep pace with living costs. The figures also form part of the indicators considered in monetary policy decisions.",
+        "counterpoint": "One month alone does not determine future inflation. Each household's experience depends on its spending mix, and the monthly rate was slightly below the 0.37% median forecast cited by the Finance Ministry.",
+        "slug": "brazil-s-inflation-accelerates-to-0-36-in-november-reaches-4-82-over-12-months-2026-12-11"
+      },
+      "es": {
+        "title": "LA INFLACIÓN DE BRASIL ACELERA AL 0,36% EN NOVIEMBRE Y ALCANZA EL 4,82% EN 12 MESES",
+        "subtitle": "Los alimentos presionan el índice oficial, que había subido un 0,14% en octubre.",
+        "facts": "El Instituto Brasileño de Geografía y Estadística (IBGE) publicó el 11 de diciembre de 2026 los datos nacionales del Índice Nacional de Precios al Consumidor Amplio (IPCA). La inflación mensual pasó del 0,14% en octubre al 0,36% en noviembre, con presión de alimentos y bebidas. Según el Ministerio de Hacienda, el acumulado anual alcanzó el 4,47% y el de 12 meses, el 4,82%.",
+        "analysis": "La aceleración de los precios reduce el poder adquisitivo cuando los ingresos no acompañan el costo de vida. El dato también forma parte de los indicadores considerados en las decisiones de política monetaria.",
+        "counterpoint": "Un solo mes no determina la trayectoria futura de la inflación. La experiencia de cada hogar depende de sus gastos y la tasa mensual quedó ligeramente por debajo de la mediana prevista del 0,37% citada por Hacienda.",
+        "slug": "la-inflacion-de-brasil-acelera-al-0-36-en-noviembre-y-alcanza-el-4-82-en-12-2026-12-11"
+      }
+    },
+    {
       "id": "senacon-diarias-67500-posse-presidencial-2026-12-11",
       "date": "2026-12-11",
       "category": "ECONOMIA",
