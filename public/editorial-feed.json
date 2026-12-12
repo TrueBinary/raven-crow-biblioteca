@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "agu-defende-escala-5x2-stf-adi-8051-2026-12-12",
+      "date": "2026-12-12",
+      "category": "JUSTIÇA",
+      "title": "AGU DEFENDE ESCALA 5X2 NO STF A QUATRO DIAS DO INÍCIO DA TRANSIÇÃO",
+      "subtitle": "Governo pede rejeição da ação da indústria contra normas de jornada e descanso remunerado.",
+      "facts": "A Advocacia-Geral da União (AGU) divulgou neste sábado (12), em Brasília, sua manifestação ao Supremo Tribunal Federal (STF) na Ação Direta de Inconstitucionalidade (ADI) 8051. A Confederação Nacional da Indústria (CNI) contesta normas do Executivo sobre a escala 5x2. Segundo o governo, a transição prevista para 16 de dezembro reduz o limite semanal de 44 para 42 horas e estabelece duas folgas remuneradas, com redução posterior para 40 horas em dezembro de 2027.",
+      "analysis": "A disputa afeta a organização de turnos, folhas de pagamento e negociações coletivas. A AGU sustenta que os atos regulamentares aplicam direitos já previstos na Emenda Constitucional 141/2026. Para empregadores e trabalhadores, a definição judicial pode esclarecer os limites da regulamentação.",
+      "counterpoint": "A CNI questiona se o Executivo excedeu sua competência ao definir critérios de remuneração e descanso. A manifestação da AGU é a posição de uma das partes, não uma decisão do Supremo. A eventual suspensão das normas regulamentares não equivale automaticamente à revogação da emenda constitucional.",
+      "sources": [
+        {
+          "name": "Advocacia-Geral da União — 12/12/2026",
+          "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/advogado-geral-da-uniao-defende-no-stf-a-escala-5x2-sem-reducao-salarial/"
+        },
+        {
+          "name": "Ministério do Trabalho e Emprego",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/perguntas-frequentes/escala-5x2/ja-esta-valendo"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S ATTORNEY GENERAL DEFENDS FIVE-DAY WORKWEEK BEFORE SUPREME COURT",
+        "subtitle": "The government seeks dismissal of an industry challenge to working hours and paid rest regulations.",
+        "facts": "Brazil's Office of the Attorney General (AGU) disclosed on Saturday, December 12, in Brasília, its submission to the Supreme Federal Court (STF) in constitutional challenge ADI 8051. The National Confederation of Industry (CNI) disputes executive regulations governing the five-day workweek. According to the government, the transition scheduled for December 16 lowers the weekly limit from 44 to 42 hours and establishes two paid days off, with a further reduction to 40 hours in December 2027.",
+        "analysis": "The dispute affects shift scheduling, payroll and collective bargaining. The AGU argues that the regulations implement rights already established by Constitutional Amendment 141/2026. For employers and workers, a judicial ruling may clarify the limits of executive regulation.",
+        "counterpoint": "The CNI questions whether the executive exceeded its authority in setting pay and rest criteria. The AGU submission represents one party's position, not a Supreme Court ruling. A possible suspension of the regulations would not automatically repeal the constitutional amendment.",
+        "slug": "brazil-s-attorney-general-defends-five-day-workweek-before-supreme-court-2026-12-12"
+      },
+      "es": {
+        "title": "LA AGU DEFIENDE LA SEMANA LABORAL DE CINCO DÍAS ANTE EL SUPREMO DE BRASIL",
+        "subtitle": "El Gobierno pide rechazar la impugnación de la industria contra las normas de jornada y descanso remunerado.",
+        "facts": "La Abogacía General de la Unión (AGU) divulgó el sábado 12 de diciembre, en Brasilia, su escrito ante el Supremo Tribunal Federal (STF) en la acción de inconstitucionalidad ADI 8051. La Confederación Nacional de la Industria (CNI) impugna las normas del Ejecutivo sobre la semana laboral de cinco días. Según el Gobierno, la transición prevista para el 16 de diciembre reduce el límite semanal de 44 a 42 horas y establece dos días de descanso remunerado, con una reducción posterior a 40 horas en diciembre de 2027.",
+        "analysis": "La disputa afecta la organización de turnos, las nóminas y la negociación colectiva. La AGU sostiene que las normas aplican derechos ya establecidos en la Enmienda Constitucional 141/2026. Para empleadores y trabajadores, una decisión judicial podría aclarar los límites de la potestad reglamentaria.",
+        "counterpoint": "La CNI cuestiona si el Ejecutivo excedió sus competencias al establecer criterios de remuneración y descanso. El escrito de la AGU representa la postura de una parte, no una decisión del Supremo. Una eventual suspensión de las normas no derogaría automáticamente la enmienda constitucional.",
+        "slug": "la-agu-defiende-la-semana-laboral-de-cinco-dias-ante-el-supremo-de-brasil-2026-12-12"
+      },
+      "firstSeen": "2026-12-12T23:00:41.000Z"
+    },
+    {
       "id": "recife-nona-base-forca-nacional-sus-2026-12-12",
       "date": "2026-12-12",
       "category": "SAÚDE",
