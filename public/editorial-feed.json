@@ -38,6 +38,42 @@
       "firstSeen": "2026-12-12T11:02:16.622Z"
     },
     {
+      "id": "cni-confianca-industrial-dezembro-422-2026-12-11",
+      "date": "2026-12-11",
+      "category": "ECONOMIA",
+      "title": "CONFIANÇA INDUSTRIAL SOBE PARA 42,2 PONTOS, MAS SEGUE NEGATIVA",
+      "subtitle": "Indicador da CNI melhora em dezembro, sem superar a marca de 50 pontos que separa confiança de pessimismo.",
+      "facts": "A Confederação Nacional da Indústria (CNI) divulgou em 11 de dezembro de 2026 o resultado nacional do Índice de Confiança do Empresário Industrial (ICEI). O indicador avançou dois pontos, para 42,2, ante o limite de 50 que separa confiança de pessimismo. A pesquisa ouviu 1.121 empresas entre 1º e 8 de dezembro, segundo a entidade.",
+      "analysis": "A melhora sugere menor pessimismo, mas o crédito caro pode continuar restringindo investimentos e contratações. A CNI aponta os juros elevados como um dos obstáculos à recuperação.",
+      "counterpoint": "O ICEI mede percepções empresariais, não a produção efetiva. A alta mensal não garante recuperação sustentada nem permite prever isoladamente o desempenho de 2027.",
+      "sources": [
+        {
+          "name": "CNI — 11/12/2026",
+          "url": "https://imprensa.portaldaindustria.com.br/releases/industria-completa-2-anos-de-pessimismo-alerta-cni/"
+        },
+        {
+          "name": "Agência Brasil — 11/12/2026",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cni-industria-completa-dois-anos-de-pessimismo"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN INDUSTRIAL CONFIDENCE RISES TO 42.2 POINTS BUT REMAINS NEGATIVE",
+        "subtitle": "The CNI index improves in December but remains below the 50-point threshold separating confidence from pessimism.",
+        "facts": "Brazil's National Confederation of Industry (CNI) released its nationwide Industrial Entrepreneur Confidence Index (ICEI) on December 11, 2026. The index rose two points to 42.2, below the 50-point threshold separating confidence from pessimism. According to the organization, the survey covered 1,121 companies between December 1 and 8.",
+        "analysis": "The improvement suggests less pessimism, but expensive credit may continue to restrict investment and hiring. CNI identifies high interest rates as one obstacle to recovery.",
+        "counterpoint": "The ICEI measures business perceptions rather than actual output. A monthly increase does not guarantee a sustained recovery or independently predict performance in 2027.",
+        "slug": "brazilian-industrial-confidence-rises-to-42-2-points-but-remains-negative-2026-12-11"
+      },
+      "es": {
+        "title": "LA CONFIANZA INDUSTRIAL BRASILEÑA SUBE A 42,2 PUNTOS, PERO SIGUE NEGATIVA",
+        "subtitle": "El índice de la CNI mejora en diciembre, pero sigue por debajo de los 50 puntos que separan confianza y pesimismo.",
+        "facts": "La Confederación Nacional de la Industria (CNI) de Brasil publicó el 11 de diciembre de 2026 el resultado nacional del Índice de Confianza del Empresario Industrial (ICEI). El indicador subió dos puntos, hasta 42,2, por debajo del umbral de 50 que separa confianza y pesimismo. Según la entidad, la encuesta abarcó 1.121 empresas entre el 1 y el 8 de diciembre.",
+        "analysis": "La mejora sugiere menor pesimismo, pero el crédito caro puede seguir limitando las inversiones y contrataciones. La CNI señala los tipos de interés elevados como uno de los obstáculos para la recuperación.",
+        "counterpoint": "El ICEI mide percepciones empresariales, no la producción efectiva. Un aumento mensual no garantiza una recuperación sostenida ni permite predecir por sí solo el desempeño de 2027.",
+        "slug": "la-confianza-industrial-brasilena-sube-a-42-2-puntos-pero-sigue-negativa-2026-12-11"
+      }
+    },
+    {
       "id": "ipca-novembro-036-inflacao-2026-12-11",
       "date": "2026-12-11",
       "category": "ECONOMIA",
