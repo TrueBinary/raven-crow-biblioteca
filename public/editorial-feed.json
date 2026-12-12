@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "fnsp-552-milhoes-seguranca-publica-2026-12-11",
+      "date": "2026-12-11",
+      "category": "SEGURANÇA",
+      "title": "FUNDO NACIONAL DE SEGURANÇA TERÁ REPASSE EXTRA DE R$ 552 MILHÕES",
+      "subtitle": "Estados e Distrito Federal deverão apresentar planos para utilizar a verba suplementar.",
+      "facts": "O governo federal anunciou em Brasília, em 11 de dezembro de 2026, uma suplementação do Fundo Nacional de Segurança Pública (FNSP) para os governos estaduais e distrital. Segundo o comunicado ministerial, a verba soma R$ 552 milhões, dos quais R$ 375,4 milhões são destinados a investimentos e R$ 176,6 milhões a despesas de custeio.",
+      "analysis": "A medida pode ajudar administrações estaduais a renovar equipamentos e sustentar serviços policiais. A distribuição por prioridades permite acompanhar se o dinheiro chega às políticas de prevenção e proteção da população.",
+      "counterpoint": "O anúncio não equivale a dinheiro já gasto nem comprova redução da criminalidade. A execução depende da arrecadação efetiva e da aprovação dos planos estaduais.",
+      "sources": [
+        {
+          "name": "Ministério da Justiça e Segurança Pública — 11/12/2026",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/fundo-nacional-de-seguranca-publica-destinara-r-552-milhoes-adicionais-aos-estados-e-ao-distrito-federal"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S NATIONAL PUBLIC SECURITY FUND TO PROVIDE R$552 MILLION IN EXTRA FUNDING",
+        "subtitle": "States and the Federal District must submit plans to use the supplementary funding.",
+        "facts": "Brazil's federal government announced supplementary funding from the National Public Security Fund (FNSP) for state and Federal District governments in Brasília on December 11, 2026. According to the ministry's announcement, the funding totals R$552 million, including R$375.4 million for investment and R$176.6 million for operating expenses.",
+        "analysis": "The measure could help state administrations renew equipment and sustain police services. Allocating funds by priority makes it possible to monitor whether money reaches prevention and public protection policies.",
+        "counterpoint": "The announcement does not mean the money has already been spent or prove that crime has fallen. Implementation depends on actual revenue collection and approval of state plans.",
+        "slug": "brazil-s-national-public-security-fund-to-provide-r-552-million-in-extra-funding-2026-12-11"
+      },
+      "es": {
+        "title": "EL FONDO NACIONAL DE SEGURIDAD PÚBLICA DE BRASIL APORTARÁ R$ 552 MILLONES ADICIONALES",
+        "subtitle": "Los estados y el Distrito Federal deberán presentar planes para utilizar los recursos suplementarios.",
+        "facts": "El Gobierno federal brasileño anunció en Brasilia, el 11 de diciembre de 2026, una financiación suplementaria del Fondo Nacional de Seguridad Pública (FNSP) para los gobiernos estatales y del Distrito Federal. Según el comunicado ministerial, los recursos suman R$ 552 millones, de los cuales R$ 375,4 millones se destinan a inversiones y R$ 176,6 millones a gastos operativos.",
+        "analysis": "La medida puede ayudar a las administraciones estatales a renovar equipos y mantener los servicios policiales. La asignación por prioridades permite comprobar si los recursos llegan a las políticas de prevención y protección de la población.",
+        "counterpoint": "El anuncio no significa que el dinero ya se haya gastado ni demuestra una reducción de la delincuencia. La ejecución depende de la recaudación efectiva y de la aprobación de los planes estatales.",
+        "slug": "el-fondo-nacional-de-seguridad-publica-de-brasil-aportara-r-552-millones-2026-12-11"
+      },
+      "firstSeen": "2026-12-11T23:57:19.562Z"
+    },
+    {
       "id": "sus-financiamento-514-bilhoes-2024-2026-12-10",
       "date": "2026-12-10",
       "category": "SAÚDE",
