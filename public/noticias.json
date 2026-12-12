@@ -2,9 +2,47 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-12T19:04:10.823Z",
+  "updatedAt": "2026-12-12T20:04:47.933Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "geminideas-pico-dezembro-2026-12-14",
+      "date": "2026-12-12",
+      "category": "CIÊNCIA",
+      "title": "CHUVA DE METEOROS GEMINÍDEAS ATINGE PICO ENTRE 13 E 14 DE DEZEMBRO",
+      "subtitle": "Fenômeno associado ao asteroide 3200 Faetonte oferece oportunidade de observação neste fim de semana.",
+      "facts": "O Observatório Nacional anunciou em 10 de dezembro de 2026 condições favoráveis para observar as Geminídeas. O pico ocorre entre 13 e 14 de dezembro, segundo a Prefeitura de Campinas. O calendário do Observatório Astronômico e Planetário do Colégio Estadual do Paraná prevê taxa horária zenital de 150 meteoros e identifica o asteroide 3200 Faetonte como origem do fenômeno.",
+      "analysis": "A chuva oferece uma oportunidade de divulgação científica e observação a olho nu. Locais escuros, longe da iluminação urbana, favorecem a experiência.",
+      "counterpoint": "A taxa zenital é uma referência para condições ideais, não uma garantia de 150 meteoros visíveis por hora. Nuvens, iluminação artificial e posição do radiante reduzem a quantidade observada.",
+      "sources": [
+        {
+          "name": "Observatório Nacional — 10/12/2026",
+          "url": "https://www.gov.br/observatorio/pt-br/assuntos/noticias/geminideas-2026-melhor-oportunidade-ate-2028-para-observar-a-chuva-de-meteoros-mais-intensa-do-ano"
+        },
+        {
+          "name": "Prefeitura de Campinas — 11/12/2026",
+          "url": "https://www.campinas.sp.gov.br/noticias/de-eclipses-a-superluas-veja-os-fenomenos-que-iluminaram-o-ceu-de-campinas-em-2026-156311"
+        },
+        {
+          "name": "OACEP — calendário 2026",
+          "url": "https://www.cep.pr.gov.br/sites/cep/arquivos_restritos/files/documento/2026-02/Prospecto%20OACEP%202026.pdf"
+        }
+      ],
+      "en": {
+        "title": "GEMINID METEOR SHOWER PEAKS BETWEEN DECEMBER 13 AND 14",
+        "subtitle": "The shower associated with asteroid 3200 Phaethon offers a viewing opportunity this weekend.",
+        "facts": "Brazil's National Observatory announced favorable conditions for viewing the Geminids on December 10, 2026. The peak occurs between December 13 and 14, according to the city of Campinas. The astronomical observatory and planetarium of Paraná State School lists a zenithal hourly rate of 150 meteors and identifies asteroid 3200 Phaethon as the source.",
+        "analysis": "The shower offers an opportunity for science outreach and naked-eye observation. Dark locations away from urban lighting improve viewing conditions.",
+        "counterpoint": "The zenithal rate is a benchmark under ideal conditions, not a guarantee of 150 visible meteors per hour. Clouds, artificial lighting and the radiant's position reduce observed counts."
+      },
+      "es": {
+        "title": "LA LLUVIA DE METEOROS GEMÍNIDAS ALCANZA SU MÁXIMO ENTRE EL 13 Y EL 14 DE DICIEMBRE",
+        "subtitle": "El fenómeno asociado al asteroide 3200 Faetón ofrece una oportunidad de observación este fin de semana.",
+        "facts": "El Observatorio Nacional de Brasil anunció el 10 de diciembre de 2026 condiciones favorables para observar las Gemínidas. El máximo ocurre entre el 13 y el 14 de diciembre, según el Ayuntamiento de Campinas. El calendario del observatorio astronómico y planetario del Colegio Estatal de Paraná prevé una tasa horaria cenital de 150 meteoros e identifica el asteroide 3200 Faetón como origen.",
+        "analysis": "La lluvia ofrece una oportunidad de divulgación científica y observación a simple vista. Los lugares oscuros, alejados de la iluminación urbana, favorecen la experiencia.",
+        "counterpoint": "La tasa cenital es una referencia para condiciones ideales, no una garantía de 150 meteoros visibles por hora. Las nubes, la iluminación artificial y la posición del radiante reducen la cantidad observada."
+      }
+    },
     {
       "id": "cni-confianca-industrial-dezembro-422-2026-12-11",
       "date": "2026-12-11",
