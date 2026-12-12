@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-11T23:57:19.562Z",
+  "updatedAt": "2026-12-12T02:03:01.749Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "senacon-diarias-67500-posse-presidencial-2026-12-11",
+      "date": "2026-12-11",
+      "category": "ECONOMIA",
+      "title": "SENACON IDENTIFICA DIÁRIAS DE ATÉ R$ 67,5 MIL ANTES DA POSSE PRESIDENCIAL",
+      "subtitle": "Fiscalização de hospedagens em Brasília alcança 40 fornecedores; eventual punição ainda depende de análise administrativa.",
+      "facts": "A Secretaria Nacional do Consumidor (Senacon) divulgou em Brasília, em 11 de dezembro de 2026, novos resultados da fiscalização de hospedagens para a posse presidencial de 2027. Segundo o Ministério da Justiça, a investigação abrange 331 estabelecimentos e 594 acomodações, com 40 fornecedores notificados. A secretaria identificou ofertas de até R$ 67,5 mil por diária e recomendou avaliar a abertura de processo sancionador em um caso específico.",
+      "analysis": "A concentração de visitantes em poucos dias pressiona a oferta de quartos. A fiscalização interessa tanto aos viajantes quanto aos fornecedores que precisam justificar seus preços e competir em condições regulares.",
+      "counterpoint": "A alta de preços em períodos de procura intensa não comprova, isoladamente, uma infração. A apuração deve considerar as circunstâncias de cada oferta e assegurar oportunidade de defesa; ainda não há sanção definitiva anunciada nesse caso.",
+      "sources": [
+        {
+          "name": "Ministério da Justiça e Segurança Pública — 11/12/2026",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-identifica-diarias-de-ate-r-67-5-mil-e-avanca-para-responsabilizacao-de-fornecedores-por-aumentos-abusivos/"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN CONSUMER WATCHDOG FINDS NIGHTLY RATES OF UP TO R$67,500 BEFORE INAUGURATION",
+        "subtitle": "The Brasília lodging inquiry covers 40 notified providers; any penalty remains subject to administrative review.",
+        "facts": "Brazil's National Consumer Secretariat (Senacon) released new findings in Brasília on December 11, 2026, from its lodging inquiry ahead of the 2027 presidential inauguration. According to the Justice Ministry, the inquiry covers 331 establishments and 594 accommodation listings, with 40 providers notified. The agency identified nightly offers of up to R$67,500 and recommended considering penalty proceedings in one specific case.",
+        "analysis": "A concentration of visitors over a few days puts pressure on room supply. The inquiry matters to travelers and to providers that must justify their prices and compete on lawful terms.",
+        "counterpoint": "Price increases during periods of intense demand do not alone establish a violation. The inquiry must consider each offer's circumstances and allow a defense; no final penalty has been announced in this case."
+      },
+      "es": {
+        "title": "BRASIL DETECTA TARIFAS DE HASTA R$ 67.500 POR NOCHE ANTES DE LA INVESTIDURA PRESIDENCIAL",
+        "subtitle": "La investigación de alojamientos en Brasilia alcanza a 40 proveedores notificados; cualquier sanción requiere una revisión administrativa.",
+        "facts": "La Secretaría Nacional del Consumidor de Brasil (Senacon) divulgó en Brasilia, el 11 de diciembre de 2026, nuevos resultados de la investigación de alojamientos para la investidura presidencial de 2027. Según el Ministerio de Justicia, la investigación abarca 331 establecimientos y 594 alojamientos anunciados, con 40 proveedores notificados. La secretaría detectó ofertas de hasta R$ 67.500 por noche y recomendó evaluar la apertura de un procedimiento sancionador en un caso concreto.",
+        "analysis": "La concentración de visitantes en pocos días presiona la oferta de habitaciones. La investigación interesa tanto a los viajeros como a los proveedores que deben justificar sus precios y competir en condiciones legales.",
+        "counterpoint": "El aumento de precios durante períodos de alta demanda no demuestra por sí solo una infracción. La investigación debe considerar las circunstancias de cada oferta y garantizar la defensa; no se ha anunciado una sanción definitiva en este caso."
+      }
+    },
     {
       "id": "fnsp-552-milhoes-seguranca-publica-2026-12-11",
       "date": "2026-12-11",
