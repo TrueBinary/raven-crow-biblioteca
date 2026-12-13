@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-13T21:00:54.360Z",
+  "updatedAt": "2026-12-13T22:03:06.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "mte-qualificacao-130-domesticas-santo-andre-2026-12-11",
+      "date": "2026-12-11",
+      "category": "BRASIL",
+      "title": "MTE ANUNCIA CERTIFICAÇÃO DE 130 TRABALHADORAS DOMÉSTICAS NO ABC",
+      "subtitle": "Quarta turma de curso de qualificação em Santo André tem 130 concluintes, segundo o Ministério do Trabalho.",
+      "facts": "O Ministério do Trabalho e Emprego (MTE) anunciou em 11 de dezembro que 130 trabalhadoras domésticas concluíram um curso de qualificação em Santo André, São Paulo. A cerimônia de certificação da quarta turma estava prevista para 12 de dezembro, no campus da Universidade Federal do ABC (UFABC). A formação integra o Programa Manuel Querino de Qualificação Social e Profissional.",
+      "analysis": "A formação pode ampliar as oportunidades profissionais das participantes e facilitar o reconhecimento de competências no trabalho doméstico.",
+      "counterpoint": "O comunicado é anterior à cerimônia e não confirma sua realização. A conclusão do curso também não demonstra, por si só, aumento de renda ou formalização dos vínculos.",
+      "sources": [
+        {
+          "name": "Ministério do Trabalho e Emprego",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/ministro-luiz-marinho-participa-da-formatura-de-130-trabalhadoras-domesticas-em-santo-andre/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ANNOUNCES CERTIFICATION OF 130 DOMESTIC WORKERS IN SANTO ANDRÉ",
+        "subtitle": "The fourth training cohort in Santo André has 130 graduates, according to the Labor Ministry.",
+        "facts": "Brazil's Ministry of Labor and Employment (MTE) announced on December 11 that 130 domestic workers had completed a training course in Santo André, São Paulo. The certification ceremony for the fourth cohort was scheduled for December 12 at the Federal University of ABC (UFABC). The course is part of the Manuel Querino social and vocational training program.",
+        "analysis": "Training may expand participants' employment opportunities and help secure recognition of domestic work skills.",
+        "counterpoint": "The announcement predates the ceremony and does not confirm that it took place. Course completion alone does not establish higher earnings or formal employment."
+      },
+      "es": {
+        "title": "BRASIL ANUNCIA LA CERTIFICACIÓN DE 130 TRABAJADORAS DOMÉSTICAS EN SANTO ANDRÉ",
+        "subtitle": "La cuarta promoción del curso en Santo André cuenta con 130 egresadas, según el Ministerio de Trabajo.",
+        "facts": "El Ministerio de Trabajo y Empleo (MTE) de Brasil anunció el 11 de diciembre que 130 trabajadoras domésticas habían concluido un curso de capacitación en Santo André, São Paulo. La ceremonia de certificación de la cuarta promoción estaba prevista para el 12 de diciembre en la Universidad Federal del ABC (UFABC). El curso forma parte del programa Manuel Querino de capacitación social y profesional.",
+        "analysis": "La formación puede ampliar las oportunidades laborales de las participantes y facilitar el reconocimiento de sus competencias en el trabajo doméstico.",
+        "counterpoint": "El comunicado es anterior a la ceremonia y no confirma su realización. La conclusión del curso tampoco demuestra por sí sola mayores ingresos o empleo formal."
+      }
+    },
     {
       "id": "inss-corregedoria-idecor-2026-12-07",
       "date": "2026-12-07",
