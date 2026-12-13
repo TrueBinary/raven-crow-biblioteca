@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "estatais-investimentos-balanco-mgi-2026-12-12",
+      "date": "2026-12-12",
+      "category": "ECONOMIA",
+      "title": "ESTATAIS FEDERAIS INVESTIRAM R$ 279 BILHÕES ENTRE 2023 E 2025",
+      "subtitle": "Balanço do governo aponta expansão dos investimentos e distingue lucro contábil de resultado fiscal.",
+      "facts": "O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) divulgou em 12 de dezembro de 2026 um balanço das empresas estatais federais brasileiras. Segundo o órgão, os investimentos somaram R$ 279 bilhões entre 2023 e 2025, dos quais R$ 115,9 bilhões em 2025. O lucro líquido acumulado no triênio foi de R$ 483,8 bilhões.",
+      "analysis": "A expansão dos investimentos pode ampliar a capacidade de atendimento e produção das empresas. Para avaliar o retorno dos recursos públicos, é necessário acompanhar os resultados de cada companhia, a qualidade dos serviços e a sustentabilidade financeira.",
+      "counterpoint": "Os totais agregados não demonstram que todas as empresas sejam lucrativas ou eficientes. Resultado fiscal e lucro contábil medem fenômenos diferentes, e o balanço divulgado pelo governo não substitui a análise individual das demonstrações financeiras.",
+      "sources": [
+        {
+          "name": "Ministério da Gestão — 12/12/2026",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/estatais-federais-mais-que-dobram-investimentos-e-ampliam-entregas-a-populacao"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN FEDERAL STATE-OWNED COMPANIES INVESTED R$279 BILLION IN 2023–2025",
+        "subtitle": "A government report shows investment growth and distinguishes accounting profit from fiscal results.",
+        "facts": "Brazil's Ministry of Management and Innovation in Public Services (MGI) released a review of federal state-owned companies on December 12, 2026. According to the ministry, investments totaled R$279 billion from 2023 through 2025, including R$115.9 billion in 2025. Combined net profit over the three years was R$483.8 billion.",
+        "analysis": "Higher investment may expand service and production capacity. Assessing returns on public resources requires monitoring individual company performance, service quality and financial sustainability.",
+        "counterpoint": "Aggregate totals do not establish that every company is profitable or efficient. Fiscal results and accounting profit measure different phenomena, and the government report cannot replace individual financial statement analysis.",
+        "slug": "brazilian-federal-state-owned-companies-invested-r-279-billion-in-20232025-2026-12-12"
+      },
+      "es": {
+        "title": "LAS EMPRESAS ESTATALES FEDERALES DE BRASIL INVIRTIERON 279.000 MILLONES DE REALES ENTRE 2023 Y 2025",
+        "subtitle": "Un informe gubernamental señala el aumento de las inversiones y distingue el beneficio contable del resultado fiscal.",
+        "facts": "El Ministerio de Gestión e Innovación en Servicios Públicos (MGI) de Brasil publicó el 12 de diciembre de 2026 un balance de las empresas estatales federales. Según el organismo, las inversiones sumaron 279.000 millones de reales entre 2023 y 2025, incluidos 115.900 millones en 2025. El beneficio neto acumulado del trienio fue de 483.800 millones de reales.",
+        "analysis": "El aumento de las inversiones puede ampliar la capacidad de servicio y producción. Evaluar el rendimiento de los recursos públicos requiere observar los resultados de cada empresa, la calidad de los servicios y la sostenibilidad financiera.",
+        "counterpoint": "Los totales agregados no demuestran que todas las empresas sean rentables o eficientes. El resultado fiscal y el beneficio contable miden fenómenos distintos, y el informe gubernamental no sustituye el análisis individual de los estados financieros.",
+        "slug": "las-empresas-estatales-federales-de-brasil-invirtieron-279-000-millones-de-2026-12-12"
+      }
+    },
+    {
       "id": "agu-defende-escala-5x2-stf-adi-8051-2026-12-12",
       "date": "2026-12-12",
       "category": "JUSTIÇA",
