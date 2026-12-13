@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-13T16:03:50.165Z",
+  "updatedAt": "2026-12-13T19:03:27.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "saude-multa-infortech-lei-anticorrupcao-2026-12-07",
+      "date": "2026-12-11",
+      "category": "JUSTIÇA",
+      "title": "SAÚDE APLICA MULTA DE QUASE R$ 8,4 MILHÕES A EMPRESA",
+      "subtitle": "Sanção administrativa também impede a InforTech de contratar com a União por três anos.",
+      "facts": "Em 11 de dezembro de 2026, o Ministério da Saúde do Brasil informou que sancionou a InforTech Informática Ltda. por fraudes em licitações e contratos, conforme decisão administrativa divulgada no Diário Oficial da União em 7 de dezembro. Segundo a pasta, a multa se aproxima de R$ 8,4 milhões e a proibição de contratar com a União dura três anos.",
+      "analysis": "A medida reforça a importância da fiscalização de fornecedores e da integridade nas compras públicas de saúde.",
+      "counterpoint": "A decisão é administrativa. O anúncio não demonstra que a multa já foi paga nem informa o resultado de eventuais recursos.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde — 11/12/2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-condena-empresa-por-pratica-de-ato-lesivo-previsto-na-lei-anticorrupcao"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S HEALTH MINISTRY FINES COMPANY NEARLY R$8.4 MILLION",
+        "subtitle": "The administrative sanction also bars InforTech from federal contracts for three years.",
+        "facts": "On December 11, 2026, Brazil's Ministry of Health reported sanctions against InforTech Informática Ltda. for procurement and contract fraud, under an administrative decision published in the federal official gazette on December 7. According to the ministry, the fine approaches R$8.4 million and the federal contracting ban lasts three years.",
+        "analysis": "The measure underscores the importance of supplier oversight and integrity in public health procurement.",
+        "counterpoint": "The decision is administrative. The announcement does not establish that the fine has been paid or report the outcome of any appeals."
+      },
+      "es": {
+        "title": "SALUD DE BRASIL MULTA A EMPRESA CON CASI 8,4 MILLONES DE REALES",
+        "subtitle": "La sanción administrativa también impide a InforTech contratar con la Unión durante tres años.",
+        "facts": "El 11 de diciembre de 2026, el Ministerio de Salud de Brasil informó de sanciones contra InforTech Informática Ltda. por fraude en licitaciones y contratos, según una decisión administrativa publicada en el diario oficial federal el 7 de diciembre. Según el ministerio, la multa asciende a casi 8,4 millones de reales y la prohibición de contratar con la Unión dura tres años.",
+        "analysis": "La medida subraya la importancia de fiscalizar a los proveedores y garantizar la integridad de las compras públicas de salud.",
+        "counterpoint": "La decisión es administrativa. El anuncio no demuestra que la multa haya sido pagada ni informa del resultado de posibles recursos."
+      }
+    },
     {
       "id": "santa-casa-recife-investimento-saude-2026-12-11",
       "date": "2026-12-11",
