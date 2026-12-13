@@ -217,6 +217,38 @@
       "firstSeen": "2026-12-12T11:02:16.622Z"
     },
     {
+      "id": "santa-casa-recife-investimento-saude-2026-12-11",
+      "date": "2026-12-11",
+      "category": "SAÚDE",
+      "title": "SANTA CASA DO RECIFE RECEBE INVESTIMENTO FEDERAL DE R$ 15,2 MILHÕES",
+      "subtitle": "Hospital amplia estrutura de diagnóstico e atendimento especializado com recursos federais.",
+      "facts": "O Ministério da Saúde anunciou em 11 de dezembro de 2026 a inauguração de equipamentos e de um serviço de hemodinâmica na Santa Casa do Recife, em Pernambuco. Segundo a pasta, o investimento federal soma R$ 15,2 milhões e contempla três modalidades de diagnóstico por imagem: ressonância magnética, tomografia e mamografia, além de procedimentos oftalmológicos.",
+      "analysis": "A ampliação da capacidade instalada pode facilitar o acesso a exames e tratamentos especializados. Para os pacientes, o benefício dependerá também da disponibilidade de profissionais, insumos e encaminhamentos.",
+      "counterpoint": "O valor anunciado e a inauguração não demonstram, por si sós, redução das filas. Indicadores de produção, tempo de espera e manutenção dos equipamentos serão necessários para avaliar os resultados.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde — notícias de dezembro, 11/12/2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro"
+        }
+      ],
+      "en": {
+        "title": "RECIFE'S SANTA CASA RECEIVES R$15.2 MILLION IN FEDERAL INVESTMENT",
+        "subtitle": "Hospital expands diagnostic and specialist care facilities with federal funding.",
+        "facts": "Brazil's Ministry of Health announced on December 11, 2026, the inauguration of equipment and a hemodynamics service at Santa Casa in Recife, Pernambuco. According to the ministry, federal investment totals R$15.2 million and covers three diagnostic imaging modalities: MRI, CT and mammography, as well as ophthalmic procedures.",
+        "analysis": "Expanded capacity may improve access to specialist examinations and treatment. For patients, the benefits will also depend on staffing, supplies and referrals.",
+        "counterpoint": "The announced funding and inauguration alone do not establish shorter waiting lists. Service volumes, waiting times and equipment maintenance indicators will be needed to assess results.",
+        "slug": "recife-s-santa-casa-receives-r-15-2-million-in-federal-investment-2026-12-11"
+      },
+      "es": {
+        "title": "LA SANTA CASA DE RECIFE RECIBE 15,2 MILLONES DE REALES DE INVERSIÓN FEDERAL",
+        "subtitle": "El hospital amplía sus instalaciones de diagnóstico y atención especializada con fondos federales.",
+        "facts": "El Ministerio de Salud de Brasil anunció el 11 de diciembre de 2026 la inauguración de equipos y un servicio de hemodinámica en la Santa Casa de Recife, Pernambuco. Según el ministerio, la inversión federal suma 15,2 millones de reales e incluye tres modalidades de diagnóstico por imagen: resonancia magnética, tomografía y mamografía, además de procedimientos oftalmológicos.",
+        "analysis": "La ampliación de la capacidad instalada puede facilitar el acceso a pruebas y tratamientos especializados. Para los pacientes, el beneficio también dependerá del personal, los suministros y las derivaciones.",
+        "counterpoint": "La inversión anunciada y la inauguración no demuestran por sí solas una reducción de las listas de espera. Será necesario evaluar el volumen de atención, los tiempos de espera y el mantenimiento de los equipos.",
+        "slug": "la-santa-casa-de-recife-recibe-15-2-millones-de-reales-de-inversion-federal-2026-12-11"
+      }
+    },
+    {
       "id": "operacao-protetor-apreensao-guaira-2026-12-11",
       "date": "2026-12-11",
       "category": "SEGURANÇA",
