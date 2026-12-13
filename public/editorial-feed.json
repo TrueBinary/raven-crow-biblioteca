@@ -149,6 +149,42 @@
       "firstSeen": "2026-12-12T11:02:16.622Z"
     },
     {
+      "id": "congresso-promulga-emenda-ajuste-fiscal-143-2026-12-11",
+      "date": "2026-12-11",
+      "category": "ECONOMIA",
+      "title": "CONGRESSO PROMULGA EMENDA CONSTITUCIONAL DO AJUSTE FISCAL",
+      "subtitle": "Novas regras vinculam medidas de contenção de despesas à evolução do endividamento público.",
+      "facts": "O Congresso Nacional promulgou a Emenda Constitucional 143 em Brasília, em 11 de dezembro de 2026. Segundo a Agência Senado, quando a dívida crescer em proporção ao Produto Interno Bruto (PIB), a expansão real anual das despesas primárias federais deverá ficar abaixo de 1,8%. O relator na Câmara estima impacto fiscal de até R$ 1 trilhão ao longo de dez anos.",
+      "analysis": "A mudança cria mecanismos constitucionais de ajuste que podem afetar órgãos federais, beneficiários de incentivos tributários e a distribuição de recursos orçamentários. A previsibilidade das regras pode ajudar no planejamento fiscal, mas a execução exigirá acompanhamento dos indicadores de dívida.",
+      "counterpoint": "A projeção do relator não representa economia já realizada. O efeito dependerá da trajetória da dívida, das exceções legais e da implementação das medidas.",
+      "sources": [
+        {
+          "name": "Agência Senado — 11/12/2026",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"
+        },
+        {
+          "name": "Agência Brasil — 11/12/2026",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S CONGRESS ENACTS CONSTITUTIONAL FISCAL ADJUSTMENT AMENDMENT",
+        "subtitle": "New rules link spending restraint measures to changes in public indebtedness.",
+        "facts": "Brazil's National Congress enacted Constitutional Amendment 143 in Brasília on December 11, 2026. According to Senate News, when debt rises relative to gross domestic product (GDP), annual real growth in federal primary expenditure must remain below 1.8%. The lower-house rapporteur estimates a fiscal impact of up to R$1 trillion over ten years.",
+        "analysis": "The change establishes constitutional adjustment mechanisms that may affect federal agencies, recipients of tax incentives and budget allocations. Predictable rules may assist fiscal planning, but implementation will require monitoring debt indicators.",
+        "counterpoint": "The rapporteur's projection does not represent savings already achieved. The effect will depend on the debt trajectory, legal exceptions and implementation.",
+        "slug": "brazil-s-congress-enacts-constitutional-fiscal-adjustment-amendment-2026-12-11"
+      },
+      "es": {
+        "title": "EL CONGRESO DE BRASIL PROMULGA LA ENMIENDA CONSTITUCIONAL DE AJUSTE FISCAL",
+        "subtitle": "Las nuevas reglas vinculan las medidas de contención del gasto a la evolución del endeudamiento público.",
+        "facts": "El Congreso Nacional de Brasil promulgó la Enmienda Constitucional 143 en Brasilia el 11 de diciembre de 2026. Según la Agencia Senado, cuando la deuda aumente en proporción al producto interno bruto (PIB), el crecimiento real anual del gasto primario federal deberá mantenerse por debajo del 1,8%. El ponente de la Cámara estima un impacto fiscal de hasta un billón de reales en diez años.",
+        "analysis": "El cambio establece mecanismos constitucionales de ajuste que pueden afectar a organismos federales, beneficiarios de incentivos fiscales y asignaciones presupuestarias. La previsibilidad de las reglas puede facilitar la planificación fiscal, pero su aplicación requerirá vigilar los indicadores de deuda.",
+        "counterpoint": "La proyección del ponente no representa ahorros ya realizados. El efecto dependerá de la trayectoria de la deuda, las excepciones legales y la aplicación de las medidas.",
+        "slug": "el-congreso-de-brasil-promulga-la-enmienda-constitucional-de-ajuste-fiscal-2026-12-11"
+      }
+    },
+    {
       "id": "pgr-pede-adiamento-escala-5x2-2026-12-11",
       "date": "2026-12-11",
       "category": "JUSTIÇA",
