@@ -2,9 +2,47 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-12T23:00:41.000Z",
+  "updatedAt": "2026-12-13T01:03:02.460Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "pgr-pede-adiamento-escala-5x2-2026-12-11",
+      "date": "2026-12-11",
+      "category": "JUSTIÇA",
+      "title": "PGR PEDE AO STF ADIAMENTO DA PRIMEIRA ETAPA DA ESCALA 5X2",
+      "subtitle": "Parecer de Paulo Gonet questiona o prazo de adaptação das empresas, mas preserva a meta de 40 horas semanais em 2027.",
+      "facts": "O procurador-geral da República, Paulo Gonet, apresentou em 11 de dezembro parecer ao Supremo Tribunal Federal (STF) defendendo o adiamento da primeira fase da redução da jornada no Brasil. Segundo a Rádio Nacional, o prazo de 60 dias para adaptação foi considerado insuficiente. A transição prevista para 16 de dezembro reduz o teto semanal de 44 para 42 horas; o parecer mantém a redução definitiva para 40 horas em dezembro de 2027.",
+      "analysis": "A manifestação desloca o debate para a viabilidade da transição imediata. Empresas precisam reorganizar turnos e negociar condições coletivas, enquanto trabalhadores aguardam a segunda folga semanal remunerada. Uma decisão sobre o calendário pode afetar ambos os grupos.",
+      "counterpoint": "O parecer não suspende a mudança por si só. O governo defende a manutenção do calendário e o Supremo ainda precisa decidir as ações. A proposta também admite antecipação das novas condições por negociação coletiva.",
+      "sources": [
+        {
+          "name": "Rádio Nacional — 12/12/2026",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/parecer-de-gonet-defende-adiamento-do-inicio-da-escala-5x2"
+        },
+        {
+          "name": "UOL — 11/12/2026",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/pgr-defende-mais-tempo-para-a-implementacao-da-escala-5x2.ghtm"
+        },
+        {
+          "name": "VEJA — 12/12/2026",
+          "url": "https://veja.abril.com.br/politica/ministro-defende-que-stf-mantenha-implementacao-da-escala-5x2-apos-manifestacao-do-pgr/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S PROSECUTOR GENERAL SEEKS DELAY TO FIVE-DAY WORKWEEK TRANSITION",
+        "subtitle": "Paulo Gonet questions the adjustment period for businesses while preserving the 40-hour weekly target for 2027.",
+        "facts": "Brazilian Prosecutor General Paulo Gonet submitted an opinion to the Supreme Federal Court (STF) on December 11 seeking a delay to the first phase of shorter working hours in Brazil. According to Rádio Nacional, the 60-day adjustment period was deemed insufficient. The transition scheduled for December 16 lowers the weekly ceiling from 44 to 42 hours; the opinion preserves the final reduction to 40 hours in December 2027.",
+        "analysis": "The opinion shifts the debate toward the feasibility of immediate implementation. Businesses need to reorganize shifts and negotiate collective terms, while workers await a second paid weekly day off. A ruling on the timetable could affect both groups.",
+        "counterpoint": "The opinion does not itself suspend the change. The government supports the existing timetable and the court has yet to rule. The proposal also allows earlier implementation through collective bargaining."
+      },
+      "es": {
+        "title": "LA FISCALÍA GENERAL DE BRASIL PIDE APLAZAR LA PRIMERA FASE DE LA SEMANA LABORAL DE CINCO DÍAS",
+        "subtitle": "Paulo Gonet cuestiona el plazo de adaptación empresarial, pero mantiene la meta de 40 horas semanales para 2027.",
+        "facts": "El fiscal general de Brasil, Paulo Gonet, presentó el 11 de diciembre un dictamen ante el Supremo Tribunal Federal (STF) para aplazar la primera fase de la reducción de jornada en Brasil. Según Rádio Nacional, el plazo de adaptación de 60 días fue considerado insuficiente. La transición prevista para el 16 de diciembre reduce el límite semanal de 44 a 42 horas; el dictamen mantiene la reducción definitiva a 40 horas en diciembre de 2027.",
+        "analysis": "El dictamen centra el debate en la viabilidad de la aplicación inmediata. Las empresas necesitan reorganizar turnos y negociar condiciones colectivas, mientras los trabajadores esperan un segundo día de descanso semanal remunerado. Una decisión sobre el calendario puede afectar a ambos grupos.",
+        "counterpoint": "El dictamen no suspende por sí mismo la reforma. El Gobierno defiende el calendario vigente y el Supremo todavía debe resolver las acciones. La propuesta también permite adelantar las nuevas condiciones mediante negociación colectiva."
+      }
+    },
     {
       "id": "agu-defende-escala-5x2-stf-adi-8051-2026-12-12",
       "date": "2026-12-12",
