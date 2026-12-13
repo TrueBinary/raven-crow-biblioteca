@@ -217,6 +217,38 @@
       "firstSeen": "2026-12-12T11:02:16.622Z"
     },
     {
+      "id": "operacao-protetor-apreensao-guaira-2026-12-11",
+      "date": "2026-12-11",
+      "category": "SEGURANÇA",
+      "title": "POLÍCIAS APREENDEM 61,5 KG DE DROGA EM GUAÍRA",
+      "subtitle": "Ação conjunta no Paraná resulta em uma prisão e apreensão de veículo.",
+      "facts": "A Polícia Militar do Paraná e a Polícia Federal apreenderam 61,5 kg de skunk em Guaíra em 11 de dezembro. Segundo comunicado federal divulgado no dia 12, um homem foi preso e o valor estimado dos bens apreendidos chegou a R$ 271 mil.",
+      "analysis": "A cooperação entre forças estaduais e federais permite compartilhar recursos de fiscalização em municípios de fronteira. A apreensão retira uma carga do mercado ilegal e pode subsidiar investigações sobre redes de distribuição.",
+      "counterpoint": "A avaliação financeira é uma estimativa oficial, não uma perda líquida comprovada. A prisão não equivale a condenação, e uma apreensão isolada não demonstra redução sustentada do tráfico.",
+      "sources": [
+        {
+          "name": "Ministério da Justiça e Segurança Pública — 12/12/2026",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/operacao-protetor-apreende-61-5-kg-de-skunk-no-parana/"
+        }
+      ],
+      "en": {
+        "title": "POLICE SEIZE 61.5 KG OF DRUGS IN GUAÍRA",
+        "subtitle": "Joint operation in Paraná results in one arrest and a vehicle seizure.",
+        "facts": "Paraná Military Police and Brazil's Federal Police seized 61.5 kg of skunk cannabis in Guaíra on December 11. According to a federal statement released on December 12, one man was arrested and the seized assets were valued at an estimated R$271,000.",
+        "analysis": "Cooperation between state and federal forces enables shared enforcement resources in border municipalities. The seizure removes a shipment from the illegal market and may support investigations into distribution networks.",
+        "counterpoint": "The financial valuation is an official estimate, not a demonstrated net loss. An arrest is not a conviction, and a single seizure does not establish a sustained reduction in trafficking.",
+        "slug": "police-seize-61-5-kg-of-drugs-in-guaira-2026-12-11"
+      },
+      "es": {
+        "title": "LA POLICÍA INCAUTA 61,5 KG DE DROGA EN GUAÍRA",
+        "subtitle": "Una operación conjunta en Paraná termina con una detención y la incautación de un vehículo.",
+        "facts": "La Policía Militar de Paraná y la Policía Federal de Brasil incautaron 61,5 kg de cannabis skunk en Guaíra el 11 de diciembre. Según un comunicado federal publicado el día 12, un hombre fue detenido y los bienes incautados fueron valorados en unos 271.000 reales.",
+        "analysis": "La cooperación entre fuerzas estatales y federales permite compartir recursos de fiscalización en municipios fronterizos. La incautación retira un cargamento del mercado ilegal y puede contribuir a investigaciones sobre redes de distribución.",
+        "counterpoint": "La valoración económica es una estimación oficial, no una pérdida neta demostrada. Una detención no equivale a una condena y una incautación aislada no demuestra una reducción sostenida del tráfico.",
+        "slug": "la-policia-incauta-61-5-kg-de-droga-en-guaira-2026-12-11"
+      }
+    },
+    {
       "id": "congresso-promulga-emenda-ajuste-fiscal-143-2026-12-11",
       "date": "2026-12-11",
       "category": "ECONOMIA",
