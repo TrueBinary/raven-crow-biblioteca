@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "lula-adia-anuncio-ministros-apos-g20-2026-12-12",
+      "date": "2026-12-12",
+      "category": "POLÍTICA",
+      "title": "LULA ADIA ANÚNCIO DE MINISTROS PARA DEPOIS DO G20",
+      "subtitle": "Presidente pretende concluir a composição do próximo governo após a cúpula em Miami.",
+      "facts": "O presidente Luiz Inácio Lula da Silva informou em 12 de dezembro, em transmissão com o deputado André Janones, que divulgará novos ministros após retornar dos Estados Unidos. Segundo a Rádio Nacional, a reunião do Grupo dos Vinte (G20) ocorrerá em Miami nos dias 14 e 15 de dezembro. O presidente também prevê conversar com 15 a 20 dirigentes sindicais americanos.",
+      "analysis": "A definição da equipe ministerial está ligada à formação de uma coalizão capaz de aprovar propostas no Congresso. O adiamento prolonga a incerteza sobre a distribuição de responsabilidades entre os partidos e os futuros titulares das pastas.",
+      "counterpoint": "O anúncio de uma coalizão não garante apoio parlamentar em todas as votações. Os nomes ainda não divulgados e os encontros previstos devem ser tratados como planos, não como decisões consumadas.",
+      "sources": [
+        {
+          "name": "Rádio Nacional — 12/12/2026",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/lula-promete-anunciar-ministros-do-novo-governo-quando-voltar-do-g20"
+        },
+        {
+          "name": "Folha de S.Paulo — 12/12/2026",
+          "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-adia-anuncio-de-novos-ministros-e-diz-que-auxiliar-acusado-de-corrupcao-sera-afastado-imediatamente.shtml"
+        }
+      ],
+      "en": {
+        "title": "LULA POSTPONES MINISTERIAL ANNOUNCEMENT UNTIL AFTER G20",
+        "subtitle": "The president intends to complete the next government's cabinet after the Miami summit.",
+        "facts": "Brazilian President Luiz Inácio Lula da Silva said on December 12 during a broadcast with lawmaker André Janones that he would announce new ministers after returning from the United States. According to Rádio Nacional, the Group of Twenty (G20) meeting will take place in Miami on December 14 and 15. The president also expects to meet 15 to 20 American union leaders.",
+        "analysis": "Cabinet formation is linked to building a coalition capable of passing proposals in Congress. The delay prolongs uncertainty about the allocation of responsibilities among parties and future ministers.",
+        "counterpoint": "Announcing a coalition does not guarantee parliamentary support in every vote. Unannounced appointments and planned meetings should be treated as intentions rather than completed decisions.",
+        "slug": "lula-postpones-ministerial-announcement-until-after-g20-2026-12-12"
+      },
+      "es": {
+        "title": "LULA APLAZA EL ANUNCIO DE MINISTROS HASTA DESPUÉS DEL G20",
+        "subtitle": "El presidente pretende completar el gabinete del próximo gobierno tras la cumbre de Miami.",
+        "facts": "El presidente brasileño Luiz Inácio Lula da Silva informó el 12 de diciembre, durante una transmisión con el diputado André Janones, que anunciará nuevos ministros al regresar de Estados Unidos. Según Rádio Nacional, la reunión del Grupo de los Veinte (G20) se celebrará en Miami los días 14 y 15 de diciembre. El presidente también prevé reunirse con entre 15 y 20 dirigentes sindicales estadounidenses.",
+        "analysis": "La formación del gabinete está vinculada a la construcción de una coalición capaz de aprobar propuestas en el Congreso. El aplazamiento prolonga la incertidumbre sobre el reparto de responsabilidades entre partidos y futuros ministros.",
+        "counterpoint": "El anuncio de una coalición no garantiza apoyo parlamentario en todas las votaciones. Los nombramientos aún no divulgados y las reuniones previstas deben considerarse planes, no decisiones consumadas.",
+        "slug": "lula-aplaza-el-anuncio-de-ministros-hasta-despues-del-g20-2026-12-12"
+      }
+    },
+    {
       "id": "estatais-investimentos-balanco-mgi-2026-12-12",
       "date": "2026-12-12",
       "category": "ECONOMIA",
