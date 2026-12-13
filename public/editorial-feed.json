@@ -1386,6 +1386,38 @@
       "firstSeen": "2026-12-08T22:04:49.605Z"
     },
     {
+      "id": "inss-corregedoria-idecor-2026-12-07",
+      "date": "2026-12-07",
+      "category": "BRASIL",
+      "title": "CORREGEDORIA DO INSS SOBE DE FAIXA EM AVALIAÇÃO FEDERAL",
+      "subtitle": "Unidade passa ao segundo grupo de desempenho em avaliação de 213 entidades federais.",
+      "facts": "A Corregedoria-Geral do Instituto Nacional do Seguro Social (INSS) avançou para o segundo grupo de desempenho na avaliação federal divulgada em 7 de dezembro, segundo comunicado do instituto de 10 de dezembro. O segundo ciclo do Índice de Desempenho e Execução da Atividade Correcional (IDECOR) abrangeu 213 entidades federais. A faixa atual corresponde a notas de 7 a 8,9, ante a faixa de 5 a 6,9 em 2025.",
+      "analysis": "A evolução indica melhora nos indicadores usados para avaliar a gestão de apurações administrativas. Servidores e cidadãos podem se beneficiar de procedimentos mais eficientes e transparentes.",
+      "counterpoint": "A classificação por grupos não significa segundo lugar individual nem comprova a resolução de todos os casos. A avaliação precisa ser complementada por dados sobre prazos e resultados das apurações.",
+      "sources": [
+        {
+          "name": "Instituto Nacional do Seguro Social",
+          "url": "https://www.gov.br/inss/pt-br/assuntos/corregedoria-do-inss-recebe-a-segunda-melhor-classificacao-no-idecor-2026/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S SOCIAL SECURITY INTERNAL AFFAIRS UNIT MOVES UP IN FEDERAL ASSESSMENT",
+        "subtitle": "The unit enters the second performance tier in an assessment covering 213 federal entities.",
+        "facts": "The internal affairs unit of Brazil's National Social Security Institute (INSS) moved into the second performance tier in a federal assessment released on December 7, according to a December 10 statement from the institute. The second cycle of the disciplinary activity performance and execution index (IDECOR) covered 213 federal entities. The current tier corresponds to scores from 7 to 8.9, compared with 5 to 6.9 in 2025.",
+        "analysis": "The improvement indicates progress in the indicators used to assess administrative investigations. Public employees and citizens may benefit from more efficient and transparent procedures.",
+        "counterpoint": "A tier classification does not mean second place individually or prove that all cases have been resolved. Data on investigation timelines and outcomes are also needed.",
+        "slug": "brazil-s-social-security-internal-affairs-unit-moves-up-in-federal-assessment-2026-12-07"
+      },
+      "es": {
+        "title": "LA UNIDAD DISCIPLINARIA DEL INSS BRASILEÑO SUBE DE NIVEL EN EVALUACIÓN FEDERAL",
+        "subtitle": "La unidad entra en el segundo grupo de desempeño de una evaluación de 213 entidades federales.",
+        "facts": "La unidad disciplinaria del Instituto Nacional del Seguro Social (INSS) de Brasil pasó al segundo grupo de desempeño en una evaluación federal divulgada el 7 de diciembre, según un comunicado del instituto del día 10. El segundo ciclo del índice de desempeño y ejecución de la actividad disciplinaria (IDECOR) abarcó 213 entidades federales. El grupo actual corresponde a notas de 7 a 8,9, frente al intervalo de 5 a 6,9 en 2025.",
+        "analysis": "La mejora indica avances en los indicadores utilizados para evaluar las investigaciones administrativas. Los empleados públicos y los ciudadanos pueden beneficiarse de procedimientos más eficientes y transparentes.",
+        "counterpoint": "La clasificación por grupos no significa un segundo puesto individual ni demuestra que todos los casos estén resueltos. También se necesitan datos sobre los plazos y resultados de las investigaciones.",
+        "slug": "la-unidad-disciplinaria-del-inss-brasileno-sube-de-nivel-en-evaluacion-federal-2026-12-07"
+      }
+    },
+    {
       "id": "tupancireta-saque-calamidade-fgts-2026-12-07",
       "date": "2026-12-07",
       "category": "ECONOMIA",
