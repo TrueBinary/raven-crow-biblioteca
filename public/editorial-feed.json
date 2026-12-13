@@ -526,6 +526,38 @@
       "firstSeen": "2026-12-11T23:57:19.562Z"
     },
     {
+      "id": "mcti-rede-pesquisa-igualdade-racial-2026-12-10",
+      "date": "2026-12-10",
+      "category": "CIÊNCIA",
+      "title": "GOVERNO DESTINA R$ 15 MILHÕES A PESQUISAS SOBRE IGUALDADE RACIAL",
+      "subtitle": "Rede científica reunirá instituições para subsidiar políticas públicas de combate à discriminação.",
+      "facts": "O Ministério da Ciência, Tecnologia e Inovação anunciou a destinação de R$ 15 milhões para uma rede de pesquisa sobre igualdade racial. A ministra Luciana Santos assinou o termo da iniciativa em Brasília, em 10 de dezembro, durante a 8ª plenária do Conselho de Desenvolvimento Econômico Social Sustentável, segundo comunicado oficial de 11 de dezembro. O financiamento virá do Fundo Nacional de Desenvolvimento Científico e Tecnológico, por meio do Conselho Nacional de Desenvolvimento Científico e Tecnológico, em parceria com o Ministério da Igualdade Racial.",
+      "analysis": "A rede pode aproximar universidades e órgãos públicos, permitindo avaliar políticas com dados e métodos científicos. Pesquisadores e gestores públicos são diretamente afetados pela iniciativa.",
+      "counterpoint": "O anúncio não demonstra que os recursos já foram desembolsados nem que as pesquisas produzirão resultados efetivos. Critérios transparentes de seleção, avaliação e divulgação serão importantes para aferir o impacto.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/governo-federal-destina-r-15-milhoes-para-pesquisas-sobre-igualdade-racial/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ALLOCATES R$15 MILLION TO RACIAL EQUALITY RESEARCH",
+        "subtitle": "A scientific network will bring institutions together to inform public policies against discrimination.",
+        "facts": "Brazil's Ministry of Science, Technology and Innovation announced R$15 million in funding for a racial equality research network. Minister Luciana Santos signed the initiative's agreement in Brasília on December 10 during the eighth plenary session of the Council for Sustainable Economic and Social Development, according to an official statement issued December 11. Funding will come from the National Fund for Scientific and Technological Development through the National Council for Scientific and Technological Development, in partnership with the Ministry of Racial Equality.",
+        "analysis": "The network could bring universities and public agencies closer together, enabling policy evaluation using scientific data and methods. Researchers and public administrators are directly affected.",
+        "counterpoint": "The announcement does not establish that funds have already been disbursed or that research will deliver effective results. Transparent selection, evaluation and disclosure criteria will be important to assess impact.",
+        "slug": "brazil-allocates-r-15-million-to-racial-equality-research-2026-12-10"
+      },
+      "es": {
+        "title": "BRASIL DESTINA 15 MILLONES DE REALES A INVESTIGACIONES SOBRE IGUALDAD RACIAL",
+        "subtitle": "Una red científica reunirá instituciones para orientar políticas públicas contra la discriminación.",
+        "facts": "El Ministerio de Ciencia, Tecnología e Innovación de Brasil anunció 15 millones de reales para una red de investigación sobre igualdad racial. La ministra Luciana Santos firmó el acuerdo de la iniciativa en Brasilia el 10 de diciembre, durante la octava sesión plenaria del Consejo de Desarrollo Económico Social Sostenible, según un comunicado oficial del 11 de diciembre. Los fondos procederán del Fondo Nacional de Desarrollo Científico y Tecnológico, a través del Consejo Nacional de Desarrollo Científico y Tecnológico, en colaboración con el Ministerio de Igualdad Racial.",
+        "analysis": "La red podría acercar universidades y organismos públicos para evaluar políticas mediante datos y métodos científicos. Investigadores y gestores públicos se ven directamente afectados.",
+        "counterpoint": "El anuncio no demuestra que los fondos ya se hayan desembolsado ni que las investigaciones produzcan resultados efectivos. Los criterios transparentes de selección, evaluación y divulgación serán importantes para medir el impacto.",
+        "slug": "brasil-destina-15-millones-de-reales-a-investigaciones-sobre-igualdad-racial-2026-12-10"
+      }
+    },
+    {
       "id": "museu-historico-nacional-protecao-reforcada-unesco-2026-12-10",
       "date": "2026-12-10",
       "category": "CULTURA",
