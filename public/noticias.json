@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-13T22:03:06.000Z",
+  "updatedAt": "2026-12-13T23:03:20.228Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "carreta-digital-balanco-25-mil-estudantes-2026-12-11",
+      "date": "2026-12-11",
+      "category": "EDUCAÇÃO",
+      "title": "CARRETA DIGITAL ALCANÇA MAIS DE 25 MIL ESTUDANTES",
+      "subtitle": "Balanço do Ministério das Comunicações aponta formação tecnológica gratuita em 145 escolas de 34 municípios.",
+      "facts": "O Ministério das Comunicações divulgou em 11 de dezembro um balanço nacional da Carreta Digital, iniciativa de formação gratuita em tecnologia. Segundo a pasta, o programa alcançou mais de 25 mil estudantes em 145 escolas de 34 municípios.",
+      "analysis": "A oferta itinerante pode ampliar o acesso à formação tecnológica em localidades com infraestrutura educacional limitada. A continuidade das atividades e o acesso a equipamentos após os cursos são importantes para consolidar o aprendizado.",
+      "counterpoint": "O balanço oficial mede o alcance da iniciativa, mas não permite concluir que os participantes obtiveram emprego ou melhoraram seu desempenho escolar.",
+      "sources": [
+        {
+          "name": "Ministério das Comunicações — notícias de 11/12/2026",
+          "url": "https://www.gov.br/mcom/pt-br/noticias?b_start%3Aint=330"
+        }
+      ],
+      "en": {
+        "title": "MOBILE DIGITAL TRAINING PROGRAM REACHES OVER 25,000 STUDENTS",
+        "subtitle": "Brazil's Communications Ministry reports free technology training across 145 schools in 34 municipalities.",
+        "facts": "Brazil's Ministry of Communications released a nationwide report on December 11 about Carreta Digital, a free technology training initiative. According to the ministry, the program reached more than 25,000 students across 145 schools in 34 municipalities.",
+        "analysis": "Mobile training may expand access to technology education in areas with limited educational infrastructure. Continued activities and access to equipment after courses are important for consolidating learning.",
+        "counterpoint": "The official report measures the initiative's reach but does not establish that participants found jobs or improved their academic performance."
+      },
+      "es": {
+        "title": "PROGRAMA ITINERANTE DE FORMACIÓN DIGITAL ALCANZA A MÁS DE 25 MIL ESTUDIANTES",
+        "subtitle": "El Ministerio de Comunicaciones de Brasil informa sobre capacitación tecnológica gratuita en 145 escuelas de 34 municipios.",
+        "facts": "El Ministerio de Comunicaciones de Brasil divulgó el 11 de diciembre un balance nacional de Carreta Digital, una iniciativa de formación gratuita en tecnología. Según el ministerio, el programa alcanzó a más de 25 mil estudiantes en 145 escuelas de 34 municipios.",
+        "analysis": "La formación itinerante puede ampliar el acceso a la educación tecnológica en localidades con infraestructura educativa limitada. La continuidad de las actividades y el acceso a equipos después de los cursos son importantes para consolidar el aprendizaje.",
+        "counterpoint": "El balance oficial mide el alcance de la iniciativa, pero no permite concluir que los participantes consiguieron empleo o mejoraron su rendimiento escolar."
+      }
+    },
     {
       "id": "mte-qualificacao-130-domesticas-santo-andre-2026-12-11",
       "date": "2026-12-11",
