@@ -2,9 +2,47 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-13T01:03:02.460Z",
+  "updatedAt": "2026-12-13T02:59:34.237Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "museu-historico-nacional-protecao-reforcada-unesco-2026-12-10",
+      "date": "2026-12-10",
+      "category": "CULTURA",
+      "title": "MUSEU HISTÓRICO NACIONAL RECEBE PROTEÇÃO REFORÇADA DA UNESCO",
+      "subtitle": "Reconhecimento internacional amplia a proteção jurídica do patrimônio cultural do Rio de Janeiro em conflitos armados.",
+      "facts": "O Museu Histórico Nacional, no Rio de Janeiro, foi inscrito na lista de proteção reforçada da Organização das Nações Unidas para a Educação, a Ciência e a Cultura (Unesco) em 10 de dezembro, em Paris. O Instituto Brasileiro de Museus confirmou a decisão em 11 de dezembro, após a 21ª reunião do comitê responsável. Segundo o museu, seu acervo reúne mais de 300 mil itens e seu conjunto arquitetônico tem cerca de 400 anos.",
+      "analysis": "A inscrição fortalece as obrigações internacionais de salvaguarda do patrimônio e favorece a cooperação técnica para sua conservação. Pesquisadores, visitantes e profissionais do museu se beneficiam da continuidade das atividades de preservação. Dois outros bens brasileiros já integram a lista desde 2025.",
+      "counterpoint": "A proteção jurídica não elimina o risco de danos físicos nem substitui investimentos em conservação e planos de emergência. O reconhecimento não significa que exista financiamento novo automaticamente aprovado.",
+      "sources": [
+        {
+          "name": "Instituto Brasileiro de Museus — 11/12/2026",
+          "url": "https://www.gov.br/museus/pt-br/assuntos/noticias/inscricao-do-museu-historico-nacional-na-lista-de-protecao-reforcada-da-convencao-para-a-protecao-de-bens-culturais-em-situacao-de-conflito-armado/"
+        },
+        {
+          "name": "Museu Histórico Nacional — 11/12/2026",
+          "url": "https://mhn.museus.gov.br/museu-historico-nacional-recebe-o-escudo-azul/"
+        },
+        {
+          "name": "Unesco — emblemas de proteção",
+          "url": "https://www.unesco.org/en/heritage-armed-conflicts/emblem"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S NATIONAL HISTORICAL MUSEUM RECEIVES UNESCO ENHANCED PROTECTION",
+        "subtitle": "International recognition strengthens legal safeguards for Rio de Janeiro's cultural heritage during armed conflicts.",
+        "facts": "The National Historical Museum in Rio de Janeiro was added to the enhanced protection list of the United Nations Educational, Scientific and Cultural Organization (UNESCO) on December 10 in Paris. The Brazilian Institute of Museums confirmed the decision on December 11, following the committee's 21st meeting. According to the museum, its collection contains more than 300,000 items and its architectural complex is approximately 400 years old.",
+        "analysis": "The listing strengthens international heritage protection obligations and encourages technical cooperation for conservation. Researchers, visitors and museum professionals benefit from continued preservation work. Two other Brazilian cultural properties have been on the list since 2025.",
+        "counterpoint": "Legal protection does not eliminate physical damage risks or replace conservation investment and emergency plans. Recognition does not mean that new funding has automatically been approved."
+      },
+      "es": {
+        "title": "EL MUSEO HISTÓRICO NACIONAL DE BRASIL RECIBE PROTECCIÓN REFORZADA DE LA UNESCO",
+        "subtitle": "El reconocimiento internacional amplía la protección jurídica del patrimonio cultural de Río de Janeiro durante conflictos armados.",
+        "facts": "El Museo Histórico Nacional de Río de Janeiro fue inscrito en la lista de protección reforzada de la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura (UNESCO) el 10 de diciembre en París. El Instituto Brasileño de Museos confirmó la decisión el 11 de diciembre, tras la 21ª reunión del comité responsable. Según el museo, su colección reúne más de 300.000 piezas y su conjunto arquitectónico tiene unos 400 años.",
+        "analysis": "La inscripción refuerza las obligaciones internacionales de salvaguardia del patrimonio y favorece la cooperación técnica para su conservación. Investigadores, visitantes y profesionales del museo se benefician de la continuidad de las labores de preservación. Otros dos bienes culturales brasileños integran la lista desde 2025.",
+        "counterpoint": "La protección jurídica no elimina el riesgo de daños físicos ni sustituye las inversiones en conservación y los planes de emergencia. El reconocimiento no implica la aprobación automática de nuevos fondos."
+      }
+    },
     {
       "id": "pgr-pede-adiamento-escala-5x2-2026-12-11",
       "date": "2026-12-11",
