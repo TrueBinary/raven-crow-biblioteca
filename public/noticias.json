@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-14T16:01:46.000Z",
+  "updatedAt": "2026-12-14T17:57:03.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "luz-para-todos-sete-contratos-2026-12-11",
+      "date": "2026-12-11",
+      "category": "BRASIL",
+      "title": "LUZ PARA TODOS FIRMA CONTRATOS DE R$ 315,8 MILHÕES",
+      "subtitle": "Sete contratos preveem levar eletricidade a cerca de 8,6 mil famílias em seis estados.",
+      "facts": "O Ministério de Minas e Energia e a Empresa Brasileira de Participações em Energia Nuclear e Binacional (ENBPar) assinaram em 11 de dezembro de 2026 sete contratos do Luz para Todos no Brasil. Segundo o ministério, o investimento previsto é de R$ 315,8 milhões, destinado a aproximadamente 8,6 mil famílias em seis estados. O Acre concentra 3.872 ligações previstas. Outros acordos abrangem nove estados.",
+      "analysis": "A eletrificação pode melhorar a conservação de alimentos, o estudo doméstico e a produtividade rural. O custo e a manutenção das instalações em áreas isoladas serão fatores importantes para a continuidade do serviço.",
+      "counterpoint": "A assinatura dos contratos não significa que as ligações já estejam funcionando. A execução das obras e a qualidade do fornecimento precisam ser acompanhadas.",
+      "sources": [
+        {
+          "name": "Ministério de Minas e Energia — 11/12/2026",
+          "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/mme-firma-sete-novos-contratos-e-formaliza-aditivos-no-luz-para-todos-para-atender-cerca-de-80-mil-familias-em-15-estados/"
+        },
+        {
+          "name": "Secretaria de Comunicação Social — 14/12/2026",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/luz-para-todos-novo-investimento-leva-energia-eletrica-para-mais-de-8-mil-familias-de-regioes-remotas"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S LUZ PARA TODOS SIGNS BRL 315.8 MILLION IN CONTRACTS",
+        "subtitle": "Seven contracts aim to bring electricity to about 8,600 households across six states.",
+        "facts": "Brazil's Ministry of Mines and Energy and the Brazilian Nuclear and Binational Energy Holdings Company (ENBPar) signed seven Luz para Todos contracts in Brazil on December 11, 2026. The ministry reports planned investment of BRL 315.8 million for about 8,600 households across six states. Acre accounts for 3,872 planned connections. Other agreements cover nine states.",
+        "analysis": "Electrification could improve food preservation, home study and rural productivity. Installation costs and maintenance in isolated areas will be important for continuity of service.",
+        "counterpoint": "Signing contracts does not mean connections are already operational. Construction progress and supply quality need monitoring."
+      },
+      "es": {
+        "title": "LUZ PARA TODOS FIRMA CONTRATOS POR 315,8 MILLONES DE REALES",
+        "subtitle": "Siete contratos prevén llevar electricidad a unas 8.600 familias de seis estados.",
+        "facts": "El Ministerio de Minas y Energía de Brasil y la Empresa Brasileña de Participaciones en Energía Nuclear y Binacional (ENBPar) firmaron siete contratos de Luz para Todos en Brasil el 11 de diciembre de 2026. Según el ministerio, la inversión prevista es de 315,8 millones de reales para unas 8.600 familias de seis estados. Acre concentra 3.872 conexiones previstas. Otros acuerdos abarcan nueve estados.",
+        "analysis": "La electrificación puede mejorar la conservación de alimentos, el estudio en casa y la productividad rural. Los costes de instalación y mantenimiento en zonas aisladas serán importantes para la continuidad del servicio.",
+        "counterpoint": "La firma de los contratos no significa que las conexiones ya estén operativas. Es necesario supervisar las obras y la calidad del suministro."
+      }
+    },
     {
       "id": "holambra-selo-onu-turismo-2026-12-10",
       "date": "2026-12-10",
