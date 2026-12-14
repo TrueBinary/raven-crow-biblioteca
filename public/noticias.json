@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-14T06:03:15.755Z",
+  "updatedAt": "2026-12-14T06:56:43.941Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "lei-15579-prescricao-reparacao-civil-2026-12-10",
+      "date": "2026-12-10",
+      "category": "JUSTIÇA",
+      "title": "BRASIL FIXA PRAZO DE 20 ANOS PARA REPARAÇÃO CIVIL DE VÍTIMAS DE CRIMES SEXUAIS NA INFÂNCIA",
+      "subtitle": "Lei estabelece contagem do prazo prescricional a partir dos 18 anos da vítima.",
+      "facts": "A Lei 15.579, sancionada em Brasília em 9 de dezembro de 2026 e publicada no Diário Oficial da União em 10 de dezembro, altera o Código Civil brasileiro. A norma fixa em 20 anos o prazo para pretensões de reparação civil de vítimas de crimes contra a dignidade sexual cometidos na infância ou adolescência, contado a partir dos 18 anos da vítima. A lei entrou em vigor na data da publicação.",
+      "analysis": "A mudança amplia a previsibilidade jurídica para vítimas que precisam de tempo para buscar reparação. Também exige atenção de advogados e instituições de assistência jurídica ao novo marco temporal.",
+      "counterpoint": "A norma trata de reparação civil, não de prescrição penal. A aplicação a situações anteriores e a comprovação dos requisitos de responsabilidade civil dependem da análise jurídica de cada caso.",
+      "sources": [
+        {
+          "name": "Presidência da República — Lei 15.579, publicada em 10/12/2026",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15579.htm"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL SETS 20-YEAR LIMITATION PERIOD FOR CIVIL COMPENSATION FOR CHILDHOOD SEXUAL CRIMES",
+        "subtitle": "The law starts the limitation period when the victim turns 18.",
+        "facts": "Law 15,579, signed in Brasília on December 9, 2026, and published in the federal official gazette on December 10, amends Brazil's Civil Code. It sets a 20-year limitation period for civil compensation claims by victims of sexual offenses committed during childhood or adolescence, starting when the victim turns 18. The law took effect upon publication.",
+        "analysis": "The change provides greater legal certainty for victims who need time to seek compensation. Lawyers and legal aid institutions must also account for the new time limit.",
+        "counterpoint": "The law concerns civil compensation, not criminal limitation periods. Its application to earlier cases and proof of civil liability depend on individual legal assessment."
+      },
+      "es": {
+        "title": "BRASIL FIJA UN PLAZO DE 20 AÑOS PARA LA REPARACIÓN CIVIL DE VÍCTIMAS DE DELITOS SEXUALES EN LA INFANCIA",
+        "subtitle": "La ley establece que el plazo de prescripción comienza cuando la víctima cumple 18 años.",
+        "facts": "La Ley 15.579, sancionada en Brasilia el 9 de diciembre de 2026 y publicada en el diario oficial federal el 10 de diciembre, modifica el Código Civil brasileño. Fija un plazo de 20 años para reclamar reparación civil por delitos contra la dignidad sexual cometidos durante la infancia o adolescencia, contado desde que la víctima cumple 18 años. La ley entró en vigor al publicarse.",
+        "analysis": "El cambio ofrece mayor seguridad jurídica a las víctimas que necesitan tiempo para reclamar reparación. Los abogados y las instituciones de asistencia jurídica deberán tener en cuenta el nuevo plazo.",
+        "counterpoint": "La norma se refiere a la reparación civil, no a la prescripción penal. Su aplicación a casos anteriores y la acreditación de la responsabilidad civil dependen del análisis jurídico individual."
+      }
+    },
     {
       "id": "decreto-13201-governanca-dados-federais-2026-12-10",
       "date": "2026-12-10",
