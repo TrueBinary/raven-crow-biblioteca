@@ -975,6 +975,38 @@
       "firstSeen": "2026-12-10T21:05:24.450Z"
     },
     {
+      "id": "ctpp-nr18-nr38-seguranca-trabalho-2026-12-09",
+      "date": "2026-12-09",
+      "category": "BRASIL",
+      "title": "COMISSÃO APROVA MUDANÇAS NAS NORMAS DE SEGURANÇA DO TRABALHO",
+      "subtitle": "Revisões atingem a construção civil e a limpeza urbana; prazo para cabines de máquinas ganha seis meses.",
+      "facts": "A Comissão Tripartite Paritária Permanente (CTPP) aprovou mudanças nas Normas Regulamentadoras (NRs) 18 e 38 em Brasília, em 9 de dezembro. Segundo o Ministério do Trabalho e Emprego, em comunicado de 11 de dezembro, a comissão também aprovou uma extensão de seis meses para a exigência de cabines em quatro tipos de máquinas de obras pesadas. As revisões incluem proteção dos pés na limpeza urbana e requisitos para argamassadeiras na construção.",
+      "analysis": "Empregadores dos setores afetados precisarão acompanhar as novas especificações para planejar compras, treinamento e adequações. A extensão do prazo permite avaliar soluções técnicas para as máquinas.",
+      "counterpoint": "A aprovação pela comissão não equivale à entrada em vigor das alterações. Os textos ainda passarão por procedimentos administrativos e publicação oficial; o adiamento também não elimina os riscos ocupacionais existentes.",
+      "sources": [
+        {
+          "name": "Ministério do Trabalho e Emprego — 11/12/2026",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/ctpp-aprova-mudancas-em-normas-de-seguranca-e-saude-no-trabalho/"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN COMMISSION APPROVES WORKPLACE SAFETY CHANGES",
+        "subtitle": "Revisions affect construction and urban cleaning; machinery cabin requirements receive a six-month extension.",
+        "facts": "Brazil's Permanent Tripartite Joint Commission (CTPP) approved changes to Regulatory Standards (NRs) 18 and 38 in Brasília on December 9. According to a December 11 statement from the Ministry of Labor and Employment, the commission also approved a six-month extension for cabin requirements on four types of heavy construction machinery. The revisions cover foot protection in urban cleaning and requirements for mortar mixers in construction.",
+        "analysis": "Employers in affected sectors will need to monitor the new specifications to plan purchases, training and adjustments. The extension allows technical solutions for machinery to be assessed.",
+        "counterpoint": "Commission approval does not mean the changes are in force. The texts still require administrative processing and official publication; the delay also does not eliminate existing occupational risks.",
+        "slug": "brazilian-commission-approves-workplace-safety-changes-2026-12-09"
+      },
+      "es": {
+        "title": "COMISIÓN BRASILEÑA APRUEBA CAMBIOS EN LA SEGURIDAD LABORAL",
+        "subtitle": "Las revisiones afectan a la construcción y la limpieza urbana; el plazo para cabinas de maquinaria se amplía seis meses.",
+        "facts": "La Comisión Tripartita Paritaria Permanente (CTPP) de Brasil aprobó cambios en las Normas Reglamentarias (NR) 18 y 38 en Brasilia el 9 de diciembre. Según un comunicado del Ministerio de Trabajo y Empleo del 11 de diciembre, también aprobó una prórroga de seis meses para exigir cabinas en cuatro tipos de maquinaria de obras pesadas. Las revisiones incluyen protección de los pies en la limpieza urbana y requisitos para mezcladoras de mortero en la construcción.",
+        "analysis": "Los empleadores de los sectores afectados deberán seguir las nuevas especificaciones para planificar compras, capacitación y adecuaciones. La prórroga permite evaluar soluciones técnicas para la maquinaria.",
+        "counterpoint": "La aprobación de la comisión no implica la entrada en vigor de los cambios. Los textos aún requieren trámites administrativos y publicación oficial; la prórroga tampoco elimina los riesgos laborales existentes.",
+        "slug": "comision-brasilena-aprueba-cambios-en-la-seguridad-laboral-2026-12-09"
+      }
+    },
+    {
       "id": "anpd-guia-afericao-idade-prazo-marco-2027-2026-12-09",
       "date": "2026-12-09",
       "category": "TECNOLOGIA",
