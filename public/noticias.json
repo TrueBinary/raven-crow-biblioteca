@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-14T11:05:36.226Z",
+  "updatedAt": "2026-12-14T14:05:56.115Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "receita-federal-apis-cbs-darf-2026-12-11",
+      "date": "2026-12-11",
+      "category": "ECONOMIA",
+      "title": "RECEITA FEDERAL LIBERA NOVAS INTEGRAÇÕES PARA PAGAMENTO DA CBS",
+      "subtitle": "Ferramentas permitem consultar informações tributárias e emitir guias de recolhimento por sistemas integrados.",
+      "facts": "A Receita Federal anunciou em 11 de dezembro de 2026, no Brasil, a disponibilização de novas interfaces de programação de aplicações (APIs) para a apuração da Contribuição de Bens e Serviços (CBS). O comunicado relaciona seis funcionalidades, incluindo duas novas modalidades de emissão do Documento de Arrecadação de Receitas Federais (DARF): pagamento pelo contribuinte e recolhimento pelo adquirente. As integrações abrangem os ambientes restrito e beta.",
+      "analysis": "Empresas e fornecedores de software contábil podem integrar consultas e emissão de guias aos seus sistemas, reduzindo etapas manuais. A atualização também exige atenção dos desenvolvedores às mudanças no formato dos dados enviados para gerar documentos de arrecadação.",
+      "counterpoint": "A disponibilização em ambientes de teste e beta não comprova funcionamento definitivo em produção. Empresas precisam validar suas integrações e acompanhar a documentação técnica antes de depender das ferramentas em rotinas fiscais.",
+      "sources": [
+        {
+          "name": "Receita Federal — 11/12/2026",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs/"
+        },
+        {
+          "name": "Ministério da Fazenda — 11/12/2026",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-libera-novas-apis-para-consulta-de-dados-e-emissao-de-darf-relativas-a-apuracao-da-cbs"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S TAX AUTHORITY RELEASES NEW CBS PAYMENT INTEGRATIONS",
+        "subtitle": "The tools enable tax data queries and payment document generation through integrated systems.",
+        "facts": "Brazil's Federal Revenue Service announced on December 11, 2026, new application programming interfaces (APIs) for assessing the Contribution on Goods and Services (CBS). The announcement lists six functions, including two new ways to generate federal tax payment documents (DARF): payment by taxpayers and remittance by purchasers. The integrations cover restricted and beta environments.",
+        "analysis": "Businesses and accounting software providers can integrate queries and payment document generation into their systems, reducing manual steps. Developers must also account for changes to the data format used to generate payment documents.",
+        "counterpoint": "Availability in test and beta environments does not establish definitive production readiness. Businesses must validate their integrations and follow technical documentation before relying on the tools for tax operations."
+      },
+      "es": {
+        "title": "LA AUTORIDAD TRIBUTARIA DE BRASIL LIBERA NUEVAS INTEGRACIONES PARA EL PAGO DE LA CBS",
+        "subtitle": "Las herramientas permiten consultar datos fiscales y generar documentos de pago mediante sistemas integrados.",
+        "facts": "La Receita Federal de Brasil anunció el 11 de diciembre de 2026 nuevas interfaces de programación de aplicaciones (API) para calcular la Contribución sobre Bienes y Servicios (CBS). El comunicado enumera seis funciones, incluidas dos nuevas modalidades de emisión del documento federal de recaudación (DARF): pago por el contribuyente y recaudación por el adquirente. Las integraciones abarcan entornos restringidos y beta.",
+        "analysis": "Las empresas y proveedores de software contable pueden integrar consultas y emisión de documentos en sus sistemas, reduciendo tareas manuales. Los desarrolladores también deben considerar los cambios en el formato de datos utilizado para generar documentos de pago.",
+        "counterpoint": "La disponibilidad en entornos de prueba y beta no demuestra que las herramientas estén listas para la producción definitiva. Las empresas deben validar sus integraciones y seguir la documentación técnica antes de depender de ellas en sus operaciones fiscales."
+      }
+    },
     {
       "id": "contrata-brasil-cadastro-mei-whatsapp-2026-12-10",
       "date": "2026-12-10",
