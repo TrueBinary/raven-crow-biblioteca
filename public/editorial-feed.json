@@ -718,6 +718,38 @@
       "firstSeen": "2026-12-11T23:57:19.562Z"
     },
     {
+      "id": "decreto-13201-governanca-dados-federais-2026-12-10",
+      "date": "2026-12-10",
+      "category": "TECNOLOGIA",
+      "title": "BRASIL INSTITUI POLÍTICA FEDERAL DE GOVERNANÇA DE DADOS",
+      "subtitle": "Decreto estabelece regras de integração de dados e exige três instrumentos de planejamento dos órgãos federais.",
+      "facts": "O governo federal instituiu em Brasília a política de governança de dados por meio do Decreto 13.201, assinado em 9 de dezembro e publicado em 10 de dezembro de 2026. O artigo 25 exige pelo menos três instrumentos de gestão: política interna, estratégia e plano de implementação, com divulgação nos sites oficiais. O artigo 54 revoga seis dispositivos ou atos normativos anteriores, incluindo o Decreto 10.046 de 2019.",
+      "analysis": "A padronização pode facilitar a integração entre serviços públicos e reduzir solicitações repetidas de informações aos cidadãos. A divulgação dos planos permite acompanhar responsabilidades e prazos.",
+      "counterpoint": "A publicação da norma não comprova que os sistemas já estejam integrados. A execução depende de recursos, segurança da informação e respeito às regras de proteção de dados pessoais.",
+      "sources": [
+        {
+          "name": "Presidência da República — Decreto 13.201, publicado em 10/12/2026",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13201.htm"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ESTABLISHES FEDERAL DATA GOVERNANCE POLICY",
+        "subtitle": "The decree sets data integration rules and requires three planning instruments from federal agencies.",
+        "facts": "Brazil's federal government established a data governance policy in Brasília through Decree 13,201, signed on December 9 and published on December 10, 2026. Article 25 requires at least three management instruments: an internal policy, a strategy and an implementation plan, to be disclosed on official websites. Article 54 repeals six previous provisions or regulatory acts, including Decree 10,046 of 2019.",
+        "analysis": "Standardization may facilitate integration between public services and reduce repeated requests for information from citizens. Publishing plans allows responsibilities and deadlines to be monitored.",
+        "counterpoint": "Publication of the decree does not establish that systems are already integrated. Implementation depends on resources, information security and compliance with personal data protection rules.",
+        "slug": "brazil-establishes-federal-data-governance-policy-2026-12-10"
+      },
+      "es": {
+        "title": "BRASIL ESTABLECE UNA POLÍTICA FEDERAL DE GOBERNANZA DE DATOS",
+        "subtitle": "El decreto establece reglas de integración de datos y exige tres instrumentos de planificación a los organismos federales.",
+        "facts": "El Gobierno federal brasileño estableció en Brasilia una política de gobernanza de datos mediante el Decreto 13.201, firmado el 9 de diciembre y publicado el 10 de diciembre de 2026. El artículo 25 exige al menos tres instrumentos de gestión: política interna, estrategia y plan de implementación, que deberán divulgarse en sitios oficiales. El artículo 54 deroga seis disposiciones o actos normativos anteriores, incluido el Decreto 10.046 de 2019.",
+        "analysis": "La normalización puede facilitar la integración de servicios públicos y reducir las solicitudes repetidas de información a los ciudadanos. La publicación de los planes permite supervisar responsabilidades y plazos.",
+        "counterpoint": "La publicación de la norma no demuestra que los sistemas ya estén integrados. Su ejecución depende de recursos, seguridad de la información y cumplimiento de las normas de protección de datos personales.",
+        "slug": "brasil-establece-una-politica-federal-de-gobernanza-de-datos-2026-12-10"
+      }
+    },
+    {
       "id": "brasil-saudavel-saude-prisional-2026-12-10",
       "date": "2026-12-10",
       "category": "SAÚDE",
