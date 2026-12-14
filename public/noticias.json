@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-14T03:01:47.701Z",
+  "updatedAt": "2026-12-14T03:59:15.070Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-saudavel-saude-prisional-2026-12-10",
+      "date": "2026-12-10",
+      "category": "SAÚDE",
+      "title": "BRASIL APROVA R$ 6,7 MILHÕES PARA SAÚDE PRISIONAL",
+      "subtitle": "Projeto prevê telemedicina e triagem com inteligência artificial em unidades penais entre 2027 e 2029.",
+      "facts": "O Ministério da Saúde divulgou em 10 de dezembro a aprovação de um projeto de atendimento à população carcerária brasileira. A iniciativa prevê R$ 6,7 milhões entre janeiro de 2027 e dezembro de 2029, por meio do Programa de Apoio ao Desenvolvimento Institucional do Sistema Único de Saúde (Proadi-SUS). Segundo a pasta, a incidência de tuberculose entre presos chega a 24 vezes a da população geral. O plano inclui radiografia portátil com inteligência artificial e consultas remotas com especialistas.",
+      "analysis": "A triagem pode acelerar a identificação de doenças transmissíveis e reduzir deslocamentos para consultas externas. A continuidade do tratamento após a soltura também interessa à saúde pública fora dos presídios.",
+      "counterpoint": "A aprovação não significa que os equipamentos já estejam instalados. Os resultados dependerão da execução, da confirmação clínica dos diagnósticos e da capacidade das equipes locais.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde — 10/12/2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/brasil-saudavel-aprova-projeto-de-r-6-7-milhoes-para-ampliar-diagnostico-e-cuidado-no-sistema-prisional/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL APPROVES R$6.7 MILLION FOR PRISON HEALTHCARE",
+        "subtitle": "The project plans telemedicine and AI-assisted screening in prisons between 2027 and 2029.",
+        "facts": "Brazil's Ministry of Health announced on December 10 the approval of a healthcare project for the country's prison population. It provides R$6.7 million from January 2027 to December 2029 through the Institutional Development Support Program of the Unified Health System (Proadi-SUS). According to the ministry, tuberculosis incidence among prisoners is up to 24 times that of the general population. The plan includes portable AI-assisted X-rays and remote specialist consultations.",
+        "analysis": "Screening may speed up detection of infectious diseases and reduce travel for external appointments. Continuity of treatment after release also matters for public health outside prisons.",
+        "counterpoint": "Approval does not mean equipment has already been installed. Outcomes will depend on implementation, clinical confirmation of diagnoses and local teams' capacity."
+      },
+      "es": {
+        "title": "BRASIL APRUEBA R$ 6,7 MILLONES PARA LA SALUD PENITENCIARIA",
+        "subtitle": "El proyecto prevé telemedicina y detección asistida por inteligencia artificial en prisiones entre 2027 y 2029.",
+        "facts": "El Ministerio de Salud de Brasil anunció el 10 de diciembre la aprobación de un proyecto sanitario para la población penitenciaria del país. Prevé R$ 6,7 millones entre enero de 2027 y diciembre de 2029 mediante el Programa de Apoyo al Desarrollo Institucional del Sistema Único de Salud (Proadi-SUS). Según el ministerio, la incidencia de tuberculosis entre presos llega a ser 24 veces superior a la de la población general. El plan incluye radiografías portátiles asistidas por inteligencia artificial y consultas remotas con especialistas.",
+        "analysis": "La detección puede acelerar la identificación de enfermedades transmisibles y reducir desplazamientos para consultas externas. La continuidad del tratamiento tras la liberación también es relevante para la salud pública fuera de las prisiones.",
+        "counterpoint": "La aprobación no significa que los equipos ya estén instalados. Los resultados dependerán de la ejecución, la confirmación clínica de los diagnósticos y la capacidad de los equipos locales."
+      }
+    },
     {
       "id": "mte-portaria-2184-compensacao-folgas-2026-12-11",
       "date": "2026-12-11",
