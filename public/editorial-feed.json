@@ -249,6 +249,38 @@
       "firstSeen": "2026-12-12T11:02:16.622Z"
     },
     {
+      "id": "china-habilita-sete-exportadores-carnes-2026-12-11",
+      "date": "2026-12-11",
+      "category": "ECONOMIA",
+      "title": "CHINA AUTORIZA MAIS SETE UNIDADES BRASILEIRAS A EXPORTAR CARNES",
+      "subtitle": "Novas habilitações elevam a 11 o total de estabelecimentos aprovados desde a auditoria sanitária de setembro.",
+      "facts": "A Administração-Geral de Aduanas da China (GACC) autorizou sete estabelecimentos brasileiros a exportar carnes ao mercado chinês em 11 de dezembro, segundo o Ministério da Agricultura e Pecuária. As licenças abrangem três unidades de carne bovina, três de aves e uma de suínos, em cinco estados brasileiros. A auditoria de setembro avaliou 17 estabelecimentos, dos quais 11 já receberam autorização.",
+      "analysis": "A ampliação permite que mais empresas disputem contratos no mercado chinês e pode beneficiar fornecedores da cadeia pecuária. Segundo o ministério, a China respondeu por 31,2% das exportações do agronegócio brasileiro entre janeiro e novembro de 2026.",
+      "counterpoint": "A habilitação sanitária não garante pedidos nem aumento imediato das exportações. A concentração das vendas em um único destino também expõe produtores a mudanças na demanda e nas regras comerciais.",
+      "sources": [
+        {
+          "name": "Ministério da Agricultura e Pecuária — 11/12/2026",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes/"
+        }
+      ],
+      "en": {
+        "title": "CHINA APPROVES SEVEN MORE BRAZILIAN MEAT EXPORT FACILITIES",
+        "subtitle": "The approvals bring the number of facilities cleared since September's sanitary audit to 11.",
+        "facts": "China's General Administration of Customs (GACC) authorized seven Brazilian facilities to export meat to the Chinese market on December 11, according to Brazil's Ministry of Agriculture and Livestock. The approvals cover three beef, three poultry and one pork facility across five Brazilian states. September's audit assessed 17 facilities, 11 of which have now been approved.",
+        "analysis": "The expansion allows more companies to compete for Chinese contracts and may benefit livestock supply chains. According to the ministry, China accounted for 31.2% of Brazilian agribusiness exports between January and November 2026.",
+        "counterpoint": "Sanitary approval does not guarantee orders or an immediate rise in exports. Concentration in a single destination also exposes producers to changes in demand and trade rules.",
+        "slug": "china-approves-seven-more-brazilian-meat-export-facilities-2026-12-11"
+      },
+      "es": {
+        "title": "CHINA AUTORIZA A SIETE PLANTAS BRASILEÑAS MÁS A EXPORTAR CARNE",
+        "subtitle": "Las nuevas autorizaciones elevan a 11 el número de establecimientos aprobados desde la auditoría sanitaria de septiembre.",
+        "facts": "La Administración General de Aduanas de China (GACC) autorizó a siete establecimientos brasileños a exportar carne al mercado chino el 11 de diciembre, según el Ministerio de Agricultura y Ganadería de Brasil. Las autorizaciones abarcan tres plantas de carne bovina, tres de aves y una de porcino en cinco estados brasileños. La auditoría de septiembre evaluó 17 establecimientos, de los cuales 11 ya han sido autorizados.",
+        "analysis": "La ampliación permite a más empresas competir por contratos en China y puede beneficiar a la cadena ganadera. Según el ministerio, China representó el 31,2% de las exportaciones agropecuarias brasileñas entre enero y noviembre de 2026.",
+        "counterpoint": "La autorización sanitaria no garantiza pedidos ni un aumento inmediato de las exportaciones. La concentración en un solo destino también expone a los productores a cambios en la demanda y las reglas comerciales.",
+        "slug": "china-autoriza-a-siete-plantas-brasilenas-mas-a-exportar-carne-2026-12-11"
+      }
+    },
+    {
       "id": "carreta-digital-balanco-25-mil-estudantes-2026-12-11",
       "date": "2026-12-11",
       "category": "EDUCAÇÃO",
