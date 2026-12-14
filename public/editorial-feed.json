@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "receita-cashback-cbs-servicos-2026-12-14",
+      "date": "2026-12-14",
+      "category": "ECONOMIA",
+      "title": "RECEITA ORIENTA DESCONTO DA CBS EM CONTAS DE SERVIÇOS ESSENCIAIS",
+      "subtitle": "Comunicado prevê limite de R$ 37 por documento fiscal para famílias elegíveis a partir de janeiro de 2027.",
+      "facts": "A Receita Federal divulgou em 14 de dezembro de 2026, no Brasil, orientações para a devolução da Contribuição sobre Bens e Serviços (CBS) diretamente nas contas de serviços essenciais. Segundo o comunicado, as regras abrangem faturas emitidas a partir de 1º de janeiro de 2027 e fixam teto de R$ 37 por documento fiscal. O mecanismo alcança famílias elegíveis em serviços residenciais de energia, água, esgoto, gás canalizado e telecomunicações.",
+      "analysis": "O desconto na cobrança pode reduzir despesas de famílias de baixa renda sem exigir um resgate posterior. Prestadores terão de adaptar seus sistemas de faturamento e consultar os dados de elegibilidade fornecidos pela Receita.",
+      "counterpoint": "O teto não representa um pagamento fixo: o desconto depende do tributo incidente e da elegibilidade. As orientações são provisórias até regulamentação definitiva.",
+      "sources": [
+        {
+          "name": "Receita Federal — 14/12/2026",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs"
+        },
+        {
+          "name": "Ministério da Fazenda — 14/12/2026",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-comunicado-sobre-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ISSUES GUIDANCE ON CBS TAX DISCOUNTS FOR ESSENTIAL SERVICES",
+        "subtitle": "Guidance sets a BRL 37 cap per tax document for eligible households from January 2027.",
+        "facts": "Brazil's Federal Revenue Service issued guidance on December 14, 2026, for returning the Contribution on Goods and Services (CBS) directly through essential service bills. According to the notice, the rules cover bills issued from January 1, 2027, with a BRL 37 cap per tax document. Eligible households may benefit on residential electricity, water, sewage, piped gas and telecommunications services.",
+        "analysis": "A direct billing discount may reduce low-income households' expenses without requiring a later claim. Providers must adapt billing systems and consult eligibility data supplied by the tax authority.",
+        "counterpoint": "The cap is not a fixed payment: the discount depends on tax due and eligibility. The guidance is provisional pending definitive regulation.",
+        "slug": "brazil-issues-guidance-on-cbs-tax-discounts-for-essential-services-2026-12-14"
+      },
+      "es": {
+        "title": "BRASIL PUBLICA ORIENTACIONES SOBRE DESCUENTOS DE LA CBS EN SERVICIOS ESENCIALES",
+        "subtitle": "El comunicado fija un máximo de 37 reales por documento fiscal para hogares elegibles desde enero de 2027.",
+        "facts": "La autoridad tributaria de Brasil publicó el 14 de diciembre de 2026 orientaciones para devolver la Contribución sobre Bienes y Servicios (CBS) directamente en las facturas de servicios esenciales. Según el comunicado, las reglas abarcan facturas emitidas desde el 1 de enero de 2027 y fijan un máximo de 37 reales por documento fiscal. El mecanismo alcanza a hogares elegibles en servicios residenciales de electricidad, agua, alcantarillado, gas por tubería y telecomunicaciones.",
+        "analysis": "El descuento directo puede reducir los gastos de hogares de bajos ingresos sin exigir un cobro posterior. Los proveedores deberán adaptar sus sistemas de facturación y consultar los datos de elegibilidad de la autoridad tributaria.",
+        "counterpoint": "El máximo no constituye un pago fijo: el descuento depende del impuesto aplicable y de la elegibilidad. Las orientaciones son provisionales hasta la regulación definitiva.",
+        "slug": "brasil-publica-orientaciones-sobre-descuentos-de-la-cbs-en-servicios-esenciales-2026-12-14"
+      },
+      "firstSeen": "2026-12-14T21:55:45.692Z"
+    },
+    {
       "id": "fn-sus-reforco-44-profissionais-santarem-2026-12-13",
       "date": "2026-12-13",
       "category": "SAÚDE",
