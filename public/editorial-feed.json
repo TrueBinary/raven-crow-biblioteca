@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "fn-sus-reforco-44-profissionais-santarem-2026-12-13",
+      "date": "2026-12-13",
+      "category": "SAÚDE",
+      "title": "FORÇA NACIONAL DO SUS REFORÇA ATENDIMENTO EM SANTARÉM",
+      "subtitle": "Missão chega a 44 profissionais e inicia atendimento a novas comunidades afetadas pela fumaça no Pará.",
+      "facts": "A Força Nacional do Sistema Único de Saúde (FN-SUS) iniciou atendimentos em novas comunidades de Santarém, no Pará, em 12 de dezembro. Segundo comunicado federal de 13 de dezembro, o contingente da missão chegou a 44 integrantes, com a mobilização de 34 profissionais adicionais. Oito comunidades foram selecionadas inicialmente para esta etapa; Cristo Rei e Estrada Nova receberam atendimento no sábado.",
+      "analysis": "O reforço permite levar avaliações clínicas e encaminhamentos a moradores com dificuldades de acesso à rede municipal, especialmente em áreas rurais. A articulação com as equipes locais é importante para manter o acompanhamento após a saída dos profissionais mobilizados.",
+      "counterpoint": "O número de profissionais mobilizados não mede a cobertura efetiva nem demonstra redução de doenças respiratórias. A resposta assistencial também não substitui o controle dos incêndios e a redução da exposição à fumaça.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social — 13/12/2026",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/forca-nacional-do-sus-amplia-assistencia-as-comunidades-afetadas-pelas-queimadas-no-para"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S NATIONAL HEALTH FORCE EXPANDS CARE IN SANTARÉM",
+        "subtitle": "The mission reaches 44 personnel and begins serving additional communities affected by wildfire smoke in Pará.",
+        "facts": "Brazil's National Unified Health System Force (FN-SUS) began serving additional communities in Santarém, Pará, on December 12. According to a federal statement issued December 13, the mission reached 44 personnel following the mobilization of 34 additional professionals. Eight communities were initially selected for this phase; Cristo Rei and Estrada Nova received care on Saturday.",
+        "analysis": "The reinforcement helps bring clinical assessments and referrals to residents who struggle to access municipal services, especially in rural areas. Coordination with local teams is important to maintain follow-up after the deployed professionals leave.",
+        "counterpoint": "Personnel numbers do not measure actual coverage or establish a reduction in respiratory illness. Medical assistance also cannot replace wildfire control and reduced smoke exposure.",
+        "slug": "brazil-s-national-health-force-expands-care-in-santarem-2026-12-13"
+      },
+      "es": {
+        "title": "LA FUERZA NACIONAL DE SALUD DE BRASIL REFUERZA LA ATENCIÓN EN SANTARÉM",
+        "subtitle": "La misión alcanza 44 integrantes y comienza a atender nuevas comunidades afectadas por el humo en Pará.",
+        "facts": "La Fuerza Nacional del Sistema Único de Salud de Brasil (FN-SUS) comenzó a atender nuevas comunidades de Santarém, Pará, el 12 de diciembre. Según un comunicado federal del 13 de diciembre, la misión alcanzó 44 integrantes tras la movilización de 34 profesionales adicionales. Ocho comunidades fueron seleccionadas inicialmente para esta etapa; Cristo Rei y Estrada Nova recibieron atención el sábado.",
+        "analysis": "El refuerzo facilita las evaluaciones clínicas y las derivaciones de habitantes con dificultades de acceso a los servicios municipales, especialmente en zonas rurales. La coordinación con los equipos locales es importante para mantener el seguimiento tras la salida de los profesionales movilizados.",
+        "counterpoint": "La cantidad de profesionales no mide la cobertura efectiva ni demuestra una reducción de enfermedades respiratorias. La asistencia sanitaria tampoco sustituye el control de los incendios ni la reducción de la exposición al humo.",
+        "slug": "la-fuerza-nacional-de-salud-de-brasil-refuerza-la-atencion-en-santarem-2026-12-13"
+      }
+    },
+    {
       "id": "lula-adia-anuncio-ministros-apos-g20-2026-12-12",
       "date": "2026-12-12",
       "category": "POLÍTICA",
