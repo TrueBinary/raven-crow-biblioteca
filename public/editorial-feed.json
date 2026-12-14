@@ -249,6 +249,38 @@
       "firstSeen": "2026-12-12T11:02:16.622Z"
     },
     {
+      "id": "lancet-serie-35-anos-sus-2026-12-11",
+      "date": "2026-12-11",
+      "category": "SAÚDE",
+      "title": "THE LANCET PUBLICA SÉRIE SOBRE OS 35 ANOS DO SUS",
+      "subtitle": "Cinco estudos discutem financiamento, desigualdades regionais e preparação para emergências no sistema público brasileiro.",
+      "facts": "Uma série da revista científica The Lancet Regional Health – Americas sobre o Sistema Único de Saúde (SUS) foi lançada em São Paulo em 11 de dezembro. Segundo o Ministério da Saúde, são cinco artigos elaborados por 28 pesquisadores de 12 instituições brasileiras e estrangeiras. Os trabalhos abordam financiamento, organização regional, produção de tecnologias e resposta a emergências.",
+      "analysis": "A integração entre atenção básica e serviços especializados pode reduzir interrupções no atendimento. A distribuição territorial de recursos e profissionais é especialmente relevante para pacientes de municípios menores.",
+      "counterpoint": "As recomendações científicas não equivalem a medidas já implementadas. A avaliação de resultados exige indicadores de acesso, qualidade e custos, além de considerar a participação de gestores públicos na autoria dos estudos.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde — 11/12/2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/sus-aos-35-anos-serie-da-the-lancet-destaca-avancos-e-desafios-da-saude-publica-no-brasil"
+        }
+      ],
+      "en": {
+        "title": "THE LANCET PUBLISHES SERIES ON 35 YEARS OF BRAZIL'S SUS",
+        "subtitle": "Five studies examine funding, regional inequalities and emergency preparedness in Brazil's public health system.",
+        "facts": "A series in The Lancet Regional Health – Americas on Brazil's Unified Health System (SUS) was launched in São Paulo on December 11. According to the Ministry of Health, five articles were written by 28 researchers from 12 Brazilian and foreign institutions. The studies address funding, regional organization, technology production and emergency response.",
+        "analysis": "Integrating primary and specialist care may reduce interruptions in treatment. The geographical distribution of resources and staff is especially relevant to patients in smaller municipalities.",
+        "counterpoint": "Scientific recommendations are not measures already implemented. Evaluating outcomes requires access, quality and cost indicators, while also considering the participation of public officials among the authors.",
+        "slug": "the-lancet-publishes-series-on-35-years-of-brazil-s-sus-2026-12-11"
+      },
+      "es": {
+        "title": "THE LANCET PUBLICA UNA SERIE SOBRE LOS 35 AÑOS DEL SUS",
+        "subtitle": "Cinco estudios analizan la financiación, las desigualdades regionales y la preparación ante emergencias del sistema público brasileño.",
+        "facts": "Una serie de la revista The Lancet Regional Health – Americas sobre el Sistema Único de Salud (SUS) de Brasil fue presentada en São Paulo el 11 de diciembre. Según el Ministerio de Salud, cinco artículos fueron elaborados por 28 investigadores de 12 instituciones brasileñas y extranjeras. Los estudios abordan financiación, organización regional, producción tecnológica y respuesta a emergencias.",
+        "analysis": "Integrar la atención primaria y especializada puede reducir interrupciones en el tratamiento. La distribución territorial de recursos y profesionales es especialmente relevante para pacientes de municipios pequeños.",
+        "counterpoint": "Las recomendaciones científicas no equivalen a medidas ya implementadas. Evaluar resultados requiere indicadores de acceso, calidad y costes, además de considerar la participación de gestores públicos entre los autores.",
+        "slug": "the-lancet-publica-una-serie-sobre-los-35-anos-del-sus-2026-12-11"
+      }
+    },
+    {
       "id": "mte-portaria-2184-compensacao-folgas-2026-12-11",
       "date": "2026-12-11",
       "category": "BRASIL",
