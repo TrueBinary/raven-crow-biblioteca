@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-14T17:57:03.000Z",
+  "updatedAt": "2026-12-14T20:01:29.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "consea-convoca-conferencia-seguranca-alimentar-2027-2026-11-24",
+      "date": "2026-11-24",
+      "category": "BRASIL",
+      "title": "CONSEA CONVOCA CONFERÊNCIA NACIONAL DE SEGURANÇA ALIMENTAR PARA 2027",
+      "subtitle": "Conselho aprovou a convocação do encontro, previsto para 21 a 24 de novembro de 2027.",
+      "facts": "O Conselho Nacional de Segurança Alimentar e Nutricional (Consea) aprovou em Brasília, em 24 de novembro de 2026, a convocação da próxima conferência nacional. Segundo comunicado da Secretaria-Geral da Presidência publicado em 14 de dezembro, a decisão ocorreu na sexta plenária ordinária do ano e o sétimo encontro nacional tem previsão de ocorrer entre 21 e 24 de novembro de 2027. O conselho também aprovou seu calendário de atividades para 2027.",
+      "analysis": "A conferência oferece espaço para representantes da sociedade civil e do poder público discutirem prioridades de combate à insegurança alimentar. As propostas podem orientar o planejamento federal e a coordenação com municípios, inclusive na definição de prioridades orçamentárias.",
+      "counterpoint": "As datas são indicativas. A convocação não garante novos recursos nem a execução das propostas; os resultados dependerão de decisões administrativas, orçamento e acompanhamento.",
+      "sources": [
+        {
+          "name": "Secretaria-Geral da Presidência — 14/12/2026",
+          "url": "https://www.gov.br/secretariageral/pt-br/noticias/2026/dezembro/consea-realiza-a-6a-reuniao-plenaria-ordinaria-e-ultima-do-ano-e-convoca-a-7a-conferencia-nacional-de-san"
+        },
+        {
+          "name": "Secretaria-Geral — Competências do Consea",
+          "url": "https://www.gov.br/secretariageral/pt-br/composicao/orgaos-colegiados/seconsea/competencias"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S CONSEA CALLS NATIONAL FOOD SECURITY CONFERENCE FOR 2027",
+        "subtitle": "The council approved the conference, tentatively scheduled for November 21–24, 2027.",
+        "facts": "Brazil's National Council for Food and Nutrition Security (Consea) approved the convening of the next national conference in Brasília on November 24, 2026. According to a presidential secretariat statement published December 14, the decision came at the sixth regular plenary meeting of the year, and the seventh national conference is tentatively scheduled for November 21–24, 2027. The council also approved its 2027 activity calendar.",
+        "analysis": "The conference provides a forum for civil society and public authorities to discuss priorities for tackling food insecurity. Proposals may inform federal planning and coordination with municipalities, including budget priorities.",
+        "counterpoint": "The dates are provisional. Convening the conference does not guarantee new funding or implementation; outcomes depend on administrative decisions, budgets and monitoring."
+      },
+      "es": {
+        "title": "EL CONSEA DE BRASIL CONVOCA LA CONFERENCIA NACIONAL DE SEGURIDAD ALIMENTARIA PARA 2027",
+        "subtitle": "El consejo aprobó la convocatoria del encuentro, previsto del 21 al 24 de noviembre de 2027.",
+        "facts": "El Consejo Nacional de Seguridad Alimentaria y Nutricional (Consea) de Brasil aprobó en Brasilia, el 24 de noviembre de 2026, la convocatoria de la próxima conferencia nacional. Según un comunicado de la Secretaría General de la Presidencia publicado el 14 de diciembre, la decisión se tomó en la sexta reunión plenaria ordinaria del año y el séptimo encuentro nacional está previsto del 21 al 24 de noviembre de 2027. El consejo también aprobó su calendario de actividades para 2027.",
+        "analysis": "La conferencia ofrece un espacio para que la sociedad civil y las autoridades públicas debatan prioridades contra la inseguridad alimentaria. Las propuestas pueden orientar la planificación federal y la coordinación municipal, incluidas las prioridades presupuestarias.",
+        "counterpoint": "Las fechas son provisionales. La convocatoria no garantiza nuevos recursos ni la ejecución de propuestas; los resultados dependen de decisiones administrativas, presupuestos y seguimiento."
+      }
+    },
     {
       "id": "luz-para-todos-sete-contratos-2026-12-11",
       "date": "2026-12-11",
