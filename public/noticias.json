@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-14T14:05:56.115Z",
+  "updatedAt": "2026-12-14T16:01:46.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "holambra-selo-onu-turismo-2026-12-10",
+      "date": "2026-12-10",
+      "category": "CULTURA",
+      "title": "HOLAMBRA RECEBE SELO INTERNACIONAL DE TURISMO RURAL",
+      "subtitle": "Município paulista torna-se o terceiro destino brasileiro reconhecido pela iniciativa da ONU Turismo.",
+      "facts": "Holambra, no interior paulista, recebeu em 10 de dezembro de 2026 o selo Best Tourism Villages da ONU Turismo, em cerimônia em Buenos Aires, na Argentina. Segundo o Ministério do Turismo, a cidade foi uma das sete candidatas brasileiras e é o terceiro destino do país a obter a distinção. A pasta informa ainda que cerca de R$ 1,17 milhão está reservado para obras turísticas em duas lagoas do município.",
+      "analysis": "O reconhecimento pode ampliar a visibilidade de negócios locais ligados à floricultura, à gastronomia e à hospedagem. A valorização da herança holandesa oferece uma oportunidade de diversificar a atividade econômica sem descaracterizar a identidade local.",
+      "counterpoint": "O selo não representa uma classificação de primeiro lugar nem garante aumento de visitantes ou receitas. Os recursos reservados para infraestrutura também não equivalem a obras concluídas.",
+      "sources": [
+        {
+          "name": "Prefeitura de Holambra — 10/12/2026",
+          "url": "https://holambra.sp.gov.br/noticia/turismo-e-cultura/3021/holambra-conquista-selo-melhores-vilas-turisticas-do-mundo-da-onu-turismo.html"
+        },
+        {
+          "name": "Ministério do Turismo — 11/12/2026",
+          "url": "https://www.gov.br/turismo/pt-br/assuntos/noticias/holambra-sp-entra-para-lista-de-melhores-vilas-turisticas-do-mundo"
+        }
+      ],
+      "en": {
+        "title": "HOLAMBRA RECEIVES INTERNATIONAL RURAL TOURISM RECOGNITION",
+        "subtitle": "The São Paulo municipality becomes Brazil's third destination recognized by the UN Tourism initiative.",
+        "facts": "Holambra, in São Paulo state, received the UN Tourism Best Tourism Villages designation on December 10, 2026, at a ceremony in Buenos Aires, Argentina. According to Brazil's Ministry of Tourism, it was one of seven Brazilian candidates and is the third destination in the country to earn the distinction. The ministry also reports that approximately BRL 1.17 million has been earmarked for tourism infrastructure at two local lakes.",
+        "analysis": "The recognition could raise the profile of local floriculture, food and accommodation businesses. Celebrating Dutch heritage offers an opportunity to diversify economic activity while preserving local identity.",
+        "counterpoint": "The designation is not a first-place ranking and does not guarantee more visitors or revenue. Earmarked infrastructure funds do not mean that construction has been completed."
+      },
+      "es": {
+        "title": "HOLAMBRA RECIBE UN RECONOCIMIENTO INTERNACIONAL DE TURISMO RURAL",
+        "subtitle": "El municipio paulista se convierte en el tercer destino brasileño reconocido por la iniciativa de ONU Turismo.",
+        "facts": "Holambra, en el estado de São Paulo, recibió el sello Best Tourism Villages de ONU Turismo el 10 de diciembre de 2026, durante una ceremonia en Buenos Aires, Argentina. Según el Ministerio de Turismo de Brasil, fue uno de los siete candidatos brasileños y es el tercer destino del país en obtener la distinción. El ministerio informa además que se han reservado aproximadamente 1,17 millones de reales para infraestructura turística en dos lagos del municipio.",
+        "analysis": "El reconocimiento podría aumentar la visibilidad de los negocios locales de floricultura, gastronomía y alojamiento. La valorización de la herencia neerlandesa ofrece una oportunidad para diversificar la actividad económica sin perder la identidad local.",
+        "counterpoint": "El sello no supone una clasificación en primer lugar ni garantiza más visitantes o ingresos. Los fondos reservados para infraestructura tampoco equivalen a obras terminadas."
+      }
+    },
     {
       "id": "receita-federal-apis-cbs-darf-2026-12-11",
       "date": "2026-12-11",
