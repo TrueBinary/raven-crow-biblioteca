@@ -249,6 +249,38 @@
       "firstSeen": "2026-12-12T11:02:16.622Z"
     },
     {
+      "id": "mte-portaria-2184-compensacao-folgas-2026-12-11",
+      "date": "2026-12-11",
+      "category": "BRASIL",
+      "title": "MTE AMPLIA REGIME DE COMPENSAÇÃO DE FOLGAS",
+      "subtitle": "Portaria abre prazo de 180 dias para negociação coletiva em categorias ainda não abrangidas pelo regime especial.",
+      "facts": "O Ministério do Trabalho e Emprego (MTE) publicou no Brasil, em 11 de dezembro, a Portaria nº 2.184, ampliando as possibilidades de compensação de repousos semanais. Segundo o ministério, a norma prevê uma janela de 180 dias a partir da vigência da Emenda Constitucional nº 141 para negociação coletiva em outras categorias. Para trabalhadores avulsos, o adicional referente ao repouso será de 19,05% entre 16 de dezembro de 2026 e 15 de dezembro de 2027, passando a 20% no dia seguinte.",
+      "analysis": "A medida permite adaptar escalas em atividades com restrições operacionais temporárias e inclui trabalhadores alojados longe de casa ou da base contratual. Empresas e sindicatos terão de negociar condições compatíveis com os direitos ao descanso e à remuneração.",
+      "counterpoint": "A ampliação não autoriza a supressão indiscriminada de folgas. Os instrumentos coletivos devem cumprir os requisitos da Portaria nº 2.141 e os limites constitucionais de jornada.",
+      "sources": [
+        {
+          "name": "Ministério do Trabalho e Emprego — 11/12/2026",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/portaria-do-mte-estende-a-mais-categorias-a-compensacao-de-folgas/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL EXPANDS SPECIAL REST-DAY COMPENSATION RULES",
+        "subtitle": "The ordinance provides a 180-day window for collective bargaining in additional occupational groups.",
+        "facts": "Brazil's Ministry of Labor and Employment published Ordinance No. 2,184 on December 11, expanding options for compensating weekly rest days. According to the ministry, it provides a 180-day window from the entry into force of Constitutional Amendment No. 141 for collective bargaining in additional occupations. For casual workers, the weekly rest pay supplement will be 19.05% from December 16, 2026 through December 15, 2027, rising to 20% the following day.",
+        "analysis": "The measure allows schedules to be adapted where temporary operational constraints exist and includes workers housed away from home or their contractual base. Employers and unions must negotiate conditions consistent with rest and pay protections.",
+        "counterpoint": "The expansion does not authorize indiscriminate removal of rest days. Collective agreements must comply with Ordinance No. 2,141 and constitutional working-time limits.",
+        "slug": "brazil-expands-special-rest-day-compensation-rules-2026-12-11"
+      },
+      "es": {
+        "title": "BRASIL AMPLÍA EL RÉGIMEN DE COMPENSACIÓN DE DESCANSOS",
+        "subtitle": "La ordenanza abre un plazo de 180 días para la negociación colectiva en otras categorías profesionales.",
+        "facts": "El Ministerio de Trabajo y Empleo de Brasil publicó el 11 de diciembre la Ordenanza n.º 2.184, que amplía las opciones de compensación del descanso semanal. Según el ministerio, establece un plazo de 180 días desde la entrada en vigor de la Enmienda Constitucional n.º 141 para la negociación colectiva en otras categorías. Para los trabajadores eventuales, el complemento por descanso semanal será del 19,05% entre el 16 de diciembre de 2026 y el 15 de diciembre de 2027, y subirá al 20% al día siguiente.",
+        "analysis": "La medida permite adaptar horarios ante restricciones operativas temporales e incluye a trabajadores alojados lejos de su domicilio o base contractual. Empresas y sindicatos deberán negociar condiciones compatibles con los derechos al descanso y a la remuneración.",
+        "counterpoint": "La ampliación no autoriza la eliminación indiscriminada de descansos. Los acuerdos colectivos deben cumplir la Ordenanza n.º 2.141 y los límites constitucionales de jornada.",
+        "slug": "brasil-amplia-el-regimen-de-compensacion-de-descansos-2026-12-11"
+      }
+    },
+    {
       "id": "china-habilita-sete-exportadores-carnes-2026-12-11",
       "date": "2026-12-11",
       "category": "ECONOMIA",
