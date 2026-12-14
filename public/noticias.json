@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-14T06:56:43.941Z",
+  "updatedAt": "2026-12-14T11:05:36.226Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "contrata-brasil-cadastro-mei-whatsapp-2026-12-10",
+      "date": "2026-12-10",
+      "category": "ECONOMIA",
+      "title": "MEIS PODEM SE CADASTRAR NO CONTRATA+BRASIL PELO WHATSAPP",
+      "subtitle": "Novo canal simplifica a inscrição de pequenos fornecedores nas compras públicas.",
+      "facts": "O Ministério da Gestão e da Inovação em Serviços Públicos anunciou em 10 de dezembro de 2026 que microempreendedores individuais (MEIs) podem se inscrever no Contrata+Brasil pelo Chat GOV.BR no WhatsApp. Segundo o ministério, a plataforma de compras públicas já movimentou mais de R$ 100 milhões, enquanto o assistente digital abrange mais de 50 serviços públicos.",
+      "analysis": "A inscrição por mensagens reduz etapas para pequenos prestadores de serviços interessados em vender ao poder público. A medida pode facilitar a participação de profissionais de manutenção e informática, especialmente daqueles com pouca familiaridade com portais de compras.",
+      "counterpoint": "O cadastro não garante contratos. Os fornecedores ainda precisam cumprir as condições de cada oportunidade e apresentar propostas; operações transacionais podem exigir autenticação e validação nos sistemas oficiais.",
+      "sources": [
+        {
+          "name": "Ministério da Gestão e da Inovação em Serviços Públicos — 10/12/2026",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/cadastro-de-meis-no-contrata-brasil-podera-ser-realizado-pelo-chat-gov-br-no-whatsapp"
+        },
+        {
+          "name": "Secretaria de Comunicação Social — 11/12/2026",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/cadastro-de-meis-como-fornecedores-no-contrata-brasil-ja-pode-ser-realizado-pelo-chat-gov-br-no-whatsapp"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN MICROENTREPRENEURS CAN REGISTER FOR PUBLIC PROCUREMENT VIA WHATSAPP",
+        "subtitle": "The new channel simplifies registration for small public-sector suppliers.",
+        "facts": "Brazil's Ministry of Management and Innovation in Public Services announced on December 10, 2026, that individual microentrepreneurs (MEIs) can register with Contrata+Brasil through Chat GOV.BR on WhatsApp. According to the ministry, the procurement platform has handled more than BRL 100 million, while the digital assistant covers more than 50 public services.",
+        "analysis": "Messaging-based registration reduces the steps required for small service providers seeking government business. It may help maintenance and IT professionals, particularly those unfamiliar with procurement portals.",
+        "counterpoint": "Registration does not guarantee contracts. Suppliers must still meet the requirements of each opportunity and submit bids; transactions may require authentication and verification in official systems."
+      },
+      "es": {
+        "title": "MICROEMPRENDEDORES BRASILEÑOS PUEDEN INSCRIBIRSE EN CONTRATA+BRASIL POR WHATSAPP",
+        "subtitle": "El nuevo canal simplifica la inscripción de pequeños proveedores del sector público.",
+        "facts": "El Ministerio de Gestión e Innovación en Servicios Públicos de Brasil anunció el 10 de diciembre de 2026 que los microemprendedores individuales (MEI) pueden inscribirse en Contrata+Brasil mediante Chat GOV.BR en WhatsApp. Según el ministerio, la plataforma de compras públicas ha movilizado más de 100 millones de reales y el asistente digital abarca más de 50 servicios públicos.",
+        "analysis": "La inscripción por mensajería reduce los pasos para pequeños prestadores interesados en vender al Estado. Puede facilitar la participación de profesionales de mantenimiento e informática, especialmente aquellos poco familiarizados con los portales de contratación.",
+        "counterpoint": "La inscripción no garantiza contratos. Los proveedores deben cumplir las condiciones de cada oportunidad y presentar ofertas; las operaciones pueden exigir autenticación y validación en sistemas oficiales."
+      }
+    },
     {
       "id": "lei-15579-prescricao-reparacao-civil-2026-12-10",
       "date": "2026-12-10",
