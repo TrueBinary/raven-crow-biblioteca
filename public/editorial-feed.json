@@ -386,6 +386,42 @@
       "firstSeen": "2026-12-12T11:02:16.622Z"
     },
     {
+      "id": "acordo-atalla-conflito-fundiario-parana-2026-12-11",
+      "date": "2026-12-11",
+      "category": "JUSTIÇA",
+      "title": "ACORDO ENCERRA CONFLITO FUNDIÁRIO DE 18 ANOS NO PARANÁ",
+      "subtitle": "Transferência de imóveis do Grupo Atalla prevê assentamentos rurais no norte do estado.",
+      "facts": "Em 11 de dezembro de 2026, a Justiça do Paraná homologou em Curitiba um acordo sobre a disputa fundiária do Grupo Atalla. Segundo o Ministério do Desenvolvimento Agrário e Agricultura Familiar, a negociação abrange 24 propriedades, com aproximadamente 8,6 mil hectares, destinados ao Instituto Nacional de Colonização e Reforma Agrária (Incra). A etapa inicial prevê 20 imóveis e cerca de 600 famílias beneficiadas.",
+      "analysis": "A solução negociada pode reduzir a insegurança jurídica de proprietários e famílias acampadas, além de permitir a organização de assentamentos e o acesso a políticas de crédito rural.",
+      "counterpoint": "A homologação não equivale à entrega imediata das terras. A transferência patrimonial e a instalação dos assentamentos ainda dependem de execução administrativa; a estimativa de famílias atendidas não é um resultado já alcançado.",
+      "sources": [
+        {
+          "name": "Ministério do Desenvolvimento Agrário — 11/12/2026",
+          "url": "https://www.gov.br/mda/pt-br/noticias/2026/12/governo-do-brasil-avanca-na-reforma-agraria-com-acordo-que-encerra-conflito-fundiario-de-18-anos-no-parana/"
+        },
+        {
+          "name": "Secretaria de Comunicação Social — 14/12/2026",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/governo-federal-faz-acordo-que-encerra-conflito-fundiario-de-18-anos-no-parana"
+        }
+      ],
+      "en": {
+        "title": "AGREEMENT ENDS 18-YEAR LAND DISPUTE IN PARANÁ",
+        "subtitle": "Transfer of Atalla Group properties is intended to establish rural settlements in northern Paraná.",
+        "facts": "On December 11, 2026, Paraná's judiciary approved an agreement in Curitiba concerning the Atalla Group land dispute. According to Brazil's Ministry of Agrarian Development and Family Farming, the deal covers 24 properties totaling about 8,600 hectares, intended for the National Institute for Colonization and Agrarian Reform (Incra). The initial stage covers 20 properties and approximately 600 beneficiary families.",
+        "analysis": "The negotiated settlement may reduce legal uncertainty for landowners and encamped families while enabling the organization of settlements and access to rural credit programs.",
+        "counterpoint": "Court approval does not mean immediate delivery of land. Property transfers and establishment of settlements still require administrative implementation; the estimated number of beneficiaries is not an achieved outcome.",
+        "slug": "agreement-ends-18-year-land-dispute-in-parana-2026-12-11"
+      },
+      "es": {
+        "title": "ACUERDO PONE FIN A CONFLICTO AGRARIO DE 18 AÑOS EN PARANÁ",
+        "subtitle": "La transferencia de propiedades del Grupo Atalla prevé asentamientos rurales en el norte del estado.",
+        "facts": "El 11 de diciembre de 2026, la justicia de Paraná homologó en Curitiba un acuerdo sobre el conflicto agrario del Grupo Atalla. Según el Ministerio de Desarrollo Agrario y Agricultura Familiar de Brasil, el acuerdo abarca 24 propiedades, con unas 8.600 hectáreas, destinadas al Instituto Nacional de Colonización y Reforma Agraria (Incra). La etapa inicial contempla 20 propiedades y unas 600 familias beneficiarias.",
+        "analysis": "La solución negociada puede reducir la inseguridad jurídica de propietarios y familias acampadas, además de facilitar la organización de asentamientos y el acceso a programas de crédito rural.",
+        "counterpoint": "La homologación no supone la entrega inmediata de las tierras. La transferencia patrimonial y la creación de asentamientos todavía requieren ejecución administrativa; la cifra estimada de beneficiarios no constituye un resultado alcanzado.",
+        "slug": "acuerdo-pone-fin-a-conflicto-agrario-de-18-anos-en-parana-2026-12-11"
+      }
+    },
+    {
       "id": "sinaveg-recuperacao-vegetacao-nativa-2026-12-11",
       "date": "2026-12-11",
       "category": "MEIO AMBIENTE",
