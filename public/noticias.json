@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-15T02:59:32.658Z",
+  "updatedAt": "2026-12-15T04:05:02.161Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "embrapii-centros-ia-minerais-criticos-2026-12-11",
+      "date": "2026-12-11",
+      "category": "CIÊNCIA",
+      "title": "GOVERNO ANUNCIA ATÉ R$ 120 MILHÕES PARA CENTROS DE PESQUISA EM IA E MINERAIS CRÍTICOS",
+      "subtitle": "Expansão da rede de inovação industrial também prevê quatro novas unidades.",
+      "facts": "O Ministério da Ciência, Tecnologia e Inovação anunciou no Brasil, em 11 de dezembro de 2026, recursos de até R$ 120 milhões para dois centros de competência da Empresa Brasileira de Pesquisa e Inovação Industrial (Embrapii). Segundo comunicado federal de 14 de dezembro, os centros terão foco em inteligência artificial industrial e minerais críticos para a transição energética. A expansão da rede inclui quatro novas unidades, com previsão de R$ 65 milhões em investimentos até 2030, chegando a 100 unidades.",
+      "analysis": "A iniciativa pode aproximar pesquisadores e empresas que precisam desenvolver tecnologias industriais e soluções para cadeias de minerais estratégicos. O impacto dependerá da capacidade de transformar pesquisas em aplicações produtivas.",
+      "counterpoint": "Os valores anunciados são previsões e limites de financiamento, não comprovação de desembolsos realizados. A criação dos centros não garante resultados comerciais nem ganhos de produtividade imediatos.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social — 14/12/2026",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/governo-federal-anuncia-r-120-milhoes-para-novos-centros-de-pesquisa-amplia-rede-embrapii-e-apresenta-balanco-de-investimentos-em-ciencia"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ANNOUNCES UP TO BRL 120 MILLION FOR AI AND CRITICAL MINERALS RESEARCH CENTERS",
+        "subtitle": "The industrial innovation network expansion also includes four new units.",
+        "facts": "Brazil's Ministry of Science, Technology and Innovation announced up to BRL 120 million on December 11, 2026, for two competence centers of the Brazilian Company for Industrial Research and Innovation (Embrapii). According to a federal statement dated December 14, the centers will focus on industrial artificial intelligence and critical minerals for the energy transition. The network expansion includes four new units, with BRL 65 million in planned investment through 2030, bringing the network to 100 units.",
+        "analysis": "The initiative could connect researchers with companies developing industrial technologies and solutions for strategic mineral supply chains. Its impact will depend on turning research into practical applications.",
+        "counterpoint": "The announced amounts are forecasts and funding ceilings, not evidence of actual disbursements. Establishing the centers does not guarantee commercial results or immediate productivity gains."
+      },
+      "es": {
+        "title": "BRASIL ANUNCIA HASTA R$ 120 MILLONES PARA CENTROS DE INVESTIGACIÓN EN IA Y MINERALES CRÍTICOS",
+        "subtitle": "La expansión de la red de innovación industrial también contempla cuatro nuevas unidades.",
+        "facts": "El Ministerio de Ciencia, Tecnología e Innovación de Brasil anunció el 11 de diciembre de 2026 hasta R$ 120 millones para dos centros de competencia de la Empresa Brasileña de Investigación e Innovación Industrial (Embrapii). Según un comunicado federal del 14 de diciembre, los centros se dedicarán a la inteligencia artificial industrial y los minerales críticos para la transición energética. La expansión incluye cuatro nuevas unidades, con inversiones previstas de R$ 65 millones hasta 2030, para alcanzar 100 unidades.",
+        "analysis": "La iniciativa podría acercar a investigadores y empresas que desarrollan tecnologías industriales y soluciones para las cadenas de minerales estratégicos. Su impacto dependerá de convertir la investigación en aplicaciones productivas.",
+        "counterpoint": "Los importes anunciados son previsiones y límites de financiación, no pruebas de desembolsos efectivos. La creación de los centros no garantiza resultados comerciales ni aumentos inmediatos de productividad."
+      }
+    },
     {
       "id": "prisma-fiscal-deficit-primario-dezembro-2026-12-14",
       "date": "2026-12-14",
