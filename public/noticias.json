@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-14T21:55:45.692Z",
+  "updatedAt": "2026-12-15T01:58:23.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-comercio-exterior-segunda-semana-dezembro-2026-12-14",
+      "date": "2026-12-14",
+      "category": "ECONOMIA",
+      "title": "BRASIL REGISTRA SUPERÁVIT COMERCIAL DE US$ 1,5 BILHÃO NA SEGUNDA SEMANA DE DEZEMBRO",
+      "subtitle": "Exportações de US$ 10 bilhões superaram importações de US$ 8,5 bilhões no período.",
+      "facts": "A Secretaria de Comércio Exterior do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) divulgou em 14 de dezembro de 2026 o resultado da segunda semana do mês no Brasil. O saldo comercial foi positivo em US$ 1,5 bilhão, com exportações de US$ 10 bilhões e importações de US$ 8,5 bilhões. No acumulado mensal, o superávit chegou a US$ 2,6 bilhões.",
+      "analysis": "O resultado indica que as vendas externas continuam superiores às compras internacionais. A expansão das importações também importa para empresas que dependem de insumos estrangeiros: segundo o MDIC, a média diária importada cresceu 52,3% ante dezembro de 2025.",
+      "counterpoint": "Os números são preliminares e cobrem apenas parte do mês. O saldo comercial não mede sozinho o desempenho da economia nem permite antecipar o fechamento de dezembro.",
+      "sources": [
+        {
+          "name": "MDIC — 14/12/2026",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/corrente-de-comercio-brasileira-fecha-a-segunda-semana-de-dezembro-em-us-18-5-bi"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL POSTS US$1.5 BILLION TRADE SURPLUS IN SECOND WEEK OF DECEMBER",
+        "subtitle": "Exports of US$10 billion exceeded imports of US$8.5 billion during the period.",
+        "facts": "Brazil's Foreign Trade Secretariat at the Ministry of Development, Industry, Trade and Services (MDIC) released the second-week trade figures on December 14, 2026. The surplus reached US$1.5 billion, with exports of US$10 billion and imports of US$8.5 billion. The month-to-date surplus reached US$2.6 billion.",
+        "analysis": "The figures show that foreign sales continue to exceed purchases from abroad. Import growth also matters to companies relying on foreign inputs: according to MDIC, average daily imports rose 52.3% compared with December 2025.",
+        "counterpoint": "The preliminary figures cover only part of the month. The trade balance alone does not measure economic performance or predict December's final result."
+      },
+      "es": {
+        "title": "BRASIL REGISTRA UN SUPERÁVIT COMERCIAL DE US$ 1.500 MILLONES EN LA SEGUNDA SEMANA DE DICIEMBRE",
+        "subtitle": "Las exportaciones de US$ 10.000 millones superaron las importaciones de US$ 8.500 millones.",
+        "facts": "La Secretaría de Comercio Exterior del Ministerio de Desarrollo, Industria, Comercio y Servicios (MDIC) de Brasil divulgó el 14 de diciembre de 2026 los resultados de la segunda semana del mes. El superávit alcanzó US$ 1.500 millones, con exportaciones de US$ 10.000 millones e importaciones de US$ 8.500 millones. El saldo positivo acumulado del mes llegó a US$ 2.600 millones.",
+        "analysis": "Los datos indican que las ventas externas siguen superando las compras internacionales. El crecimiento de las importaciones también afecta a las empresas que dependen de insumos extranjeros: según el MDIC, el promedio diario importado aumentó un 52,3% frente a diciembre de 2025.",
+        "counterpoint": "Las cifras son preliminares y abarcan solo parte del mes. La balanza comercial no mide por sí sola el desempeño económico ni permite anticipar el cierre de diciembre."
+      }
+    },
     {
       "id": "receita-cashback-cbs-servicos-2026-12-14",
       "date": "2026-12-14",
