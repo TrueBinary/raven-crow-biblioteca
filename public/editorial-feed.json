@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "prisma-fiscal-deficit-primario-dezembro-2026-12-14",
+      "date": "2026-12-14",
+      "category": "ECONOMIA",
+      "title": "MERCADO REDUZ PROJEÇÃO DE DÉFICIT PRIMÁRIO PARA R$ 52,79 BILHÕES EM 2026",
+      "subtitle": "Pesquisa do Ministério da Fazenda também aponta aumento da projeção da dívida bruta em relação ao PIB.",
+      "facts": "A Secretaria de Política Econômica do Ministério da Fazenda divulgou em 14 de dezembro de 2026, no Brasil, a edição mensal do Prisma Fiscal. A mediana das estimativas de déficit primário do Governo Central para 2026 caiu de R$ 53,369 bilhões para R$ 52,790 bilhões; para 2027, passou de R$ 45,288 bilhões para R$ 34,719 bilhões. A projeção da dívida bruta para 2027 subiu de 87,31% para 87,80% do Produto Interno Bruto (PIB).",
+      "analysis": "A revisão sugere expectativa de menor desequilíbrio entre receitas e despesas primárias, mas não elimina a pressão do endividamento. Empresas e contribuintes podem ser afetados pelas decisões fiscais tomadas em resposta a esse cenário.",
+      "counterpoint": "O levantamento reúne expectativas de mercado, não resultados realizados nem garantias de cumprimento de metas. O resultado primário exclui juros e não determina sozinho a trajetória da dívida.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda — Prisma Fiscal, 14/12/2026",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/prisma-fiscal-projecao-de-deficit-primario-do-governo-central-em-2026-recua-para-r-52-790-bilhoes-em-dezembro/"
+        }
+      ],
+      "en": {
+        "title": "MARKET CUTS BRAZIL'S 2026 PRIMARY DEFICIT FORECAST TO BRL 52.79 BILLION",
+        "subtitle": "The Finance Ministry survey also shows a higher projected gross debt-to-GDP ratio.",
+        "facts": "Brazil's Finance Ministry Economic Policy Secretariat released its monthly Prisma Fiscal survey on December 14, 2026. The median central government primary deficit forecast for 2026 fell from BRL 53.369 billion to BRL 52.790 billion; for 2027 it fell from BRL 45.288 billion to BRL 34.719 billion. Projected gross debt for 2027 rose from 87.31% to 87.80% of gross domestic product (GDP).",
+        "analysis": "The revision suggests expectations of a smaller gap between primary revenue and expenditure, but does not remove debt pressures. Businesses and taxpayers may be affected by fiscal decisions made in response.",
+        "counterpoint": "The survey reflects market expectations, not actual outcomes or guarantees that targets will be met. The primary balance excludes interest and does not alone determine the debt trajectory.",
+        "slug": "market-cuts-brazil-s-2026-primary-deficit-forecast-to-brl-52-79-billion-2026-12-14"
+      },
+      "es": {
+        "title": "EL MERCADO REDUCE LA PREVISIÓN DEL DÉFICIT PRIMARIO DE BRASIL A R$ 52.790 MILLONES EN 2026",
+        "subtitle": "La encuesta del Ministerio de Hacienda también muestra una mayor previsión de deuda bruta respecto al PIB.",
+        "facts": "La Secretaría de Política Económica del Ministerio de Hacienda de Brasil publicó el 14 de diciembre de 2026 su encuesta mensual Prisma Fiscal. La mediana del déficit primario previsto del Gobierno Central para 2026 bajó de R$ 53.369 millones a R$ 52.790 millones; para 2027 pasó de R$ 45.288 millones a R$ 34.719 millones. La deuda bruta prevista para 2027 subió del 87,31% al 87,80% del producto interno bruto (PIB).",
+        "analysis": "La revisión apunta a un menor desequilibrio esperado entre ingresos y gastos primarios, pero no elimina las presiones de la deuda. Empresas y contribuyentes pueden verse afectados por las decisiones fiscales adoptadas ante este escenario.",
+        "counterpoint": "La encuesta recoge expectativas del mercado, no resultados efectivos ni garantías de cumplimiento de metas. El saldo primario excluye intereses y no determina por sí solo la trayectoria de la deuda.",
+        "slug": "el-mercado-reduce-la-prevision-del-deficit-primario-de-brasil-a-r-52-790-2026-12-14"
+      }
+    },
+    {
       "id": "brasil-comercio-exterior-segunda-semana-dezembro-2026-12-14",
       "date": "2026-12-14",
       "category": "ECONOMIA",
