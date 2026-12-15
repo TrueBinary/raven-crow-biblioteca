@@ -1512,6 +1512,38 @@
       "firstSeen": "2026-12-10T21:05:24.450Z"
     },
     {
+      "id": "receita-ibs-18-documentos-fiscais-ato-12-2026-12-09",
+      "date": "2026-12-09",
+      "category": "ECONOMIA",
+      "title": "RECEITA E COMITÊ DO IBS UNIFICAM REGRAS DE 18 DOCUMENTOS FISCAIS",
+      "subtitle": "Norma nacional detalha obrigações da reforma do consumo e prevê transição para prazos de cancelamento.",
+      "facts": "A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (IBS) editaram o Ato Conjunto nº 12, de 9 de dezembro de 2026, com regras nacionais para 18 tipos de documentos fiscais eletrônicos. Em nota de 14 de dezembro, a Receita informou que os prazos uniformizados de cancelamento de nove tipos de documentos terão efeito em 1º de janeiro de 2028.",
+      "analysis": "A padronização pode reduzir divergências operacionais para empresas que vendem em diferentes estados e municípios e facilitar a integração dos sistemas de faturamento e apuração tributária.",
+      "counterpoint": "A norma não modifica alíquotas nem bases de cálculo. Empresas ainda precisam verificar quais obrigações se aplicam às suas operações e adaptar seus sistemas nos prazos pertinentes.",
+      "sources": [
+        {
+          "name": "Receita Federal — 14/12/2026",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL UNIFIES RULES FOR 18 ELECTRONIC TAX DOCUMENTS",
+        "subtitle": "National rules detail consumption tax obligations and provide a transition for cancellation deadlines.",
+        "facts": "Brazil's Federal Revenue Service and the Goods and Services Tax (IBS) Management Committee issued Joint Act No. 12, dated December 9, 2026, establishing national rules for 18 types of electronic tax documents. In a December 14 statement, the revenue service said standardized cancellation deadlines for nine document types will take effect on January 1, 2028.",
+        "analysis": "Standardization may reduce operational discrepancies for businesses selling across states and municipalities and facilitate integration of billing and tax assessment systems.",
+        "counterpoint": "The rules do not change tax rates or tax bases. Businesses must still determine which obligations apply to their operations and adapt their systems within the relevant deadlines.",
+        "slug": "brazil-unifies-rules-for-18-electronic-tax-documents-2026-12-09"
+      },
+      "es": {
+        "title": "BRASIL UNIFICA LAS REGLAS DE 18 DOCUMENTOS FISCALES ELECTRÓNICOS",
+        "subtitle": "La norma nacional detalla obligaciones tributarias y establece una transición para los plazos de cancelación.",
+        "facts": "La Receita Federal de Brasil y el Comité Gestor del Impuesto sobre Bienes y Servicios (IBS) emitieron el Acto Conjunto n.º 12, del 9 de diciembre de 2026, con reglas nacionales para 18 tipos de documentos fiscales electrónicos. En una nota del 14 de diciembre, la autoridad fiscal informó que los plazos uniformes de cancelación de nueve tipos de documentos entrarán en vigor el 1 de enero de 2028.",
+        "analysis": "La estandarización puede reducir diferencias operativas para empresas que venden en distintos estados y municipios y facilitar la integración de sistemas de facturación y liquidación tributaria.",
+        "counterpoint": "La norma no modifica las tasas ni las bases imponibles. Las empresas aún deben determinar qué obligaciones corresponden a sus operaciones y adaptar sus sistemas dentro de los plazos pertinentes.",
+        "slug": "brasil-unifica-las-reglas-de-18-documentos-fiscales-electronicos-2026-12-09"
+      }
+    },
+    {
       "id": "ctpp-nr18-nr38-seguranca-trabalho-2026-12-09",
       "date": "2026-12-09",
       "category": "BRASIL",
