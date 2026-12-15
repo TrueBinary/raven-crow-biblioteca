@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-15T04:58:28.826Z",
+  "updatedAt": "2026-12-15T06:03:50.020Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "sinaveg-recuperacao-vegetacao-nativa-2026-12-11",
+      "date": "2026-12-11",
+      "category": "MEIO AMBIENTE",
+      "title": "BRASIL MAPEIA 8,3 MILHÕES DE HECTARES EM RECUPERAÇÃO DE VEGETAÇÃO NATIVA",
+      "subtitle": "Novo sistema acompanha áreas em recuperação nos seis biomas brasileiros.",
+      "facts": "Em 11 de dezembro de 2026, o Ministério do Meio Ambiente e Mudança do Clima lançou o Sistema Nacional de Monitoramento Geoespacial e Reporte de Áreas em Processo de Recuperação da Vegetação Nativa (Sinaveg). Em comunicado de 14 de dezembro, o governo informou que 8,3 milhões de hectares estão em recuperação, equivalentes a 69% da meta de 12 milhões até 2030.",
+      "analysis": "A integração de registros geográficos pode facilitar a fiscalização e a avaliação de políticas de restauração, inclusive em propriedades rurais e áreas protegidas.",
+      "counterpoint": "Área em recuperação não equivale a ecossistema plenamente restaurado. A qualidade ecológica e a permanência da vegetação exigem acompanhamento ao longo do tempo.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social — 14/12/2026",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/brasil-recupera-8-3-milhoes-de-hectares-de-vegetacao-nativa/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL MAPS 8.3 MILLION HECTARES UNDER NATIVE VEGETATION RECOVERY",
+        "subtitle": "A new system tracks recovering areas across Brazil's six biomes.",
+        "facts": "On December 11, 2026, Brazil's Ministry of Environment and Climate Change launched its National Geospatial Monitoring and Reporting System for Areas Under Native Vegetation Recovery (Sinaveg). In a December 14 statement, the government reported that 8.3 million hectares are undergoing recovery, equivalent to 69% of its 12-million-hectare target for 2030.",
+        "analysis": "Integrating geographic records may facilitate oversight and evaluation of restoration policies, including on rural properties and in protected areas.",
+        "counterpoint": "Land undergoing recovery is not equivalent to a fully restored ecosystem. Ecological quality and vegetation permanence require monitoring over time."
+      },
+      "es": {
+        "title": "BRASIL MAPEA 8,3 MILLONES DE HECTÁREAS EN RECUPERACIÓN DE VEGETACIÓN NATIVA",
+        "subtitle": "Un nuevo sistema monitorea áreas en recuperación en los seis biomas brasileños.",
+        "facts": "El 11 de diciembre de 2026, el Ministerio de Medio Ambiente y Cambio Climático de Brasil lanzó el Sistema Nacional de Monitoreo Geoespacial y Reporte de Áreas en Proceso de Recuperación de la Vegetación Nativa (Sinaveg). En un comunicado del 14 de diciembre, el Gobierno informó que 8,3 millones de hectáreas están en recuperación, equivalentes al 69% de la meta de 12 millones para 2030.",
+        "analysis": "La integración de registros geográficos puede facilitar la fiscalización y la evaluación de políticas de restauración, incluso en propiedades rurales y áreas protegidas.",
+        "counterpoint": "Una superficie en recuperación no equivale a un ecosistema plenamente restaurado. La calidad ecológica y la permanencia de la vegetación requieren seguimiento a lo largo del tiempo."
+      }
+    },
     {
       "id": "bndes-rio-doce-monitoramento-biodiversidade-2026-12-14",
       "date": "2026-12-14",
