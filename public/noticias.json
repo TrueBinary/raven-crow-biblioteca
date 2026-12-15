@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-15T04:05:02.161Z",
+  "updatedAt": "2026-12-15T04:58:28.826Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "bndes-rio-doce-monitoramento-biodiversidade-2026-12-14",
+      "date": "2026-12-14",
+      "category": "MEIO AMBIENTE",
+      "title": "BNDES LIBERA R$ 139 MILHÕES PARA MONITORAR BIODIVERSIDADE DO RIO DOCE",
+      "subtitle": "Primeira parcela financia pesquisas ambientais em Minas Gerais e no Espírito Santo.",
+      "facts": "Em 14 de dezembro de 2026, o Banco Nacional de Desenvolvimento Econômico e Social (BNDES) anunciou a liberação de R$ 139 milhões para o Programa de Monitoramento da Biodiversidade Aquática (PMBA), ligado à reparação ambiental na bacia do Rio Doce. Segundo o governo federal, o programa prevê R$ 1 bilhão em dez anos e passa a abranger também Minas Gerais, mantendo pesquisas no Espírito Santo. A iniciativa tem supervisão do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio).",
+      "analysis": "A continuidade das medições permite comparar a evolução ambiental ao longo do tempo e orientar decisões públicas que afetam comunidades ribeirinhas e costeiras.",
+      "counterpoint": "O repasse financia monitoramento científico; não demonstra, por si só, recuperação dos ecossistemas nem substitui outras medidas de reparação.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social — 14/12/2026",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/fundo-rio-doce-bndes-destina-r-139-milhoes-para-monitoramento-da-biodiversidade-aquatica"
+        },
+        {
+          "name": "Agência BNDES — 14/12/2026",
+          "url": "https://agenciadenoticias.bndes.gov.br/noticia/BNDES-libera-R%24-139-milhoes-do-Fundo-Rio-Doce-para-monitoramento-da-biodiversidade-aquatica/"
+        }
+      ],
+      "en": {
+        "title": "BNDES RELEASES BRL 139 MILLION TO MONITOR RIO DOCE BIODIVERSITY",
+        "subtitle": "The first installment funds environmental research in Minas Gerais and Espírito Santo.",
+        "facts": "On December 14, 2026, Brazil's National Bank for Economic and Social Development (BNDES) announced the release of BRL 139 million for the Aquatic Biodiversity Monitoring Program (PMBA), part of environmental remediation in the Rio Doce basin. According to the federal government, the program envisages BRL 1 billion over ten years and now includes Minas Gerais while continuing research in Espírito Santo. The Chico Mendes Institute for Biodiversity Conservation (ICMBio) supervises the initiative.",
+        "analysis": "Continued measurements allow environmental changes to be compared over time and inform public decisions affecting riverine and coastal communities.",
+        "counterpoint": "The funding supports scientific monitoring; it does not itself demonstrate ecosystem recovery or replace other remediation measures."
+      },
+      "es": {
+        "title": "BNDES LIBERA R$ 139 MILLONES PARA MONITOREAR LA BIODIVERSIDAD DEL RÍO DOCE",
+        "subtitle": "La primera partida financia investigaciones ambientales en Minas Gerais y Espírito Santo.",
+        "facts": "El 14 de diciembre de 2026, el Banco Nacional de Desarrollo Económico y Social de Brasil (BNDES) anunció la liberación de R$ 139 millones para el Programa de Monitoreo de la Biodiversidad Acuática (PMBA), vinculado a la reparación ambiental de la cuenca del río Doce. Según el Gobierno federal, el programa prevé R$ 1.000 millones en diez años e incorpora Minas Gerais, manteniendo las investigaciones en Espírito Santo. El Instituto Chico Mendes de Conservación de la Biodiversidad (ICMBio) supervisa la iniciativa.",
+        "analysis": "La continuidad de las mediciones permite comparar la evolución ambiental a lo largo del tiempo y orientar decisiones públicas que afectan a comunidades ribereñas y costeras.",
+        "counterpoint": "Los fondos financian el monitoreo científico; no demuestran por sí solos la recuperación de los ecosistemas ni sustituyen otras medidas de reparación."
+      }
+    },
     {
       "id": "embrapii-centros-ia-minerais-criticos-2026-12-11",
       "date": "2026-12-11",
