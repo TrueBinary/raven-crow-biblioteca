@@ -100,6 +100,42 @@
       "firstSeen": "2026-12-15T11:58:34Z"
     },
     {
+      "id": "brasil-turismo-internacional-8269-milhoes-2026-12-14",
+      "date": "2026-12-14",
+      "category": "ECONOMIA",
+      "title": "BRASIL SUPERA META DE TURISTAS INTERNACIONAIS DE 2027",
+      "subtitle": "Chegadas internacionais somaram 8,27 milhões até novembro de 2026, acima da meta de 8,1 milhões para o próximo ano.",
+      "facts": "O Ministério do Turismo informou em 14 de dezembro de 2026 que o Brasil recebeu 8.269.124 visitantes estrangeiros entre janeiro e novembro. O total ultrapassou a meta de 8,1 milhões prevista para 2027. Segundo a pasta, novembro registrou 674.699 chegadas e o acumulado ficou 10,3% acima da meta de 2026.",
+      "analysis": "O fluxo internacional amplia as oportunidades de receita para hospedagem, alimentação, transporte e serviços turísticos. A distribuição regional dos visitantes e sua permanência influenciam o alcance econômico desse movimento.",
+      "counterpoint": "O indicador mede chegadas, não receita líquida nem empregos criados. O resultado é o segundo maior para o período na série iniciada em 2009, e dezembro ainda não integra o balanço.",
+      "sources": [
+        {
+          "name": "Ministério do Turismo — 14/12/2026",
+          "url": "https://www.gov.br/turismo/pt-br/assuntos/noticias/brasil-bate-meta-de-turistas-estrangeiros-de-2027-com-um-ano-de-antecedencia-e-ultrapassa-8-2-milhoes-de-visitantes"
+        },
+        {
+          "name": "Secretaria de Comunicação Social — 15/12/2026",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/brasil-supera-8-2-milhoes-de-turistas-estrangeiros-em-2026-e-antecipa-meta-prevista-para-o-proximo-ano"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL EXCEEDS ITS 2027 INTERNATIONAL TOURISM TARGET",
+        "subtitle": "International arrivals reached 8.27 million through November 2026, exceeding next year's target of 8.1 million.",
+        "facts": "Brazil's Ministry of Tourism reported on December 14, 2026, that the country received 8,269,124 foreign visitors between January and November. The total exceeded the 2027 target of 8.1 million. According to the ministry, November recorded 674,699 arrivals and the year-to-date total was 10.3% above the 2026 target.",
+        "analysis": "International arrivals expand revenue opportunities for accommodation, food services, transport and tourism businesses. Regional distribution and length of stay influence the economic reach of this activity.",
+        "counterpoint": "The indicator measures arrivals, not net revenue or jobs created. It is the second-highest total for the period in the series beginning in 2009, and December is not yet included.",
+        "slug": "brazil-exceeds-its-2027-international-tourism-target-2026-12-14"
+      },
+      "es": {
+        "title": "BRASIL SUPERA SU META DE TURISMO INTERNACIONAL PARA 2027",
+        "subtitle": "Las llegadas internacionales alcanzaron 8,27 millones hasta noviembre de 2026, por encima de la meta de 8,1 millones para el próximo año.",
+        "facts": "El Ministerio de Turismo de Brasil informó el 14 de diciembre de 2026 que el país recibió 8.269.124 visitantes extranjeros entre enero y noviembre. El total superó la meta de 8,1 millones prevista para 2027. Según el ministerio, noviembre registró 674.699 llegadas y el acumulado superó en un 10,3% la meta de 2026.",
+        "analysis": "El flujo internacional amplía las oportunidades de ingresos para el alojamiento, la gastronomía, el transporte y los servicios turísticos. La distribución regional y la duración de las estancias influyen en el alcance económico de esta actividad.",
+        "counterpoint": "El indicador mide llegadas, no ingresos netos ni empleos creados. Es el segundo mayor total para el período de la serie iniciada en 2009, y diciembre aún no está incluido.",
+        "slug": "brasil-supera-su-meta-de-turismo-internacional-para-2027-2026-12-14"
+      }
+    },
+    {
       "id": "bndes-rio-doce-monitoramento-biodiversidade-2026-12-14",
       "date": "2026-12-14",
       "category": "MEIO AMBIENTE",
