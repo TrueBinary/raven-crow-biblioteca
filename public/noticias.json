@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-15T15:55:52Z",
+  "updatedAt": "2026-12-15T18:55:27.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "farmacia-popular-dose-certa-medicamentos-pediatricos-2026-12-15",
+      "date": "2026-12-15",
+      "category": "SAÚDE",
+      "title": "FARMÁCIA POPULAR PREVÊ MEDICAMENTOS MANIPULADOS PARA 73 MIL JOVENS",
+      "subtitle": "Programa Dose Certa prevê fórmulas pediátricas gratuitas e investimento anual de R$ 7,3 milhões a partir de 2027.",
+      "facts": "O Ministério da Saúde lançou em 15 de dezembro de 2026, no Brasil, a iniciativa Aqui Tem Dose Certa, vinculada ao Programa Farmácia Popular. Segundo a pasta, a medida prevê atender 73 mil bebês, crianças e adolescentes, com investimento federal anual estimado em R$ 7,3 milhões a partir de 2027. A proposta inclui o credenciamento de farmácias de manipulação nas capitais para fornecer formulações líquidas destinadas a tratamentos como tuberculose, malária e toxoplasmose congênita.",
+      "analysis": "A oferta de formulações adequadas à idade pode reduzir a necessidade de famílias fracionarem comprimidos em casa e facilitar a continuidade dos tratamentos. A rede de farmácias terá papel importante na disponibilidade e na qualidade das preparações.",
+      "counterpoint": "O lançamento não significa disponibilidade imediata. O atendimento depende do edital e do credenciamento dos estabelecimentos; o alcance efetivo e os resultados clínicos ainda precisarão ser avaliados.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde — 15/12/2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-lanca-aqui-tem-dose-certa-para-ampliar-acesso-a-medicamentos-pediatricos-no-sus"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S POPULAR PHARMACY PROGRAM PLANS COMPOUNDED MEDICINES FOR 73,000 YOUNG PATIENTS",
+        "subtitle": "Dose Certa plans free pediatric formulations and annual funding of BRL 7.3 million from 2027.",
+        "facts": "Brazil's Ministry of Health launched Aqui Tem Dose Certa on December 15, 2026, as part of the Popular Pharmacy Program. The ministry estimates that 73,000 infants, children and adolescents could benefit, with annual federal funding of BRL 7.3 million from 2027. The initiative plans to accredit compounding pharmacies in state capitals to provide liquid formulations for conditions including tuberculosis, malaria and congenital toxoplasmosis.",
+        "analysis": "Age-appropriate formulations could reduce the need for families to split tablets at home and help patients continue treatment. Participating pharmacies will play an important role in availability and preparation quality.",
+        "counterpoint": "The launch does not mean immediate availability. Service depends on the public call and pharmacy accreditation; actual coverage and clinical outcomes remain to be assessed."
+      },
+      "es": {
+        "title": "FARMACIA POPULAR DE BRASIL PREVÉ MEDICAMENTOS MAGISTRALES PARA 73 MIL JÓVENES",
+        "subtitle": "Dose Certa prevé fórmulas pediátricas gratuitas y una inversión anual de 7,3 millones de reales desde 2027.",
+        "facts": "El Ministerio de Salud de Brasil lanzó el 15 de diciembre de 2026 la iniciativa Aqui Tem Dose Certa, vinculada al programa Farmacia Popular. Según el ministerio, se prevé beneficiar a 73 mil bebés, niños y adolescentes, con una inversión federal anual estimada de 7,3 millones de reales desde 2027. La iniciativa contempla acreditar farmacias de formulación magistral en las capitales para ofrecer preparados líquidos destinados a enfermedades como tuberculosis, malaria y toxoplasmosis congénita.",
+        "analysis": "Las formulaciones adecuadas a la edad podrían reducir la necesidad de dividir comprimidos en casa y facilitar la continuidad de los tratamientos. Las farmacias participantes tendrán un papel importante en la disponibilidad y calidad de los preparados.",
+        "counterpoint": "El lanzamiento no implica disponibilidad inmediata. La atención depende de la convocatoria y la acreditación de establecimientos; la cobertura efectiva y los resultados clínicos deberán evaluarse."
+      }
+    },
     {
       "id": "operacao-blefe-apostas-bloqueio-228-milhoes-2026-12-15",
       "date": "2026-12-15",
