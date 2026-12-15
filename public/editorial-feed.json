@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "brasil-plano-nacional-cultura-lei-15584-2026-12-15",
+      "date": "2026-12-15",
+      "category": "CULTURA",
+      "title": "BRASIL INSTITUI NOVO PLANO NACIONAL DE CULTURA POR DEZ ANOS",
+      "subtitle": "Lei prevê metas em até 90 dias e condiciona repasses da política Aldir Blanc à adesão ao sistema nacional a partir de 2028.",
+      "facts": "A Lei 15.584, sancionada em Brasília em 14 de dezembro de 2026 e publicada no Diário Oficial da União no dia 15, institui o Plano Nacional de Cultura (PNC). Segundo o texto legal, o plano terá duração de dez anos e suas metas deverão ser publicadas em até 90 dias. A União deverá realizar pelo menos duas conferências nacionais de cultura durante sua vigência. A partir de 2028, os repasses previstos na Lei 14.399 ficarão condicionados à adesão ao Sistema Nacional de Cultura (SNC), conforme regulamentação.",
+      "analysis": "A medida estabelece um horizonte de planejamento para gestores públicos e trabalhadores da cultura. Estados e municípios precisarão alinhar seus planos às diretrizes nacionais, preservando particularidades locais. A condição para repasses torna a adesão ao sistema relevante para a continuidade do financiamento.",
+      "counterpoint": "A aprovação da lei não garante por si só novos investimentos nem o cumprimento das metas. A execução dependerá de regulamentação, capacidade administrativa, orçamento e acompanhamento dos resultados.",
+      "sources": [
+        {
+          "name": "Presidência da República — Lei 15.584, de 14/12/2026",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15584.htm"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ESTABLISHES NEW TEN-YEAR NATIONAL CULTURE PLAN",
+        "subtitle": "The law requires targets within 90 days and ties Aldir Blanc policy transfers to national system membership from 2028.",
+        "facts": "Law 15,584, signed in Brasília on December 14, 2026 and published in the Official Gazette on December 15, establishes the National Culture Plan (PNC). Under the law, the plan lasts ten years and its targets must be published within 90 days. The federal government must hold at least two national culture conferences during that period. From 2028, transfers under Law 14,399 will require membership in the National Culture System (SNC), subject to regulations.",
+        "analysis": "The measure provides a planning horizon for public administrators and cultural workers. States and municipalities will need to align their plans with national guidelines while preserving local characteristics. The transfer condition makes system membership relevant to funding continuity.",
+        "counterpoint": "Enacting the law does not itself guarantee new investment or achievement of targets. Implementation will depend on regulations, administrative capacity, budgets and monitoring.",
+        "slug": "brazil-establishes-new-ten-year-national-culture-plan-2026-12-15"
+      },
+      "es": {
+        "title": "BRASIL ESTABLECE UN NUEVO PLAN NACIONAL DE CULTURA POR DIEZ AÑOS",
+        "subtitle": "La ley exige metas en 90 días y condiciona las transferencias de la política Aldir Blanc a la adhesión al sistema nacional desde 2028.",
+        "facts": "La Ley 15.584, sancionada en Brasilia el 14 de diciembre de 2026 y publicada en el Diario Oficial el día 15, establece el Plan Nacional de Cultura (PNC). Según la ley, el plan durará diez años y sus metas deberán publicarse en un plazo de 90 días. La Unión deberá realizar al menos dos conferencias nacionales de cultura durante su vigencia. Desde 2028, las transferencias previstas en la Ley 14.399 estarán condicionadas a la adhesión al Sistema Nacional de Cultura (SNC), conforme a la reglamentación.",
+        "analysis": "La medida establece un horizonte de planificación para gestores públicos y trabajadores culturales. Los estados y municipios deberán ajustar sus planes a las directrices nacionales, preservando las particularidades locales. La condición para las transferencias hace relevante la adhesión al sistema para la continuidad de la financiación.",
+        "counterpoint": "La aprobación de la ley no garantiza por sí sola nuevas inversiones ni el cumplimiento de las metas. La ejecución dependerá de la reglamentación, la capacidad administrativa, el presupuesto y el seguimiento.",
+        "slug": "brasil-establece-un-nuevo-plan-nacional-de-cultura-por-diez-anos-2026-12-15"
+      },
+      "firstSeen": "2026-12-15T11:58:34Z"
+    },
+    {
       "id": "bndes-rio-doce-monitoramento-biodiversidade-2026-12-14",
       "date": "2026-12-14",
       "category": "MEIO AMBIENTE",
