@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-15T11:58:34Z",
+  "updatedAt": "2026-12-15T15:55:52Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "operacao-blefe-apostas-bloqueio-228-milhoes-2026-12-15",
+      "date": "2026-12-15",
+      "category": "JUSTIÇA",
+      "title": "OPERAÇÃO BLEFE INVESTIGA BETS E TEM BLOQUEIO DE R$ 228 MILHÕES",
+      "subtitle": "Justiça Federal determina 16 buscas em três estados em investigação sobre suspeitas de irregularidades tributárias e financeiras.",
+      "facts": "A Receita Federal e o Ministério Público Federal (MPF) iniciaram a Operação Blefe em 15 de dezembro de 2026, em Pernambuco, São Paulo e Minas Gerais. Segundo a Receita, a Justiça Federal determinou 16 buscas e apreensões e o bloqueio de R$ 228 milhões. A investigação envolve suspeitas de crimes tributários, evasão de divisas e lavagem de dinheiro em um grupo empresarial de apostas online. Mais de 130 agentes públicos participaram da ação.",
+      "analysis": "A investigação coloca em foco a fiscalização dos fluxos financeiros do mercado de apostas. Operadores e prestadores de serviços financeiros podem enfrentar maior escrutínio sobre a origem dos recursos e o cumprimento das obrigações fiscais.",
+      "counterpoint": "As medidas judiciais não equivalem a uma condenação. O comunicado não estabelece responsabilidade definitiva dos investigados nem comprova que todo o valor bloqueado corresponda a prejuízo fiscal.",
+      "sources": [
+        {
+          "name": "Receita Federal — 15/12/2026",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/operacao-blefe-apura-indicios-de-crimes-tributario-e-financeiro-no-setor-de-apostas-online"
+        }
+      ],
+      "en": {
+        "title": "OPERATION BLEFE INVESTIGATES BETTING BUSINESS WITH BRL 228 MILLION FREEZE",
+        "subtitle": "Federal court orders 16 searches across three states in an investigation into suspected tax and financial irregularities.",
+        "facts": "Brazil’s Federal Revenue Service and Federal Public Prosecutor’s Office (MPF) launched Operation Blefe on December 15, 2026, in Pernambuco, São Paulo and Minas Gerais. According to the revenue service, a federal court ordered 16 searches and seizures and a BRL 228 million freeze. The investigation concerns suspected tax crimes, illegal foreign exchange transfers and money laundering involving an online betting business group. More than 130 public officials participated.",
+        "analysis": "The investigation highlights oversight of financial flows in the betting market. Operators and financial service providers may face greater scrutiny of the origin of funds and compliance with tax obligations.",
+        "counterpoint": "The judicial measures do not amount to a conviction. The statement neither establishes the suspects’ ultimate liability nor proves that the entire frozen amount represents a tax loss."
+      },
+      "es": {
+        "title": "OPERACIÓN BLEFE INVESTIGA APUESTAS CON BLOQUEO DE 228 MILLONES DE REALES",
+        "subtitle": "La Justicia Federal ordena 16 registros en tres estados por sospechas de irregularidades tributarias y financieras.",
+        "facts": "La Receita Federal y el Ministerio Público Federal (MPF) de Brasil iniciaron la Operación Blefe el 15 de diciembre de 2026 en Pernambuco, São Paulo y Minas Gerais. Según la autoridad tributaria, la Justicia Federal ordenó 16 registros e incautaciones y el bloqueo de 228 millones de reales. La investigación aborda sospechas de delitos tributarios, evasión de divisas y lavado de dinero en un grupo empresarial de apuestas en línea. Participaron más de 130 funcionarios públicos.",
+        "analysis": "La investigación pone de relieve la supervisión de los flujos financieros del mercado de apuestas. Los operadores y proveedores de servicios financieros podrían afrontar un mayor control del origen de los fondos y del cumplimiento de las obligaciones fiscales.",
+        "counterpoint": "Las medidas judiciales no equivalen a una condena. El comunicado no establece la responsabilidad definitiva de los investigados ni demuestra que todo el importe bloqueado corresponda a un perjuicio fiscal."
+      }
+    },
     {
       "id": "brasil-plano-nacional-cultura-lei-15584-2026-12-15",
       "date": "2026-12-15",
