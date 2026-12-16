@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "gired-leilao-151-localidades-rurais-2026-12-16",
+      "date": "2026-12-16",
+      "category": "TECNOLOGIA",
+      "title": "LEILÃO PREVÊ CONECTIVIDADE MÓVEL PARA 151 LOCALIDADES RURAIS",
+      "subtitle": "Seis prestadoras venceram a disputa para ampliar a cobertura em 16 estados brasileiros.",
+      "facts": "Em 16 de dezembro de 2026, o governo federal divulgou o resultado do quinto leilão reverso do Grupo de Implantação do Processo de Redistribuição e Digitalização de Canais de TV e RTV (Gired), destinado à expansão da conectividade rural no Brasil. Segundo a Secretaria de Comunicação Social, seis prestadoras venceram propostas que totalizam R$ 23,45 milhões para atender 151 localidades em 16 estados. O prazo previsto é de 193 dias para 150 localidades e de 120 dias para a restante.",
+      "analysis": "A expansão pode reduzir barreiras de comunicação para moradores, produtores rurais e comunidades isoladas, facilitando o acesso a serviços digitais e mercados. O cumprimento dos compromissos será importante para transformar o resultado do leilão em cobertura efetiva.",
+      "counterpoint": "O resultado do leilão não significa que as redes já estejam operacionais. A qualidade do sinal, a disponibilidade comercial e o custo dos serviços para os moradores ainda precisam ser observados.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social — 16/12/2026",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/sinal-de-celular-sera-expandido-para-mais-de-150-localidades-rurais-de-16-estados"
+        }
+      ],
+      "en": {
+        "title": "AUCTION TARGETS MOBILE CONNECTIVITY FOR 151 RURAL LOCATIONS",
+        "subtitle": "Six providers won bids to expand coverage across 16 Brazilian states.",
+        "facts": "On December 16, 2026, Brazil's federal government announced the results of the fifth reverse auction of the Implementation Group for the Redistribution and Digitization of TV and Relay Channels (Gired), aimed at expanding rural connectivity. According to the Secretariat for Social Communication, six providers won bids totaling BRL 23.45 million to serve 151 locations across 16 states. The expected deadline is 193 days for 150 locations and 120 days for the remaining one.",
+        "analysis": "Expansion could reduce communication barriers for residents, farmers and isolated communities, improving access to digital services and markets. Meeting the commitments will be important to turn auction results into actual coverage.",
+        "counterpoint": "The auction results do not mean the networks are already operational. Signal quality, commercial availability and service costs for residents remain to be assessed.",
+        "slug": "auction-targets-mobile-connectivity-for-151-rural-locations-2026-12-16"
+      },
+      "es": {
+        "title": "SUBASTA PREVÉ CONECTIVIDAD MÓVIL PARA 151 LOCALIDADES RURALES",
+        "subtitle": "Seis proveedores ganaron ofertas para ampliar la cobertura en 16 estados brasileños.",
+        "facts": "El 16 de diciembre de 2026, el Gobierno federal de Brasil anunció el resultado de la quinta subasta inversa del Grupo de Implementación del Proceso de Redistribución y Digitalización de Canales de TV y Retransmisión (Gired), destinada a ampliar la conectividad rural. Según la Secretaría de Comunicación Social, seis proveedores ganaron ofertas por un total de 23,45 millones de reales para atender 151 localidades en 16 estados. El plazo previsto es de 193 días para 150 localidades y de 120 días para la restante.",
+        "analysis": "La expansión podría reducir las barreras de comunicación para residentes, productores rurales y comunidades aisladas, facilitando el acceso a servicios digitales y mercados. Cumplir los compromisos será importante para convertir el resultado de la subasta en cobertura efectiva.",
+        "counterpoint": "El resultado de la subasta no significa que las redes ya estén operativas. Todavía deben evaluarse la calidad de la señal, la disponibilidad comercial y el costo de los servicios para los residentes.",
+        "slug": "subasta-preve-conectividad-movil-para-151-localidades-rurales-2026-12-16"
+      },
+      "firstSeen": "2026-12-16T23:00:02.436Z"
+    },
+    {
       "id": "lei-cide-digital-15588-2026-12-16",
       "date": "2026-12-16",
       "category": "ECONOMIA",
