@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-16T08:58:57.597Z",
+  "updatedAt": "2026-12-16T19:03:28.734Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "lei-cide-digital-15588-2026-12-16",
+      "date": "2026-12-16",
+      "category": "ECONOMIA",
+      "title": "BRASIL INSTITUI CIDE-DIGITAL COM ALÍQUOTA DE 5%",
+      "subtitle": "Lei publicada nesta quarta-feira cria contribuição sobre determinadas atividades de grandes empresas digitais.",
+      "facts": "A Lei 15.588, sancionada em 15 de dezembro de 2026 e publicada no Diário Oficial da União em 16 de dezembro, instituiu no Brasil a Contribuição de Intervenção no Domínio Econômico (CIDE-Digital). A norma alcança grandes agentes econômicos que atuam com publicidade digital, intermediação ou exploração econômica de dados. O artigo 9 estabelece alíquota de 5% e permite redução de até 75% em função do emprego intensivo de trabalhadores com vínculo formal no Brasil, conforme regulamentação.",
+      "analysis": "A medida pode alterar os custos das plataformas e as decisões comerciais de anunciantes e vendedores que dependem desses serviços. O efeito sobre preços dependerá da capacidade de repassar custos e da concorrência em cada mercado.",
+      "counterpoint": "A alíquota legal não implica aumento automático de 5% nos preços ao consumidor. A regulamentação, as condições de incidência e as decisões empresariais precisam ser consideradas.",
+      "sources": [
+        {
+          "name": "Presidência da República — Lei 15.588",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm"
+        },
+        {
+          "name": "Presidência da República — resenha de dezembro",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ESTABLISHES DIGITAL LEVY WITH A 5% RATE",
+        "subtitle": "A law published Wednesday creates a levy on certain activities of large digital businesses.",
+        "facts": "Law 15,588, signed on December 15, 2026 and published in Brazil's Official Gazette on December 16, established the Contribution for Intervention in the Economic Domain (CIDE-Digital). It covers large businesses engaged in digital advertising, intermediation or commercial exploitation of data. Article 9 sets a 5% rate and allows a reduction of up to 75% based on intensive use of formally employed workers in Brazil, subject to regulations.",
+        "analysis": "The measure may change platform costs and commercial decisions by advertisers and sellers relying on these services. Price effects will depend on cost pass-through and competition in each market.",
+        "counterpoint": "The statutory rate does not imply an automatic 5% increase in consumer prices. Regulations, applicability conditions and business decisions must be considered."
+      },
+      "es": {
+        "title": "BRASIL CREA LA CIDE-DIGITAL CON UNA TASA DEL 5%",
+        "subtitle": "La ley publicada este miércoles crea una contribución sobre determinadas actividades de grandes empresas digitales.",
+        "facts": "La Ley 15.588, sancionada el 15 de diciembre de 2026 y publicada en el Diario Oficial de la Unión el 16 de diciembre, creó en Brasil la Contribución de Intervención en el Dominio Económico (CIDE-Digital). La norma abarca grandes empresas dedicadas a la publicidad digital, la intermediación o la explotación económica de datos. El artículo 9 fija una tasa del 5% y permite reducirla hasta un 75% por el uso intensivo de trabajadores con empleo formal en Brasil, según la reglamentación.",
+        "analysis": "La medida puede modificar los costos de las plataformas y las decisiones comerciales de anunciantes y vendedores que dependen de esos servicios. El efecto sobre los precios dependerá del traslado de costos y de la competencia en cada mercado.",
+        "counterpoint": "La tasa legal no implica un aumento automático del 5% en los precios al consumidor. Deben considerarse la reglamentación, las condiciones de aplicación y las decisiones empresariales."
+      }
+    },
     {
       "id": "cade-meta-whatsapp-ia-processo-2026-12-11",
       "date": "2026-12-11",
