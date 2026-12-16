@@ -553,6 +553,38 @@
       "firstSeen": "2026-12-12T11:02:16.622Z"
     },
     {
+      "id": "cade-meta-whatsapp-ia-processo-2026-12-11",
+      "date": "2026-12-11",
+      "category": "TECNOLOGIA",
+      "title": "CADE ABRE PROCESSO CONTRA META POR RESTRIÇÕES A ASSISTENTES DE IA NO WHATSAPP",
+      "subtitle": "Autarquia investiga possíveis barreiras à concorrência e dará oportunidade de defesa às empresas.",
+      "facts": "Em 11 de dezembro de 2026, no Brasil, o Conselho Administrativo de Defesa Econômica (Cade) instaurou processo contra duas empresas do grupo Meta: WhatsApp LLC e Facebook Serviços Online do Brasil Ltda. Segundo a autarquia, a investigação começou em dezembro de 2025 após reclamações envolvendo dois assistentes de inteligência artificial (IA), Luzia e Zapia. O caso examina restrições contratuais a serviços concorrentes e uma política de cobrança posterior.",
+      "analysis": "A distribuição por aplicativos de mensagens pode reduzir o custo de alcançar consumidores. Restrições nesse canal podem dificultar a entrada de empresas menores e reduzir as opções disponíveis ao público.",
+      "counterpoint": "A abertura do processo não estabelece culpa. As empresas poderão apresentar defesa e provas; caberá ao tribunal administrativo decidir se houve infração.",
+      "sources": [
+        {
+          "name": "Cade — 11/12/2026",
+          "url": "https://www.gov.br/cade/pt-br/assuntos/noticias/cade-instaura-processo-administrativo-contra-a-meta-por-restricoes-a-oferta-de-servicos-de-inteligencia-artificial-no-whatsapp/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S CADE OPENS CASE AGAINST META OVER WHATSAPP AI ASSISTANT RESTRICTIONS",
+        "subtitle": "The competition authority is examining possible barriers to competition and will allow the companies to defend themselves.",
+        "facts": "On December 11, 2026, Brazil's Administrative Council for Economic Defense (CADE) opened proceedings against two Meta companies: WhatsApp LLC and Facebook Serviços Online do Brasil Ltda. According to the authority, the investigation began in December 2025 after complaints involving two artificial intelligence (AI) assistants, Luzia and Zapia. The case examines contractual restrictions on competing services and a subsequent pricing policy.",
+        "analysis": "Distribution through messaging apps can reduce the cost of reaching consumers. Restrictions on this channel may hinder smaller companies entering the market and reduce consumer choice.",
+        "counterpoint": "Opening proceedings does not establish liability. The companies may submit defenses and evidence; the administrative tribunal will decide whether an infringement occurred.",
+        "slug": "brazil-s-cade-opens-case-against-meta-over-whatsapp-ai-assistant-restrictions-2026-12-11"
+      },
+      "es": {
+        "title": "EL CADE DE BRASIL ABRE UN PROCESO CONTRA META POR RESTRICCIONES A ASISTENTES DE IA EN WHATSAPP",
+        "subtitle": "La autoridad investiga posibles barreras a la competencia y permitirá que las empresas presenten su defensa.",
+        "facts": "El 11 de diciembre de 2026, en Brasil, el Consejo Administrativo de Defensa Económica (CADE) abrió un proceso contra dos empresas de Meta: WhatsApp LLC y Facebook Serviços Online do Brasil Ltda. Según la autoridad, la investigación comenzó en diciembre de 2025 tras denuncias relacionadas con dos asistentes de inteligencia artificial (IA), Luzia y Zapia. El caso examina restricciones contractuales a servicios competidores y una política de cobro posterior.",
+        "analysis": "La distribución mediante aplicaciones de mensajería puede reducir el costo de llegar a los consumidores. Las restricciones en ese canal pueden dificultar la entrada de empresas pequeñas y reducir las opciones del público.",
+        "counterpoint": "La apertura del proceso no determina responsabilidad. Las empresas podrán presentar su defensa y pruebas; el tribunal administrativo decidirá si hubo una infracción.",
+        "slug": "el-cade-de-brasil-abre-un-proceso-contra-meta-por-restricciones-a-asistentes-de-2026-12-11"
+      }
+    },
+    {
       "id": "acordo-atalla-conflito-fundiario-parana-2026-12-11",
       "date": "2026-12-11",
       "category": "JUSTIÇA",
