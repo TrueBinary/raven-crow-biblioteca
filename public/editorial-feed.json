@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "tesouro-garantias-honradas-novembro-2026-12-15",
+      "date": "2026-12-15",
+      "category": "ECONOMIA",
+      "title": "UNIÃO PAGA R$ 972,27 MILHÕES EM DÍVIDAS GARANTIDAS EM NOVEMBRO",
+      "subtitle": "Rio de Janeiro concentrou R$ 721,30 milhões dos pagamentos federais de garantias de estados e municípios.",
+      "facts": "Em 15 de dezembro de 2026, o Ministério da Fazenda informou que a União desembolsou R$ 972,27 milhões em novembro para honrar garantias de crédito de estados e municípios brasileiros. O Rio de Janeiro respondeu por R$ 721,30 milhões e o Rio Grande do Sul por R$ 233,62 milhões. Segundo a pasta, o acumulado anual chegou a R$ 4,8 bilhões.",
+      "analysis": "A execução das garantias transfere ao caixa federal a necessidade imediata de pagar credores. A concentração dos desembolsos em poucos estados evidencia a importância de acompanhar a capacidade de pagamento dos governos locais.",
+      "counterpoint": "O desembolso não equivale necessariamente a uma perda definitiva. Há mecanismos de recuperação e refinanciamento, inclusive no Regime de Recuperação Fiscal; a Fazenda informou recuperação de R$ 95,55 milhões em novembro.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda — 15/12/2026",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-honra-em-novembro-r-972-27-milhoes-em-dividas-garantidas-pela-uniao"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL PAYS R$ 972.27 MILLION IN GUARANTEED DEBT IN NOVEMBER",
+        "subtitle": "Rio de Janeiro accounted for R$ 721.30 million in federal payments on state and municipal guarantees.",
+        "facts": "On December 15, 2026, Brazil's Ministry of Finance reported that the federal government paid R$ 972.27 million in November to honor credit guarantees for Brazilian states and municipalities. Rio de Janeiro accounted for R$ 721.30 million and Rio Grande do Sul for R$ 233.62 million. According to the ministry, the annual total reached R$ 4.8 billion.",
+        "analysis": "Honoring guarantees shifts the immediate need to pay creditors to the federal treasury. The concentration of payments in a few states highlights the importance of monitoring local governments' repayment capacity.",
+        "counterpoint": "The payments do not necessarily represent a permanent loss. Recovery and refinancing mechanisms exist, including under the Fiscal Recovery Regime; the ministry reported R$ 95.55 million recovered in November.",
+        "slug": "brazil-pays-r-972-27-million-in-guaranteed-debt-in-november-2026-12-15"
+      },
+      "es": {
+        "title": "BRASIL PAGA R$ 972,27 MILLONES EN DEUDAS GARANTIZADAS EN NOVIEMBRE",
+        "subtitle": "Río de Janeiro concentró R$ 721,30 millones de los pagos federales por garantías de estados y municipios.",
+        "facts": "El 15 de diciembre de 2026, el Ministerio de Hacienda de Brasil informó que la Unión desembolsó R$ 972,27 millones en noviembre para honrar garantías crediticias de estados y municipios brasileños. Río de Janeiro representó R$ 721,30 millones y Río Grande del Sur R$ 233,62 millones. Según el ministerio, el acumulado anual alcanzó R$ 4.800 millones.",
+        "analysis": "El cumplimiento de las garantías traslada al tesoro federal la necesidad inmediata de pagar a los acreedores. La concentración de los pagos en pocos estados destaca la importancia de vigilar la capacidad de pago de los gobiernos locales.",
+        "counterpoint": "El desembolso no implica necesariamente una pérdida definitiva. Existen mecanismos de recuperación y refinanciación, incluso bajo el Régimen de Recuperación Fiscal; el ministerio informó una recuperación de R$ 95,55 millones en noviembre.",
+        "slug": "brasil-paga-r-972-27-millones-en-deudas-garantizadas-en-noviembre-2026-12-15"
+      }
+    },
+    {
       "id": "farmacia-popular-dose-certa-medicamentos-pediatricos-2026-12-15",
       "date": "2026-12-15",
       "category": "SAÚDE",
