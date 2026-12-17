@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-16T23:00:02.436Z",
+  "updatedAt": "2026-12-17T07:03:27.673Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "polo-saude-indigena-ibotirama-2026-12-16",
+      "date": "2026-12-16",
+      "category": "SAÚDE",
+      "title": "BAHIA RECEBE NOVO POLO DE APOIO À SAÚDE INDÍGENA",
+      "subtitle": "Unidade em Ibotirama recebeu R$ 2,5 milhões e dará suporte a equipes que atendem dez etnias.",
+      "facts": "O Ministério da Saúde inaugurou em 16 de dezembro de 2026 um polo de apoio à saúde indígena em Ibotirama, na Bahia. Segundo a pasta, o investimento federal foi de R$ 2,5 milhões e a estrutura atende equipes responsáveis por mais de 1.040 indígenas de dez etnias. A unidade conta com 38 colaboradores e auxiliará no encaminhamento de pacientes à rede do Sistema Único de Saúde (SUS).",
+      "analysis": "A estrutura pode melhorar a coordenação das equipes nas aldeias e a continuidade do atendimento quando pacientes precisam de serviços especializados.",
+      "counterpoint": "O polo é administrativo, não um hospital. A inauguração não comprova redução das filas ou melhoria dos indicadores de saúde; esses resultados dependem da operação e da capacidade da rede assistencial.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde — 16/12/2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-inaugura-polo-base-para-reforcar-assistencia-a-indigenas-na-bahia"
+        }
+      ],
+      "en": {
+        "title": "BAHIA OPENS NEW INDIGENOUS HEALTH SUPPORT CENTER",
+        "subtitle": "The Ibotirama facility received BRL 2.5 million and will support teams serving ten ethnic groups.",
+        "facts": "Brazil's Ministry of Health opened an Indigenous health support center in Ibotirama, Bahia, on December 16, 2026. According to the ministry, federal investment totaled BRL 2.5 million and the facility supports teams responsible for more than 1,040 Indigenous people from ten ethnic groups. It has 38 staff members and will assist with referrals to the Unified Health System (SUS).",
+        "analysis": "The facility could improve coordination among village-based teams and continuity of care when patients need specialist services.",
+        "counterpoint": "The center is administrative, not a hospital. Its opening does not demonstrate shorter waiting lists or better health indicators; these outcomes depend on operations and healthcare network capacity."
+      },
+      "es": {
+        "title": "BAHÍA INAUGURA UN NUEVO CENTRO DE APOYO A LA SALUD INDÍGENA",
+        "subtitle": "La unidad de Ibotirama recibió 2,5 millones de reales y apoyará a equipos que atienden a diez etnias.",
+        "facts": "El Ministerio de Salud de Brasil inauguró el 16 de diciembre de 2026 un centro de apoyo a la salud indígena en Ibotirama, Bahía. Según el ministerio, la inversión federal fue de 2,5 millones de reales y la instalación apoya a equipos responsables de más de 1.040 indígenas de diez etnias. Cuenta con 38 colaboradores y ayudará a derivar pacientes a la red del Sistema Único de Salud (SUS).",
+        "analysis": "La instalación podría mejorar la coordinación de los equipos en las aldeas y la continuidad asistencial cuando los pacientes necesiten servicios especializados.",
+        "counterpoint": "El centro es administrativo, no un hospital. Su inauguración no demuestra una reducción de las listas de espera ni mejores indicadores sanitarios; esos resultados dependen del funcionamiento y de la capacidad de la red asistencial."
+      }
+    },
     {
       "id": "gired-leilao-151-localidades-rurais-2026-12-16",
       "date": "2026-12-16",
