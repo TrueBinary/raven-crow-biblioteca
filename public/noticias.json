@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-17T21:01:48.482Z",
+  "updatedAt": "2026-12-17T22:00:56.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "mpox-brasil-distribuicao-vacinas-pedido-127-mil-2026-12-17",
+      "date": "2026-12-17",
+      "category": "SAÚDE",
+      "title": "BRASIL ANUNCIA DISTRIBUIÇÃO DE VACINAS CONTRA MPOX E PEDE MAIS 127 MIL DOSES",
+      "subtitle": "Primeira remessa terá 13.120 doses destinadas a 18 estados a partir de 18 de dezembro.",
+      "facts": "O Ministério da Saúde anunciou em 17 de dezembro de 2026 que começará a distribuir um lote de 25 mil doses contra mpox no Brasil no dia seguinte. A pasta também solicitou 127 mil doses adicionais por meio da Organização Pan-Americana da Saúde (OPAS). A primeira remessa prevê 13.120 doses para 18 estados, incluindo 3 mil para São Paulo e 3 mil para o Rio de Janeiro.",
+      "analysis": "A distribuição prioriza locais com maior incidência ou necessidade de recompor estoques. A medida pode ampliar a proteção dos grupos vulneráveis atendidos pelo Sistema Único de Saúde (SUS), enquanto a compra adicional busca reduzir restrições de abastecimento.",
+      "counterpoint": "O pedido de compra não equivale a entrega confirmada. A chegada de novos lotes é esperada a partir de janeiro, e a vacinação é direcionada a grupos prioritários, não à população inteira.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde — 17/12/2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-inicia-distribuicao-das-25-mil-novas-doses-da-vacina-e-solicita-mais-127-mil-ao-fundo-da-organizacao-pan-americana-da-saude"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ANNOUNCES MPOX VACCINE DISTRIBUTION AND REQUESTS 127,000 MORE DOSES",
+        "subtitle": "The first shipment will allocate 13,120 doses to 18 states starting December 18.",
+        "facts": "Brazil's Ministry of Health announced on December 17, 2026, that distribution of a batch of 25,000 mpox vaccine doses would begin the following day. It also requested 127,000 additional doses through the Pan American Health Organization (PAHO). The first shipment allocates 13,120 doses to 18 states, including 3,000 each for São Paulo and Rio de Janeiro.",
+        "analysis": "Distribution prioritizes areas with higher incidence or a need to replenish stocks. The measure could expand protection for vulnerable groups served by Brazil's Unified Health System (SUS), while the additional purchase seeks to ease supply constraints.",
+        "counterpoint": "A purchase request is not a confirmed delivery. New batches are expected from January onward, and vaccination targets priority groups rather than the entire population."
+      },
+      "es": {
+        "title": "BRASIL ANUNCIA LA DISTRIBUCIÓN DE VACUNAS CONTRA LA MPOX Y SOLICITA 127.000 DOSIS MÁS",
+        "subtitle": "El primer envío destinará 13.120 dosis a 18 estados a partir del 18 de diciembre.",
+        "facts": "El Ministerio de Salud de Brasil anunció el 17 de diciembre de 2026 que comenzaría a distribuir un lote de 25.000 dosis contra la mpox al día siguiente. También solicitó 127.000 dosis adicionales mediante la Organización Panamericana de la Salud (OPS). El primer envío contempla 13.120 dosis para 18 estados, incluidas 3.000 para São Paulo y 3.000 para Río de Janeiro.",
+        "analysis": "La distribución prioriza zonas con mayor incidencia o necesidad de reponer existencias. La medida puede ampliar la protección de grupos vulnerables atendidos por el Sistema Único de Salud (SUS), mientras la compra adicional busca aliviar las restricciones de suministro.",
+        "counterpoint": "Una solicitud de compra no equivale a una entrega confirmada. Se espera la llegada de nuevos lotes a partir de enero y la vacunación se dirige a grupos prioritarios, no a toda la población."
+      }
+    },
     {
       "id": "portos-aeroportos-investimentos-sustentabilidade-2026-12-15",
       "date": "2026-12-15",
