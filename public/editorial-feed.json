@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "zona-franca-manaus-recorde-projetos-2026-12-16",
+      "date": "2026-12-16",
+      "category": "ECONOMIA",
+      "title": "ZONA FRANCA DE MANAUS APROVA 206 PROJETOS EM 2026",
+      "subtitle": "Balanço federal aponta R$ 6,01 bilhões em investimentos previstos e potencial de 6,4 mil empregos diretos.",
+      "facts": "O Conselho de Administração da Superintendência da Zona Franca de Manaus (Suframa) apresentou o balanço industrial de 2026 em reunião de 15 de dezembro. Em comunicado de 16 de dezembro, o Ministério do Desenvolvimento, Indústria, Comércio e Serviços informou a aprovação de 206 projetos, com investimentos estimados em R$ 6,01 bilhões e potencial de 6,4 mil empregos diretos. Em 2023, haviam sido aprovados 178 projetos, com previsão de R$ 3,97 bilhões.",
+      "analysis": "A expansão da carteira de projetos pode beneficiar fornecedores, trabalhadores e prestadores de serviços do polo industrial amazonense. A diversificação para atividades como armazenamento de energia e reciclagem também pode ampliar as oportunidades locais.",
+      "counterpoint": "A aprovação administrativa não garante a execução dos investimentos nem a contratação dos trabalhadores previstos. O resultado econômico dependerá da implantação dos projetos, da demanda e das condições de operação das empresas.",
+      "sources": [
+        {
+          "name": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços — 16/12/2026",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/sob-a-lideranca-do-ministro-marcio-elias-rosa-zona-franca-de-manaus-bate-recordes-de-investimentos-e-projetos-aprovados-em-2026"
+        }
+      ],
+      "en": {
+        "title": "MANAUS FREE TRADE ZONE APPROVES 206 PROJECTS IN 2026",
+        "subtitle": "Federal figures indicate BRL 6.01 billion in planned investment and a potential 6,400 direct jobs.",
+        "facts": "The governing board of the Manaus Free Trade Zone Superintendency (Suframa) presented its 2026 industrial review at a meeting on December 15. In a December 16 statement, Brazil's Ministry of Development, Industry, Trade and Services reported 206 approved projects, with estimated investment of BRL 6.01 billion and a potential 6,400 direct jobs. In 2023, 178 projects were approved, with BRL 3.97 billion in planned investment.",
+        "analysis": "The expanding project pipeline could benefit suppliers, workers and service providers in the Amazonas industrial hub. Diversification into activities such as energy storage and recycling could also broaden local opportunities.",
+        "counterpoint": "Administrative approval does not guarantee that investments will materialize or that projected jobs will be created. Economic outcomes will depend on project implementation, demand and companies' operating conditions.",
+        "slug": "manaus-free-trade-zone-approves-206-projects-in-2026-2026-12-16"
+      },
+      "es": {
+        "title": "LA ZONA FRANCA DE MANAOS APRUEBA 206 PROYECTOS EN 2026",
+        "subtitle": "El balance federal prevé inversiones de 6.010 millones de reales y un potencial de 6.400 empleos directos.",
+        "facts": "El Consejo de Administración de la Superintendencia de la Zona Franca de Manaos (Suframa) presentó el balance industrial de 2026 en una reunión del 15 de diciembre. En un comunicado del 16 de diciembre, el Ministerio de Desarrollo, Industria, Comercio y Servicios de Brasil informó de 206 proyectos aprobados, con inversiones estimadas en 6.010 millones de reales y un potencial de 6.400 empleos directos. En 2023 se habían aprobado 178 proyectos, con inversiones previstas de 3.970 millones de reales.",
+        "analysis": "La ampliación de la cartera de proyectos podría beneficiar a proveedores, trabajadores y prestadores de servicios del polo industrial de Amazonas. La diversificación hacia actividades como el almacenamiento de energía y el reciclaje también podría ampliar las oportunidades locales.",
+        "counterpoint": "La aprobación administrativa no garantiza la ejecución de las inversiones ni la contratación prevista. Los resultados económicos dependerán de la implantación de los proyectos, la demanda y las condiciones operativas de las empresas.",
+        "slug": "la-zona-franca-de-manaos-aprueba-206-proyectos-en-2026-2026-12-16"
+      }
+    },
+    {
       "id": "enamed-proficiencia-2026-12-16",
       "date": "2026-12-16",
       "category": "EDUCAÇÃO",
