@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-17T19:05:48.500Z",
+  "updatedAt": "2026-12-17T21:01:48.482Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "portos-aeroportos-investimentos-sustentabilidade-2026-12-15",
+      "date": "2026-12-15",
+      "category": "ECONOMIA",
+      "title": "INVESTIMENTOS EM SUSTENTABILIDADE NOS TRANSPORTES CRESCEM 21,3% EM 2025",
+      "subtitle": "Levantamento de portos, aeroportos e navegação aponta R$ 1,16 bilhão em investimentos declarados em 2025.",
+      "facts": "O Ministério de Portos e Aeroportos e a Associação de Terminais Portuários Privados apresentaram em Brasília, em 15 de dezembro de 2026, um levantamento sobre sustentabilidade nos transportes. Segundo o diagnóstico, os investimentos declarados em práticas ambientais, sociais e de governança passaram de R$ 953,9 milhões em 2024 para R$ 1,16 bilhão em 2025, alta de 21,3%. Participaram 61 organizações.",
+      "analysis": "O levantamento pode orientar decisões sobre infraestrutura, adaptação climática e qualificação de trabalhadores. Entre os participantes portuários que responderam aos respectivos indicadores, 86% elaboram inventários de emissões, mas apenas 32% possuem planos de adaptação climática.",
+      "counterpoint": "Os valores foram declarados pelos participantes e não representam necessariamente todo o setor. Mais investimento não demonstra, por si só, redução efetiva de emissões ou melhoria ambiental.",
+      "sources": [
+        {
+          "name": "Ministério de Portos e Aeroportos — 15/12/2026",
+          "url": "https://www.gov.br/portos-e-aeroportos/pt-br/assuntos/noticias/2026/12/investimentos-em-sustentabilidade-crescem-21-em-2025-nos-setores-de-portos-aeroportos-e-hidrovias"
+        }
+      ],
+      "en": {
+        "title": "TRANSPORT SUSTAINABILITY INVESTMENT RISES 21.3% IN 2025",
+        "subtitle": "A survey of ports, airports and shipping reports BRL 1.16 billion in declared investment in 2025.",
+        "facts": "Brazil's Ministry of Ports and Airports and the Association of Private Port Terminals presented a transport sustainability survey in Brasília on December 15, 2026. According to the report, declared investment in environmental, social and governance practices rose from BRL 953.9 million in 2024 to BRL 1.16 billion in 2025, up 21.3%. The survey included 61 organizations.",
+        "analysis": "The survey can inform infrastructure, climate adaptation and workforce training decisions. Among port respondents to the relevant indicators, 86% prepare emissions inventories, but only 32% have climate adaptation plans.",
+        "counterpoint": "The figures were self-reported and do not necessarily represent the entire sector. Higher investment alone does not demonstrate actual emissions reductions or environmental improvements."
+      },
+      "es": {
+        "title": "LA INVERSIÓN EN SOSTENIBILIDAD DEL TRANSPORTE CRECE UN 21,3% EN 2025",
+        "subtitle": "Un estudio de puertos, aeropuertos y navegación registra 1.160 millones de reales de inversión declarada en 2025.",
+        "facts": "El Ministerio de Puertos y Aeropuertos de Brasil y la Asociación de Terminales Portuarias Privadas presentaron en Brasilia, el 15 de diciembre de 2026, un estudio sobre sostenibilidad del transporte. Según el informe, la inversión declarada en prácticas ambientales, sociales y de gobernanza pasó de 953,9 millones de reales en 2024 a 1.160 millones en 2025, un aumento del 21,3%. Participaron 61 organizaciones.",
+        "analysis": "El estudio puede orientar decisiones sobre infraestructura, adaptación climática y formación laboral. Entre los participantes portuarios que respondieron a los indicadores correspondientes, el 86% elabora inventarios de emisiones, pero solo el 32% dispone de planes de adaptación climática.",
+        "counterpoint": "Las cifras fueron declaradas por los participantes y no representan necesariamente a todo el sector. Una mayor inversión no demuestra por sí sola una reducción efectiva de emisiones ni mejoras ambientales."
+      }
+    },
     {
       "id": "epe-demanda-combustiveis-2026-12-17",
       "date": "2026-12-17",
