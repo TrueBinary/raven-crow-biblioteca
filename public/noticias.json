@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-17T14:03:02.212Z",
+  "updatedAt": "2026-12-17T19:05:48.500Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "epe-demanda-combustiveis-2026-12-17",
+      "date": "2026-12-17",
+      "category": "ECONOMIA",
+      "title": "EPE PROJETA DEMANDA DE 165,2 BILHÕES DE LITROS DE COMBUSTÍVEIS EM 2026",
+      "subtitle": "Estudo prevê expansão de 1,2% em 2026 e de 1,8% em 2027 no mercado brasileiro.",
+      "facts": "A Empresa de Pesquisa Energética (EPE) divulgou em 17 de dezembro novas estimativas para o mercado brasileiro de combustíveis. O estudo prevê demanda de 165,2 bilhões de litros em 2026 e 168,2 bilhões em 2027, com altas anuais de 1,2% e 1,8%, respectivamente. A instituição também estima consumo de 7,7 bilhões de litros de querosene de aviação em 2026, um recorde.",
+      "analysis": "As projeções ajudam distribuidoras, transportadoras e produtores a planejar estoques e capacidade logística. A expansão da demanda aérea também pode exigir ajustes no abastecimento dos aeroportos.",
+      "counterpoint": "Os volumes são estimativas, não resultados consolidados. Mudanças nos preços internacionais, na renda e na política tributária podem alterar o consumo; o crescimento da demanda não implica necessariamente aumento dos preços nas bombas.",
+      "sources": [
+        {
+          "name": "Empresa de Pesquisa Energética — 17/12/2026",
+          "url": "https://www.epe.gov.br/pt/imprensa/noticias/estudo-da-epe-aponta-demanda-de-165-2-bilhoes-de-litros-de-combustiveis-em-2026"
+        }
+      ],
+      "en": {
+        "title": "EPE FORECASTS BRAZILIAN FUEL DEMAND OF 165.2 BILLION LITERS IN 2026",
+        "subtitle": "The study projects growth of 1.2% in 2026 and 1.8% in 2027 in Brazil.",
+        "facts": "Brazil's Energy Research Company (EPE) released new estimates for the domestic fuel market on December 17. The study forecasts demand of 165.2 billion liters in 2026 and 168.2 billion in 2027, with annual growth of 1.2% and 1.8%, respectively. The company also expects record aviation kerosene consumption of 7.7 billion liters in 2026.",
+        "analysis": "The forecasts help distributors, carriers and producers plan inventories and logistics capacity. Rising aviation demand may also require adjustments to airport fuel supplies.",
+        "counterpoint": "The volumes are estimates, not final results. Changes in international prices, income and tax policy may affect consumption; rising demand does not necessarily mean higher pump prices."
+      },
+      "es": {
+        "title": "EPE PREVÉ UNA DEMANDA DE 165.200 MILLONES DE LITROS DE COMBUSTIBLES EN 2026",
+        "subtitle": "El estudio proyecta un crecimiento del 1,2% en 2026 y del 1,8% en 2027 en Brasil.",
+        "facts": "La Empresa de Investigación Energética (EPE) de Brasil divulgó el 17 de diciembre nuevas estimaciones para el mercado nacional de combustibles. El estudio prevé una demanda de 165.200 millones de litros en 2026 y 168.200 millones en 2027, con aumentos anuales del 1,2% y del 1,8%, respectivamente. La entidad también estima un consumo récord de 7.700 millones de litros de queroseno de aviación en 2026.",
+        "analysis": "Las previsiones ayudan a distribuidores, transportistas y productores a planificar inventarios y capacidad logística. El aumento de la demanda aérea también puede exigir ajustes en el abastecimiento de los aeropuertos.",
+        "counterpoint": "Los volúmenes son estimaciones, no resultados definitivos. Los cambios en los precios internacionales, los ingresos y la política tributaria pueden alterar el consumo; una mayor demanda no implica necesariamente precios más altos en las gasolineras."
+      }
+    },
     {
       "id": "celpe-bras-edital-2027-1-2026-12-16",
       "date": "2026-12-16",
