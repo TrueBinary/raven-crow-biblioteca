@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-17T22:00:56.000Z",
+  "updatedAt": "2026-12-17T22:56:01.916Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "sus-transplantes-medula-1-5-bilhao-2026-12-17",
+      "date": "2026-12-17",
+      "category": "SAÚDE",
+      "title": "SUS DESTINA MAIS DE R$ 1,5 BILHÃO A TRANSPLANTES DE MEDULA ÓSSEA",
+      "subtitle": "Balanço federal aponta ampliação da rede de 53 para 64 estabelecimentos que realizam procedimentos pelo SUS.",
+      "facts": "O Ministério da Saúde divulgou em 17 de dezembro de 2026 um balanço nacional do financiamento de transplantes de medula óssea pelo Sistema Único de Saúde (SUS). Segundo a pasta, mais de R$ 1,5 bilhão foi destinado aos transplantes e cuidados relacionados entre 2023 e julho de 2026. O número de estabelecimentos que realizam esses procedimentos pelo SUS passou de 53 em 2022 para 64 até julho de 2026.",
+      "analysis": "A ampliação da rede pode facilitar o acesso ao tratamento e ao acompanhamento especializado. A disponibilidade de doadores geneticamente compatíveis continua decisiva para pacientes que dependem de células de terceiros.",
+      "counterpoint": "O montante acumulado inclui exames e acompanhamento, não apenas cirurgias. O balanço não demonstra por si só redução das filas ou igualdade regional de acesso.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde — 17/12/2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/sus-destina-mais-de-r-1-5-bilhao-a-transplantes-de-medula-ossea-e-amplia-rede-de-atendimento"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S PUBLIC HEALTH SYSTEM ALLOCATES OVER R$1.5 BILLION TO BONE MARROW TRANSPLANTS",
+        "subtitle": "Federal figures show an increase from 53 to 64 facilities performing procedures under the public health system.",
+        "facts": "Brazil's Ministry of Health released a national report on bone marrow transplant funding under the Unified Health System (SUS) on December 17, 2026. According to the ministry, over R$1.5 billion was allocated to transplants and related care between 2023 and July 2026. The number of facilities performing these procedures under SUS rose from 53 in 2022 to 64 by July 2026.",
+        "analysis": "Expanding the network may improve access to treatment and specialist follow-up. Genetically compatible donors remain essential for patients who depend on cells from other people.",
+        "counterpoint": "The cumulative amount includes tests and follow-up care, not just surgery. The report alone does not establish shorter waiting lists or equal regional access."
+      },
+      "es": {
+        "title": "EL SISTEMA PÚBLICO DE SALUD DE BRASIL DESTINA MÁS DE R$ 1.500 MILLONES A TRASPLANTES DE MÉDULA ÓSEA",
+        "subtitle": "El balance federal registra un aumento de 53 a 64 centros que realizan procedimientos en el sistema público.",
+        "facts": "El Ministerio de Salud de Brasil publicó el 17 de diciembre de 2026 un balance nacional de financiación de trasplantes de médula ósea en el Sistema Único de Salud (SUS). Según el ministerio, se destinaron más de R$ 1.500 millones a trasplantes y cuidados relacionados entre 2023 y julio de 2026. Los centros que realizan estos procedimientos en el SUS pasaron de 53 en 2022 a 64 hasta julio de 2026.",
+        "analysis": "La ampliación de la red puede facilitar el acceso al tratamiento y al seguimiento especializado. Los donantes genéticamente compatibles siguen siendo esenciales para los pacientes que dependen de células de otras personas.",
+        "counterpoint": "El importe acumulado incluye pruebas y seguimiento, no solo cirugías. El balance por sí solo no demuestra una reducción de las listas de espera ni igualdad regional de acceso."
+      }
+    },
     {
       "id": "mpox-brasil-distribuicao-vacinas-pedido-127-mil-2026-12-17",
       "date": "2026-12-17",
