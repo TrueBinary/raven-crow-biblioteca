@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-17T11:55:57.143Z",
+  "updatedAt": "2026-12-17T14:03:02.212Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "celpe-bras-edital-2027-1-2026-12-16",
+      "date": "2026-12-16",
+      "category": "EDUCAÇÃO",
+      "title": "INEP PUBLICA EDITAL DO CELPE-BRAS 2027",
+      "subtitle": "Inscrições começam em fevereiro e provas de português para estrangeiros ocorrem em abril.",
+      "facts": "O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) publicou em 16 de dezembro o edital da primeira edição de 2027 do exame de proficiência em português para estrangeiros (Celpe-Bras), com aplicação no Brasil e no exterior. Segundo o instituto, as inscrições vão de 22 de fevereiro a 5 de março e as provas de 27 a 30 de abril. As taxas têm teto de R$ 290 no Brasil e US$ 190 no exterior.",
+      "analysis": "O calendário permite que candidatos estrangeiros planejem a preparação e os deslocamentos necessários para obter a certificação de português.",
+      "counterpoint": "A publicação do edital não garante vaga: a disponibilidade depende da capacidade dos postos aplicadores, que também definem as taxas dentro dos limites estabelecidos.",
+      "sources": [
+        {
+          "name": "Inep — 16/12/2026",
+          "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/celpe-bras/publicado-edital-do-celpe-bras-2027-1/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL RELEASES 2027 CELPE-BRAS EXAM NOTICE",
+        "subtitle": "Registration begins in February and Portuguese proficiency tests for foreigners take place in April.",
+        "facts": "Brazil's National Institute for Educational Studies and Research Anísio Teixeira (Inep) released the notice for the first 2027 Portuguese proficiency examination for foreigners (Celpe-Bras) on December 16, with testing in Brazil and abroad. According to the institute, registration runs from February 22 to March 5 and testing from April 27 to 30. Fees are capped at BRL 290 in Brazil and USD 190 abroad.",
+        "analysis": "The schedule allows foreign candidates to plan preparation and travel for Portuguese language certification.",
+        "counterpoint": "The notice does not guarantee a place: availability depends on testing centers, which also set fees within the specified limits."
+      },
+      "es": {
+        "title": "BRASIL PUBLICA LA CONVOCATORIA DEL CELPE-BRAS 2027",
+        "subtitle": "La inscripción comienza en febrero y las pruebas de portugués para extranjeros se realizan en abril.",
+        "facts": "El Instituto Nacional de Estudios e Investigaciones Educativas Anísio Teixeira (Inep) de Brasil publicó el 16 de diciembre la convocatoria de la primera edición de 2027 del examen de competencia en portugués para extranjeros (Celpe-Bras), con pruebas en Brasil y en el exterior. Según el instituto, la inscripción será del 22 de febrero al 5 de marzo y las pruebas del 27 al 30 de abril. Las tasas tienen un límite de 290 reales en Brasil y 190 dólares estadounidenses en el exterior.",
+        "analysis": "El calendario permite a los candidatos extranjeros planificar la preparación y los desplazamientos para obtener la certificación de portugués.",
+        "counterpoint": "La convocatoria no garantiza una plaza: la disponibilidad depende de los centros examinadores, que también fijan las tasas dentro de los límites establecidos."
+      }
+    },
     {
       "id": "mais-medicos-26533-profissionais-2026-12-16",
       "date": "2026-12-16",
