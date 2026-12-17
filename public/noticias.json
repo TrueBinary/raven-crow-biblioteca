@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-17T07:03:27.673Z",
+  "updatedAt": "2026-12-17T08:56:11.436Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "enamed-proficiencia-2026-12-16",
+      "date": "2026-12-16",
+      "category": "EDUCAÇÃO",
+      "title": "ENAMED REGISTRA AUMENTO NA PROFICIÊNCIA DOS CONCLUINTES DE MEDICINA",
+      "subtitle": "Percentual de concluintes proficientes passou de 66,9% para 73% entre 2025 e 2026.",
+      "facts": "O Ministério da Saúde divulgou em 16 de dezembro de 2026 os resultados do Exame Nacional de Avaliação da Formação Médica (Enamed) no Brasil. Segundo a pasta, a proporção de concluintes proficientes subiu de 66,9% em 2025 para 73% em 2026, enquanto a parcela de cursos com desempenho satisfatório passou de 70% para 83%. As notas das duas edições foram equalizadas para permitir comparação.",
+      "analysis": "Os resultados oferecem subsídios para a supervisão de cursos e para decisões de estudantes e gestores. A exigência de proficiência para registro profissional se aplica aos ingressantes a partir de 19 de junho de 2026, segundo o ministério.",
+      "counterpoint": "O avanço agregado não significa que todos os cursos melhoraram. O exame mede desempenho em uma avaliação e não substitui a observação da prática clínica ou dos resultados assistenciais.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde — 16/12/2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/enamed-2026-aponta-melhoria-na-qualidade-da-formacao-medica-no-brasil"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S MEDICAL EDUCATION EXAM RECORDS HIGHER GRADUATE PROFICIENCY",
+        "subtitle": "The share of proficient graduating students rose from 66.9% to 73% between 2025 and 2026.",
+        "facts": "Brazil's Ministry of Health released the results of the National Medical Education Assessment (Enamed) on December 16, 2026. According to the ministry, the share of proficient graduating students rose from 66.9% in 2025 to 73% in 2026, while the share of medical programs with satisfactory performance increased from 70% to 83%. Scores from both editions were equated to enable comparison.",
+        "analysis": "The results can inform program oversight and decisions by students and administrators. According to the ministry, the proficiency requirement for professional registration applies to students entering medical school from June 19, 2026.",
+        "counterpoint": "The aggregate improvement does not mean every program improved. The exam measures assessment performance and does not replace observation of clinical practice or patient outcomes."
+      },
+      "es": {
+        "title": "EL ENAMED REGISTRA UN AUMENTO DE LA COMPETENCIA DE LOS EGRESADOS DE MEDICINA",
+        "subtitle": "La proporción de estudiantes de último año competentes pasó del 66,9% al 73% entre 2025 y 2026.",
+        "facts": "El Ministerio de Salud de Brasil publicó el 16 de diciembre de 2026 los resultados del Examen Nacional de Evaluación de la Formación Médica (Enamed). Según el ministerio, la proporción de estudiantes de último año competentes pasó del 66,9% en 2025 al 73% en 2026, mientras que la de carreras con desempeño satisfactorio subió del 70% al 83%. Las puntuaciones de ambas ediciones se equipararon para permitir su comparación.",
+        "analysis": "Los resultados pueden orientar la supervisión de las carreras y las decisiones de estudiantes y gestores. Según el ministerio, el requisito de competencia para el registro profesional se aplica a quienes ingresen a medicina desde el 19 de junio de 2026.",
+        "counterpoint": "La mejora global no significa que todas las carreras hayan mejorado. El examen mide el desempeño en una evaluación y no sustituye la observación de la práctica clínica ni de los resultados asistenciales."
+      }
+    },
     {
       "id": "polo-saude-indigena-ibotirama-2026-12-16",
       "date": "2026-12-16",
