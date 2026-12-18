@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "brasil-saab-16-gripen-2026-12-18",
+      "date": "2026-12-18",
+      "category": "BRASIL",
+      "title": "BRASIL ENCOMENDA MAIS 16 CAÇAS GRIPEN À SAAB",
+      "subtitle": "Aditivo de 22,6 bilhões de coroas suecas amplia a encomenda brasileira para 52 aeronaves.",
+      "facts": "A fabricante sueca Saab anunciou em 18 de dezembro de 2026 a assinatura de um aditivo com o governo brasileiro para fornecer mais 16 aeronaves Gripen. Segundo a empresa, o acordo vale cerca de 22,6 bilhões de coroas suecas e amplia de 36 para 52 o total contratado, com entregas até 2036. O Ministério da Defesa firmou o aditivo por meio do Comando da Aeronáutica.",
+      "analysis": "A ampliação prolonga a cooperação industrial entre Brasil e Suécia e cria uma perspectiva de continuidade para fornecedores e profissionais do setor aeronáutico. Também exige planejamento orçamentário de longo prazo para aquisição e manutenção.",
+      "counterpoint": "O valor anunciado corresponde ao novo pedido, não ao custo integral do programa. A assinatura não significa entrega imediata, e o comunicado não detalha a distribuição anual dos pagamentos nem quantas unidades adicionais serão produzidas no Brasil.",
+      "sources": [
+        {
+          "name": "Saab — comunicado oficial",
+          "url": "https://news.cision.com/saab/r/saab-signs-contract-amendment-for-gripen-for-brazil,c4438889"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://br.investing.com/news/stock-market-news/saab-assina-acordo-com-brasil-para-mais-16-cacas-gripen-no-valor-de-us22-bi-2157556"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ORDERS 16 ADDITIONAL GRIPEN FIGHTERS FROM SAAB",
+        "subtitle": "The 22.6 billion Swedish kronor amendment raises Brazil’s total order to 52 aircraft.",
+        "facts": "Swedish manufacturer Saab announced on December 18, 2026 that it had signed an amendment with the Brazilian government to supply 16 additional Gripen aircraft. According to the company, the deal is worth around 22.6 billion Swedish kronor and increases the total order from 36 to 52, with deliveries through 2036. Brazil’s Ministry of Defense signed the amendment through the Aeronautics Command.",
+        "analysis": "The expansion extends industrial cooperation between Brazil and Sweden and offers continuity for aerospace suppliers and workers. It also requires long-term budget planning for acquisition and maintenance.",
+        "counterpoint": "The announced value covers the additional order, not the entire program. Signing does not mean immediate delivery, and the announcement does not detail annual payments or how many additional aircraft will be manufactured in Brazil.",
+        "slug": "brazil-orders-16-additional-gripen-fighters-from-saab-2026-12-18"
+      },
+      "es": {
+        "title": "BRASIL ENCARGA 16 CAZAS GRIPEN ADICIONALES A SAAB",
+        "subtitle": "La ampliación de 22.600 millones de coronas suecas eleva el pedido brasileño a 52 aeronaves.",
+        "facts": "La empresa sueca Saab anunció el 18 de diciembre de 2026 la firma de una ampliación contractual con el Gobierno brasileño para suministrar 16 aeronaves Gripen adicionales. Según la compañía, el acuerdo asciende a unos 22.600 millones de coronas suecas y eleva de 36 a 52 el total contratado, con entregas hasta 2036. El Ministerio de Defensa firmó el acuerdo mediante el Comando de Aeronáutica.",
+        "analysis": "La ampliación prolonga la cooperación industrial entre Brasil y Suecia y ofrece continuidad a proveedores y profesionales del sector aeronáutico. También exige planificación presupuestaria a largo plazo para adquisición y mantenimiento.",
+        "counterpoint": "El importe anunciado corresponde al pedido adicional, no al coste total del programa. La firma no implica una entrega inmediata y el comunicado no detalla los pagos anuales ni cuántas unidades adicionales se fabricarán en Brasil.",
+        "slug": "brasil-encarga-16-cazas-gripen-adicionales-a-saab-2026-12-18"
+      },
+      "firstSeen": "2026-12-18T15:01:44.155Z"
+    },
+    {
       "id": "brasil-deficit-contas-externas-novembro-2026-12-18",
       "date": "2026-12-18",
       "category": "ECONOMIA",
