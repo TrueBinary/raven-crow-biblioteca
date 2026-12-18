@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-18T10:03:35.660Z",
+  "updatedAt": "2026-12-18T11:02:55.197Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "durigan-preve-deficit-60-bilhoes-2026-12-17",
+      "date": "2026-12-17",
+      "category": "ECONOMIA",
+      "title": "DURIGAN PREVÊ DÉFICIT PRIMÁRIO DE ATÉ R$ 60 BILHÕES EM 2026",
+      "subtitle": "Ministro atribui parte do desequilíbrio aos subsídios aos combustíveis; resultado anual ainda depende do fechamento de dezembro.",
+      "facts": "Em Brasília, em 17 de dezembro de 2026, o ministro da Fazenda, Dario Durigan, estimou que o governo federal encerrará o ano com déficit primário entre R$ 50 bilhões e R$ 60 bilhões. Segundo Reuters e Agência Brasil, a estimativa corresponde a cerca de 0,4% do Produto Interno Bruto (PIB), enquanto as subvenções aos combustíveis somavam aproximadamente R$ 60 bilhões, antes da consolidação de dezembro.",
+      "analysis": "O custo fiscal de amortecer a alta dos combustíveis precisa ser considerado junto aos benefícios para consumidores e transportadores. A redução dessas despesas pode melhorar o saldo primário, mas também expor famílias e empresas a preços mais elevados.",
+      "counterpoint": "A projeção não é o balanço definitivo e não inclui juros da dívida. A hipótese de superávit sem subsídios depende de outras variáveis econômicas; o resultado efetivo também não é idêntico ao indicador utilizado para verificar a meta fiscal.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://economia.uol.com.br/noticias/reuters/2026/12/17/durigan-ve-deficit-de-04-do-pib-neste-ano-e-diz-que-sem-guerra-haveria-superavit.htm"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S FINANCE MINISTER EXPECTS PRIMARY DEFICIT OF UP TO BRL 60 BILLION IN 2026",
+        "subtitle": "The minister attributes part of the shortfall to fuel subsidies; the annual result still depends on December accounts.",
+        "facts": "In Brasília on December 17, 2026, Finance Minister Dario Durigan estimated that the federal government would end the year with a primary deficit of BRL 50 billion to BRL 60 billion. According to Reuters and Agência Brasil, the estimate amounts to about 0.4% of gross domestic product (GDP), while fuel subsidies totaled approximately BRL 60 billion before December accounts were finalized.",
+        "analysis": "The fiscal cost of cushioning fuel price increases must be weighed against benefits for consumers and transport operators. Reducing these expenses may improve the primary balance but expose households and businesses to higher prices.",
+        "counterpoint": "The projection is not a final accounting result and excludes debt interest. A surplus without subsidies depends on other economic variables; the actual balance also differs from the measure used to assess the fiscal target."
+      },
+      "es": {
+        "title": "DURIGAN PREVÉ UN DÉFICIT PRIMARIO DE HASTA 60.000 MILLONES DE REALES EN 2026",
+        "subtitle": "El ministro atribuye parte del desequilibrio a los subsidios a combustibles; el resultado anual depende del cierre de diciembre.",
+        "facts": "En Brasilia, el 17 de diciembre de 2026, el ministro de Hacienda, Dario Durigan, estimó que el Gobierno federal cerrará el año con un déficit primario de entre 50.000 y 60.000 millones de reales. Según Reuters y Agência Brasil, la estimación equivale a cerca del 0,4% del producto interno bruto (PIB), mientras que los subsidios a combustibles sumaban aproximadamente 60.000 millones de reales antes del cierre de diciembre.",
+        "analysis": "El costo fiscal de amortiguar el aumento de los combustibles debe evaluarse junto con los beneficios para consumidores y transportistas. Reducir estos gastos puede mejorar el saldo primario, pero exponer a hogares y empresas a precios más altos.",
+        "counterpoint": "La proyección no es el balance definitivo y excluye los intereses de la deuda. Un superávit sin subsidios depende de otras variables económicas; el saldo efectivo también difiere del indicador utilizado para evaluar la meta fiscal."
+      }
+    },
     {
       "id": "receita-transacoes-americanas-raizen-30-bilhoes-2026-12-17",
       "date": "2026-12-17",
