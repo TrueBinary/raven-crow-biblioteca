@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-17T22:56:01.916Z",
+  "updatedAt": "2026-12-18T00:01:27.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brisanet-funttel-financiamento-64-milhoes-2026-12-17",
+      "date": "2026-12-17",
+      "category": "TECNOLOGIA",
+      "title": "BRISANET RECEBE APROVAÇÃO DE FINANCIAMENTO DE R$ 64 MILHÕES PARA MODERNIZAR REDES",
+      "subtitle": "Crédito federal apoiará projetos de automação e inteligência artificial no Nordeste e Centro-Oeste até 2028.",
+      "facts": "O governo federal anunciou em 17 de dezembro de 2026 financiamento de R$ 64 milhões para o plano de inovação da Brisanet no Nordeste e Centro-Oeste. Segundo a Secretaria de Comunicação Social, o crédito do Fundo para o Desenvolvimento Tecnológico das Telecomunicações (Funttel), operado pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), foi aprovado para projetos até 2028. O plano reúne três frentes: manutenção preventiva, contratação digital e integração dos canais de atendimento.",
+      "analysis": "A identificação antecipada de falhas pode reduzir interrupções e acelerar reparos. A integração dos sistemas de atendimento pode beneficiar assinantes de internet e telefonia, enquanto a expansão das redes exige capacidade operacional adicional.",
+      "counterpoint": "A aprovação do crédito não comprova desembolso integral nem melhoria efetiva do serviço. Será necessário acompanhar a execução, a disponibilidade das redes e os indicadores de atendimento.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social — 17/12/2026",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/investimento-de-r-64-milhoes-vai-modernizar-redes-de-internet-e-telefonia-no-nordeste-e-centro-oeste"
+        }
+      ],
+      "en": {
+        "title": "BRISANET SECURES APPROVAL FOR R$64 MILLION IN NETWORK MODERNIZATION FINANCING",
+        "subtitle": "Federal credit will support automation and artificial intelligence projects in northeastern and central-western Brazil through 2028.",
+        "facts": "Brazil's federal government announced R$64 million in financing for Brisanet's innovation plan in the Northeast and Central-West on December 17, 2026. According to the Social Communication Secretariat, credit from the Telecommunications Technology Development Fund (Funttel), administered through the National Bank for Economic and Social Development (BNDES), was approved for projects through 2028. The plan covers three areas: preventive maintenance, digital contracting and customer service channel integration.",
+        "analysis": "Early fault detection could reduce outages and speed up repairs. Integrating customer service systems could benefit internet and telephone subscribers, while network expansion requires additional operational capacity.",
+        "counterpoint": "Credit approval does not establish full disbursement or actual service improvements. Project implementation, network availability and customer service indicators will need monitoring."
+      },
+      "es": {
+        "title": "BRISANET OBTIENE APROBACIÓN DE FINANCIACIÓN DE R$ 64 MILLONES PARA MODERNIZAR REDES",
+        "subtitle": "El crédito federal apoyará proyectos de automatización e inteligencia artificial en el Nordeste y Centro-Oeste de Brasil hasta 2028.",
+        "facts": "El Gobierno federal de Brasil anunció el 17 de diciembre de 2026 una financiación de R$ 64 millones para el plan de innovación de Brisanet en el Nordeste y Centro-Oeste. Según la Secretaría de Comunicación Social, el crédito del Fondo para el Desarrollo Tecnológico de las Telecomunicaciones (Funttel), canalizado por el Banco Nacional de Desarrollo Económico y Social (BNDES), fue aprobado para proyectos hasta 2028. El plan comprende tres áreas: mantenimiento preventivo, contratación digital e integración de canales de atención.",
+        "analysis": "La detección anticipada de fallos podría reducir interrupciones y acelerar reparaciones. Integrar los sistemas de atención podría beneficiar a los abonados de internet y telefonía, mientras que ampliar las redes exige capacidad operativa adicional.",
+        "counterpoint": "La aprobación del crédito no demuestra el desembolso íntegro ni mejoras efectivas del servicio. Será necesario seguir la ejecución, la disponibilidad de las redes y los indicadores de atención."
+      }
+    },
     {
       "id": "sus-transplantes-medula-1-5-bilhao-2026-12-17",
       "date": "2026-12-17",
