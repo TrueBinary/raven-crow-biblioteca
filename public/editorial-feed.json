@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "brasil-malaria-95600-casos-2026-12-17",
+      "date": "2026-12-17",
+      "category": "SAÚDE",
+      "title": "BRASIL REGISTRA 95,6 MIL CASOS DE MALÁRIA ATÉ 8 DE DEZEMBRO",
+      "subtitle": "Balanço do Ministério da Saúde aponta redução das notificações e mantém a meta de eliminação até 2035.",
+      "facts": "O Ministério da Saúde apresentou em Brasília, em 17 de dezembro de 2026, um balanço do controle da malária. Segundo a pasta, foram registrados cerca de 95,6 mil casos até 8 de dezembro de 2026, ante aproximadamente 118 mil em todo o ano de 2025, quando houve queda de 15% frente a 2024.",
+      "analysis": "A ampliação do diagnóstico e do tratamento pode reduzir a transmissão e a pressão sobre os serviços de saúde, especialmente em comunidades remotas. A continuidade do atendimento e da vigilância é importante para consolidar os avanços.",
+      "counterpoint": "Os dados de 2026 são parciais e não permitem calcular uma redução anual definitiva. A eliminação até 2035 permanece uma meta, sujeita a dificuldades de acesso e à persistência da transmissão.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/reducao-dos-casos-de-malaria-aproxima-brasil-da-meta-de-eliminacao"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL RECORDS 95,600 MALARIA CASES THROUGH DECEMBER 8",
+        "subtitle": "The Health Ministry reports fewer notifications and maintains its elimination target for 2035.",
+        "facts": "Brazil's Health Ministry presented a malaria control update in Brasília on December 17, 2026. It reported around 95,600 cases through December 8, 2026, compared with approximately 118,000 throughout 2025, when cases fell 15% from 2024.",
+        "analysis": "Expanding diagnosis and treatment may reduce transmission and pressure on health services, particularly in remote communities. Continued care and surveillance are important to sustain progress.",
+        "counterpoint": "The 2026 figures are incomplete and cannot establish a final annual decline. Elimination by 2035 remains a target, subject to access barriers and persistent transmission.",
+        "slug": "brazil-records-95-600-malaria-cases-through-december-8-2026-12-17"
+      },
+      "es": {
+        "title": "BRASIL REGISTRA 95.600 CASOS DE MALARIA HASTA EL 8 DE DICIEMBRE",
+        "subtitle": "El Ministerio de Salud informa de menos notificaciones y mantiene la meta de eliminación para 2035.",
+        "facts": "El Ministerio de Salud de Brasil presentó en Brasilia, el 17 de diciembre de 2026, un balance del control de la malaria. Según el ministerio, se registraron unos 95.600 casos hasta el 8 de diciembre de 2026, frente a aproximadamente 118.000 en todo 2025, año en que los casos disminuyeron un 15% respecto a 2024.",
+        "analysis": "Ampliar el diagnóstico y el tratamiento puede reducir la transmisión y la presión sobre los servicios sanitarios, especialmente en comunidades remotas. La continuidad de la atención y la vigilancia es importante para consolidar los avances.",
+        "counterpoint": "Los datos de 2026 son parciales y no permiten establecer una reducción anual definitiva. La eliminación para 2035 sigue siendo una meta, condicionada por las dificultades de acceso y la persistencia de la transmisión.",
+        "slug": "brasil-registra-95-600-casos-de-malaria-hasta-el-8-de-diciembre-2026-12-17"
+      }
+    },
+    {
       "id": "durigan-preve-deficit-60-bilhoes-2026-12-17",
       "date": "2026-12-17",
       "category": "ECONOMIA",
