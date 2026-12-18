@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-18T11:56:07Z",
+  "updatedAt": "2026-12-18T12:57:12Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "tesouro-repasse-fpm-fpe-102-bilhoes-2026-12-18",
+      "date": "2026-12-18",
+      "category": "ECONOMIA",
+      "title": "TESOURO PREVÊ REPASSE DE R$ 10,2 BILHÕES A ESTADOS E MUNICÍPIOS",
+      "subtitle": "Segunda cota de dezembro tem crédito previsto para esta sexta-feira, após retenção de 20% para a educação básica.",
+      "facts": "A Secretaria do Tesouro Nacional informou que o Banco do Brasil deverá creditar nesta sexta-feira, 18 de dezembro de 2026, a segunda cota mensal dos fundos de participação no Brasil. O comunicado prevê R$ 5,217 bilhões para o Fundo de Participação dos Municípios (FPM) e R$ 4,985 bilhões para o Fundo de Participação dos Estados (FPE), já descontada a parcela de 20% destinada ao Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb).",
+      "analysis": "As transferências constitucionais reforçam o caixa dos governos locais no encerramento do exercício e ajudam a financiar serviços públicos. A distribuição depende da arrecadação federal e dos coeficientes aplicáveis a cada beneficiário.",
+      "counterpoint": "O comunicado informa créditos previstos, não comprova depósitos individuais já realizados. Os valores não representam recursos integralmente livres de vinculações e não demonstram, isoladamente, melhora permanente das finanças locais.",
+      "sources": [
+        {
+          "name": "Secretaria do Tesouro Nacional — Comunicado Decendial",
+          "url": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56397_1843707/anexos/30034_946360/Comunicado%202026_12%20Dez%202a%20Cota.pdf#page=2"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN TREASURY EXPECTS R$10.2 BILLION TRANSFER TO STATES AND MUNICIPALITIES",
+        "subtitle": "December's second installment is scheduled for Friday, after a 20% deduction for basic education.",
+        "facts": "Brazil's National Treasury Secretariat announced that Banco do Brasil is scheduled to credit the second monthly installment of revenue-sharing funds on Friday, December 18, 2026. The notice projects R$5.217 billion for the Municipal Participation Fund (FPM) and R$4.985 billion for the State Participation Fund (FPE), after a 20% deduction for the Fund for the Maintenance and Development of Basic Education and the Appreciation of Education Professionals (Fundeb).",
+        "analysis": "Constitutional transfers support local government finances at year-end and help fund public services. Distribution depends on federal tax revenue and the coefficients applicable to each beneficiary.",
+        "counterpoint": "The notice describes scheduled credits, not proof of completed individual deposits. The amounts are not entirely unrestricted and do not independently establish a lasting improvement in local finances."
+      },
+      "es": {
+        "title": "EL TESORO BRASILEÑO PREVÉ TRANSFERIR 10.200 MILLONES DE REALES A ESTADOS Y MUNICIPIOS",
+        "subtitle": "La segunda cuota de diciembre está prevista para el viernes, tras una retención del 20% para la educación básica.",
+        "facts": "La Secretaría del Tesoro Nacional de Brasil informó que Banco do Brasil deberá abonar el viernes 18 de diciembre de 2026 la segunda cuota mensual de los fondos de participación. El comunicado prevé 5.217 millones de reales para el Fondo de Participación de los Municipios (FPM) y 4.985 millones para el Fondo de Participación de los Estados (FPE), descontado el 20% destinado al Fondo de Mantenimiento y Desarrollo de la Educación Básica y de Valorización de los Profesionales de la Educación (Fundeb).",
+        "analysis": "Las transferencias constitucionales refuerzan las finanzas de los gobiernos locales al cierre del ejercicio y ayudan a financiar servicios públicos. La distribución depende de la recaudación federal y de los coeficientes aplicables a cada beneficiario.",
+        "counterpoint": "El comunicado informa de abonos previstos, no acredita depósitos individuales ya realizados. Los importes no son totalmente de libre disposición ni demuestran por sí solos una mejora duradera de las finanzas locales."
+      }
+    },
     {
       "id": "brasil-malaria-95600-casos-2026-12-17",
       "date": "2026-12-17",
