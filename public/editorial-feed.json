@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "parana-competitivo-balanco-805-bilhoes-2026-12-17",
+      "date": "2026-12-17",
+      "category": "ECONOMIA",
+      "title": "PARANÁ COMPETITIVO SOMA R$ 80,5 BILHÕES EM INVESTIMENTOS PRIVADOS, DIZ GOVERNO",
+      "subtitle": "Balanço estadual contabiliza 703 contratos e mais de 96,5 mil empregos diretos entre 2019 e 2026.",
+      "facts": "O governo do Paraná divulgou em 17 de dezembro de 2026 um balanço do programa estadual de incentivos fiscais Paraná Competitivo. Segundo a Agência Estadual de Notícias, os investimentos privados vinculados ao programa superaram R$ 80,5 bilhões entre 2019 e 2026, com 703 contratos, mais de 96,5 mil empregos diretos e presença em 115 municípios. Em 2026, foram registrados 158 projetos e investimentos superiores a R$ 15,2 bilhões.",
+      "analysis": "A expansão dos projetos pode favorecer fornecedores locais, trabalhadores e municípios que recebem novas instalações industriais. A avaliação da política fiscal exige comparar os benefícios econômicos com a receita tributária renunciada e os custos de infraestrutura.",
+      "counterpoint": "Os números são apresentados pelo próprio governo estadual. Não demonstram quantos investimentos ocorreriam sem os incentivos, nem permitem calcular isoladamente o retorno fiscal líquido do programa.",
+      "sources": [
+        {
+          "name": "Agência Estadual de Notícias do Paraná",
+          "url": "https://www.parana.pr.gov.br/aen/Noticia/Parana-Competitivo-atraiu-mais-de-R-805-bilhoes-em-investimentos-entre-2019-e-2026"
+        }
+      ],
+      "en": {
+        "title": "PARANÁ COMPETITIVO TOTALS BRL 80.5 BILLION IN PRIVATE INVESTMENT, GOVERNMENT SAYS",
+        "subtitle": "The state report counts 703 contracts and more than 96,500 direct jobs between 2019 and 2026.",
+        "facts": "The government of Paraná released a review of its Paraná Competitivo tax incentive program on December 17, 2026. According to the state news agency, private investment associated with the program exceeded BRL 80.5 billion between 2019 and 2026, with 703 contracts, more than 96,500 direct jobs and activity in 115 municipalities. In 2026, 158 projects and investment exceeding BRL 15.2 billion were recorded.",
+        "analysis": "The expansion of projects may benefit local suppliers, workers and municipalities receiving new industrial facilities. Evaluating the tax policy requires comparing economic benefits with forgone tax revenue and infrastructure costs.",
+        "counterpoint": "The figures come from the state government itself. They do not establish how much investment would have occurred without incentives or independently determine the program's net fiscal return.",
+        "slug": "parana-competitivo-totals-brl-80-5-billion-in-private-investment-government-says-2026-12-17"
+      },
+      "es": {
+        "title": "PARANÁ COMPETITIVO SUMA 80.500 MILLONES DE REALES EN INVERSIÓN PRIVADA, SEGÚN EL GOBIERNO",
+        "subtitle": "El balance estatal contabiliza 703 contratos y más de 96.500 empleos directos entre 2019 y 2026.",
+        "facts": "El gobierno de Paraná publicó el 17 de diciembre de 2026 un balance de su programa de incentivos fiscales Paraná Competitivo. Según la agencia estatal de noticias, la inversión privada vinculada al programa superó los 80.500 millones de reales entre 2019 y 2026, con 703 contratos, más de 96.500 empleos directos y presencia en 115 municipios. En 2026 se registraron 158 proyectos e inversiones superiores a 15.200 millones de reales.",
+        "analysis": "La expansión de los proyectos puede beneficiar a proveedores locales, trabajadores y municipios que reciben nuevas instalaciones industriales. Evaluar la política fiscal requiere comparar los beneficios económicos con los ingresos tributarios no percibidos y los costes de infraestructura.",
+        "counterpoint": "Las cifras proceden del propio gobierno estatal. No demuestran cuánta inversión habría ocurrido sin incentivos ni permiten determinar por sí solas el retorno fiscal neto del programa.",
+        "slug": "parana-competitivo-suma-80-500-millones-de-reales-en-inversion-privada-segun-el-2026-12-17"
+      }
+    },
+    {
       "id": "bc-reduz-projecao-pib-2027-07-2026-12-17",
       "date": "2026-12-17",
       "category": "ECONOMIA",
