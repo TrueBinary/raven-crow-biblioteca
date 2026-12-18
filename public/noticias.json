@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-18T06:04:20.279Z",
+  "updatedAt": "2026-12-18T08:00:19.582Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "congresso-derruba-vetos-reajustes-servidores-2026-12-17",
+      "date": "2026-12-17",
+      "category": "POLÍTICA",
+      "title": "CONGRESSO DERRUBA VETOS A REAJUSTES DE SERVIDORES FEDERAIS",
+      "subtitle": "Judiciário e Ministério Público da União terão aumentos de 8% em julho de 2027 e de 2028.",
+      "facts": "Em Brasília, em 17 de dezembro de 2026, o Congresso Nacional rejeitou total ou parcialmente quatro vetos presidenciais relacionados à remuneração de servidores federais. Segundo a Agência Senado, os servidores do Judiciário e do Ministério Público da União (MPU) terão dois reajustes de 8%, previstos para julho de 2027 e julho de 2028. Para o Senado e o Tribunal de Contas da União (TCU), foram restabelecidos aumentos entre 2027 e 2029, sem os pagamentos retroativos vetados.",
+      "analysis": "A decisão amplia compromissos futuros com pessoal e reduz a margem para outras despesas públicas. Para os servidores abrangidos, os reajustes elevam a remuneração nominal; seu ganho real dependerá da inflação.",
+      "counterpoint": "O Executivo havia invocado restrições da Lei de Responsabilidade Fiscal para justificar os vetos. A decisão parlamentar não informa, por si só, o custo líquido definitivo nem resolve eventuais controvérsias jurídicas sobre as despesas.",
+      "sources": [
+        {
+          "name": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-derruba-vetos-a-reajustes-de-servidores-da-justica-mpu-senado-e-tcu"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN CONGRESS OVERTURNS VETOES ON FEDERAL EMPLOYEE PAY RISES",
+        "subtitle": "Judiciary and federal prosecution service employees will receive 8% raises in July 2027 and July 2028.",
+        "facts": "In Brasília on December 17, 2026, Brazil's Congress wholly or partially overturned four presidential vetoes concerning federal employee compensation. According to the Senate news agency, judiciary and federal prosecution service employees will receive two 8% raises, scheduled for July 2027 and July 2028. Pay increases for Senate and Federal Court of Accounts employees were restored for 2027 through 2029, without the vetoed retroactive payments.",
+        "analysis": "The decision increases future payroll commitments and reduces room for other public spending. For affected employees, nominal pay will rise; real gains will depend on inflation.",
+        "counterpoint": "The executive had cited restrictions under the Fiscal Responsibility Law to justify the vetoes. The congressional decision alone does not establish the final net cost or resolve potential legal disputes over the spending."
+      },
+      "es": {
+        "title": "EL CONGRESO BRASILEÑO RECHAZA VETOS A AUMENTOS SALARIALES DE EMPLEADOS FEDERALES",
+        "subtitle": "Los empleados del Poder Judicial y del Ministerio Público de la Unión recibirán aumentos del 8% en julio de 2027 y de 2028.",
+        "facts": "En Brasilia, el 17 de diciembre de 2026, el Congreso Nacional rechazó total o parcialmente cuatro vetos presidenciales relativos a la remuneración de empleados federales. Según la agencia de noticias del Senado, los empleados del Poder Judicial y del Ministerio Público de la Unión recibirán dos aumentos del 8%, previstos para julio de 2027 y julio de 2028. Para el Senado y el Tribunal de Cuentas de la Unión se restablecieron aumentos entre 2027 y 2029, sin los pagos retroactivos vetados.",
+        "analysis": "La decisión aumenta los compromisos futuros de gasto en personal y reduce el margen para otros gastos públicos. Para los empleados afectados, aumentará la remuneración nominal; la ganancia real dependerá de la inflación.",
+        "counterpoint": "El Ejecutivo había invocado restricciones de la Ley de Responsabilidad Fiscal para justificar los vetos. La decisión parlamentaria no determina por sí sola el coste neto definitivo ni resuelve posibles controversias jurídicas sobre el gasto."
+      }
+    },
     {
       "id": "parana-competitivo-balanco-805-bilhoes-2026-12-17",
       "date": "2026-12-17",
