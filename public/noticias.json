@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-18T01:03:48.499Z",
+  "updatedAt": "2026-12-18T02:01:46.298Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "mais-medicos-46-ciclo-700-vagas-2026-12-17",
+      "date": "2026-12-17",
+      "category": "SAÚDE",
+      "title": "MAIS MÉDICOS ABRE CERCA DE 700 VAGAS EM 588 MUNICÍPIOS",
+      "subtitle": "Inscrições para o 46º ciclo seguem até 26 de dezembro, com oportunidades em 26 estados.",
+      "facts": "O Ministério da Saúde iniciou em 17 de dezembro de 2026 uma nova seleção do Mais Médicos no Brasil. Segundo a pasta, o 46º ciclo oferece aproximadamente 700 vagas em 588 municípios e contempla 19 distritos sanitários especiais indígenas. As inscrições terminam em 26 de dezembro. O Distrito Federal ficou fora desta rodada porque suas vagas estão preenchidas.",
+      "analysis": "A seleção procura recompor equipes de atenção primária, especialmente em localidades com dificuldade de atrair médicos. Para os moradores dessas regiões, o preenchimento dos postos pode facilitar o acompanhamento regular e reduzir deslocamentos.",
+      "counterpoint": "O anúncio não significa que todos os postos já estejam ocupados. Há oportunidades imediatas e cadastro de reserva; o efeito sobre o atendimento dependerá das convocações e da permanência dos profissionais.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde — 17/12/2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mais-medicos-abre-inscricoes-ate-26-de-dezembro-para-cerca-de-700-vagas-em-588-municipios-do-pais"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S MAIS MÉDICOS PROGRAM OPENS ABOUT 700 POSITIONS IN 588 MUNICIPALITIES",
+        "subtitle": "Applications for the 46th round close on December 26, with opportunities across 26 states.",
+        "facts": "Brazil's Ministry of Health launched a new Mais Médicos recruitment round on December 17, 2026. According to the ministry, the 46th round offers approximately 700 positions in 588 municipalities and covers 19 special Indigenous health districts. Applications close on December 26. The Federal District is excluded from this round because its positions are filled.",
+        "analysis": "Recruitment aims to replenish primary care teams, especially in places that struggle to attract doctors. Filling positions could improve regular care and reduce travel for local residents.",
+        "counterpoint": "The announcement does not mean all positions have been filled. There are immediate openings and a reserve list; the impact on care depends on appointments and staff retention."
+      },
+      "es": {
+        "title": "MÁS MÉDICOS ABRE UNAS 700 VACANTES EN 588 MUNICIPIOS DE BRASIL",
+        "subtitle": "Las inscripciones para el ciclo 46 terminan el 26 de diciembre, con oportunidades en 26 estados.",
+        "facts": "El Ministerio de Salud de Brasil inició el 17 de diciembre de 2026 una nueva convocatoria del programa Mais Médicos. Según el ministerio, el ciclo 46 ofrece unas 700 vacantes en 588 municipios y abarca 19 distritos sanitarios especiales indígenas. Las inscripciones terminan el 26 de diciembre. El Distrito Federal queda fuera de esta ronda porque sus plazas están cubiertas.",
+        "analysis": "La convocatoria busca reforzar los equipos de atención primaria, especialmente en localidades con dificultades para atraer médicos. Cubrir las plazas podría facilitar el seguimiento regular y reducir los desplazamientos de los residentes.",
+        "counterpoint": "El anuncio no significa que todas las plazas estén cubiertas. Hay vacantes inmediatas y una lista de reserva; el impacto en la atención dependerá de las convocatorias y la permanencia de los profesionales."
+      }
+    },
     {
       "id": "pro-residencias-11542-bolsas-2026-12-17",
       "date": "2026-12-17",
