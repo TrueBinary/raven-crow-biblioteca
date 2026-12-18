@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-18T08:00:19.582Z",
+  "updatedAt": "2026-12-18T08:56:48.732Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "congresso-aprova-orcamento-2027-2026-12-17",
+      "date": "2026-12-17",
+      "category": "ECONOMIA",
+      "title": "CONGRESSO APROVA ORÇAMENTO DE 2027 COM DESPESAS DE R$ 7,5 TRILHÕES",
+      "subtitle": "Texto segue à sanção e prevê superávit primário de R$ 43,8 bilhões antes das exclusões para a meta fiscal.",
+      "facts": "O Congresso Nacional aprovou em Brasília, em 17 de dezembro de 2026, o projeto da Lei Orçamentária Anual (LOA) de 2027, que segue para sanção presidencial. Segundo o Senado, as despesas previstas somam R$ 7,5 trilhões e o superávit primário estimado é de R$ 43,8 bilhões, chegando a R$ 108,5 bilhões para fins da meta fiscal após exclusões legais. O texto prevê aproximadamente R$ 172 bilhões para o Bolsa Família.",
+      "analysis": "A aprovação estabelece a base para a execução das despesas federais em 2027. A diferença entre o resultado primário estimado e o indicador utilizado para a meta fiscal é relevante para avaliar a trajetória das contas públicas. Famílias beneficiárias, fornecedores do governo e gestores públicos dependem da execução das dotações.",
+      "counterpoint": "A aprovação parlamentar não garante a arrecadação prevista nem a execução integral das despesas. O resultado primário não inclui juros da dívida, e as exclusões legais não eliminam a necessidade de financiar os pagamentos correspondentes.",
+      "sources": [
+        {
+          "name": "Senado Federal",
+          "url": "https://www12.senado.leg.br/institucional/presidencia/destaque-noticia/congresso-nacional-aprova-orcamento-de-2027-e-analisa-vetos-presidenciais"
+        },
+        {
+          "name": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN CONGRESS APPROVES 2027 BUDGET WITH BRL 7.5 TRILLION IN EXPENDITURE",
+        "subtitle": "The bill awaits presidential assent and projects a BRL 43.8 billion primary surplus before fiscal-target exclusions.",
+        "facts": "Brazil's Congress approved the 2027 annual budget bill in Brasília on December 17, 2026, sending it for presidential assent. According to the Senate, projected expenditure totals BRL 7.5 trillion and the estimated primary surplus is BRL 43.8 billion, rising to BRL 108.5 billion for fiscal-target purposes after statutory exclusions. The bill allocates approximately BRL 172 billion to Bolsa Família.",
+        "analysis": "Approval establishes the basis for federal spending in 2027. The difference between the estimated primary balance and the fiscal-target measure matters when assessing public finances. Beneficiary households, government suppliers and public administrators depend on the implementation of appropriations.",
+        "counterpoint": "Congressional approval guarantees neither projected revenue nor full expenditure execution. The primary balance excludes debt interest, and statutory exclusions do not remove the need to finance the corresponding payments."
+      },
+      "es": {
+        "title": "EL CONGRESO BRASILEÑO APRUEBA EL PRESUPUESTO DE 2027 CON GASTOS DE 7,5 BILLONES DE REALES",
+        "subtitle": "El texto pasa a sanción presidencial y prevé un superávit primario de 43.800 millones de reales antes de las exclusiones fiscales.",
+        "facts": "El Congreso brasileño aprobó en Brasilia, el 17 de diciembre de 2026, el proyecto de presupuesto anual de 2027, que pasa a sanción presidencial. Según el Senado, los gastos previstos suman 7,5 billones de reales y el superávit primario estimado es de 43.800 millones de reales, que alcanza 108.500 millones a efectos de la meta fiscal tras las exclusiones legales. El texto destina aproximadamente 172.000 millones de reales a Bolsa Família.",
+        "analysis": "La aprobación establece la base para ejecutar el gasto federal en 2027. La diferencia entre el saldo primario estimado y el indicador de la meta fiscal es relevante para evaluar las cuentas públicas. Los hogares beneficiarios, proveedores estatales y gestores públicos dependen de la ejecución de las partidas.",
+        "counterpoint": "La aprobación parlamentaria no garantiza los ingresos previstos ni la ejecución íntegra del gasto. El saldo primario excluye los intereses de la deuda y las exclusiones legales no eliminan la necesidad de financiar los pagos correspondientes."
+      }
+    },
     {
       "id": "congresso-derruba-vetos-reajustes-servidores-2026-12-17",
       "date": "2026-12-17",
