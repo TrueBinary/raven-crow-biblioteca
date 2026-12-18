@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-18T04:02:31.742Z",
+  "updatedAt": "2026-12-18T04:56:50.857Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "bc-reduz-projecao-pib-2027-07-2026-12-17",
+      "date": "2026-12-17",
+      "category": "ECONOMIA",
+      "title": "BANCO CENTRAL REDUZ PROJEÇÃO DE CRESCIMENTO DO PIB DE 2027 PARA 0,7%",
+      "subtitle": "Relatório de dezembro também reduz a estimativa de expansão da economia brasileira em 2026 para 1,7%.",
+      "facts": "O Banco Central do Brasil divulgou em 17 de dezembro de 2026 novas estimativas para a economia brasileira no Relatório de Política Monetária. A previsão de crescimento do Produto Interno Bruto (PIB) de 2027 caiu de 1,4% para 0,7%, enquanto a de 2026 passou de 1,8% para 1,7%.",
+      "analysis": "A revisão sinaliza um cenário menos favorável para empresas que dependem da demanda doméstica. O crédito restrito e a menor expansão esperada podem influenciar decisões de investimento e contratação.",
+      "counterpoint": "As estimativas não são resultados observados nem garantem recessão. A trajetória efetiva dependerá das condições financeiras, da produção e da demanda ao longo do período.",
+      "sources": [
+        {
+          "name": "Banco Central do Brasil — Relatório de Política Monetária, dezembro de 2026",
+          "url": "https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612b2p.pdf#page=1"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S CENTRAL BANK CUTS 2027 GDP GROWTH FORECAST TO 0.7%",
+        "subtitle": "The December report also lowers Brazil's estimated economic growth in 2026 to 1.7%.",
+        "facts": "Brazil's central bank released updated estimates for the Brazilian economy in its Monetary Policy Report on December 17, 2026. The gross domestic product (GDP) growth forecast for 2027 fell from 1.4% to 0.7%, while the 2026 forecast declined from 1.8% to 1.7%.",
+        "analysis": "The revision signals a less favorable outlook for businesses reliant on domestic demand. Tight credit and weaker expected growth may influence investment and hiring decisions.",
+        "counterpoint": "The estimates are not observed outcomes and do not guarantee a recession. Actual performance will depend on financial conditions, production and demand over the period."
+      },
+      "es": {
+        "title": "EL BANCO CENTRAL DE BRASIL REDUCE AL 0,7% SU PREVISIÓN DE CRECIMIENTO DEL PIB EN 2027",
+        "subtitle": "El informe de diciembre también reduce al 1,7% la estimación de crecimiento de la economía brasileña en 2026.",
+        "facts": "El Banco Central de Brasil publicó el 17 de diciembre de 2026 nuevas estimaciones de la economía brasileña en su Informe de Política Monetaria. La previsión de crecimiento del producto interno bruto (PIB) para 2027 bajó del 1,4% al 0,7%, mientras que la de 2026 pasó del 1,8% al 1,7%.",
+        "analysis": "La revisión señala perspectivas menos favorables para las empresas dependientes de la demanda interna. El crédito restringido y el menor crecimiento esperado pueden influir en las decisiones de inversión y contratación.",
+        "counterpoint": "Las estimaciones no son resultados observados ni garantizan una recesión. La evolución efectiva dependerá de las condiciones financieras, la producción y la demanda durante el período."
+      }
+    },
     {
       "id": "gecex-antidumping-fio-maquina-china-russia-2026-12-17",
       "date": "2026-12-17",
