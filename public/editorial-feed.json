@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "brasil-deficit-contas-externas-novembro-2026-12-18",
+      "date": "2026-12-18",
+      "category": "ECONOMIA",
+      "title": "BRASIL REGISTRA DÉFICIT DE US$ 4,4 BILHÕES NAS CONTAS EXTERNAS EM NOVEMBRO",
+      "subtitle": "Banco Central informa ingresso líquido de US$ 11,3 bilhões em investimentos diretos no país no mesmo mês.",
+      "facts": "O Banco Central do Brasil divulgou nesta sexta-feira, 18 de dezembro de 2026, o balanço das transações externas brasileiras de novembro. O saldo em conta corrente ficou negativo em US$ 4,4 bilhões, contra US$ 3,4 bilhões um ano antes, enquanto os investimentos diretos no país alcançaram US$ 11,3 bilhões. Em doze meses, o déficit chegou a US$ 61,8 bilhões, equivalente a 2,37% do Produto Interno Bruto (PIB).",
+      "analysis": "O resultado mostra que o superávit no comércio de bens não bastou para compensar os pagamentos líquidos de serviços e rendas ao exterior. A entrada de investimento direto ajuda a financiar o desequilíbrio externo e interessa a empresas, investidores e agentes expostos ao câmbio.",
+      "counterpoint": "O déficit externo não equivale ao déficit fiscal do governo. Os investimentos diretos incluem lucros reinvestidos, portanto não representam exclusivamente novos recursos em moeda estrangeira. Os dados mensais podem sofrer revisões e não determinam isoladamente a trajetória cambial.",
+      "sources": [
+        {
+          "name": "Banco Central do Brasil — Estatísticas do Setor Externo, 18/12/2026",
+          "url": "https://www.bcb.gov.br/content/estatisticas/hist_estatisticassetorexterno/202612_Texto_de_estatisticas_do_setor_externo.pdf"
+        },
+        {
+          "name": "Reuters — UOL",
+          "url": "https://economia.uol.com.br/noticias/reuters/2026/12/18/brasil-registra-deficit-em-conta-corrente-de-us44-bi-em-novembro-diz-bc.amp.htm"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL POSTS US$4.4 BILLION CURRENT ACCOUNT DEFICIT IN NOVEMBER",
+        "subtitle": "The central bank reports US$11.3 billion in net direct investment inflows during the same month.",
+        "facts": "Brazil's central bank released the country's November external accounts on Friday, December 18, 2026. The current account recorded a US$4.4 billion deficit, compared with US$3.4 billion a year earlier, while direct investment inflows reached US$11.3 billion. The twelve-month deficit reached US$61.8 billion, or 2.37% of gross domestic product (GDP).",
+        "analysis": "The goods trade surplus was insufficient to offset net payments for services and income abroad. Direct investment helps finance the external imbalance, which matters to companies, investors and participants exposed to exchange-rate movements.",
+        "counterpoint": "The external deficit is not the government's fiscal deficit. Direct investment includes reinvested earnings and therefore does not consist exclusively of fresh foreign currency inflows. Monthly figures may be revised and do not independently determine exchange-rate trends.",
+        "slug": "brazil-posts-us-4-4-billion-current-account-deficit-in-november-2026-12-18"
+      },
+      "es": {
+        "title": "BRASIL REGISTRA UN DÉFICIT EXTERNO DE 4.400 MILLONES DE DÓLARES EN NOVIEMBRE",
+        "subtitle": "El Banco Central informa de entradas netas de inversión directa por 11.300 millones de dólares en el mismo mes.",
+        "facts": "El Banco Central de Brasil publicó el viernes 18 de diciembre de 2026 las cuentas externas del país correspondientes a noviembre. La cuenta corriente registró un déficit de 4.400 millones de dólares, frente a 3.400 millones un año antes, mientras la inversión directa alcanzó 11.300 millones. El déficit acumulado en doce meses llegó a 61.800 millones de dólares, equivalentes al 2,37% del producto interno bruto (PIB).",
+        "analysis": "El superávit comercial de bienes no bastó para compensar los pagos netos de servicios y rentas al exterior. La inversión directa contribuye a financiar el desequilibrio externo, relevante para empresas, inversores y agentes expuestos al tipo de cambio.",
+        "counterpoint": "El déficit externo no equivale al déficit fiscal del Gobierno. La inversión directa incluye beneficios reinvertidos y no representa exclusivamente nuevas entradas de divisas. Los datos mensuales pueden revisarse y no determinan por sí solos la evolución cambiaria.",
+        "slug": "brasil-registra-un-deficit-externo-de-4-400-millones-de-dolares-en-noviembre-2026-12-18"
+      },
+      "firstSeen": "2026-12-18T13:57:31.016Z"
+    },
+    {
       "id": "tesouro-repasse-fpm-fpe-102-bilhoes-2026-12-18",
       "date": "2026-12-18",
       "category": "ECONOMIA",
