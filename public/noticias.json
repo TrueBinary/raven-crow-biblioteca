@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-18T00:01:27.000Z",
+  "updatedAt": "2026-12-18T01:03:48.499Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "pro-residencias-11542-bolsas-2026-12-17",
+      "date": "2026-12-17",
+      "category": "SAÚDE",
+      "title": "BRASIL CONCEDE 11.542 BOLSAS DE RESIDÊNCIA EM SAÚDE ENTRE 2023 E 2026",
+      "subtitle": "Balanço federal supera a meta de 10 mil bolsas e registra alcance nas 27 unidades da Federação.",
+      "facts": "O Ministério da Saúde divulgou em 17 de dezembro de 2026 um balanço nacional do programa Pró-Residências. Segundo a pasta, foram concedidas 11.542 novas bolsas entre 2023 e 2026, ante uma meta de 10 mil. Desse total, 6.835 foram destinadas à formação médica e 4.707 a outras áreas profissionais da saúde.",
+      "analysis": "O financiamento amplia as oportunidades de especialização e pode ajudar a distribuir profissionais pelo Sistema Único de Saúde (SUS). A oferta de formação em regiões com escassez de especialistas pode favorecer a assistência local.",
+      "counterpoint": "Bolsas concedidas não equivalem a especialistas já formados ou fixados nas regiões atendidas. A redução das filas depende também de infraestrutura, contratação e permanência dos profissionais.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde — 17/12/2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-supera-meta-e-concede-mais-de-11-mil-bolsas-de-residencia-em-saude-entre-2023-e-2026"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL AWARDS 11,542 HEALTH RESIDENCY SCHOLARSHIPS BETWEEN 2023 AND 2026",
+        "subtitle": "The federal tally exceeds the target of 10,000 scholarships and covers all 27 federal units.",
+        "facts": "Brazil's Ministry of Health released a nationwide assessment of its Pró-Residências program on December 17, 2026. According to the ministry, 11,542 new scholarships were awarded between 2023 and 2026, against a target of 10,000. Of these, 6,835 supported medical training and 4,707 supported other health professions.",
+        "analysis": "Funding expands specialist training opportunities and could help distribute professionals across Brazil's Unified Health System (SUS). Training in regions with specialist shortages could improve local care.",
+        "counterpoint": "Scholarships awarded do not represent specialists who have already completed training or settled in the regions served. Shorter waiting lists also depend on infrastructure, hiring and staff retention."
+      },
+      "es": {
+        "title": "BRASIL CONCEDE 11.542 BECAS DE RESIDENCIA EN SALUD ENTRE 2023 Y 2026",
+        "subtitle": "El balance federal supera la meta de 10.000 becas y abarca las 27 unidades federativas.",
+        "facts": "El Ministerio de Salud de Brasil publicó el 17 de diciembre de 2026 un balance nacional del programa Pró-Residências. Según el ministerio, se concedieron 11.542 nuevas becas entre 2023 y 2026, frente a una meta de 10.000. De ellas, 6.835 se destinaron a formación médica y 4.707 a otras profesiones sanitarias.",
+        "analysis": "La financiación amplía las oportunidades de especialización y puede ayudar a distribuir profesionales en el Sistema Único de Salud (SUS). La formación en regiones con escasez de especialistas podría favorecer la atención local.",
+        "counterpoint": "Las becas concedidas no equivalen a especialistas que ya hayan completado su formación o se hayan establecido en las regiones atendidas. Reducir las listas de espera también depende de infraestructura, contratación y permanencia del personal."
+      }
+    },
     {
       "id": "brisanet-funttel-financiamento-64-milhoes-2026-12-17",
       "date": "2026-12-17",
