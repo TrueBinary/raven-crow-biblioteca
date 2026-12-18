@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "distribuicao-energia-9932-empregos-2026-12-17",
+      "date": "2026-12-17",
+      "category": "ECONOMIA",
+      "title": "DISTRIBUIÇÃO DE ENERGIA ELÉTRICA REGISTRA SALDO DE 9.932 EMPREGOS FORMAIS",
+      "subtitle": "Balanço do governo cobre janeiro de 2023 a outubro de 2026; novas concessões preveem investimentos até 2030.",
+      "facts": "O Ministério de Minas e Energia divulgou em 17 de dezembro de 2026 um balanço do emprego formal na distribuição de eletricidade no Brasil. Segundo a pasta, com base no Novo Cadastro Geral de Empregados e Desempregados (Novo Caged), o saldo entre janeiro de 2023 e outubro de 2026 foi de 9.932 postos, dos quais 4.283 em 2025. O ministério informa que a renovação dos contratos de 17 distribuidoras em 13 estados prevê cerca de R$ 130 bilhões em investimentos até 2030.",
+      "analysis": "A modernização das redes pode ampliar a demanda por técnicos, engenheiros e equipes de manutenção. Para consumidores e empresas, o benefício dependerá da qualidade das obras e da capacidade de reduzir interrupções no fornecimento.",
+      "counterpoint": "O saldo de empregos desconta os desligamentos e não representa o total de admissões. A expectativa ministerial de mais de 100 mil novos postos é uma projeção, não uma contratação confirmada. Os investimentos previstos também dependem da execução dos contratos.",
+      "sources": [
+        {
+          "name": "Ministério de Minas e Energia — 17/12/2026",
+          "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/setor-de-distribuicao-de-energia-eletrica-gera-quase-10-mil-empregos-formais-nos-ultimos-4-anos-e-prepara-novo-ciclo-de-contratacoes"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S ELECTRICITY DISTRIBUTION SECTOR POSTS NET GAIN OF 9,932 FORMAL JOBS",
+        "subtitle": "Government figures cover January 2023 to October 2026; renewed concessions envisage investment through 2030.",
+        "facts": "Brazil's Ministry of Mines and Energy released an employment report for the electricity distribution sector on December 17, 2026. According to the ministry, citing the New General Register of Employed and Unemployed Workers (Novo Caged), the sector added a net 9,932 jobs between January 2023 and October 2026, including 4,283 in 2025. The ministry says renewed contracts for 17 distributors across 13 states envisage around BRL 130 billion in investment through 2030.",
+        "analysis": "Grid modernization could increase demand for technicians, engineers and maintenance crews. For households and businesses, benefits will depend on construction quality and the ability to reduce supply interruptions.",
+        "counterpoint": "Net employment subtracts job losses and is not the total number of hires. The ministry's expectation of more than 100,000 new jobs is a forecast, not confirmed hiring. Planned investment also depends on contract implementation.",
+        "slug": "brazil-s-electricity-distribution-sector-posts-net-gain-of-9-932-formal-jobs-2026-12-17"
+      },
+      "es": {
+        "title": "LA DISTRIBUCIÓN ELÉCTRICA EN BRASIL REGISTRA UN SALDO DE 9.932 EMPLEOS FORMALES",
+        "subtitle": "El balance oficial abarca de enero de 2023 a octubre de 2026; las concesiones renovadas prevén inversiones hasta 2030.",
+        "facts": "El Ministerio de Minas y Energía de Brasil publicó el 17 de diciembre de 2026 un balance del empleo formal en la distribución eléctrica. Según la cartera, con datos del Nuevo Registro General de Empleados y Desempleados (Novo Caged), el saldo entre enero de 2023 y octubre de 2026 fue de 9.932 puestos, incluidos 4.283 en 2025. El ministerio señala que los contratos renovados de 17 distribuidoras en 13 estados prevén unos 130.000 millones de reales en inversiones hasta 2030.",
+        "analysis": "La modernización de las redes puede aumentar la demanda de técnicos, ingenieros y equipos de mantenimiento. Para hogares y empresas, los beneficios dependerán de la calidad de las obras y de la capacidad de reducir las interrupciones del suministro.",
+        "counterpoint": "El saldo de empleo descuenta las bajas y no equivale al total de contrataciones. La expectativa ministerial de más de 100.000 nuevos puestos es una proyección, no una contratación confirmada. Las inversiones previstas también dependen de la ejecución contractual.",
+        "slug": "la-distribucion-electrica-en-brasil-registra-un-saldo-de-9-932-empleos-formales-2026-12-17"
+      }
+    },
+    {
       "id": "mais-medicos-46-ciclo-700-vagas-2026-12-17",
       "date": "2026-12-17",
       "category": "SAÚDE",
