@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "receita-transacoes-americanas-raizen-30-bilhoes-2026-12-17",
+      "date": "2026-12-17",
+      "category": "ECONOMIA",
+      "title": "RECEITA FEDERAL ANUNCIA ACORDOS TRIBUTÁRIOS DE CERCA DE R$ 30 BILHÕES COM AMERICANAS E RAÍZEN",
+      "subtitle": "Negociações abrangem passivos fiscais e preveem pagamentos, descontos e encerramento de litígios.",
+      "facts": "A Receita Federal do Brasil (RFB) divulgou em 17 de dezembro de 2026 acordos tributários com os grupos Americanas e Raízen no Brasil. Segundo o órgão, a negociação com Americanas abrange R$ 7,48 bilhões e 1.254 processos administrativos; a da Raízen envolve R$ 22,4 bilhões, com R$ 2,5 bilhões em recolhimento imediato previsto e R$ 2 bilhões em depósitos judiciais convertidos em pagamento definitivo.",
+      "analysis": "A regularização pode reduzir a incerteza sobre passivos das empresas e liberar capacidade administrativa para outros processos fiscais. Para o Tesouro, importa o calendário efetivo de recebimentos.",
+      "counterpoint": "O valor total negociado não equivale à arrecadação imediata. Descontos, créditos fiscais e parcelamentos podem alterar o montante e o prazo dos ingressos públicos.",
+      "sources": [
+        {
+          "name": "Receita Federal",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-viabiliza-transacoes-tributarias-de-aproximadamente-r-30-bilhoes-com-os-grupos-americanas-e-raizen"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S TAX AUTHORITY ANNOUNCES BRL 30 BILLION IN TAX SETTLEMENTS WITH AMERICANAS AND RAÍZEN",
+        "subtitle": "The agreements cover tax liabilities, payments, discounts and the resolution of disputes.",
+        "facts": "Brazil's Federal Revenue Service announced tax settlements with Americanas and Raízen in Brazil on December 17, 2026. According to the agency, the Americanas settlement covers BRL 7.48 billion and 1,254 administrative proceedings; Raízen's covers BRL 22.4 billion, including BRL 2.5 billion in immediate payments and BRL 2 billion in court deposits converted into final payments.",
+        "analysis": "Settlements may reduce uncertainty over corporate liabilities and free administrative capacity for other tax cases. The actual payment schedule matters for the Treasury.",
+        "counterpoint": "The total negotiated amount is not immediate tax revenue. Discounts, tax credits and installments may change the amount and timing of public receipts.",
+        "slug": "brazil-s-tax-authority-announces-brl-30-billion-in-tax-settlements-with-2026-12-17"
+      },
+      "es": {
+        "title": "BRASIL ANUNCIA ACUERDOS TRIBUTARIOS POR CERCA DE 30.000 MILLONES DE REALES CON AMERICANAS Y RAÍZEN",
+        "subtitle": "Los acuerdos abarcan deudas fiscales, pagos, descuentos y resolución de litigios.",
+        "facts": "La Receita Federal de Brasil anunció el 17 de diciembre de 2026 acuerdos tributarios con Americanas y Raízen en Brasil. Según el organismo, el acuerdo con Americanas abarca 7.480 millones de reales y 1.254 procedimientos administrativos; el de Raízen comprende 22.400 millones, incluidos 2.500 millones en pagos inmediatos y 2.000 millones en depósitos judiciales convertidos en pagos definitivos.",
+        "analysis": "Los acuerdos pueden reducir la incertidumbre sobre los pasivos empresariales y liberar capacidad administrativa para otros casos fiscales. Para el Tesoro importa el calendario efectivo de cobros.",
+        "counterpoint": "El importe negociado no equivale a recaudación inmediata. Los descuentos, créditos fiscales y pagos a plazos pueden modificar el importe y el calendario de los ingresos públicos.",
+        "slug": "brasil-anuncia-acuerdos-tributarios-por-cerca-de-30-000-millones-de-reales-con-2026-12-17"
+      }
+    },
+    {
       "id": "congresso-aprova-orcamento-2027-2026-12-17",
       "date": "2026-12-17",
       "category": "ECONOMIA",
