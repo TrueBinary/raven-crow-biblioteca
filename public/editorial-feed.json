@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "gecex-antidumping-fio-maquina-china-russia-2026-12-17",
+      "date": "2026-12-17",
+      "category": "ECONOMIA",
+      "title": "BRASIL IMPÕE DIREITO ANTIDUMPING SOBRE FIO-MÁQUINA DA CHINA E DA RÚSSIA",
+      "subtitle": "Resolução publicada em 17 de dezembro estabelece cobrança específica por tonelada por até cinco anos.",
+      "facts": "O Comitê-Executivo de Gestão (Gecex) da Câmara de Comércio Exterior decidiu em 16 de dezembro de 2026 aplicar uma medida antidumping definitiva às importações brasileiras de fio-máquina de aço carbono provenientes da China e da Rússia. A Resolução Gecex nº 1.000, publicada no Diário Oficial da União em 17 de dezembro, prevê duração máxima de cinco anos. A tabela publicada na página 2 estabelece cobrança de US$ 543,90 por tonelada para diversos fornecedores chineses, incluindo Angang Steel.",
+      "analysis": "A cobrança pode alterar a competitividade dos fornecedores estrangeiros e favorecer produtores nacionais. Empresas que utilizam fio-máquina como insumo poderão reavaliar custos e alternativas de abastecimento.",
+      "counterpoint": "O valor citado corresponde aos fornecedores identificados na tabela consultada e não deve ser generalizado a todos os exportadores. A medida não equivale a uma proibição de importação, e seus efeitos sobre preços e produção dependerão das condições do mercado.",
+      "sources": [
+        {
+          "name": "Diário Oficial da União — Resolução Gecex nº 1.000, 17/12/2026",
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=17%2F12%2F2026&jornal=515&pagina=2#page=1"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL IMPOSES ANTIDUMPING DUTIES ON WIRE ROD FROM CHINA AND RUSSIA",
+        "subtitle": "A resolution published on December 17 establishes per-tonne duties for up to five years.",
+        "facts": "Brazil's Foreign Trade Chamber Executive Management Committee (Gecex) decided on December 16, 2026 to impose definitive antidumping duties on Brazilian imports of carbon steel wire rod from China and Russia. Gecex Resolution No. 1,000, published in the Official Gazette on December 17, sets a maximum duration of five years. The table on page 2 specifies a duty of USD 543.90 per tonne for several Chinese suppliers, including Angang Steel.",
+        "analysis": "The duty could change foreign suppliers' competitiveness and benefit domestic producers. Companies using wire rod as an input may reassess costs and sourcing alternatives.",
+        "counterpoint": "The quoted amount applies to suppliers identified in the table consulted and should not be generalized to all exporters. The measure is not an import ban, and its effects on prices and production will depend on market conditions.",
+        "slug": "brazil-imposes-antidumping-duties-on-wire-rod-from-china-and-russia-2026-12-17"
+      },
+      "es": {
+        "title": "BRASIL IMPONE DERECHOS ANTIDUMPING AL ALAMBRÓN DE CHINA Y RUSIA",
+        "subtitle": "Una resolución publicada el 17 de diciembre establece cobros por tonelada durante un máximo de cinco años.",
+        "facts": "El Comité Ejecutivo de Gestión (Gecex) de la Cámara de Comercio Exterior de Brasil decidió el 16 de diciembre de 2026 imponer derechos antidumping definitivos a las importaciones brasileñas de alambrón de acero al carbono procedentes de China y Rusia. La Resolución Gecex n.º 1.000, publicada en el Diario Oficial de la Unión el 17 de diciembre, fija una duración máxima de cinco años. La tabla de la página 2 establece un derecho de 543,90 dólares por tonelada para varios proveedores chinos, entre ellos Angang Steel.",
+        "analysis": "El cobro podría modificar la competitividad de los proveedores extranjeros y favorecer a los productores nacionales. Las empresas que utilizan alambrón como insumo podrían reevaluar sus costes y alternativas de suministro.",
+        "counterpoint": "El importe citado corresponde a los proveedores identificados en la tabla consultada y no debe generalizarse a todos los exportadores. La medida no equivale a una prohibición de importar y sus efectos sobre los precios y la producción dependerán del mercado.",
+        "slug": "brasil-impone-derechos-antidumping-al-alambron-de-china-y-rusia-2026-12-17"
+      }
+    },
+    {
       "id": "distribuicao-energia-9932-empregos-2026-12-17",
       "date": "2026-12-17",
       "category": "ECONOMIA",
