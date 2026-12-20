@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "governo-propoe-adiar-reforma-tributaria-marco-2026-12-19",
+      "date": "2026-12-19",
+      "category": "ECONOMIA",
+      "title": "GOVERNO PROPÕE ADIAR NOVA ETAPA DA REFORMA TRIBUTÁRIA PARA MARÇO",
+      "subtitle": "Proposta amplia a fase de testes por dois meses, mas depende de aprovação do Supremo.",
+      "facts": "Em 19 de dezembro, no Brasil, o Ministério da Fazenda, a Advocacia-Geral da União (AGU) e o Comitê Gestor do Imposto sobre Bens e Serviços (IBS) anunciaram uma proposta de acordo judicial para alterar o calendário da reforma tributária. Segundo a nota conjunta, a cobrança plena da Contribuição sobre Bens e Serviços (CBS), do IBS e do Imposto Seletivo passaria de 1º de janeiro para 1º de março de 2027, caso o Supremo Tribunal Federal (STF) aprove o acordo. Os tributos atuais continuariam vigentes até 28 de fevereiro.",
+      "analysis": "Dois meses adicionais permitiriam às empresas testar sistemas de faturamento e adaptar rotinas contábeis. A medida interessa especialmente a negócios que ainda precisam atualizar seus sistemas fiscais.",
+      "counterpoint": "A proposta não representa adiamento já aprovado nem dispensa de tributos. O calendário original continua válido enquanto não houver decisão favorável do STF.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria"
+        },
+        {
+          "name": "UOL",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/19/governo-quer-adiar-para-marco-nova-fase-da-reforma-tributaria.ghtm"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL PROPOSES DELAYING NEXT TAX REFORM PHASE UNTIL MARCH",
+        "subtitle": "The proposal extends testing by two months but requires Supreme Court approval.",
+        "facts": "On December 19 in Brazil, the Finance Ministry, the Attorney General's Office (AGU) and the Goods and Services Tax (IBS) Management Committee announced a proposed court settlement to revise the tax reform timetable. According to their joint statement, full collection of the Goods and Services Contribution (CBS), IBS and Selective Tax would move from January 1 to March 1, 2027, if the Supreme Federal Court (STF) approves the settlement. Existing taxes would remain in force until February 28.",
+        "analysis": "Two additional months would allow businesses to test billing systems and adapt accounting procedures. The measure is particularly relevant to businesses still updating their tax systems.",
+        "counterpoint": "The proposal is neither an approved postponement nor a tax exemption. The original timetable remains in force pending a favorable court decision.",
+        "slug": "brazil-proposes-delaying-next-tax-reform-phase-until-march-2026-12-19"
+      },
+      "es": {
+        "title": "BRASIL PROPONE APLAZAR HASTA MARZO LA NUEVA ETAPA DE LA REFORMA TRIBUTARIA",
+        "subtitle": "La propuesta amplía las pruebas dos meses, pero requiere la aprobación del Supremo.",
+        "facts": "El 19 de diciembre, en Brasil, el Ministerio de Hacienda, la Abogacía General de la Unión (AGU) y el Comité Gestor del Impuesto sobre Bienes y Servicios (IBS) anunciaron una propuesta de acuerdo judicial para modificar el calendario de la reforma tributaria. Según el comunicado conjunto, el cobro pleno de la Contribución sobre Bienes y Servicios (CBS), el IBS y el Impuesto Selectivo pasaría del 1 de enero al 1 de marzo de 2027 si el Supremo Tribunal Federal (STF) aprueba el acuerdo. Los tributos actuales seguirían vigentes hasta el 28 de febrero.",
+        "analysis": "Dos meses adicionales permitirían a las empresas probar sus sistemas de facturación y adaptar sus procedimientos contables. La medida interesa especialmente a los negocios que aún deben actualizar sus sistemas fiscales.",
+        "counterpoint": "La propuesta no constituye un aplazamiento aprobado ni una exención tributaria. El calendario original sigue vigente hasta una decisión judicial favorable.",
+        "slug": "brasil-propone-aplazar-hasta-marzo-la-nueva-etapa-de-la-reforma-tributaria-2026-12-19"
+      }
+    },
+    {
       "id": "brasil-queda-latrocinios-roubos-veiculos-2026-12-19",
       "date": "2026-12-19",
       "category": "BRASIL",
