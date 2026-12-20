@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-20T18:58:10.754Z",
+  "updatedAt": "2026-12-20T20:01:07.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "lula-confirma-audo-faleiro-itamaraty-2026-12-20",
+      "date": "2026-12-20",
+      "category": "POLÍTICA",
+      "title": "LULA CONFIRMA AUDO FALEIRO NO ITAMARATY E MANTÉM TRÊS MINISTROS",
+      "subtitle": "Presidente anuncia quatro nomes para a equipe do mandato que começa em janeiro de 2027.",
+      "facts": "O presidente Luiz Inácio Lula da Silva anunciou no Brasil, em transmissão ao vivo em 20 de dezembro de 2026, a escolha de Audo Faleiro para o Ministério das Relações Exteriores, em substituição a Mauro Vieira. Segundo Reuters e Folha de S.Paulo, foram confirmados quatro nomes para o mandato que começa em janeiro de 2027: além do novo chanceler, três ministros permanecerão em suas pastas — Esther Dweck na Gestão, Luiz Marinho no Trabalho e Margareth Menezes na Cultura.",
+      "analysis": "A troca no Itamaraty interessa a exportadores, diplomatas e parceiros internacionais do Brasil, enquanto a manutenção dos outros titulares favorece a continuidade administrativa nas respectivas áreas. Faleiro já participa da formulação da política externa presidencial.",
+      "counterpoint": "O anúncio não equivale à posse nem estabelece, por si só, mudanças concretas na política externa. Os resultados dependerão das decisões do próximo governo e das negociações internacionais.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/americas/lula-confirms-audo-faleiro-brazils-next-foreign-minister-2026-12-20/"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-3-ministros.shtml"
+        }
+      ],
+      "en": {
+        "title": "LULA CONFIRMS AUDO FALEIRO AS FOREIGN MINISTER AND RETAINS THREE MINISTERS",
+        "subtitle": "The president announces four cabinet choices for the term beginning in January 2027.",
+        "facts": "Brazilian President Luiz Inácio Lula da Silva announced in a livestream in Brazil on December 20, 2026, that Audo Faleiro would replace Mauro Vieira as foreign minister. According to Reuters and Folha de S.Paulo, four cabinet choices were confirmed for the term beginning in January 2027: alongside the incoming foreign minister, three incumbents will remain in their posts — Esther Dweck in Management, Luiz Marinho in Labor and Margareth Menezes in Culture.",
+        "analysis": "The change at the foreign ministry matters to exporters, diplomats and Brazil's international partners, while retaining the other ministers supports administrative continuity in their respective areas. Faleiro already contributes to presidential foreign policy formulation.",
+        "counterpoint": "The announcement is not equivalent to taking office and does not itself establish concrete foreign policy changes. Outcomes will depend on the next government's decisions and international negotiations."
+      },
+      "es": {
+        "title": "LULA CONFIRMA A AUDO FALEIRO COMO CANCILLER Y MANTIENE A TRES MINISTROS",
+        "subtitle": "El presidente anuncia cuatro nombres para el gabinete del mandato que comienza en enero de 2027.",
+        "facts": "El presidente brasileño Luiz Inácio Lula da Silva anunció en una transmisión en directo en Brasil el 20 de diciembre de 2026 que Audo Faleiro sustituirá a Mauro Vieira al frente del Ministerio de Relaciones Exteriores. Según Reuters y Folha de S.Paulo, se confirmaron cuatro nombres para el mandato que comienza en enero de 2027: además del nuevo canciller, tres ministros seguirán en sus cargos — Esther Dweck en Gestión, Luiz Marinho en Trabajo y Margareth Menezes en Cultura.",
+        "analysis": "El cambio en la cancillería interesa a exportadores, diplomáticos y socios internacionales de Brasil, mientras que la permanencia de los demás ministros favorece la continuidad administrativa en sus áreas. Faleiro ya participa en la formulación de la política exterior presidencial.",
+        "counterpoint": "El anuncio no equivale a la toma de posesión ni establece por sí solo cambios concretos en la política exterior. Los resultados dependerán de las decisiones del próximo gobierno y de las negociaciones internacionales."
+      }
+    },
     {
       "id": "mei-18-anos-179-milhoes-2026-12-19",
       "date": "2026-12-19",
