@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-20T01:04:37.000Z",
+  "updatedAt": "2026-12-20T04:03:04.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "receita-federal-mochilas-rio-63-toneladas-2026-12-17",
+      "date": "2026-12-17",
+      "category": "BRASIL",
+      "title": "RECEITA FEDERAL APREENDE 63,4 TONELADAS DE MOCHILAS SUSPEITAS DE FALSIFICAÇÃO",
+      "subtitle": "Carga avaliada em R$ 6 milhões foi interceptada nos portos do Rio de Janeiro e de Itaguaí.",
+      "facts": "A Receita Federal informou em 17 de dezembro de 2026 que apreendeu cargas de mochilas infantis nos portos do Rio de Janeiro e de Itaguaí naquela semana. Segundo o órgão, três contêineres vindos da China transportavam cerca de 63,4 toneladas de produtos suspeitos de falsificação, avaliados em R$ 6 milhões. Representantes das marcas identificaram indícios de violação de propriedade intelectual e deverão apresentar laudos técnicos.",
+      "analysis": "A operação ocorre antes da temporada de compras de material escolar. A fiscalização pode reduzir a circulação de produtos que violam marcas e proteger comerciantes regulares da concorrência desleal.",
+      "counterpoint": "Os valores são estimativas da autoridade aduaneira. Os indícios de falsificação ainda dependem de confirmação técnica, e o comunicado não informa o desfecho administrativo das cargas.",
+      "sources": [
+        {
+          "name": "Receita Federal",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-apreende-mais-de-63-toneladas-de-mochilas-falsificadas-em-portos-do-rio-de-janeiro/"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN TAX AUTHORITY SEIZES 63.4 TONNES OF SUSPECTED COUNTERFEIT BACKPACKS",
+        "subtitle": "Cargo valued at R$6 million was intercepted at the ports of Rio de Janeiro and Itaguaí.",
+        "facts": "Brazil's federal revenue authority reported on December 17, 2026 that it had seized shipments of children's backpacks at the ports of Rio de Janeiro and Itaguaí that week. According to the agency, three containers from China carried around 63.4 tonnes of suspected counterfeit goods valued at R$6 million. Brand representatives identified signs of intellectual property infringement and are expected to submit technical reports.",
+        "analysis": "The operation comes ahead of the school supplies shopping season. Enforcement may reduce the circulation of goods infringing trademarks and protect legitimate retailers from unfair competition.",
+        "counterpoint": "The values are customs authority estimates. Suspected counterfeiting still requires technical confirmation, and the announcement does not disclose the final administrative outcome for the shipments."
+      },
+      "es": {
+        "title": "LA AUTORIDAD TRIBUTARIA BRASILEÑA INCAUTA 63,4 TONELADAS DE MOCHILAS PRESUNTAMENTE FALSIFICADAS",
+        "subtitle": "La carga, valorada en 6 millones de reales, fue interceptada en los puertos de Río de Janeiro e Itaguaí.",
+        "facts": "La autoridad tributaria federal de Brasil informó el 17 de diciembre de 2026 que había incautado cargamentos de mochilas infantiles en los puertos de Río de Janeiro e Itaguaí durante esa semana. Según el organismo, tres contenedores procedentes de China transportaban unas 63,4 toneladas de productos presuntamente falsificados, valorados en 6 millones de reales. Representantes de las marcas identificaron indicios de infracción de propiedad intelectual y deberán presentar informes técnicos.",
+        "analysis": "La operación se produce antes de la temporada de compra de material escolar. La fiscalización puede reducir la circulación de productos que infringen marcas y proteger a los comerciantes legales de la competencia desleal.",
+        "counterpoint": "Los valores son estimaciones de la autoridad aduanera. Los indicios de falsificación aún requieren confirmación técnica y el comunicado no informa del desenlace administrativo de los cargamentos."
+      }
+    },
     {
       "id": "brasil-carta-internacional-dados-abertos-2026-12-18",
       "date": "2026-12-18",
