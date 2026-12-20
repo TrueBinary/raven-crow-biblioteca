@@ -65,6 +65,42 @@
       }
     },
     {
+      "id": "receita-federal-edital-concurso-146-vagas-2026-12-18",
+      "date": "2026-12-18",
+      "category": "BRASIL",
+      "title": "RECEITA FEDERAL PUBLICA EDITAL DE CONCURSO COM 146 VAGAS",
+      "subtitle": "Inscrições começam em 21 de dezembro; provas estão previstas para março de 2027.",
+      "facts": "A Receita Federal publicou em 18 de dezembro, no Diário Oficial da União, o edital de seleção para sua carreira tributária e aduaneira no Brasil. Segundo o órgão, são 30 vagas para auditor-fiscal e 116 para analista-tributário. As inscrições vão de 21 de dezembro a 4 de fevereiro de 2027, com provas previstas para 21 de março.",
+      "analysis": "A publicação do edital representa uma nova etapa após a contratação da banca organizadora. Os candidatos podem agora planejar a preparação com datas definidas; o conteúdo inclui análise de dados e inteligência artificial.",
+      "counterpoint": "A abertura da seleção não significa contratação imediata. Os candidatos ainda precisam cumprir as etapas eliminatórias, e o cronograma pode sofrer alterações.",
+      "sources": [
+        {
+          "name": "Receita Federal",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira/"
+        },
+        {
+          "name": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S FEDERAL REVENUE SERVICE OPENS RECRUITMENT FOR 146 POSITIONS",
+        "subtitle": "Applications open December 21, with exams scheduled for March 2027.",
+        "facts": "On December 18, Brazil's Federal Revenue Service published the recruitment notice for its tax and customs career in the Official Gazette. The agency announced 30 tax auditor and 116 tax analyst positions. Applications run from December 21 to February 4, 2027, with exams scheduled for March 21.",
+        "analysis": "The notice marks a new stage following the appointment of the exam organizer. Applicants can now plan their preparation around specific dates; the syllabus includes data analysis and artificial intelligence.",
+        "counterpoint": "Opening recruitment does not mean immediate hiring. Applicants must still pass the elimination stages, and the timetable may change.",
+        "slug": "brazil-s-federal-revenue-service-opens-recruitment-for-146-positions-2026-12-18"
+      },
+      "es": {
+        "title": "LA RECEITA FEDERAL DE BRASIL PUBLICA UNA CONVOCATORIA CON 146 PLAZAS",
+        "subtitle": "Las inscripciones comienzan el 21 de diciembre y las pruebas están previstas para marzo de 2027.",
+        "facts": "La Receita Federal de Brasil publicó el 18 de diciembre en el Diario Oficial de la Unión la convocatoria para su carrera tributaria y aduanera. Según el organismo, hay 30 plazas de auditor fiscal y 116 de analista tributario. Las inscripciones estarán abiertas del 21 de diciembre al 4 de febrero de 2027 y las pruebas están previstas para el 21 de marzo.",
+        "analysis": "La convocatoria marca una nueva etapa tras la contratación de la entidad organizadora. Los aspirantes ya pueden planificar su preparación con fechas concretas; el temario incluye análisis de datos e inteligencia artificial.",
+        "counterpoint": "La apertura del proceso no implica contratación inmediata. Los aspirantes todavía deben superar las etapas eliminatorias y el calendario puede cambiar.",
+        "slug": "la-receita-federal-de-brasil-publica-una-convocatoria-con-146-plazas-2026-12-18"
+      }
+    },
+    {
       "id": "favelab-gov-fortaleza-cidadania-digital-2026-12-18",
       "date": "2026-12-18",
       "category": "BRASIL",
