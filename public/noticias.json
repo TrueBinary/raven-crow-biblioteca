@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-20T14:05:26.975Z",
+  "updatedAt": "2026-12-20T14:56:02.534Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "covid-19-hospitalizacoes-criancas-idosos-2026-12-18",
+      "date": "2026-12-18",
+      "category": "SAÚDE",
+      "title": "COVID-19: CRIANÇAS E IDOSOS CONCENTRAM 73% DAS INTERNAÇÕES EM OITO SEMANAS",
+      "subtitle": "Ministério da Saúde reforça vacinação após balanço nacional de casos graves.",
+      "facts": "Em 18 de dezembro, o Ministério da Saúde divulgou um balanço nacional da covid-19 referente às oito semanas epidemiológicas encerradas em 12 de dezembro. Dos 2.001 casos de síndrome respiratória aguda grave (SRAG), 933 atingiram pessoas de 65 anos ou mais e 523 crianças menores de cinco anos. Entre os menores de dois anos hospitalizados com registro vacinal válido, mais de 95% não haviam sido vacinados.",
+      "analysis": "A concentração de internações nesses grupos reforça a importância da prevenção e do acesso à vacinação gratuita pelo Sistema Único de Saúde (SUS). O monitoramento regional pode orientar a preparação dos serviços de saúde.",
+      "counterpoint": "Os registros recentes são preliminares. A proporção de não vacinados entre internados não mede isoladamente a eficácia da vacina, pois não inclui os denominadores populacionais nem controla outros fatores de risco.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-ministerio-da-saude-reforca-importancia-da-vacinacao-de-criancas-e-idosos/"
+        }
+      ],
+      "en": {
+        "title": "COVID-19: CHILDREN AND OLDER ADULTS ACCOUNT FOR 73% OF HOSPITALIZATIONS OVER EIGHT WEEKS",
+        "subtitle": "Brazil's Health Ministry reiterates vaccination guidance following a national review of severe cases.",
+        "facts": "On December 18, Brazil's Health Ministry released a national COVID-19 assessment covering the eight epidemiological weeks ending December 12. Of 2,001 severe acute respiratory syndrome cases, 933 involved people aged 65 or older and 523 involved children under five. Among hospitalized children under two with valid vaccination records, more than 95% were unvaccinated.",
+        "analysis": "The concentration of hospitalizations in these groups underscores prevention and access to free vaccination through Brazil's Unified Health System (SUS). Regional monitoring can guide health service preparedness.",
+        "counterpoint": "Recent records are preliminary. The share of unvaccinated hospitalized patients alone does not measure vaccine effectiveness because it lacks population denominators and adjustment for other risk factors."
+      },
+      "es": {
+        "title": "COVID-19: NIÑOS Y ADULTOS MAYORES CONCENTRAN EL 73% DE LAS HOSPITALIZACIONES EN OCHO SEMANAS",
+        "subtitle": "El Ministerio de Salud de Brasil insiste en la vacunación tras un balance nacional de casos graves.",
+        "facts": "El 18 de diciembre, el Ministerio de Salud de Brasil publicó un balance nacional de COVID-19 correspondiente a las ocho semanas epidemiológicas terminadas el 12 de diciembre. De 2.001 casos de síndrome respiratorio agudo grave, 933 afectaron a personas de 65 años o más y 523 a menores de cinco años. Entre los menores de dos años hospitalizados con registros de vacunación válidos, más del 95% no estaba vacunado.",
+        "analysis": "La concentración de hospitalizaciones en estos grupos subraya la importancia de la prevención y del acceso a la vacunación gratuita mediante el Sistema Único de Salud (SUS). La vigilancia regional puede orientar la preparación de los servicios sanitarios.",
+        "counterpoint": "Los registros recientes son preliminares. La proporción de pacientes hospitalizados no vacunados no mide por sí sola la eficacia de la vacuna, pues carece de denominadores poblacionales y de ajustes por otros factores de riesgo."
+      }
+    },
     {
       "id": "finep-edital-reciclagem-50-milhoes-2026-12-18",
       "date": "2026-12-18",
