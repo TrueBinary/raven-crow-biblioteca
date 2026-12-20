@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-20T14:56:02.534Z",
+  "updatedAt": "2026-12-20T18:58:10.754Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "mei-18-anos-179-milhoes-2026-12-19",
+      "date": "2026-12-19",
+      "category": "ECONOMIA",
+      "title": "MEI COMPLETA 18 ANOS COM 17,9 MILHÕES DE CADASTROS",
+      "subtitle": "Número de microempreendedores cresceu 21,3% em quatro anos, segundo balanço federal.",
+      "facts": "O regime de Microempreendedor Individual (MEI) completou 18 anos no Brasil em 19 de dezembro de 2026. Segundo balanço federal divulgado no dia anterior, os cadastros passaram de 14,8 milhões em novembro de 2022 para 17,9 milhões em novembro de 2026, alta de 21,3%. Entre pessoas de 18 a 20 anos, o total passou de 141,8 mil em julho de 2022 para 348,6 mil em 2026.",
+      "analysis": "A expansão indica maior adesão à formalização do trabalho autônomo. O regime facilita a emissão de notas fiscais e o acesso a benefícios previdenciários, observadas as condições legais.",
+      "counterpoint": "O número de cadastros não demonstra, por si só, quantos negócios estão economicamente ativos, sua renda ou sua sobrevivência. A avaliação da política exige indicadores adicionais.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/em-18-anos-mei-se-consolida-como-porta-de-entrada-para-o-empreendedorismo-formal"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S INDIVIDUAL MICROENTREPRENEUR REGIME TURNS 18 WITH 17.9 MILLION REGISTRATIONS",
+        "subtitle": "Microentrepreneur registrations grew 21.3% in four years, according to federal figures.",
+        "facts": "Brazil's Individual Microentrepreneur (MEI) regime turned 18 on December 19, 2026. Federal figures released the previous day show registrations rising from 14.8 million in November 2022 to 17.9 million in November 2026, up 21.3%. Among people aged 18 to 20, the total rose from 141,800 in July 2022 to 348,600 in 2026.",
+        "analysis": "The increase indicates greater uptake of formal self-employment. The regime facilitates invoicing and access to social security benefits, subject to legal requirements.",
+        "counterpoint": "Registration totals alone do not establish how many businesses are economically active, their income or survival rates. Evaluating the policy requires additional indicators."
+      },
+      "es": {
+        "title": "EL RÉGIMEN BRASILEÑO DE MICROEMPRENDEDORES CUMPLE 18 AÑOS CON 17,9 MILLONES DE REGISTROS",
+        "subtitle": "Los registros de microemprendedores aumentaron un 21,3% en cuatro años, según datos federales.",
+        "facts": "El régimen de Microemprendedor Individual (MEI) cumplió 18 años en Brasil el 19 de diciembre de 2026. Según datos federales publicados el día anterior, los registros pasaron de 14,8 millones en noviembre de 2022 a 17,9 millones en noviembre de 2026, un aumento del 21,3%. Entre las personas de 18 a 20 años, el total pasó de 141.800 en julio de 2022 a 348.600 en 2026.",
+        "analysis": "El aumento indica una mayor adhesión a la formalización del trabajo autónomo. El régimen facilita la facturación y el acceso a prestaciones de seguridad social, sujeto a los requisitos legales.",
+        "counterpoint": "El número de registros no demuestra por sí solo cuántos negocios están económicamente activos, sus ingresos o su supervivencia. La evaluación de la política requiere indicadores adicionales."
+      }
+    },
     {
       "id": "covid-19-hospitalizacoes-criancas-idosos-2026-12-18",
       "date": "2026-12-18",
