@@ -101,6 +101,42 @@
       }
     },
     {
+      "id": "finep-edital-reciclagem-50-milhoes-2026-12-18",
+      "date": "2026-12-18",
+      "category": "TECNOLOGIA",
+      "title": "FINEP ABRE EDITAL DE R$ 50 MILHÕES PARA TECNOLOGIA NA RECICLAGEM",
+      "subtitle": "Empresas poderão desenvolver soluções em parceria com cooperativas de catadores até 2027.",
+      "facts": "A Financiadora de Estudos e Projetos (Finep) lançou em São Paulo, em 18 de dezembro, uma seleção nacional para financiar tecnologia destinada a cooperativas de reciclagem. Segundo a instituição, o orçamento é de R$ 50 milhões, com apoio não reembolsável de R$ 1 milhão a R$ 5 milhões por projeto. As propostas devem chegar até 25 de março de 2027, e a execução poderá durar até 36 meses.",
+      "analysis": "A iniciativa pode melhorar a produtividade e a segurança dos catadores mediante equipamentos e sistemas adaptados às necessidades locais. As cooperativas participarão dos testes e receberão as soluções validadas, enquanto as empresas administrarão os recursos.",
+      "counterpoint": "O anúncio não representa repasses já realizados. A seleção exige parceria empresarial, contrapartida e aprovação das propostas; os resultados dependerão da execução e da adoção das tecnologias.",
+      "sources": [
+        {
+          "name": "Finep",
+          "url": "https://www.finep.gov.br/w/finep-lan%C3%A7a-edital-de-r-50-milh%C3%B5es-para-levar-tecnologia-a-cooperativas-de-catadores"
+        },
+        {
+          "name": "UOL",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/edital-oferece-r-50-milhoes-para-tecnologia-de-catadores.ghtm"
+        }
+      ],
+      "en": {
+        "title": "FINEP OPENS BRL 50 MILLION CALL FOR RECYCLING TECHNOLOGY",
+        "subtitle": "Companies can develop solutions with waste picker cooperatives through a call open until 2027.",
+        "facts": "Brazil's Financing Agency for Studies and Projects (Finep) launched a national call in São Paulo on December 18 to fund technology for recycling cooperatives. According to the agency, the budget is BRL 50 million, with non-repayable grants of BRL 1 million to BRL 5 million per project. Applications are due March 25, 2027, and projects may run for up to 36 months.",
+        "analysis": "The initiative could improve waste pickers' productivity and safety through equipment and systems tailored to local needs. Cooperatives will participate in testing and receive validated solutions, while companies will manage the funds.",
+        "counterpoint": "The announcement does not mean funds have already been disbursed. Selection requires a business partnership, matching contributions and proposal approval; outcomes depend on implementation and technology adoption.",
+        "slug": "finep-opens-brl-50-million-call-for-recycling-technology-2026-12-18"
+      },
+      "es": {
+        "title": "FINEP ABRE CONVOCATORIA DE 50 MILLONES DE REALES PARA TECNOLOGÍA DE RECICLAJE",
+        "subtitle": "Las empresas podrán desarrollar soluciones con cooperativas de recicladores mediante una convocatoria abierta hasta 2027.",
+        "facts": "La Financiadora de Estudios y Proyectos (Finep) de Brasil lanzó en São Paulo, el 18 de diciembre, una convocatoria nacional para financiar tecnología destinada a cooperativas de reciclaje. Según la entidad, el presupuesto es de 50 millones de reales, con ayudas no reembolsables de uno a cinco millones de reales por proyecto. Las propuestas deben presentarse hasta el 25 de marzo de 2027 y la ejecución podrá durar hasta 36 meses.",
+        "analysis": "La iniciativa puede mejorar la productividad y la seguridad de los recicladores mediante equipos y sistemas adaptados a las necesidades locales. Las cooperativas participarán en las pruebas y recibirán las soluciones validadas, mientras las empresas gestionarán los recursos.",
+        "counterpoint": "El anuncio no significa que los fondos ya hayan sido desembolsados. La selección exige una alianza empresarial, aportes de contrapartida y aprobación de propuestas; los resultados dependerán de la ejecución y la adopción tecnológica.",
+        "slug": "finep-abre-convocatoria-de-50-millones-de-reales-para-tecnologia-de-reciclaje-2026-12-18"
+      }
+    },
+    {
       "id": "cnj-camara-conformidade-precatorios-2026-12-18",
       "date": "2026-12-18",
       "category": "JUSTIÇA",
