@@ -939,6 +939,38 @@
       "firstSeen": "2026-12-17T19:05:48.500Z"
     },
     {
+      "id": "congresso-aprova-concorrencia-mercados-digitais-2026-12-16",
+      "date": "2026-12-16",
+      "category": "ECONOMIA",
+      "title": "CONGRESSO APROVA PROJETO DE CONCORRÊNCIA NOS MERCADOS DIGITAIS",
+      "subtitle": "Texto amplia instrumentos do Cade para supervisionar grandes plataformas e segue para sanção presidencial.",
+      "facts": "O Congresso Nacional brasileiro concluiu em 16 de dezembro a aprovação do Projeto de Lei 4.675/2025, segundo comunicado do Ministério da Fazenda de 18 de dezembro. O texto passou pelo Senado após a Câmara e segue para sanção presidencial. A proposta permite ao Conselho Administrativo de Defesa Econômica (Cade) identificar grupos de relevância sistêmica e estabelecer obrigações proporcionais aos riscos concorrenciais, além de prever uma superintendência especializada. Estudo da Fazenda estima benefícios potenciais anuais entre R$ 15,3 bilhões e R$ 50,6 bilhões.",
+      "analysis": "A medida pode afetar empresas que dependem de plataformas para vender ou distribuir serviços. Menores barreiras de entrada e comissões mais competitivas poderiam favorecer novos negócios e consumidores.",
+      "counterpoint": "As estimativas não são ganhos realizados. A eficácia dependerá da sanção, da implementação e da avaliação individual dos mercados, evitando custos regulatórios desproporcionais.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/congresso-nacional-aprova-projeto-de-lei-que-fortalece-a-concorrencia-nos-mercados-digitais"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN CONGRESS PASSES DIGITAL MARKET COMPETITION BILL",
+        "subtitle": "The bill expands competition authority tools for overseeing major platforms and awaits presidential assent.",
+        "facts": "Brazil's Congress completed approval of Bill 4,675/2025 on December 16, according to a Finance Ministry statement dated December 18. The Senate passed the bill after the lower house, and it awaits presidential assent. It allows the Administrative Council for Economic Defense (Cade) to identify systemically important groups and impose obligations proportionate to competition risks, and provides for a specialized unit. A ministry study estimates potential annual benefits of BRL 15.3 billion to BRL 50.6 billion.",
+        "analysis": "The measure could affect businesses relying on platforms to sell or distribute services. Lower entry barriers and more competitive commissions could benefit new businesses and consumers.",
+        "counterpoint": "The estimates are not realized gains. Effectiveness depends on assent, implementation and individual market assessments that avoid disproportionate regulatory costs.",
+        "slug": "brazilian-congress-passes-digital-market-competition-bill-2026-12-16"
+      },
+      "es": {
+        "title": "EL CONGRESO BRASILEÑO APRUEBA PROYECTO DE COMPETENCIA EN MERCADOS DIGITALES",
+        "subtitle": "El texto amplía las herramientas del Cade para supervisar grandes plataformas y queda pendiente de sanción presidencial.",
+        "facts": "El Congreso de Brasil concluyó el 16 de diciembre la aprobación del Proyecto de Ley 4.675/2025, según un comunicado del Ministerio de Hacienda del día 18. El Senado aprobó el texto después de la Cámara y queda pendiente de sanción presidencial. La propuesta permite al Consejo Administrativo de Defensa Económica (Cade) identificar grupos de importancia sistémica e imponer obligaciones proporcionales a los riesgos de competencia, además de prever una unidad especializada. Un estudio ministerial estima beneficios anuales potenciales de entre 15.300 y 50.600 millones de reales.",
+        "analysis": "La medida podría afectar a empresas que dependen de plataformas para vender o distribuir servicios. Menores barreras de entrada y comisiones más competitivas podrían favorecer a nuevos negocios y consumidores.",
+        "counterpoint": "Las estimaciones no son ganancias realizadas. La eficacia dependerá de la sanción, la implementación y la evaluación individual de los mercados para evitar costes regulatorios desproporcionados.",
+        "slug": "el-congreso-brasileno-aprueba-proyecto-de-competencia-en-mercados-digitales-2026-12-16"
+      }
+    },
+    {
       "id": "celpe-bras-edital-2027-1-2026-12-16",
       "date": "2026-12-16",
       "category": "EDUCAÇÃO",
