@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-20T05:56:06.000Z",
+  "updatedAt": "2026-12-20T06:56:52.928Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-queda-latrocinios-roubos-veiculos-2026-12-19",
+      "date": "2026-12-19",
+      "category": "BRASIL",
+      "title": "BRASIL REGISTRA QUEDA DE 25% NOS LATROCÍNIOS E DE 22,1% NOS ROUBOS DE VEÍCULOS",
+      "subtitle": "Balanço federal compara os primeiros 11 meses de 2026 com o mesmo período de 2025.",
+      "facts": "O Ministério da Justiça e Segurança Pública divulgou em Brasília, em 18 de dezembro de 2026, dados nacionais de criminalidade publicados no portal oficial no dia 19. De janeiro a novembro, o número de vítimas de latrocínio caiu de 736 para 552, enquanto os roubos de veículos passaram de 94.708 para 73.798, ante igual período de 2025. O levantamento também contabilizou 275.613 pessoas presas por cumprimento de mandados em 2026.",
+      "analysis": "A redução dos registros desses delitos pode representar menor exposição de moradores e motoristas à violência patrimonial. A comparação entre períodos equivalentes permite acompanhar tendências e orientar a distribuição de recursos de segurança.",
+      "counterpoint": "Os indicadores não abrangem todos os crimes nem demonstram, isoladamente, o efeito de uma política específica. Diferenças de notificação e eventuais revisões dos registros precisam ser consideradas.",
+      "sources": [
+        {
+          "name": "Ministério da Justiça e Segurança Pública",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/brasil-registra-menor-numero-de-vitimas-de-latrocinio-e-de-roubos-de-veiculos-da-serie-historica-e-recorde-de-prisoes-por-mandados"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL REPORTS 25% DROP IN ROBBERY-RELATED DEATHS AND 22.1% DROP IN VEHICLE ROBBERIES",
+        "subtitle": "Federal figures compare the first 11 months of 2026 with the same period in 2025.",
+        "facts": "Brazil's Ministry of Justice and Public Security released national crime figures in Brasília on December 18, 2026, publishing them on its website the following day. From January through November, robbery-related deaths fell from 736 to 552 and vehicle robberies from 94,708 to 73,798 compared with the same period in 2025. The report also counted 275,613 people arrested under warrants in 2026.",
+        "analysis": "Fewer recorded offenses may indicate reduced exposure to violent property crime for residents and motorists. Comparing equivalent periods helps track trends and guide security resource allocation.",
+        "counterpoint": "These indicators do not cover every crime or establish the effect of any particular policy on their own. Reporting differences and potential revisions must be considered."
+      },
+      "es": {
+        "title": "BRASIL REGISTRA UNA CAÍDA DEL 25% EN ROBOS CON MUERTE Y DEL 22,1% EN ROBOS DE VEHÍCULOS",
+        "subtitle": "El balance federal compara los primeros 11 meses de 2026 con el mismo período de 2025.",
+        "facts": "El Ministerio de Justicia y Seguridad Pública de Brasil divulgó en Brasilia el 18 de diciembre de 2026 cifras nacionales de criminalidad publicadas en su portal al día siguiente. Entre enero y noviembre, las víctimas de robos con muerte bajaron de 736 a 552 y los robos de vehículos de 94.708 a 73.798 frente al mismo período de 2025. El informe también contabilizó 275.613 personas detenidas mediante órdenes judiciales en 2026.",
+        "analysis": "La reducción de los delitos registrados puede indicar una menor exposición de residentes y conductores a la violencia patrimonial. Comparar períodos equivalentes permite seguir tendencias y orientar la asignación de recursos de seguridad.",
+        "counterpoint": "Los indicadores no abarcan todos los delitos ni demuestran por sí solos el efecto de una política específica. Deben considerarse las diferencias de notificación y las posibles revisiones."
+      }
+    },
     {
       "id": "senacon-notifica-shows-shakira-2026-12-19",
       "date": "2026-12-19",
