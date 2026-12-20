@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-18T15:01:44.155Z",
+  "updatedAt": "2026-12-20T00:05:18.120Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "aeroportos-brasil-8-5-milhoes-festas-2026-12-18",
+      "date": "2026-12-18",
+      "category": "BRASIL",
+      "title": "AEROPORTOS BRASILEIROS PREVEEM MAIS DE 8,5 MILHÕES DE PASSAGEIROS NAS FESTAS",
+      "subtitle": "Estimativa do Ministério do Turismo abrange o período de 19 de dezembro a 5 de janeiro.",
+      "facts": "O Ministério do Turismo divulgou em 18 de dezembro de 2026 uma projeção de mais de 8,5 milhões de passageiros nos principais aeroportos brasileiros durante as festas de fim de ano. O levantamento cobre o período de 19 de dezembro a 5 de janeiro de 2027. Segundo a pasta, Guarulhos prevê 1,6 milhão de passageiros e Brasília, 1,5 milhão.",
+      "analysis": "A concentração de viagens pode elevar a demanda por hospedagem, alimentação e transporte terrestre, além de exigir planejamento operacional dos aeroportos. Para os viajantes, o movimento reforça a importância de reservar tempo para os procedimentos de embarque.",
+      "counterpoint": "Os números são estimativas fornecidas por concessionárias, não um balanço de viagens realizadas. Parte do levantamento apresenta oferta de assentos, que não equivale necessariamente a passageiros transportados.",
+      "sources": [
+        {
+          "name": "Ministério do Turismo",
+          "url": "https://www.gov.br/turismo/pt-br/assuntos/noticias/mais-de-8-5-milhoes-de-passageiros-devem-circular-pelos-aeroportos-brasileiros-entre-o-natal-e-o-ano-novo-estima-ministerio-do-turismo"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN AIRPORTS EXPECT MORE THAN 8.5 MILLION HOLIDAY PASSENGERS",
+        "subtitle": "The Ministry of Tourism estimate covers December 19 through January 5.",
+        "facts": "Brazil's Ministry of Tourism released a forecast on December 18, 2026 of more than 8.5 million passengers at the country's main airports during the holiday season. The survey covers December 19 through January 5, 2027. According to the ministry, Guarulhos expects 1.6 million passengers and Brasília 1.5 million.",
+        "analysis": "The concentration of travel could increase demand for accommodation, food and ground transport while requiring operational planning at airports. For travelers, the expected traffic underscores the importance of allowing time for boarding procedures.",
+        "counterpoint": "The figures are forecasts supplied by airport operators, not a tally of completed journeys. Part of the survey reports seat availability, which does not necessarily equal passengers carried."
+      },
+      "es": {
+        "title": "LOS AEROPUERTOS BRASILEÑOS PREVÉN MÁS DE 8,5 MILLONES DE PASAJEROS EN LAS FIESTAS",
+        "subtitle": "La estimación del Ministerio de Turismo abarca del 19 de diciembre al 5 de enero.",
+        "facts": "El Ministerio de Turismo de Brasil publicó el 18 de diciembre de 2026 una previsión de más de 8,5 millones de pasajeros en los principales aeropuertos del país durante las fiestas de fin de año. El estudio abarca del 19 de diciembre al 5 de enero de 2027. Según el ministerio, Guarulhos prevé 1,6 millones de pasajeros y Brasilia, 1,5 millones.",
+        "analysis": "La concentración de viajes podría aumentar la demanda de alojamiento, alimentación y transporte terrestre, además de exigir planificación operativa en los aeropuertos. Para los viajeros, el tráfico previsto refuerza la importancia de reservar tiempo para los trámites de embarque.",
+        "counterpoint": "Las cifras son previsiones de las concesionarias, no un balance de viajes realizados. Parte del estudio presenta la oferta de plazas, que no equivale necesariamente a pasajeros transportados."
+      }
+    },
     {
       "id": "brasil-saab-16-gripen-2026-12-18",
       "date": "2026-12-18",
