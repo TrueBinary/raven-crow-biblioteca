@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "receita-irpf-lote-residual-dezembro-2026-12-18",
+      "date": "2026-12-18",
+      "category": "ECONOMIA",
+      "title": "RECEITA FEDERAL ANUNCIA R$ 498,5 MILHÕES EM RESTITUIÇÕES DO IRPF DE DEZEMBRO",
+      "subtitle": "Consulta a 141.594 restituições começa em 22 de dezembro; depósitos estão previstos para o dia 30.",
+      "facts": "A Receita Federal anunciou em 18 de dezembro de 2026, no Brasil, o calendário do lote residual do Imposto de Renda Pessoa Física (IRPF). A consulta começa às 9h de 22 de dezembro, com pagamento previsto para 30 de dezembro. Segundo o órgão, o lote reúne 141.594 restituições, no total de R$ 498.500.863,31, incluindo declarações entregues fora do prazo, pendências resolvidas e valores de exercícios anteriores.",
+      "analysis": "O pagamento pode reforçar o orçamento das famílias no fim do ano. A consulta pelos canais oficiais permite verificar a inclusão no lote e identificar eventuais pendências.",
+      "counterpoint": "O anúncio não significa que todos os contribuintes com restituição pendente receberão neste mês. O crédito depende da inclusão no lote e da regularidade dos dados bancários.",
+      "sources": [
+        {
+          "name": "Receita Federal",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22"
+        },
+        {
+          "name": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-na-terca-feira-22-12"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ANNOUNCES R$498.5 MILLION IN DECEMBER INCOME TAX REFUNDS",
+        "subtitle": "Checks for 141,594 refunds open December 22; payments are scheduled for December 30.",
+        "facts": "Brazil's federal revenue authority announced the schedule for its residual personal income tax (IRPF) refund batch on December 18, 2026. Checks open at 9 a.m. on December 22, with payments scheduled for December 30. The agency says the batch comprises 141,594 refunds totaling R$498,500,863.31, including late returns, resolved discrepancies and amounts from previous tax years.",
+        "analysis": "The payments may strengthen household budgets at year-end. Official channels allow taxpayers to check inclusion in the batch and identify outstanding issues.",
+        "counterpoint": "The announcement does not mean every taxpayer awaiting a refund will receive it this month. Payment depends on inclusion in the batch and valid bank details.",
+        "slug": "brazil-announces-r-498-5-million-in-december-income-tax-refunds-2026-12-18"
+      },
+      "es": {
+        "title": "BRASIL ANUNCIA 498,5 MILLONES DE REALES EN DEVOLUCIONES DEL IMPUESTO SOBRE LA RENTA EN DICIEMBRE",
+        "subtitle": "La consulta de 141.594 devoluciones comienza el 22 de diciembre; los pagos están previstos para el día 30.",
+        "facts": "La autoridad tributaria federal de Brasil anunció el 18 de diciembre de 2026 el calendario del lote residual del impuesto sobre la renta de las personas físicas (IRPF). La consulta comienza a las 9 horas del 22 de diciembre y el pago está previsto para el día 30. Según el organismo, el lote reúne 141.594 devoluciones por 498.500.863,31 reales, incluidas declaraciones tardías, incidencias resueltas y cantidades de ejercicios anteriores.",
+        "analysis": "Los pagos pueden reforzar el presupuesto familiar a finales de año. Los canales oficiales permiten comprobar la inclusión en el lote e identificar incidencias pendientes.",
+        "counterpoint": "El anuncio no implica que todos los contribuyentes con devoluciones pendientes cobren este mes. El pago depende de la inclusión en el lote y de la validez de los datos bancarios.",
+        "slug": "brasil-anuncia-498-5-millones-de-reales-en-devoluciones-del-impuesto-sobre-la-2026-12-18"
+      }
+    },
+    {
       "id": "brasil-carta-internacional-dados-abertos-2026-12-18",
       "date": "2026-12-18",
       "category": "BRASIL",
