@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-20T09:03:03.000Z",
+  "updatedAt": "2026-12-20T10:02:49.450Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "tesouro-plano-financiamento-2027-217-trilhoes-2026-12-18",
+      "date": "2026-12-18",
+      "category": "ECONOMIA",
+      "title": "TESOURO PREVÊ NECESSIDADE DE FINANCIAMENTO DE R$ 2,17 TRILHÕES EM 2027",
+      "subtitle": "Plano anual estima dívida pública federal entre R$ 10,9 trilhões e R$ 11,5 trilhões ao fim de 2027.",
+      "facts": "O Tesouro Nacional apresentou em 18 de dezembro, no Brasil, o Plano Anual de Financiamento (PAF) de 2027. Segundo o Ministério da Fazenda, a necessidade líquida de financiamento será de R$ 2,171 trilhões, dos quais R$ 2,047 trilhões correspondem a vencimentos da dívida interna em poder do mercado. A reserva de liquidez cobre 6,6 meses de vencimentos.",
+      "analysis": "O volume de títulos a refinanciar torna as condições de juros relevantes para o custo da dívida e para os investidores. A divulgação antecipada do plano permite que o mercado conheça a estratégia de emissão antes do início do exercício.",
+      "counterpoint": "A necessidade de financiamento não equivale a um novo déficit de igual valor: inclui a rolagem de obrigações existentes. As projeções dependem das condições de mercado e da evolução fiscal.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-estima-necessidade-de-r-2-17-trilhoes-para-financiar-o-governo-federal-em-2027/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S TREASURY PROJECTS BRL 2.17 TRILLION IN 2027 FINANCING NEEDS",
+        "subtitle": "The annual plan projects federal public debt of BRL 10.9–11.5 trillion by the end of 2027.",
+        "facts": "On December 18, Brazil's National Treasury presented its 2027 Annual Financing Plan (PAF). According to the Finance Ministry, net financing needs will reach BRL 2.171 trillion, including BRL 2.047 trillion in domestic debt held by the market coming due. The liquidity reserve covers 6.6 months of maturities.",
+        "analysis": "The volume of securities to be refinanced makes interest rate conditions important for debt costs and investors. Early publication lets markets understand the issuance strategy before the financial year begins.",
+        "counterpoint": "Financing needs do not equal a new deficit of the same amount: they include rolling over existing obligations. Projections depend on market conditions and fiscal developments."
+      },
+      "es": {
+        "title": "EL TESORO BRASILEÑO PREVÉ NECESIDADES DE FINANCIACIÓN DE 2,17 BILLONES DE REALES EN 2027",
+        "subtitle": "El plan anual proyecta una deuda pública federal de entre 10,9 y 11,5 billones de reales al cierre de 2027.",
+        "facts": "El Tesoro Nacional de Brasil presentó el 18 de diciembre su Plan Anual de Financiación (PAF) de 2027. Según el Ministerio de Hacienda, la necesidad neta de financiación será de 2,171 billones de reales, incluidos 2,047 billones de vencimientos de deuda interna en manos del mercado. La reserva de liquidez cubre 6,6 meses de vencimientos.",
+        "analysis": "El volumen de títulos que deben refinanciarse hace que los tipos de interés sean relevantes para el coste de la deuda y los inversores. La publicación anticipada permite conocer la estrategia de emisión antes del inicio del ejercicio.",
+        "counterpoint": "La necesidad de financiación no equivale a un nuevo déficit del mismo importe: incluye la renovación de obligaciones existentes. Las proyecciones dependen de las condiciones del mercado y de la evolución fiscal."
+      }
+    },
     {
       "id": "receita-federal-edital-concurso-146-vagas-2026-12-18",
       "date": "2026-12-18",
