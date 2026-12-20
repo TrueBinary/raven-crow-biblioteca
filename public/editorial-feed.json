@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "senacon-notifica-shows-shakira-2026-12-19",
+      "date": "2026-12-19",
+      "category": "BRASIL",
+      "title": "SENACON NOTIFICA ORGANIZADORAS DE SHOWS DE SHAKIRA NO BRASIL",
+      "subtitle": "Três organizadoras têm até 24 horas após receber a notificação para esclarecer questões sobre os eventos.",
+      "facts": "A Secretaria Nacional do Consumidor (Senacon) anunciou em Brasília, em 19 de dezembro de 2026, notificações relacionadas aos shows de Shakira no Brasil, após reunião realizada no dia 18. Segundo o Ministério da Justiça e Segurança Pública, três organizadoras e empresas de revenda de ingressos foram notificadas, com prazo de 24 horas a partir do recebimento. A medida ocorreu após o Procon de Balneário Camboriú informar dificuldades documentais e operacionais para a apresentação inicialmente prevista na orla.",
+      "analysis": "A cobrança de esclarecimentos busca reduzir a incerteza de quem comprou ingressos ou contratou viagens. Guardar comprovantes e acompanhar os canais oficiais ajuda os consumidores a documentar eventuais pedidos de restituição.",
+      "counterpoint": "A notificação não constitui decisão definitiva sobre infrações nem confirma o cancelamento de todas as apresentações. A situação de cada evento depende das informações prestadas e das providências posteriores.",
+      "sources": [
+        {
+          "name": "Ministério da Justiça e Segurança Pública",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/senacon-notifica-tres-empresas-responsaveis-por-shows-de-shakira-no-brasil-e-cobra-informacoes-sobre-ingressos-reembolsos-e-plano-de-contingencia"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN CONSUMER AUTHORITY NOTIFIES SHAKIRA CONCERT ORGANIZERS",
+        "subtitle": "Three organizers have up to 24 hours after receiving notice to clarify questions about the events.",
+        "facts": "Brazil's National Consumer Secretariat (Senacon) announced notices concerning Shakira concerts in Brazil on December 19, 2026, in Brasília, following a meeting on December 18. According to the Ministry of Justice and Public Security, three organizers and ticket resale companies were notified, with 24 hours to respond after receipt. The measure followed reports from Balneário Camboriú's consumer protection agency about documentation and operational difficulties affecting the originally planned waterfront concert.",
+        "analysis": "The request for clarification aims to reduce uncertainty for ticket holders and travelers. Keeping receipts and following official channels helps consumers document potential refund requests.",
+        "counterpoint": "The notices are not a final finding of violations and do not confirm cancellation of all concerts. Each event's status depends on the information supplied and subsequent measures.",
+        "slug": "brazilian-consumer-authority-notifies-shakira-concert-organizers-2026-12-19"
+      },
+      "es": {
+        "title": "LA AUTORIDAD BRASILEÑA DE CONSUMO NOTIFICA A ORGANIZADORES DE CONCIERTOS DE SHAKIRA",
+        "subtitle": "Tres organizadoras tienen hasta 24 horas desde la recepción de la notificación para aclarar cuestiones sobre los eventos.",
+        "facts": "La Secretaría Nacional del Consumidor (Senacon) anunció en Brasilia el 19 de diciembre de 2026 notificaciones relativas a los conciertos de Shakira en Brasil, tras una reunión el día 18. Según el Ministerio de Justicia y Seguridad Pública, fueron notificadas tres organizadoras y empresas de reventa de entradas, con un plazo de 24 horas desde la recepción. La medida siguió a informes del organismo de defensa del consumidor de Balneário Camboriú sobre dificultades documentales y operativas del concierto inicialmente previsto en el paseo marítimo.",
+        "analysis": "La solicitud de aclaraciones busca reducir la incertidumbre de quienes compraron entradas o contrataron viajes. Conservar comprobantes y seguir los canales oficiales ayuda a documentar posibles solicitudes de devolución.",
+        "counterpoint": "Las notificaciones no constituyen una decisión definitiva sobre infracciones ni confirman la cancelación de todos los conciertos. La situación de cada evento depende de la información aportada y de las medidas posteriores.",
+        "slug": "la-autoridad-brasilena-de-consumo-notifica-a-organizadores-de-conciertos-de-2026-12-19"
+      }
+    },
+    {
       "id": "receita-irpf-lote-residual-dezembro-2026-12-18",
       "date": "2026-12-18",
       "category": "ECONOMIA",
