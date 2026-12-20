@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-20T06:56:52.928Z",
+  "updatedAt": "2026-12-20T08:04:00.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "favelab-gov-fortaleza-cidadania-digital-2026-12-18",
+      "date": "2026-12-18",
+      "category": "BRASIL",
+      "title": "GOVERNO DESTINA R$ 1 MILHÃO A PROJETO DE CIDADANIA DIGITAL EM FORTALEZA",
+      "subtitle": "Projeto piloto prevê formação de moradores e testes de soluções para serviços públicos digitais durante 12 meses.",
+      "facts": "O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) anunciou em 18 de dezembro uma parceria com a Universidade Federal do Ceará (UFC) e a Central Única das Favelas (CUFA) em Fortaleza. Segundo o ministério, o FAVELAB GOV terá R$ 1 milhão e duração de 12 meses, com atividades no Poço da Draga e no Barroso. A previsão é formar 15 multiplicadores e envolver 300 pessoas.",
+      "analysis": "A participação dos usuários pode revelar obstáculos que não aparecem nos testes internos de plataformas públicas, como dificuldades de navegação e compreensão de formulários. O projeto prevê testar cinco protótipos.",
+      "counterpoint": "O investimento anunciado não equivale a resultados já entregues. A expansão dependerá da avaliação do piloto e da capacidade de incorporar as propostas aos serviços existentes.",
+      "sources": [
+        {
+          "name": "Ministério da Gestão e da Inovação em Serviços Públicos",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/mgi-firma-parceria-com-ufc-e-cufa-para-fortalecer-a-cidadania-digital-nas-favelas"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ALLOCATES R$1 MILLION TO DIGITAL CITIZENSHIP PROJECT IN FORTALEZA",
+        "subtitle": "The 12-month pilot will train residents and test solutions for digital public services.",
+        "facts": "On December 18, Brazil's Ministry of Management and Innovation in Public Services (MGI) announced a partnership with the Federal University of Ceará (UFC) and the Central Union of Favelas (CUFA) in Fortaleza. According to the ministry, FAVELAB GOV will have R$1 million and run for 12 months in Poço da Draga and Barroso. It aims to train 15 community facilitators and involve 300 people.",
+        "analysis": "User participation may reveal obstacles missed in internal platform testing, such as navigation and form comprehension difficulties. The project plans to test five prototypes.",
+        "counterpoint": "Announced funding does not mean results have already been delivered. Expansion will depend on evaluation and the ability to integrate proposals into existing services."
+      },
+      "es": {
+        "title": "BRASIL DESTINA UN MILLÓN DE REALES A UN PROYECTO DE CIUDADANÍA DIGITAL EN FORTALEZA",
+        "subtitle": "El piloto de 12 meses prevé capacitar a residentes y probar soluciones para servicios públicos digitales.",
+        "facts": "El Ministerio de Gestión e Innovación en Servicios Públicos (MGI) de Brasil anunció el 18 de diciembre una alianza con la Universidad Federal de Ceará (UFC) y la Central Única de las Favelas (CUFA) en Fortaleza. Según el ministerio, FAVELAB GOV contará con un millón de reales y durará 12 meses en Poço da Draga y Barroso. Se prevé capacitar a 15 multiplicadores e involucrar a 300 personas.",
+        "analysis": "La participación de usuarios puede revelar obstáculos que no aparecen en pruebas internas, como dificultades de navegación y comprensión de formularios. El proyecto prevé probar cinco prototipos.",
+        "counterpoint": "La financiación anunciada no equivale a resultados entregados. La expansión dependerá de la evaluación y de la capacidad de incorporar las propuestas a los servicios existentes."
+      }
+    },
     {
       "id": "brasil-queda-latrocinios-roubos-veiculos-2026-12-19",
       "date": "2026-12-19",
