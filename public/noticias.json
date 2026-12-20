@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-20T11:57:34.977Z",
+  "updatedAt": "2026-12-20T12:57:39.810Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "cnj-camara-conformidade-precatorios-2026-12-18",
+      "date": "2026-12-18",
+      "category": "JUSTIÇA",
+      "title": "CNJ CRIA CÂMARA PARA REVISAR A REGULARIDADE DE PRECATÓRIOS",
+      "subtitle": "Novo colegiado poderá suspender pagamentos contestados enquanto examina indícios de irregularidade.",
+      "facts": "O Conselho Nacional de Justiça (CNJ) instituiu em Brasília, em 18 de dezembro, uma câmara para examinar a regularidade de precatórios. A Resolução 716/2026 estabelece cinco dias úteis para a análise inicial do pedido e igual prazo para cada manifestação prevista na instrução. Segundo o CNJ, a Emenda Constitucional 143/2026 concede à União 30 dias desde sua publicação para apresentar incidentes de conformidade.",
+      "analysis": "O procedimento pode reduzir pagamentos indevidos, mas também prolongar a espera de credores que já obtiveram reconhecimento judicial de seus créditos. A possibilidade de liberar a parcela incontroversa pode limitar esse impacto.",
+      "counterpoint": "A revisão não equivale ao cancelamento automático da dívida. A norma prevê participação do credor e ainda será submetida ao plenário do CNJ; a Ordem dos Advogados do Brasil contestou o mecanismo, segundo a Agência Brasil.",
+      "sources": [
+        {
+          "name": "CNJ",
+          "url": "https://www.cnj.jus.br/cnj-institui-camara-de-conformidade-de-precatorios-para-prevenir-irregularidades-e-ampliar-seguranca-juridica/"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN JUDICIAL COUNCIL CREATES PANEL TO REVIEW COURT-ORDERED PUBLIC DEBTS",
+        "subtitle": "The new panel may suspend disputed payments while examining indications of irregularities.",
+        "facts": "Brazil's National Council of Justice (CNJ) established a panel in Brasília on December 18 to review court-ordered public debts. Resolution 716/2026 sets five working days for initial review and the same period for each required submission. According to the council, Constitutional Amendment 143/2026 gives the federal government 30 days from publication to file compliance challenges.",
+        "analysis": "The procedure may reduce improper payments but could also extend waiting times for creditors whose claims have already been judicially recognized. Allowing payment of undisputed amounts may limit this impact.",
+        "counterpoint": "Review does not automatically cancel the debt. Creditors can participate, and the resolution still requires plenary review; the Brazilian Bar Association challenged the mechanism, according to Agência Brasil."
+      },
+      "es": {
+        "title": "EL CONSEJO DE JUSTICIA DE BRASIL CREA UNA CÁMARA PARA REVISAR DEUDAS JUDICIALES",
+        "subtitle": "El nuevo órgano podrá suspender pagos impugnados mientras examina indicios de irregularidades.",
+        "facts": "El Consejo Nacional de Justicia (CNJ) de Brasil creó en Brasilia, el 18 de diciembre, una cámara para revisar la regularidad de las deudas públicas reconocidas judicialmente. La Resolución 716/2026 fija cinco días hábiles para el examen inicial y el mismo plazo para cada intervención prevista. Según el consejo, la Enmienda Constitucional 143/2026 concede al Gobierno federal 30 días desde su publicación para presentar incidentes de conformidad.",
+        "analysis": "El procedimiento puede reducir pagos indebidos, pero también prolongar la espera de acreedores cuyos créditos ya fueron reconocidos judicialmente. Permitir el pago de la parte no controvertida puede limitar ese impacto.",
+        "counterpoint": "La revisión no cancela automáticamente la deuda. La norma permite la participación del acreedor y aún debe someterse al pleno del CNJ; la Orden de Abogados de Brasil impugnó el mecanismo, según Agência Brasil."
+      }
+    },
     {
       "id": "congresso-aprova-concorrencia-mercados-digitais-2026-12-16",
       "date": "2026-12-16",
