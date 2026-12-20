@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-20T00:05:18.120Z",
+  "updatedAt": "2026-12-20T01:04:37.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-carta-internacional-dados-abertos-2026-12-18",
+      "date": "2026-12-18",
+      "category": "BRASIL",
+      "title": "BRASIL ADERE À CARTA INTERNACIONAL DE DADOS ABERTOS",
+      "subtitle": "País se torna o 30º integrante da iniciativa e apresenta plano de implementação.",
+      "facts": "O governo federal anunciou em 18 de dezembro de 2026 a adesão brasileira à Carta Internacional de Dados Abertos. Segundo a Secretaria de Comunicação Social, o Brasil é o 30º país a integrar a iniciativa, que estabelece seis princípios para a abertura de informações públicas. A Controladoria-Geral da União (CGU) coordenará a execução do plano apresentado pelo país.",
+      "analysis": "Dados públicos em formatos reutilizáveis podem facilitar a fiscalização de despesas, pesquisas independentes e a criação de serviços digitais. O benefício dependerá da qualidade das bases e da regularidade das atualizações.",
+      "counterpoint": "A adesão não significa que todas as bases serão imediatamente abertas. Restrições legais de acesso continuam aplicáveis, e o cumprimento do plano deverá ser acompanhado por resultados concretos.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/brasil-adere-a-carta-internacional-de-dados-abertos-e-reforca-compromisso-com-transparencia-e-acesso-a-informacao"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL JOINS THE INTERNATIONAL OPEN DATA CHARTER",
+        "subtitle": "Brazil becomes the initiative’s 30th member and presents an implementation plan.",
+        "facts": "Brazil’s federal government announced on December 18, 2026 that the country had joined the International Open Data Charter. According to the government’s communications secretariat, Brazil is the 30th country to join the initiative, which sets six principles for opening public information. The Office of the Comptroller General (CGU) will coordinate implementation of the national plan.",
+        "analysis": "Reusable public data can support spending oversight, independent research and new digital services. Benefits will depend on data quality and regular updates.",
+        "counterpoint": "Joining the charter does not mean every dataset will immediately become open. Legal access restrictions remain applicable, and implementation must be assessed against concrete results."
+      },
+      "es": {
+        "title": "BRASIL SE ADHIERE A LA CARTA INTERNACIONAL DE DATOS ABIERTOS",
+        "subtitle": "El país se convierte en el trigésimo integrante de la iniciativa y presenta un plan de implementación.",
+        "facts": "El Gobierno federal anunció el 18 de diciembre de 2026 la adhesión de Brasil a la Carta Internacional de Datos Abiertos. Según la Secretaría de Comunicación Social, Brasil es el trigésimo país en sumarse a la iniciativa, que establece seis principios para la apertura de información pública. La Contraloría General de la Unión (CGU) coordinará la ejecución del plan nacional.",
+        "analysis": "Los datos públicos reutilizables pueden facilitar la fiscalización del gasto, la investigación independiente y la creación de servicios digitales. Los beneficios dependerán de la calidad de los datos y de la regularidad de las actualizaciones.",
+        "counterpoint": "La adhesión no implica la apertura inmediata de todas las bases. Las restricciones legales de acceso siguen vigentes y la ejecución del plan deberá evaluarse mediante resultados concretos."
+      }
+    },
     {
       "id": "aeroportos-brasil-8-5-milhoes-festas-2026-12-18",
       "date": "2026-12-18",
