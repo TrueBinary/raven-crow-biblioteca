@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-21T20:56:56.000Z",
+  "updatedAt": "2026-12-21T19:00:04-03:00",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "saude-indigena-grajau-guajajara-2026-12-21",
+      "date": "2026-12-21",
+      "category": "SAÚDE",
+      "title": "MINISTÉRIO DA SAÚDE INAUGURA UNIDADE INDÍGENA EM GRAJAÚ",
+      "subtitle": "Estrutura no Maranhão tem previsão de atender mais de 1.400 indígenas de 42 aldeias.",
+      "facts": "Em 21 de dezembro de 2026, o Ministério da Saúde informou a inauguração de uma unidade de saúde indígena em Grajaú, no Maranhão. Segundo a pasta, a estrutura deverá beneficiar mais de 1.400 indígenas do povo Guajajara, distribuídos por 42 aldeias.",
+      "analysis": "A instalação pode aproximar a assistência das comunidades e facilitar o acompanhamento regular dos pacientes. O alcance efetivo dependerá da organização das equipes e do acesso das aldeias à unidade.",
+      "counterpoint": "A população estimada como beneficiária não corresponde ao número de atendimentos realizados. A inauguração, isoladamente, não demonstra redução de filas ou melhoria dos indicadores de saúde.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde — 21/12/2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL OPENS INDIGENOUS HEALTH UNIT IN GRAJAÚ",
+        "subtitle": "The facility in Maranhão is expected to serve over 1,400 Indigenous people from 42 villages.",
+        "facts": "On December 21, 2026, Brazil's Ministry of Health reported the opening of an Indigenous health unit in Grajaú, Maranhão. According to the ministry, the facility is expected to benefit more than 1,400 Guajajara people across 42 villages.",
+        "analysis": "The facility could bring care closer to communities and facilitate regular patient follow-up. Its effective reach will depend on staffing arrangements and access from the villages.",
+        "counterpoint": "The estimated beneficiary population is not the number of consultations completed. The opening alone does not establish shorter waiting times or improved health outcomes."
+      },
+      "es": {
+        "title": "BRASIL INAUGURA UNA UNIDAD DE SALUD INDÍGENA EN GRAJAÚ",
+        "subtitle": "La estructura en Maranhão prevé atender a más de 1.400 indígenas de 42 aldeas.",
+        "facts": "El 21 de diciembre de 2026, el Ministerio de Salud de Brasil informó de la inauguración de una unidad de salud indígena en Grajaú, Maranhão. Según el ministerio, la estructura beneficiará a más de 1.400 integrantes del pueblo Guajajara distribuidos en 42 aldeas.",
+        "analysis": "La instalación puede acercar la atención a las comunidades y facilitar el seguimiento regular de los pacientes. Su alcance efectivo dependerá de la organización de los equipos y del acceso desde las aldeas.",
+        "counterpoint": "La población beneficiaria estimada no equivale al número de consultas realizadas. La inauguración por sí sola no demuestra una reducción de las listas de espera ni mejores indicadores sanitarios."
+      }
+    },
     {
       "id": "brasil-aprendizagem-recorde-747-mil-2026-12-18",
       "date": "2026-12-18",
