@@ -238,6 +238,38 @@
       }
     },
     {
+      "id": "monitor-secas-brasil-67-por-cento-novembro-2026-12-18",
+      "date": "2026-12-18",
+      "category": "MEIO AMBIENTE",
+      "title": "SECA ATINGE 67% DO TERRITÓRIO BRASILEIRO EM NOVEMBRO",
+      "subtitle": "Monitor de Secas aponta agravamento em 13 estados e presença do fenômeno em 97% do Nordeste.",
+      "facts": "Em 18 de dezembro de 2026, a Agência Nacional de Águas e Saneamento Básico (ANA) divulgou a atualização do Monitor de Secas referente a novembro no Brasil. A área nacional afetada passou de 66% para 67% entre outubro e novembro, enquanto a severidade aumentou em 13 estados. Segundo a agência, 97% do Nordeste apresentava seca e 8% da região Norte estava sob seca extrema.",
+      "analysis": "A evolução regional exige atenção ao abastecimento, à agricultura e ao planejamento dos reservatórios. A intensificação em parte do Norte e do Nordeste pode elevar a vulnerabilidade de comunidades dependentes das chuvas.",
+      "counterpoint": "O indicador territorial não equivale à proporção de moradores sem água. A severidade e a extensão são medidas diferentes, e a atualização mensal não determina sozinha as condições futuras de abastecimento.",
+      "sources": [
+        {
+          "name": "Agência Nacional de Águas e Saneamento Básico — 18/12/2026",
+          "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/seca-se-intensifica-no-nordeste-e-norte-fenomeno-se-abranda-no-sudeste-e-permanece-estavel-no-centro-oeste-e-sul-segundo-monitor-de-secas"
+        }
+      ],
+      "en": {
+        "title": "DROUGHT AFFECTS 67% OF BRAZIL'S TERRITORY IN NOVEMBER",
+        "subtitle": "Drought Monitor reports worsening conditions in 13 states and drought across 97% of the Northeast.",
+        "facts": "On December 18, 2026, Brazil's National Water and Basic Sanitation Agency (ANA) released its November Drought Monitor update. The affected national area rose from 66% to 67% between October and November, while severity increased in 13 states. According to the agency, drought covered 97% of the Northeast and extreme drought affected 8% of the North.",
+        "analysis": "Regional developments warrant attention to water supply, farming and reservoir planning. Worsening conditions in parts of the North and Northeast may increase the vulnerability of communities dependent on rainfall.",
+        "counterpoint": "The territorial indicator is not the proportion of residents without water. Severity and extent are different measures, and the monthly update alone does not determine future water supply conditions.",
+        "slug": "drought-affects-67-of-brazil-s-territory-in-november-2026-12-18"
+      },
+      "es": {
+        "title": "LA SEQUÍA AFECTA AL 67% DEL TERRITORIO BRASILEÑO EN NOVIEMBRE",
+        "subtitle": "El Monitor de Sequías señala un agravamiento en 13 estados y presencia del fenómeno en el 97% del Nordeste.",
+        "facts": "El 18 de diciembre de 2026, la Agencia Nacional de Aguas y Saneamiento Básico (ANA) de Brasil publicó la actualización de noviembre del Monitor de Sequías. La superficie nacional afectada pasó del 66% al 67% entre octubre y noviembre, mientras la severidad aumentó en 13 estados. Según la agencia, la sequía abarcaba el 97% del Nordeste y la sequía extrema afectaba al 8% del Norte.",
+        "analysis": "La evolución regional exige atención al abastecimiento, la agricultura y la planificación de embalses. El agravamiento en partes del Norte y Nordeste puede aumentar la vulnerabilidad de comunidades dependientes de las lluvias.",
+        "counterpoint": "El indicador territorial no equivale a la proporción de habitantes sin agua. La severidad y la extensión son medidas distintas, y la actualización mensual por sí sola no determina las condiciones futuras de abastecimiento.",
+        "slug": "la-sequia-afecta-al-67-del-territorio-brasileno-en-noviembre-2026-12-18"
+      }
+    },
+    {
       "id": "agu-acao-meta-tiktok-anuncios-bets-2026-12-18",
       "date": "2026-12-18",
       "category": "JUSTIÇA",
