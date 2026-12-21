@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-21T11:59:45.182Z",
+  "updatedAt": "2026-12-21T12:57:07.149Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "tesouro-mcasp-12-edicao-2026-12-18",
+      "date": "2026-12-18",
+      "category": "ECONOMIA",
+      "title": "TESOURO PUBLICA NOVAS REGRAS DE CONTABILIDADE PÚBLICA",
+      "subtitle": "A 12ª edição do manual contábil será aplicada em 2027, com regras sobre benefícios a empregados previstas para 2028.",
+      "facts": "Em 18 de dezembro de 2026, a Secretaria do Tesouro Nacional (STN) anunciou a publicação da 12ª edição do Manual de Contabilidade Aplicada ao Setor Público (MCASP), destinado aos entes federativos brasileiros. Segundo o Tesouro, a edição passa a valer em 2027, mas o capítulo 4, sobre benefícios a empregados, somente em 1º de janeiro de 2028. O manual inclui orientações sobre arrendamentos, patrimônio e precatórios.",
+      "analysis": "Critérios contábeis comuns facilitam a comparação das contas de municípios, estados e União e podem melhorar a fiscalização do patrimônio público. Equipes de contabilidade precisarão adaptar procedimentos e sistemas.",
+      "counterpoint": "A publicação do manual não garante por si só maior transparência ou equilíbrio fiscal. Em 2027, as regras anteriores sobre benefícios a empregados continuam aplicáveis.",
+      "sources": [
+        {
+          "name": "Tesouro Nacional — 18/12/2026",
+          "url": "https://www.gov.br/tesouronacional/pt-br/noticias/tesouro-nacional-publica-12a-edicao-do-manual-de-contabilidade-aplicada-ao-setor-publico"
+        },
+        {
+          "name": "Ministério da Fazenda — 18/12/2026",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-publica-a-12a-edicao-do-manual-de-contabilidade-aplicada-ao-setor-publico/"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN TREASURY PUBLISHES NEW PUBLIC ACCOUNTING RULES",
+        "subtitle": "The 12th edition of the accounting manual applies in 2027, with employee benefit rules scheduled for 2028.",
+        "facts": "On December 18, 2026, Brazil's National Treasury Secretariat (STN) announced the 12th edition of the Public Sector Accounting Manual (MCASP), intended for Brazilian federal, state and local governments. According to the Treasury, the edition applies in 2027, but chapter 4 on employee benefits takes effect only on January 1, 2028. The manual includes guidance on leases, public assets and court-ordered payments.",
+        "analysis": "Common accounting criteria facilitate comparisons between local, state and federal accounts and may improve oversight of public assets. Accounting teams will need to adapt procedures and systems.",
+        "counterpoint": "Publishing the manual does not itself guarantee greater transparency or fiscal balance. Previous employee benefit rules remain applicable in 2027."
+      },
+      "es": {
+        "title": "EL TESORO BRASILEÑO PUBLICA NUEVAS REGLAS DE CONTABILIDAD PÚBLICA",
+        "subtitle": "La 12.ª edición del manual contable se aplicará en 2027, con reglas sobre prestaciones a empleados previstas para 2028.",
+        "facts": "El 18 de diciembre de 2026, la Secretaría del Tesoro Nacional (STN) de Brasil anunció la publicación de la 12.ª edición del Manual de Contabilidad Aplicada al Sector Público (MCASP), destinado a los entes federativos brasileños. Según el Tesoro, la edición se aplicará en 2027, pero el capítulo 4 sobre prestaciones a empleados entrará en vigor el 1 de enero de 2028. El manual incluye orientaciones sobre arrendamientos, patrimonio y pagos ordenados judicialmente.",
+        "analysis": "Los criterios contables comunes facilitan la comparación de las cuentas municipales, estatales y federales y pueden mejorar la fiscalización del patrimonio público. Los equipos contables deberán adaptar procedimientos y sistemas.",
+        "counterpoint": "La publicación del manual no garantiza por sí sola mayor transparencia ni equilibrio fiscal. En 2027 seguirán aplicándose las reglas anteriores sobre prestaciones a empleados."
+      }
+    },
     {
       "id": "omc-painel-tarifas-eua-brasil-ds646-2026-12-17",
       "date": "2026-12-17",
