@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-21T07:01:18.000Z",
+  "updatedAt": "2026-12-21T08:57:41.681Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "sus-vacinacao-materna-vsr-balanco-2026-12-17",
+      "date": "2026-12-17",
+      "category": "SAÚDE",
+      "title": "SUS APLICA 2,1 MILHÕES DE DOSES DE VACINA MATERNA CONTRA VSR",
+      "subtitle": "Balanço nacional aponta queda de 44,2% nos casos graves entre bebês menores de seis meses.",
+      "facts": "Em 17 de dezembro de 2026, o Ministério da Saúde divulgou o balanço nacional do primeiro ano de vacinação materna contra o vírus sincicial respiratório (VSR) no Sistema Único de Saúde (SUS). A pasta contabilizou mais de 2,1 milhões de aplicações em gestantes. Até a semana epidemiológica 47, os casos graves em bebês menores de seis meses passaram de 21.068 em 2025 para 11.766 em 2026; as mortes passaram de 184 para 113.",
+      "analysis": "A proteção materna e a oferta de anticorpos a crianças vulneráveis podem reduzir a pressão sobre serviços pediátricos e o impacto das internações sobre as famílias.",
+      "counterpoint": "A comparação anual não permite atribuir toda a redução à vacina materna isoladamente. A circulação viral, a vigilância e outras medidas preventivas também podem influenciar os resultados.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde — 17/12/2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/em-um-ano-sus-vacina-mais-de-2-milhoes-de-gestantes-contra-o-virus-sincicial-respiratorio-vsr"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S PUBLIC HEALTH SYSTEM ADMINISTERS 2.1 MILLION MATERNAL RSV VACCINE DOSES",
+        "subtitle": "National figures show a 44.2% decline in severe cases among infants under six months.",
+        "facts": "On December 17, 2026, Brazil's Ministry of Health released nationwide figures for the first year of maternal vaccination against respiratory syncytial virus (RSV) in the Unified Health System (SUS). The ministry recorded more than 2.1 million doses administered to pregnant women. Through epidemiological week 47, severe cases among infants under six months fell from 21,068 in 2025 to 11,766 in 2026; deaths fell from 184 to 113.",
+        "analysis": "Maternal protection and antibody provision for vulnerable children could ease pressure on pediatric services and reduce the burden of hospitalization on families.",
+        "counterpoint": "The annual comparison cannot attribute the entire decline to maternal vaccination alone. Viral circulation, surveillance and other preventive measures may also influence the results."
+      },
+      "es": {
+        "title": "EL SISTEMA PÚBLICO DE SALUD DE BRASIL APLICA 2,1 MILLONES DE DOSIS DE VACUNA MATERNA CONTRA EL VSR",
+        "subtitle": "El balance nacional indica una caída del 44,2% en los casos graves entre bebés menores de seis meses.",
+        "facts": "El 17 de diciembre de 2026, el Ministerio de Salud de Brasil divulgó el balance nacional del primer año de vacunación materna contra el virus sincitial respiratorio (VSR) en el Sistema Único de Salud (SUS). El ministerio registró más de 2,1 millones de dosis administradas a embarazadas. Hasta la semana epidemiológica 47, los casos graves en bebés menores de seis meses bajaron de 21.068 en 2025 a 11.766 en 2026; las muertes pasaron de 184 a 113.",
+        "analysis": "La protección materna y la administración de anticuerpos a niños vulnerables podrían aliviar la presión sobre los servicios pediátricos y reducir el impacto de las hospitalizaciones en las familias.",
+        "counterpoint": "La comparación anual no permite atribuir toda la reducción exclusivamente a la vacunación materna. La circulación viral, la vigilancia y otras medidas preventivas también pueden influir en los resultados."
+      }
+    },
     {
       "id": "sus-entrega-641-veiculos-25-estados-2026-12-18",
       "date": "2026-12-18",
