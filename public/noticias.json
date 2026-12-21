@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-21T17:58:10.108Z",
+  "updatedAt": "2026-12-21T19:02:48.531Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-crime-organizado-balanco-7-93-bilhoes-2026-12-18",
+      "date": "2026-12-18",
+      "category": "SEGURANÇA",
+      "title": "GOVERNO ESTIMA PREJUÍZO DE R$ 7,93 BILHÕES AO CRIME ORGANIZADO",
+      "subtitle": "Balanço de operações nacionais entre maio e dezembro registra 112.554 adultos presos e 850 adolescentes apreendidos.",
+      "facts": "Em 18 de dezembro de 2026, em Brasília, o Ministério da Justiça e Segurança Pública divulgou o balanço do programa Brasil Contra o Crime Organizado, referente às operações de 1º de maio a 17 de dezembro. O órgão estima impacto financeiro de R$ 7,93 bilhões sobre grupos criminosos e informa 112.554 prisões de adultos e 850 apreensões de adolescentes. A Secretaria de Comunicação Social republicou os dados em 21 de dezembro. O investimento informado foi de R$ 288,2 milhões.",
+      "analysis": "A cooperação entre forças policiais pode dificultar a circulação de recursos ilícitos e reduzir a capacidade logística das organizações. Para a população, o resultado relevante é a redução sustentada da violência e da atividade criminosa, além da recuperação efetiva de ativos.",
+      "counterpoint": "O prejuízo estimado não equivale necessariamente a dinheiro recuperado pelo Estado. Prisões e apreensões não são condenações definitivas, e os totais operacionais não demonstram isoladamente uma redução duradoura da criminalidade.",
+      "sources": [
+        {
+          "name": "Ministério da Justiça e Segurança Pública — 18/12/2026",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/brasil-contra-o-crime-organizado-causa-prejuizo-de-r-7-93-bilhoes-as-organizacoes-criminosas-e-contabiliza-mais-de-113-mil-pessoas-presas"
+        },
+        {
+          "name": "Secretaria de Comunicação Social — 21/12/2026",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/brasil-contra-o-crime-organizado-causa-prejuizo-de-r-7-93-bilhoes-as-organizacoes-criminosas"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ESTIMATES R$7.93 BILLION IN LOSSES FOR ORGANIZED CRIME",
+        "subtitle": "Nationwide operations from May to December resulted in 112,554 adult arrests and 850 juvenile apprehensions.",
+        "facts": "On December 18, 2026, in Brasília, Brazil's Ministry of Justice and Public Security released results of its Brazil Against Organized Crime program for operations from May 1 to December 17. The ministry estimates a financial impact of R$7.93 billion on criminal groups and reports 112,554 adult arrests and 850 juvenile apprehensions. The presidential communications secretariat republished the figures on December 21. Reported investment totaled R$288.2 million.",
+        "analysis": "Cooperation between police forces may disrupt illicit financial flows and weaken criminal organizations' logistics. For residents, the relevant outcomes are sustained reductions in violence and criminal activity, as well as actual asset recovery.",
+        "counterpoint": "Estimated losses do not necessarily represent money recovered by the state. Arrests and apprehensions are not final convictions, and operational totals alone do not establish a lasting decline in crime."
+      },
+      "es": {
+        "title": "BRASIL ESTIMA PÉRDIDAS DE R$ 7.930 MILLONES PARA EL CRIMEN ORGANIZADO",
+        "subtitle": "Las operaciones nacionales de mayo a diciembre registraron 112.554 adultos detenidos y 850 menores aprehendidos.",
+        "facts": "El 18 de diciembre de 2026, en Brasilia, el Ministerio de Justicia y Seguridad Pública de Brasil publicó el balance del programa Brasil Contra el Crimen Organizado, correspondiente a las operaciones del 1 de mayo al 17 de diciembre. El ministerio estima un impacto financiero de R$ 7.930 millones sobre los grupos criminales e informa de 112.554 detenciones de adultos y 850 aprehensiones de menores. La Secretaría de Comunicación Social de la Presidencia volvió a publicar los datos el 21 de diciembre. La inversión declarada ascendió a R$ 288,2 millones.",
+        "analysis": "La cooperación entre fuerzas policiales puede dificultar los flujos financieros ilícitos y debilitar la logística de las organizaciones criminales. Para la población, los resultados relevantes son la reducción sostenida de la violencia y la actividad delictiva, así como la recuperación efectiva de activos.",
+        "counterpoint": "Las pérdidas estimadas no equivalen necesariamente a dinero recuperado por el Estado. Las detenciones y aprehensiones no constituyen condenas firmes, y los totales operativos por sí solos no demuestran una reducción duradera de la delincuencia."
+      }
+    },
     {
       "id": "para-cestas-comunidades-indigenas-tapajos-arapiuns-2026-12-21",
       "date": "2026-12-21",
