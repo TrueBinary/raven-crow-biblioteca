@@ -829,6 +829,42 @@
       "firstSeen": "2026-12-18T12:57:12Z"
     },
     {
+      "id": "receita-dirbi-38-novos-itens-2026-12-17",
+      "date": "2026-12-17",
+      "category": "ECONOMIA",
+      "title": "RECEITA FEDERAL AMPLIA DIRBI PARA 211 ITENS",
+      "subtitle": "Empresas deverão informar 38 novos itens a partir da apuração de janeiro de 2027.",
+      "facts": "A Receita Federal anunciou em 17 de dezembro de 2026 a atualização da Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária (Dirbi) no Brasil. A instrução normativa 2.353, de 30 de novembro, eleva de 173 para 211 os itens do anexo e inclui a Contribuição sobre Bens e Serviços (CBS). Segundo o órgão, os 38 novos itens serão exigidos a partir da apuração de janeiro de 2027, cuja declaração vence em 20 de março.",
+      "analysis": "Empresas que utilizam incentivos fiscais precisarão revisar seus controles e identificar quais benefícios estão sujeitos à declaração. A ampliação pode facilitar o acompanhamento das renúncias fiscais, mas exige adaptação dos processos contábeis durante a transição tributária.",
+      "counterpoint": "A inclusão de um benefício na lista de informações não significa sua extinção nem a criação automática de imposto adicional. A obrigação depende das condições de cada item e dos períodos definidos na norma.",
+      "sources": [
+        {
+          "name": "Receita Federal — 17/12/2026",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi/"
+        },
+        {
+          "name": "Ministério da Fazenda — 18/12/2026",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-declaracao-de-incentivos-renuncias-beneficios-e-imunidades-de-natureza-tributaria-dirbi-1/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL EXPANDS TAX BENEFIT REPORTING LIST TO 211 ITEMS",
+        "subtitle": "Businesses must report 38 additional items starting with the January 2027 reporting period.",
+        "facts": "On December 17, 2026, Brazil's Federal Revenue Service announced an update to its Declaration of Tax Incentives, Waivers, Benefits and Immunities (Dirbi). Regulatory instruction 2,353, dated November 30, expands the annex from 173 to 211 items and includes the Contribution on Goods and Services (CBS). The agency says the 38 additional items become reportable for January 2027, with the declaration due March 20.",
+        "analysis": "Businesses using tax incentives will need to review their controls and identify reportable benefits. The expansion may improve oversight of forgone tax revenue but requires accounting adjustments during the tax transition.",
+        "counterpoint": "Listing a benefit for reporting does not abolish it or automatically create additional tax. Obligations depend on each item's conditions and the periods established by the regulation.",
+        "slug": "brazil-expands-tax-benefit-reporting-list-to-211-items-2026-12-17"
+      },
+      "es": {
+        "title": "BRASIL AMPLÍA A 211 LOS CONCEPTOS DE DECLARACIÓN DE BENEFICIOS FISCALES",
+        "subtitle": "Las empresas deberán declarar 38 conceptos adicionales desde el período de enero de 2027.",
+        "facts": "El 17 de diciembre de 2026, la Receita Federal de Brasil anunció una actualización de la Declaración de Incentivos, Renuncias, Beneficios e Inmunidades Tributarias (Dirbi). La instrucción normativa 2.353, del 30 de noviembre, amplía el anexo de 173 a 211 conceptos e incluye la Contribución sobre Bienes y Servicios (CBS). Según el organismo, los 38 conceptos adicionales deberán declararse desde enero de 2027, con vencimiento el 20 de marzo.",
+        "analysis": "Las empresas que utilizan incentivos fiscales deberán revisar sus controles e identificar los beneficios sujetos a declaración. La ampliación puede mejorar la supervisión de los ingresos fiscales no percibidos, pero exige ajustes contables durante la transición tributaria.",
+        "counterpoint": "Incluir un beneficio en la lista declarativa no implica eliminarlo ni crear automáticamente un impuesto adicional. La obligación depende de las condiciones de cada concepto y los períodos establecidos en la norma.",
+        "slug": "brasil-amplia-a-211-los-conceptos-de-declaracion-de-beneficios-fiscales-2026-12-17"
+      }
+    },
+    {
       "id": "sus-vacinacao-materna-vsr-balanco-2026-12-17",
       "date": "2026-12-17",
       "category": "SAÚDE",
