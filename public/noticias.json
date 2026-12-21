@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-21T01:56:07.000Z",
+  "updatedAt": "2026-12-21T02:56:14.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "agu-acao-meta-tiktok-anuncios-bets-2026-12-18",
+      "date": "2026-12-18",
+      "category": "JUSTIÇA",
+      "title": "AGU PEDE R$ 3,14 MILHÕES À META E AO TIKTOK POR ANÚNCIOS DE BETS",
+      "subtitle": "Ação civil pública pede restituição de receitas e bloqueio de publicidade paga de apostas proibidas.",
+      "facts": "Em 18 de dezembro de 2026, a Advocacia-Geral da União (AGU) ajuizou ação civil pública contra Meta e TikTok na Justiça Federal do Distrito Federal. Segundo o órgão, o pedido de restituição soma pelo menos R$ 3,14 milhões, dos quais R$ 1,77 milhão corresponde à Meta e R$ 1,37 milhão ao TikTok. A União sustenta que as plataformas comercializaram publicidade de apostas após a proibição estabelecida pela Medida Provisória 1.394/2026.",
+      "analysis": "A ação coloca em discussão a responsabilidade das plataformas pela publicidade que comercializam, em contraste com publicações espontâneas de usuários. A adoção de controles preventivos pode afetar anunciantes, sistemas de revisão e a exposição de consumidores a ofertas proibidas.",
+      "counterpoint": "Os valores são pedidos da União, não condenações nem receitas comprovadas judicialmente. A Meta informou ter revogado autorizações e removido conteúdos; a AGU considera insuficientes os resultados. Cabe à Justiça avaliar as provas e as defesas.",
+      "sources": [
+        {
+          "name": "Advocacia-Geral da União",
+          "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/agu-processa-meta-e-tiktok-por-lucrarem-com-anuncios-de-bets/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL SEEKS R$3.14 MILLION FROM META AND TIKTOK OVER BETTING ADS",
+        "subtitle": "A civil lawsuit seeks repayment of revenue and restrictions on paid advertising for prohibited betting.",
+        "facts": "On December 18, 2026, Brazil's Attorney General's Office (AGU) filed a civil lawsuit against Meta and TikTok in the Federal District's federal courts. According to the office, the repayment claim totals at least R$3.14 million, comprising R$1.77 million for Meta and R$1.37 million for TikTok. The government alleges that the platforms sold betting advertisements after the prohibition established by Provisional Measure 1,394/2026.",
+        "analysis": "The lawsuit raises questions about platform responsibility for advertising they sell, as distinct from spontaneous user posts. Preventive controls could affect advertisers, review systems and consumer exposure to prohibited offers.",
+        "counterpoint": "The amounts are government claims, not judgments or judicially established revenue. Meta said it revoked authorizations and removed content; the AGU considers the results insufficient. The courts must assess the evidence and defenses."
+      },
+      "es": {
+        "title": "BRASIL RECLAMA 3,14 MILLONES DE REALES A META Y TIKTOK POR ANUNCIOS DE APUESTAS",
+        "subtitle": "Una demanda civil solicita la devolución de ingresos y el bloqueo de publicidad pagada de apuestas prohibidas.",
+        "facts": "El 18 de diciembre de 2026, la Abogacía General de la Unión (AGU) presentó una demanda civil contra Meta y TikTok ante la Justicia Federal del Distrito Federal. Según el organismo, la restitución solicitada asciende al menos a 3,14 millones de reales, de los cuales 1,77 millones corresponden a Meta y 1,37 millones a TikTok. La Unión sostiene que las plataformas comercializaron publicidad de apuestas tras la prohibición establecida por la Medida Provisional 1.394/2026.",
+        "analysis": "La demanda plantea la responsabilidad de las plataformas por la publicidad que comercializan, a diferencia de las publicaciones espontáneas de usuarios. Los controles preventivos podrían afectar a anunciantes, sistemas de revisión y la exposición de consumidores a ofertas prohibidas.",
+        "counterpoint": "Los importes son reclamaciones de la Unión, no condenas ni ingresos acreditados judicialmente. Meta informó que revocó autorizaciones y retiró contenidos; la AGU considera insuficientes los resultados. Corresponde a la Justicia evaluar las pruebas y las defensas."
+      }
+    },
     {
       "id": "mp-1408-caixa-brb-3-bilhoes-2026-12-19",
       "date": "2026-12-19",
