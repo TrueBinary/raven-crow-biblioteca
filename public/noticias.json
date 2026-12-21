@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-21T02:56:14.000Z",
+  "updatedAt": "2026-12-21T05:03:07.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "turismo-internacional-receita-55-5-bilhoes-2026-12-19",
+      "date": "2026-12-19",
+      "category": "ECONOMIA",
+      "title": "TURISMO INTERNACIONAL RENDE R$ 55,5 BILHÕES AO BRASIL ATÉ NOVEMBRO",
+      "subtitle": "Receita de visitantes estrangeiros cresce 7,8% em dólares e supera a meta prevista para 2027.",
+      "facts": "Em 19 de dezembro de 2026, o Ministério do Turismo divulgou o balanço dos gastos de visitantes internacionais no Brasil entre janeiro e novembro. Segundo a pasta, com base em dados do Banco Central, a receita atingiu US$ 10,1 bilhões (R$ 55,5 bilhões), alta de 7,8% em dólares sobre igual período de 2025. O país recebeu 8.269.124 visitantes, volume semelhante ao do ano anterior, e superou a meta de receita de US$ 8,2 bilhões prevista para 2027.",
+      "analysis": "O aumento da receita sem expansão equivalente do número de visitantes indica maior gasto médio em dólares. Hotéis, restaurantes e prestadores de serviços turísticos podem se beneficiar dessa demanda, embora os ganhos dependam da distribuição regional dos gastos.",
+      "counterpoint": "O balanço cobre onze meses e não mede lucro das empresas, empregos criados ou receita líquida do setor. A conversão em reais depende do câmbio, e os dados agregados não demonstram que todos os destinos tenham crescido.",
+      "sources": [
+        {
+          "name": "Ministério do Turismo — 19/12/2026",
+          "url": "https://www.gov.br/turismo/pt-br/assuntos/noticias/turistas-internacionais-movimentam-r-55-5-bilhoes-e-ministro-destaca-batemos-duas-metas-historicas-com-um-ano-de-antecedencia"
+        }
+      ],
+      "en": {
+        "title": "INTERNATIONAL TOURISM BRINGS BRAZIL R$55.5 BILLION THROUGH NOVEMBER",
+        "subtitle": "Foreign visitor spending rises 7.8% in dollar terms, exceeding the 2027 revenue target.",
+        "facts": "On December 19, 2026, Brazil's Ministry of Tourism released figures for international visitor spending from January through November. Based on central bank data, the ministry reported revenue of US$10.1 billion (R$55.5 billion), up 7.8% in dollar terms from the same period in 2025. Brazil received 8,269,124 visitors, a similar volume to the previous year, and exceeded its 2027 revenue target of US$8.2 billion.",
+        "analysis": "Higher revenue without comparable growth in visitor numbers indicates greater average spending in dollars. Hotels, restaurants and tourism service providers may benefit, although gains depend on the regional distribution of spending.",
+        "counterpoint": "The figures cover eleven months and do not measure company profits, jobs created or net sector revenue. Conversion into reais depends on exchange rates, and aggregate figures do not establish growth in every destination."
+      },
+      "es": {
+        "title": "EL TURISMO INTERNACIONAL APORTA 55.500 MILLONES DE REALES A BRASIL HASTA NOVIEMBRE",
+        "subtitle": "El gasto de visitantes extranjeros aumenta un 7,8% en dólares y supera la meta de ingresos de 2027.",
+        "facts": "El 19 de diciembre de 2026, el Ministerio de Turismo de Brasil publicó el balance del gasto de visitantes internacionales entre enero y noviembre. Según el ministerio, con datos del Banco Central, los ingresos alcanzaron 10.100 millones de dólares (55.500 millones de reales), un 7,8% más en dólares que en el mismo período de 2025. Brasil recibió 8.269.124 visitantes, un volumen similar al del año anterior, y superó la meta de ingresos de 8.200 millones de dólares prevista para 2027.",
+        "analysis": "El aumento de ingresos sin un crecimiento equivalente del número de visitantes indica un mayor gasto medio en dólares. Hoteles, restaurantes y proveedores de servicios turísticos pueden beneficiarse, aunque las ganancias dependen de la distribución regional del gasto.",
+        "counterpoint": "El balance abarca once meses y no mide beneficios empresariales, empleos creados ni ingresos netos del sector. La conversión a reales depende del tipo de cambio y los datos agregados no demuestran crecimiento en todos los destinos."
+      }
+    },
     {
       "id": "agu-acao-meta-tiktok-anuncios-bets-2026-12-18",
       "date": "2026-12-18",
