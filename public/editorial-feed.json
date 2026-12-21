@@ -170,6 +170,42 @@
       }
     },
     {
+      "id": "brasil-entrega-2254-moradias-oito-estados-2026-12-18",
+      "date": "2026-12-18",
+      "category": "CIDADES",
+      "title": "BRASIL ENTREGA 2.254 MORADIAS EM OITO ESTADOS",
+      "subtitle": "Ação habitacional contempla dez municípios e mais de 9,1 mil pessoas, segundo o Ministério das Cidades.",
+      "facts": "Em 18 de dezembro de 2026, o governo federal realizou uma entrega simultânea de habitações em dez municípios brasileiros. Segundo o Ministério das Cidades, foram 2.254 unidades em oito estados, destinadas a mais de 9,1 mil pessoas. A Casa Civil informou que 196 apartamentos foram entregues em São Bernardo do Campo, no Complexo Jardim Silvina Audi, cuja urbanização recebeu R$ 142 milhões.",
+      "analysis": "A entrega beneficia famílias de baixa renda e, no caso do Silvina Audi, pessoas reassentadas após intervenções em áreas de risco. A proximidade de escolas, unidades de saúde e transporte é importante para que a mudança de endereço não prejudique o acesso ao trabalho e aos serviços públicos.",
+      "counterpoint": "A entrega de unidades não elimina o déficit habitacional nacional. A qualidade da infraestrutura, a manutenção dos conjuntos e o acesso efetivo aos serviços precisam ser acompanhados após a ocupação.",
+      "sources": [
+        {
+          "name": "Ministério das Cidades",
+          "url": "https://www.gov.br/cidades/pt-br/assuntos/noticias-1/noticia-mcid-n-2472"
+        },
+        {
+          "name": "Casa Civil",
+          "url": "https://www.gov.br/casacivil/pt-br/assuntos/noticias/2026/dezembro/governo-do-brasil-entrega-2-254-moradias-em-dez-municipios-de-oito-estados"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL DELIVERS 2,254 HOMES IN EIGHT STATES",
+        "subtitle": "The housing initiative covers ten municipalities and more than 9,100 people, according to the Ministry of Cities.",
+        "facts": "On December 18, 2026, Brazil's federal government held simultaneous housing handovers in ten municipalities. According to the Ministry of Cities, 2,254 homes in eight states were intended for more than 9,100 people. The presidential Chief of Staff's office reported that 196 apartments were handed over in São Bernardo do Campo at the Jardim Silvina Audi complex, whose urban development received R$142 million.",
+        "analysis": "The handovers benefit low-income families and, at Silvina Audi, people relocated following interventions in high-risk areas. Proximity to schools, health facilities and transport matters to ensure that relocation does not undermine access to jobs and public services.",
+        "counterpoint": "The handovers do not eliminate the national housing shortage. Infrastructure quality, maintenance and effective access to services must be monitored after occupancy.",
+        "slug": "brazil-delivers-2-254-homes-in-eight-states-2026-12-18"
+      },
+      "es": {
+        "title": "BRASIL ENTREGA 2.254 VIVIENDAS EN OCHO ESTADOS",
+        "subtitle": "La iniciativa habitacional abarca diez municipios y más de 9.100 personas, según el Ministerio de las Ciudades.",
+        "facts": "El 18 de diciembre de 2026, el gobierno federal brasileño realizó entregas simultáneas de viviendas en diez municipios. Según el Ministerio de las Ciudades, fueron 2.254 unidades en ocho estados, destinadas a más de 9.100 personas. La Casa Civil informó que se entregaron 196 apartamentos en São Bernardo do Campo, en el complejo Jardim Silvina Audi, cuya urbanización recibió 142 millones de reales.",
+        "analysis": "Las entregas benefician a familias de bajos ingresos y, en Silvina Audi, a personas reasentadas tras intervenciones en zonas de riesgo. La cercanía de escuelas, centros de salud y transporte es importante para que la mudanza no perjudique el acceso al empleo y a los servicios públicos.",
+        "counterpoint": "La entrega de viviendas no elimina el déficit habitacional nacional. La calidad de la infraestructura, el mantenimiento y el acceso efectivo a los servicios deben evaluarse después de la ocupación.",
+        "slug": "brasil-entrega-2-254-viviendas-en-ocho-estados-2026-12-18"
+      }
+    },
+    {
       "id": "covid-19-hospitalizacoes-criancas-idosos-2026-12-18",
       "date": "2026-12-18",
       "category": "SAÚDE",
