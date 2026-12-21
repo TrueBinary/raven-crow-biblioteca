@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "para-cestas-comunidades-indigenas-tapajos-arapiuns-2026-12-21",
+      "date": "2026-12-21",
+      "category": "BRASIL",
+      "title": "GOVERNO DESTINA MAIS DE 5 MIL CESTAS A COMUNIDADES INDÍGENAS NO PARÁ",
+      "subtitle": "A assistência alimentar abrange 83 aldeias e comunidades dos rios Tapajós e Arapiuns.",
+      "facts": "Em 21 de dezembro de 2026, o governo federal anunciou a destinação de mais de 5 mil cestas de alimentos a comunidades indígenas no oeste do Pará. Segundo a Secretaria de Comunicação Social da Presidência da República, a distribuição contempla 83 aldeias e comunidades dos rios Tapajós e Arapiuns, afetadas pela estiagem e pelas queimadas.",
+      "analysis": "A assistência alimentar pode reduzir dificuldades imediatas de abastecimento em localidades ribeirinhas e indígenas. A logística de entrega é especialmente relevante quando a estiagem compromete o transporte fluvial.",
+      "counterpoint": "O anúncio da destinação não comprova que todas as cestas já tenham sido entregues. A cobertura efetiva e a duração da assistência precisam ser acompanhadas, e a medida não substitui ações de prevenção de incêndios e recuperação ambiental.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social — 21/12/2026",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ALLOCATES OVER 5,000 FOOD BASKETS TO INDIGENOUS COMMUNITIES IN PARÁ",
+        "subtitle": "Food assistance covers 83 villages and communities along the Tapajós and Arapiuns rivers.",
+        "facts": "On December 21, 2026, Brazil's federal government announced the allocation of over 5,000 food baskets to Indigenous communities in western Pará. According to the presidential communications secretariat, distribution covers 83 villages and communities along the Tapajós and Arapiuns rivers affected by drought and wildfires.",
+        "analysis": "Food assistance can ease immediate supply difficulties in riverside and Indigenous communities. Delivery logistics are particularly important when drought disrupts river transport.",
+        "counterpoint": "The allocation announcement does not establish that all baskets have been delivered. Actual coverage and the duration of assistance require monitoring, and the measure cannot replace fire prevention and environmental recovery.",
+        "slug": "brazil-allocates-over-5-000-food-baskets-to-indigenous-communities-in-para-2026-12-21"
+      },
+      "es": {
+        "title": "BRASIL DESTINA MÁS DE 5.000 CESTAS DE ALIMENTOS A COMUNIDADES INDÍGENAS DE PARÁ",
+        "subtitle": "La asistencia alimentaria abarca 83 aldeas y comunidades de los ríos Tapajós y Arapiuns.",
+        "facts": "El 21 de diciembre de 2026, el Gobierno federal de Brasil anunció la asignación de más de 5.000 cestas de alimentos a comunidades indígenas del oeste de Pará. Según la Secretaría de Comunicación Social de la Presidencia, la distribución abarca 83 aldeas y comunidades de los ríos Tapajós y Arapiuns afectadas por la sequía y los incendios.",
+        "analysis": "La asistencia alimentaria puede aliviar dificultades inmediatas de abastecimiento en comunidades ribereñas e indígenas. La logística de entrega resulta especialmente importante cuando la sequía dificulta el transporte fluvial.",
+        "counterpoint": "El anuncio de la asignación no demuestra que todas las cestas hayan sido entregadas. La cobertura efectiva y la duración de la ayuda requieren seguimiento, y la medida no sustituye la prevención de incendios ni la recuperación ambiental.",
+        "slug": "brasil-destina-mas-de-5-000-cestas-de-alimentos-a-comunidades-indigenas-de-para-2026-12-21"
+      },
+      "firstSeen": "2026-12-21T17:58:10.108Z"
+    },
+    {
       "id": "cvm-laep-multas-dois-processos-2026-12-21",
       "date": "2026-12-21",
       "category": "ECONOMIA",
