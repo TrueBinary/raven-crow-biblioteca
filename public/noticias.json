@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-21T00:02:51.000Z",
+  "updatedAt": "2026-12-21T01:56:07.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "mp-1408-caixa-brb-3-bilhoes-2026-12-19",
+      "date": "2026-12-19",
+      "category": "ECONOMIA",
+      "title": "MP AUTORIZA LINHA DE R$ 3 BILHÕES DA CAIXA AO BRB",
+      "subtitle": "Medida cria regime transitório para proteger depósitos judiciais e prevê crédito condicionado à adesão ao acordo.",
+      "facts": "Em 19 de dezembro de 2026, a Presidência da República publicou, em Brasília, a Medida Provisória (MP) 1.408 para proteger recursos judiciais mantidos no Banco de Brasília (BRB). O artigo 11 autoriza a Caixa Econômica Federal a conceder uma linha de R$ 3 bilhões, com prazo de dez anos e juros limitados a 100% da taxa média dos Certificados de Depósito Interbancário (CDI), após a adesão ao regime.",
+      "analysis": "A reorganização procura preservar os pagamentos aos titulares dos depósitos e a continuidade das atividades bancárias. A transferência de ativos e obrigações para uma empresa pública distrital exige acompanhamento da capacidade de pagamento e das garantias oferecidas pelo Distrito Federal.",
+      "counterpoint": "A autorização não comprova desembolso. A execução depende das condições do acordo homologado pelo Supremo Tribunal Federal (STF), e a medida provisória precisa de apreciação parlamentar para se tornar permanente. O texto exclui garantia da União, mas isso não elimina os riscos financeiros para os participantes.",
+      "sources": [
+        {
+          "name": "Presidência da República — MP 1.408",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1408.htm"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb"
+        }
+      ],
+      "en": {
+        "title": "PROVISIONAL MEASURE AUTHORIZES R$3 BILLION CAIXA CREDIT LINE FOR BRB",
+        "subtitle": "The measure creates a temporary framework to protect judicial deposits and makes credit conditional on joining the agreement.",
+        "facts": "On December 19, 2026, Brazil's presidency published Provisional Measure (MP) 1,408 in Brasília to protect judicial funds held by Banco de Brasília (BRB). Article 11 authorizes Caixa Econômica Federal to provide a R$3 billion credit line with a ten-year repayment period and interest capped at 100% of the average interbank deposit certificate (CDI) rate, after accession to the framework.",
+        "analysis": "The restructuring seeks to preserve payments to deposit holders and continuity of banking operations. Transferring assets and liabilities to a district-owned public company requires monitoring repayment capacity and the collateral offered by the Federal District.",
+        "counterpoint": "Authorization does not establish that funds have been disbursed. Implementation depends on the terms of the agreement approved by the Federal Supreme Court (STF), and the provisional measure requires congressional consideration to become permanent. The text excludes a federal guarantee, but financial risks for participants remain."
+      },
+      "es": {
+        "title": "MEDIDA PROVISIONAL AUTORIZA UNA LÍNEA DE 3.000 MILLONES DE REALES DE CAIXA AL BRB",
+        "subtitle": "La medida crea un régimen transitorio para proteger depósitos judiciales y condiciona el crédito a la adhesión al acuerdo.",
+        "facts": "El 19 de diciembre de 2026, la Presidencia de Brasil publicó en Brasilia la Medida Provisional (MP) 1.408 para proteger fondos judiciales depositados en el Banco de Brasilia (BRB). El artículo 11 autoriza a Caixa Econômica Federal a conceder una línea de 3.000 millones de reales, con plazo de diez años e intereses limitados al 100% de la tasa media de los certificados de depósito interbancario (CDI), tras la adhesión al régimen.",
+        "analysis": "La reorganización busca preservar los pagos a los titulares de los depósitos y la continuidad de la actividad bancaria. La transferencia de activos y obligaciones a una empresa pública distrital exige supervisar la capacidad de pago y las garantías ofrecidas por el Distrito Federal.",
+        "counterpoint": "La autorización no acredita un desembolso. La ejecución depende de las condiciones del acuerdo homologado por el Supremo Tribunal Federal (STF), y la medida provisional requiere examen parlamentario para convertirse en permanente. El texto excluye una garantía federal, pero no elimina los riesgos financieros de los participantes."
+      }
+    },
     {
       "id": "brasil-entrega-2254-moradias-oito-estados-2026-12-18",
       "date": "2026-12-18",
