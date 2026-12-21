@@ -304,6 +304,42 @@
       }
     },
     {
+      "id": "brasil-aprendizagem-recorde-747-mil-2026-12-18",
+      "date": "2026-12-18",
+      "category": "ECONOMIA",
+      "title": "BRASIL REGISTRA RECORDE DE 747.501 CONTRATOS DE APRENDIZAGEM",
+      "subtitle": "Total de vínculos em outubro de 2026 supera em 55,76% o registrado em janeiro de 2023.",
+      "facts": "Em 18 de dezembro de 2026, o Ministério do Trabalho e Emprego divulgou o estoque nacional de contratos de aprendizagem referente a outubro. Segundo o Cadastro Geral de Empregados e Desempregados (Caged), havia 747.501 vínculos, ante 479.917 em janeiro de 2023, alta de 55,76%. O ministério informa que o resultado é o maior desde a instituição da Lei da Aprendizagem em 2000. A Secretaria de Comunicação Social republicou a informação em 21 de dezembro.",
+      "analysis": "A expansão dos vínculos amplia oportunidades de ingresso formal no mercado de trabalho e de formação profissional para jovens. Para empregadores, a aprendizagem oferece uma via de preparação de futuros profissionais, conciliando experiência prática e ensino.",
+      "counterpoint": "O estoque de contratos não corresponde ao número de novas vagas criadas no mês. O indicador também não demonstra, isoladamente, a qualidade da formação ou a proporção de aprendizes que conseguem emprego permanente após o contrato.",
+      "sources": [
+        {
+          "name": "Ministério do Trabalho e Emprego — 18/12/2026",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/aprendizagem-profissional-alcanca-recorde-historico-com-mais-de-747-mil-contratos-no-pais-1"
+        },
+        {
+          "name": "Secretaria de Comunicação Social — 21/12/2026",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/com-mais-de-747-mil-contratos-no-pais-aprendizagem-profissional-bate-recorde"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL RECORDS 747,501 APPRENTICESHIP CONTRACTS",
+        "subtitle": "Active contracts in October 2026 were 55.76% higher than in January 2023.",
+        "facts": "On December 18, 2026, Brazil's Ministry of Labor and Employment released nationwide apprenticeship contract figures for October. According to the General Register of Employed and Unemployed Workers (Caged), there were 747,501 active contracts, up 55.76% from 479,917 in January 2023. The ministry says this is the highest level since the Apprenticeship Law was introduced in 2000. The presidential communications secretariat republished the figures on December 21.",
+        "analysis": "The increase expands opportunities for young people to enter formal employment and receive vocational training. For employers, apprenticeships offer a way to prepare future workers by combining practical experience with instruction.",
+        "counterpoint": "The stock of contracts is not the number of new jobs created during the month. Nor does the figure alone establish training quality or the share of apprentices who secure permanent employment afterward.",
+        "slug": "brazil-records-747-501-apprenticeship-contracts-2026-12-18"
+      },
+      "es": {
+        "title": "BRASIL REGISTRA UN RÉCORD DE 747.501 CONTRATOS DE APRENDIZAJE",
+        "subtitle": "Los contratos activos en octubre de 2026 superaron en un 55,76% los de enero de 2023.",
+        "facts": "El 18 de diciembre de 2026, el Ministerio de Trabajo y Empleo de Brasil publicó las cifras nacionales de contratos de aprendizaje correspondientes a octubre. Según el Registro General de Empleados y Desempleados (Caged), había 747.501 contratos activos, un 55,76% más que los 479.917 de enero de 2023. El ministerio afirma que es el nivel más alto desde la creación de la Ley de Aprendizaje en 2000. La Secretaría de Comunicación Social de la Presidencia volvió a publicar los datos el 21 de diciembre.",
+        "analysis": "El aumento amplía las oportunidades de acceso al empleo formal y a la formación profesional de los jóvenes. Para los empleadores, el aprendizaje permite preparar a futuros trabajadores combinando experiencia práctica y enseñanza.",
+        "counterpoint": "El total de contratos activos no equivale a los nuevos puestos creados durante el mes. Tampoco demuestra por sí solo la calidad de la formación ni la proporción de aprendices que consiguen empleo permanente posteriormente.",
+        "slug": "brasil-registra-un-record-de-747-501-contratos-de-aprendizaje-2026-12-18"
+      }
+    },
+    {
       "id": "brasil-crime-organizado-balanco-7-93-bilhoes-2026-12-18",
       "date": "2026-12-18",
       "category": "SEGURANÇA",
