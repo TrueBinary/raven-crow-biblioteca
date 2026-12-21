@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-21T12:57:07.149Z",
+  "updatedAt": "2026-12-21T16:57:16.192Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "cvm-laep-multas-dois-processos-2026-12-21",
+      "date": "2026-12-21",
+      "category": "ECONOMIA",
+      "title": "CVM DIVULGA MULTAS DE R$ 100,1 MILHÕES EM CASOS LAEP",
+      "subtitle": "Decisões administrativas de 3 de dezembro foram divulgadas nesta segunda-feira e admitem recurso.",
+      "facts": "A Comissão de Valores Mobiliários (CVM) divulgou em 21 de dezembro de 2026, no Brasil, decisões de dois processos envolvendo a Laep Investments, julgados em 3 de dezembro. A soma das multas discriminadas no comunicado chega a R$ 100.109.780,63, embora o título oficial mencione quase R$ 90 milhões. As duas multas impostas à própria companhia somam R$ 61.430.135,37.",
+      "analysis": "O julgamento reforça a importância da fiscalização das operações de captação e da proteção dos investidores. A divergência entre o título oficial e os valores detalhados exige transparência na apresentação dos números.",
+      "counterpoint": "O relator votou pela absolvição dos acusados e foi vencido. As penalidades são administrativas e admitem recurso com efeito suspensivo; não representam condenação criminal definitiva.",
+      "sources": [
+        {
+          "name": "CVM — 21/12/2026",
+          "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-multa-em-quase-r-90-milhoes-acusados-em-processos-de-suposta-operacao-fraudulenta-envolvendo-laep-investments-ltd"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN SECURITIES REGULATOR REPORTS R$100.1 MILLION IN LAEP CASE FINES",
+        "subtitle": "Administrative decisions dated December 3 were disclosed on Monday and may be appealed.",
+        "facts": "Brazil's Securities and Exchange Commission (CVM) disclosed on December 21, 2026, decisions in two cases involving Laep Investments, heard on December 3. The itemized fines total R$100,109,780.63, although the official headline mentions nearly R$90 million. The two fines imposed on the company itself total R$61,430,135.37.",
+        "analysis": "The ruling highlights the importance of oversight of fundraising transactions and investor protection. The discrepancy between the official headline and itemized amounts calls for transparent reporting.",
+        "counterpoint": "The reporting director voted to acquit the defendants but was outvoted. The administrative penalties may be appealed with suspensive effect and do not constitute a final criminal conviction."
+      },
+      "es": {
+        "title": "LA CVM BRASILEÑA DIVULGA MULTAS DE R$ 100,1 MILLONES EN CASOS LAEP",
+        "subtitle": "Las decisiones administrativas del 3 de diciembre se divulgaron este lunes y admiten recurso.",
+        "facts": "La Comisión de Valores Mobiliarios (CVM) de Brasil divulgó el 21 de diciembre de 2026 decisiones de dos expedientes relativos a Laep Investments, juzgados el 3 de diciembre. Las multas detalladas suman R$ 100.109.780,63, aunque el titular oficial menciona casi R$ 90 millones. Las dos multas impuestas a la propia compañía suman R$ 61.430.135,37.",
+        "analysis": "La decisión destaca la importancia de supervisar las operaciones de captación y proteger a los inversores. La discrepancia entre el titular oficial y los importes detallados exige transparencia informativa.",
+        "counterpoint": "El ponente votó por absolver a los acusados, pero quedó en minoría. Las sanciones administrativas admiten recurso con efecto suspensivo y no constituyen una condena penal firme."
+      }
+    },
     {
       "id": "tesouro-mcasp-12-edicao-2026-12-18",
       "date": "2026-12-18",
