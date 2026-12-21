@@ -829,6 +829,38 @@
       "firstSeen": "2026-12-18T12:57:12Z"
     },
     {
+      "id": "omc-painel-tarifas-eua-brasil-ds646-2026-12-17",
+      "date": "2026-12-17",
+      "category": "ECONOMIA",
+      "title": "OMC ABRE PAINEL SOBRE TARIFAS DOS EUA CONTRA O BRASIL",
+      "subtitle": "Grupo examinará a compatibilidade de sobretaxas americanas de 25% e 12,5% com as regras comerciais multilaterais.",
+      "facts": "Em 17 de dezembro de 2026, em Genebra, o órgão de solução de controvérsias da Organização Mundial do Comércio (OMC) aprovou a criação de um painel solicitado pelo Brasil para examinar tarifas adicionais dos Estados Unidos. Segundo a OMC, o caso DS646 envolve sobretaxas de 25% e 12,5%, sujeitas a exceções, decorrentes de duas investigações americanas. Washington havia bloqueado o primeiro pedido brasileiro em 24 de novembro.",
+      "analysis": "A abertura do painel oferece aos exportadores brasileiros uma via institucional para contestar barreiras que afetam sua competitividade. O Brasil sustenta que as medidas violam compromissos comerciais multilaterais.",
+      "counterpoint": "A criação do painel não determina a ilegalidade das tarifas nem sua retirada imediata. Os Estados Unidos defendem medidas relacionadas ao combate ao trabalho forçado; a controvérsia ainda será examinada.",
+      "sources": [
+        {
+          "name": "Organização Mundial do Comércio — 17/12/2026",
+          "url": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm"
+        }
+      ],
+      "en": {
+        "title": "WTO ESTABLISHES PANEL ON US TARIFFS AGAINST BRAZIL",
+        "subtitle": "The panel will examine whether additional US duties of 25% and 12.5% comply with multilateral trade rules.",
+        "facts": "On December 17, 2026, in Geneva, the World Trade Organization (WTO) dispute settlement body established a panel requested by Brazil to examine additional United States tariffs. According to the WTO, dispute DS646 concerns additional duties of 25% and 12.5%, subject to exceptions, arising from two US investigations. Washington had blocked Brazil's initial request on November 24.",
+        "analysis": "The panel gives Brazilian exporters an institutional avenue to challenge barriers affecting their competitiveness. Brazil argues that the measures breach multilateral trade commitments.",
+        "counterpoint": "Establishing a panel does not establish that the duties are unlawful or require their immediate removal. The United States defends measures addressing forced labour; the dispute remains to be examined.",
+        "slug": "wto-establishes-panel-on-us-tariffs-against-brazil-2026-12-17"
+      },
+      "es": {
+        "title": "LA OMC CREA UN PANEL SOBRE LOS ARANCELES DE EE. UU. CONTRA BRASIL",
+        "subtitle": "El grupo examinará si los derechos adicionales estadounidenses del 25% y 12,5% cumplen las reglas comerciales multilaterales.",
+        "facts": "El 17 de diciembre de 2026, en Ginebra, el órgano de solución de diferencias de la Organización Mundial del Comercio (OMC) creó un grupo especial solicitado por Brasil para examinar aranceles adicionales de Estados Unidos. Según la OMC, la diferencia DS646 abarca derechos adicionales del 25% y del 12,5%, sujetos a excepciones, derivados de dos investigaciones estadounidenses. Washington había bloqueado la primera solicitud brasileña el 24 de noviembre.",
+        "analysis": "El grupo ofrece a los exportadores brasileños una vía institucional para impugnar barreras que afectan su competitividad. Brasil sostiene que las medidas incumplen compromisos comerciales multilaterales.",
+        "counterpoint": "La creación del grupo no determina la ilegalidad de los aranceles ni exige su retirada inmediata. Estados Unidos defiende medidas contra el trabajo forzoso; la diferencia aún debe examinarse.",
+        "slug": "la-omc-crea-un-panel-sobre-los-aranceles-de-ee-uu-contra-brasil-2026-12-17"
+      }
+    },
+    {
       "id": "receita-dirbi-38-novos-itens-2026-12-17",
       "date": "2026-12-17",
       "category": "ECONOMIA",
