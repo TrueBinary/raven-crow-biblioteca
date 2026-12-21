@@ -238,6 +238,42 @@
       }
     },
     {
+      "id": "sus-entrega-641-veiculos-25-estados-2026-12-18",
+      "date": "2026-12-18",
+      "category": "SAÚDE",
+      "title": "SUS RECEBE 641 VEÍCULOS PARA ATENDIMENTO EM 25 ESTADOS",
+      "subtitle": "Entrega federal de R$ 206,1 milhões inclui ambulâncias, transporte de pacientes e unidades odontológicas.",
+      "facts": "Em 18 de dezembro de 2026, o Ministério da Saúde realizou entregas de veículos para o Sistema Único de Saúde (SUS) em Sorocaba (SP) e Camaçari (BA). Segundo a pasta, o pacote de R$ 206,1 milhões contempla 25 estados: 394 veículos para transporte de pacientes, 227 ambulâncias do Serviço de Atendimento Móvel de Urgência (SAMU) e 20 unidades odontológicas móveis.",
+      "analysis": "A renovação e ampliação da frota podem facilitar o acesso a tratamentos especializados e melhorar a cobertura de urgências, sobretudo em municípios distantes dos centros de referência.",
+      "counterpoint": "A entrega de veículos não garante, por si só, redução das filas ou dos tempos de resposta. Os resultados dependem da distribuição efetiva, das equipes, da manutenção e da capacidade dos serviços locais.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde — 18/12/2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-entrega-641-veiculos-para-ampliar-acesso-ao-sus-em-25-estados/"
+        },
+        {
+          "name": "Governo do Piauí — 18/12/2026",
+          "url": "https://www.pi.gov.br/piaui-recebera-14-novas-ambulancias-em-acao-do-ministerio-da-saude/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S PUBLIC HEALTH SYSTEM RECEIVES 641 VEHICLES FOR 25 STATES",
+        "subtitle": "The R$206.1 million federal delivery includes ambulances, patient transport and mobile dental units.",
+        "facts": "On December 18, 2026, Brazil's Ministry of Health held vehicle handovers for the Unified Health System (SUS) in Sorocaba, São Paulo, and Camaçari, Bahia. According to the ministry, the R$206.1 million package covers 25 states: 394 patient transport vehicles, 227 Mobile Emergency Care Service (SAMU) ambulances and 20 mobile dental units.",
+        "analysis": "Renewing and expanding the fleet could improve access to specialist treatment and emergency coverage, particularly in municipalities far from referral centers.",
+        "counterpoint": "Vehicle delivery alone does not guarantee shorter waiting lists or response times. Outcomes depend on actual distribution, staffing, maintenance and local service capacity.",
+        "slug": "brazil-s-public-health-system-receives-641-vehicles-for-25-states-2026-12-18"
+      },
+      "es": {
+        "title": "EL SISTEMA PÚBLICO DE SALUD DE BRASIL RECIBE 641 VEHÍCULOS PARA 25 ESTADOS",
+        "subtitle": "La entrega federal de 206,1 millones de reales incluye ambulancias, transporte de pacientes y unidades odontológicas móviles.",
+        "facts": "El 18 de diciembre de 2026, el Ministerio de Salud de Brasil realizó entregas de vehículos para el Sistema Único de Salud (SUS) en Sorocaba (São Paulo) y Camaçari (Bahía). Según el ministerio, el paquete de 206,1 millones de reales abarca 25 estados: 394 vehículos de transporte de pacientes, 227 ambulancias del Servicio de Atención Móvil de Urgencias (SAMU) y 20 unidades odontológicas móviles.",
+        "analysis": "La renovación y ampliación de la flota podrían facilitar el acceso a tratamientos especializados y mejorar la cobertura de urgencias, especialmente en municipios alejados de los centros de referencia.",
+        "counterpoint": "La entrega de vehículos por sí sola no garantiza menores listas de espera ni tiempos de respuesta. Los resultados dependen de la distribución efectiva, el personal, el mantenimiento y la capacidad de los servicios locales.",
+        "slug": "el-sistema-publico-de-salud-de-brasil-recibe-641-vehiculos-para-25-estados-2026-12-18"
+      }
+    },
+    {
       "id": "monitor-secas-brasil-67-por-cento-novembro-2026-12-18",
       "date": "2026-12-18",
       "category": "MEIO AMBIENTE",
