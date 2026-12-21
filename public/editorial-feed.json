@@ -238,6 +238,42 @@
       }
     },
     {
+      "id": "sisu-2027-inscricoes-19-janeiro-2026-12-18",
+      "date": "2026-12-18",
+      "category": "EDUCAÇÃO",
+      "title": "SISU 2027 ABRE INSCRIÇÕES EM 19 DE JANEIRO",
+      "subtitle": "Edital prevê inscrições gratuitas até 23 de janeiro e aceita resultados de três edições do Enem.",
+      "facts": "O Ministério da Educação (MEC) publicou em 18 de dezembro de 2026 o edital do Sistema de Seleção Unificada (Sisu) de 2027, para ingresso em instituições públicas brasileiras. Segundo o comunicado oficial, as inscrições gratuitas ocorrerão de 19 a 23 de janeiro, e a chamada regular será divulgada no dia 29. Serão aceitos resultados válidos do Exame Nacional do Ensino Médio (Enem) de 2024, 2025 ou 2026, com até duas escolhas de curso por candidato.",
+      "analysis": "A possibilidade de aproveitar resultados de três edições amplia as alternativas para candidatos que já fizeram o exame. O sistema escolherá a melhor média ponderada válida para cada curso, o que torna importante conferir os pesos e as modalidades de concorrência.",
+      "counterpoint": "A inscrição não garante vaga. A classificação depende da concorrência e dos critérios de cada instituição; os selecionados ainda precisam cumprir as exigências de matrícula.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social — 18/12/2026",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/inscricoes-do-sisu-2027-comecam-dia-19-de-janeiro/"
+        },
+        {
+          "name": "Secretaria de Educação da Bahia — 18/12/2026",
+          "url": "https://www.ba.gov.br/educacao/noticias/2026-12/3854/sisu-2027-inscricoes-serao-realizadas-no-periodo-de-19-23-de-janeiro"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S SISU 2027 APPLICATIONS OPEN JANUARY 19",
+        "subtitle": "Free applications run through January 23, with results from three national exam editions accepted.",
+        "facts": "On December 18, 2026, Brazil's Ministry of Education published the rules for the 2027 Unified Selection System (Sisu), for admission to public higher education institutions. According to the official announcement, free applications run from January 19 to 23, with regular selection results on January 29. Valid National High School Exam (Enem) results from 2024, 2025 or 2026 are accepted, with up to two course choices per applicant.",
+        "analysis": "Accepting results from three exam editions expands options for previous test takers. The system selects the best valid weighted average for each course, making course weights and admission categories important.",
+        "counterpoint": "Applying does not guarantee admission. Selection depends on competition and institutional criteria, and successful applicants must still meet enrollment requirements.",
+        "slug": "brazil-s-sisu-2027-applications-open-january-19-2026-12-18"
+      },
+      "es": {
+        "title": "EL SISU 2027 DE BRASIL ABRE INSCRIPCIONES EL 19 DE ENERO",
+        "subtitle": "Las inscripciones gratuitas terminan el 23 de enero y se aceptan resultados de tres ediciones del examen nacional.",
+        "facts": "El Ministerio de Educación de Brasil publicó el 18 de diciembre de 2026 las reglas del Sistema de Selección Unificada (Sisu) de 2027 para ingresar en instituciones públicas de educación superior. Según el comunicado oficial, las inscripciones gratuitas serán del 19 al 23 de enero y el resultado de la convocatoria regular se divulgará el día 29. Se aceptarán resultados válidos del Examen Nacional de Enseñanza Media (Enem) de 2024, 2025 o 2026, con hasta dos opciones de carrera por candidato.",
+        "analysis": "Aceptar resultados de tres ediciones amplía las opciones de quienes ya realizaron el examen. El sistema seleccionará la mejor media ponderada válida para cada carrera, por lo que conviene revisar las ponderaciones y modalidades de competencia.",
+        "counterpoint": "La inscripción no garantiza una plaza. La selección depende de la competencia y de los criterios institucionales; los seleccionados deberán cumplir los requisitos de matrícula.",
+        "slug": "el-sisu-2027-de-brasil-abre-inscripciones-el-19-de-enero-2026-12-18"
+      }
+    },
+    {
       "id": "sus-entrega-641-veiculos-25-estados-2026-12-18",
       "date": "2026-12-18",
       "category": "SAÚDE",
