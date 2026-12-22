@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "brasil-mpox-balanco-3379-casos-2026-12-22",
+      "date": "2026-12-22",
+      "category": "SAÚDE",
+      "title": "BRASIL REGISTRA 3.379 CASOS DE MPOX E LANÇA PAINEL DE INTERNAÇÕES",
+      "subtitle": "Ministério da Saúde reforça a vigilância antes das festas e informa cinco mortes em 2026.",
+      "facts": "O Ministério da Saúde apresentou em Brasília, em 22 de dezembro de 2026, um balanço preliminar da mpox no Brasil e anunciou um painel nacional de internações. A pasta contabilizou 3.379 diagnósticos confirmados, 351 hospitalizações e cinco mortes no ano. Segundo o ministério, houve redução recente dos registros nas cinco unidades federativas mais afetadas, mas aumento em outras localidades.",
+      "analysis": "O acompanhamento hospitalar pode ajudar gestores a identificar necessidades de atendimento e distribuir recursos. A circulação de pessoas durante as festas reforça a importância de orientar a população sobre sintomas e acesso à rede de saúde.",
+      "counterpoint": "Os números ainda estão sujeitos a revisão e a redução em algumas regiões não significa que a transmissão tenha cessado. A estratégia de vacinação é direcionada a grupos prioritários, não à população inteira.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde — 22/12/2026",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval"
+        },
+        {
+          "name": "Agência Brasil — 22/12/2026",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-registra-3379-casos-de--Mpox-em-2026-e-reforca-vacinacao"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL REPORTS 3,379 MPOX CASES AND LAUNCHES HOSPITALIZATION DASHBOARD",
+        "subtitle": "The Health Ministry strengthens surveillance ahead of the holidays and reports five deaths in 2026.",
+        "facts": "Brazil's Health Ministry presented preliminary mpox figures in Brasília on December 22, 2026, and announced a national hospitalization dashboard. The ministry recorded 3,379 confirmed diagnoses, 351 hospitalizations and five deaths this year. It reported recent declines in the five most affected federal units but increases elsewhere.",
+        "analysis": "Hospital monitoring may help administrators identify care needs and allocate resources. Holiday gatherings underline the importance of informing people about symptoms and access to health services.",
+        "counterpoint": "The figures remain subject to revision, and declines in some regions do not mean transmission has stopped. Vaccination targets priority groups rather than the entire population.",
+        "slug": "brazil-reports-3-379-mpox-cases-and-launches-hospitalization-dashboard-2026-12-22"
+      },
+      "es": {
+        "title": "BRASIL REGISTRA 3.379 CASOS DE MPOX Y LANZA UN PANEL DE HOSPITALIZACIONES",
+        "subtitle": "El Ministerio de Salud refuerza la vigilancia antes de las fiestas e informa de cinco muertes en 2026.",
+        "facts": "El Ministerio de Salud de Brasil presentó en Brasilia el 22 de diciembre de 2026 un balance preliminar de la mpox y anunció un panel nacional de hospitalizaciones. La cartera registró 3.379 diagnósticos confirmados, 351 hospitalizaciones y cinco muertes durante el año. Según el ministerio, los registros disminuyeron recientemente en las cinco unidades federativas más afectadas, pero aumentaron en otras localidades.",
+        "analysis": "El seguimiento hospitalario puede ayudar a los gestores a identificar necesidades asistenciales y distribuir recursos. Las reuniones festivas refuerzan la importancia de informar a la población sobre los síntomas y el acceso a los servicios sanitarios.",
+        "counterpoint": "Las cifras aún pueden revisarse y la disminución en algunas regiones no significa que haya cesado la transmisión. La vacunación se dirige a grupos prioritarios, no a toda la población.",
+        "slug": "brasil-registra-3-379-casos-de-mpox-y-lanza-un-panel-de-hospitalizaciones-2026-12-22"
+      },
+      "firstSeen": "2026-12-22T23:00:44.311Z"
+    },
+    {
       "id": "df-projeto-estatal-depositos-brb-2026-12-22",
       "date": "2026-12-22",
       "category": "ECONOMIA",
