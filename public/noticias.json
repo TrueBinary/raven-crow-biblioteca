@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-22T17:59:15.705Z",
+  "updatedAt": "2026-12-22T18:58:36.567Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "pgfn-estima-quatro-milhoes-mei-perdao-dividas-2026-12-22",
+      "date": "2026-12-22",
+      "category": "ECONOMIA",
+      "title": "PGFN ESTIMA QUE PERDÃO DE DÍVIDAS ALCANÇARÁ QUATRO MILHÕES DE MEIS",
+      "subtitle": "Baixa automática de débitos previdenciários começa em janeiro de 2027, com condições para manter o benefício.",
+      "facts": "A Procuradoria-Geral da Fazenda Nacional (PGFN) informou em 22 de dezembro de 2026 que estima beneficiar quatro milhões de microempreendedores individuais (MEIs) no Brasil com a remissão de dívidas previdenciárias. O processamento começa em 1º de janeiro de 2027 e abrange contribuições vencidas até 13 de outubro de 2026. A PGFN orienta a conferir a atualização dos extratos até 10 de janeiro.",
+      "analysis": "A redução do passivo pode facilitar a regularização fiscal de pequenos negócios. A estimativa divulgada em dezembro permite dimensionar o alcance esperado da medida, embora não represente uma contagem de cancelamentos já realizados.",
+      "counterpoint": "O benefício não cobre tributos estaduais e municipais nem devolve pagamentos anteriores. Quem permanece como MEI deve manter em dia as contribuições de janeiro a junho de 2027; dívidas contestadas judicialmente exigem procedimentos adicionais.",
+      "sources": [
+        {
+          "name": "PGFN — comunicado de 22/12/2026",
+          "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico"
+        },
+        {
+          "name": "Receita Federal — orientações de 16/11/2026",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/perdao-das-dividas-do-mei-sera-automatico-nao-e-preciso-fazer-pedido/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL EXPECTS DEBT RELIEF TO REACH FOUR MILLION MICROENTREPRENEURS",
+        "subtitle": "Automatic cancellation of social security debts starts in January 2027, subject to conditions.",
+        "facts": "Brazil's Office of the Attorney General of the National Treasury (PGFN) said on December 22, 2026 that it expects social security debt relief to benefit four million individual microentrepreneurs (MEIs). Processing begins on January 1, 2027 and covers contributions due by October 13, 2026. The agency advises checking updated account statements by January 10.",
+        "analysis": "Lower liabilities could help small businesses restore tax compliance. The December estimate indicates the expected scale of the measure, not the number of debts already canceled.",
+        "counterpoint": "State and municipal taxes are excluded, and previous payments are not refunded. Active MEIs must pay their January through June 2027 contributions on time; debts disputed in court require additional steps."
+      },
+      "es": {
+        "title": "BRASIL ESTIMA QUE LA CONDONACIÓN DE DEUDAS BENEFICIARÁ A CUATRO MILLONES DE MICROEMPRESARIOS",
+        "subtitle": "La cancelación automática de deudas previsionales comienza en enero de 2027, sujeta a condiciones.",
+        "facts": "La Procuraduría General de la Hacienda Nacional (PGFN) informó el 22 de diciembre de 2026 que estima beneficiar a cuatro millones de microempresarios individuales (MEI) en Brasil mediante la condonación de deudas previsionales. El proceso comienza el 1 de enero de 2027 y abarca aportes vencidos hasta el 13 de octubre de 2026. El organismo recomienda comprobar la actualización de los extractos hasta el 10 de enero.",
+        "analysis": "La reducción del pasivo podría facilitar la regularización fiscal de pequeños negocios. La estimación de diciembre indica el alcance previsto de la medida, no el número de deudas ya canceladas.",
+        "counterpoint": "Los impuestos estatales y municipales quedan excluidos y no se devuelven pagos anteriores. Los MEI activos deben pagar puntualmente los aportes de enero a junio de 2027; las deudas impugnadas judicialmente requieren trámites adicionales."
+      }
+    },
     {
       "id": "mdic-consulta-regras-antidumping-2026-12-22",
       "date": "2026-12-22",
