@@ -38,6 +38,38 @@
       "firstSeen": "2026-12-22T12:00:18.219Z"
     },
     {
+      "id": "arrecadacao-federal-novembro-2026-12-21",
+      "date": "2026-12-21",
+      "category": "ECONOMIA",
+      "title": "ARRECADAÇÃO FEDERAL SOBE 6,84% EM NOVEMBRO",
+      "subtitle": "Receitas federais somaram R$ 253,9 bilhões no mês, com contribuição de pagamentos tributários extraordinários.",
+      "facts": "A Receita Federal do Brasil divulgou em 18 de dezembro de 2026 os resultados nacionais de arrecadação de novembro, detalhados pelo Ministério da Fazenda em 21 de dezembro. Segundo o ministério, as receitas atingiram R$ 253,923 bilhões, com avanço real de 6,84% ante novembro de 2025. Entre janeiro e novembro, o total chegou a R$ 2,899 trilhões, alta real de 6,99%.",
+      "analysis": "O aumento amplia os recursos disponíveis para financiar despesas públicas. Para empresas e contribuintes, a composição das receitas importa tanto quanto o total: pagamentos extraordinários podem elevar o resultado sem indicar expansão equivalente da atividade econômica.",
+      "counterpoint": "O ministério identificou R$ 8 bilhões em pagamentos atípicos do Imposto sobre a Renda da Pessoa Jurídica e da Contribuição Social sobre o Lucro Líquido, além de R$ 3,605 bilhões de imposto de exportação sobre petróleo bruto como fatores não recorrentes. A arrecadação isolada não determina o resultado fiscal, que também depende das despesas.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda — 21/12/2026",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arrecadacao-das-receitas-federais-em-novembro-soma-r-253-9-bilhoes-mostra-levantamento-da-rfb"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN FEDERAL REVENUE RISES 6.84% IN NOVEMBER",
+        "subtitle": "Federal revenue reached BRL 253.9 billion in the month, helped by extraordinary tax payments.",
+        "facts": "Brazil's Federal Revenue Service released nationwide November revenue figures on December 18, 2026, detailed by the Finance Ministry on December 21. According to the ministry, revenue reached BRL 253.923 billion, up 6.84% in real terms from November 2025. January-November revenue reached BRL 2.899 trillion, a real increase of 6.99%.",
+        "analysis": "The increase expands resources available to finance public spending. For businesses and taxpayers, the composition of revenue matters as much as the total: extraordinary payments can lift collections without indicating equivalent economic expansion.",
+        "counterpoint": "The ministry identified BRL 8 billion in atypical corporate income tax and social contribution on net profit payments, plus BRL 3.605 billion in crude oil export tax, as nonrecurring factors. Revenue alone does not determine the fiscal balance, which also depends on spending.",
+        "slug": "brazilian-federal-revenue-rises-6-84-in-november-2026-12-21"
+      },
+      "es": {
+        "title": "LA RECAUDACIÓN FEDERAL DE BRASIL SUBE UN 6,84% EN NOVIEMBRE",
+        "subtitle": "Los ingresos federales alcanzaron 253.900 millones de reales en el mes, impulsados por pagos tributarios extraordinarios.",
+        "facts": "La Receita Federal de Brasil publicó el 18 de diciembre de 2026 los datos nacionales de recaudación de noviembre, detallados por el Ministerio de Hacienda el 21 de diciembre. Según el ministerio, los ingresos alcanzaron 253.923 millones de reales, un 6,84% más en términos reales que en noviembre de 2025. Entre enero y noviembre sumaron 2,899 billones de reales, un aumento real del 6,99%.",
+        "analysis": "El aumento amplía los recursos disponibles para financiar el gasto público. Para empresas y contribuyentes, la composición de los ingresos importa tanto como el total: los pagos extraordinarios pueden elevar la recaudación sin indicar una expansión económica equivalente.",
+        "counterpoint": "El ministerio identificó 8.000 millones de reales en pagos atípicos del impuesto sobre la renta empresarial y de la contribución social sobre el beneficio neto, además de 3.605 millones del impuesto a la exportación de petróleo crudo, como factores no recurrentes. La recaudación por sí sola no determina el saldo fiscal, que también depende del gasto.",
+        "slug": "la-recaudacion-federal-de-brasil-sube-un-6-84-en-noviembre-2026-12-21"
+      }
+    },
+    {
       "id": "pix-recorde-331-milhoes-transacoes-2026-12-18",
       "date": "2026-12-21",
       "category": "ECONOMIA",
