@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "brasil-comercio-exterior-terceira-semana-dezembro-2026-12-21",
+      "date": "2026-12-21",
+      "category": "ECONOMIA",
+      "title": "BRASIL REGISTRA SUPERÁVIT COMERCIAL DE US$ 1,9 BILHÃO NA TERCEIRA SEMANA DE DEZEMBRO",
+      "subtitle": "Saldo acumulado no mês chega a US$ 4,15 bilhões, segundo dados preliminares do governo.",
+      "facts": "O Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) divulgou em 21 de dezembro de 2026 os resultados preliminares do comércio exterior brasileiro na terceira semana do mês. O saldo semanal foi de aproximadamente US$ 1,9 bilhão, com exportações de US$ 7,2 bilhões e importações de US$ 5,3 bilhões, segundo o ministério. No acumulado do mês até essa semana, o saldo chegou a US$ 4,15 bilhões.",
+      "analysis": "O saldo positivo indica que as vendas externas de bens superaram as compras no período. Para exportadores e importadores, os dados ajudam a acompanhar a evolução dos fluxos comerciais e a planejar operações.",
+      "counterpoint": "Os números são preliminares e não representam o fechamento de dezembro. Um superávit comercial também não equivale ao saldo das contas externas, que incluem serviços e rendas.",
+      "sources": [
+        {
+          "name": "MDIC — notícias de dezembro, 21/12/2026",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/"
+        },
+        {
+          "name": "MDIC — Balança Comercial Preliminar, 21/12/2026",
+          "url": "https://balanca.economia.gov.br/balanca/pg_principal_bc/principais_resultados.html"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL POSTS $1.9 BILLION TRADE SURPLUS IN THIRD WEEK OF DECEMBER",
+        "subtitle": "The month-to-date surplus reaches $4.15 billion, according to preliminary government figures.",
+        "facts": "Brazil's Ministry of Development, Industry, Trade and Services (MDIC) released preliminary foreign trade figures for the third week of December on December 21, 2026. The ministry reported a weekly surplus of about $1.9 billion, with exports of $7.2 billion and imports of $5.3 billion. The month-to-date surplus reached $4.15 billion.",
+        "analysis": "The positive balance indicates that goods exports exceeded imports during the period. For exporters and importers, the figures help track trade flows and plan operations.",
+        "counterpoint": "The figures are preliminary and do not represent the final December results. A trade surplus is also not equivalent to the external accounts balance, which includes services and income.",
+        "slug": "brazil-posts-1-9-billion-trade-surplus-in-third-week-of-december-2026-12-21"
+      },
+      "es": {
+        "title": "BRASIL REGISTRA UN SUPERÁVIT COMERCIAL DE 1.900 MILLONES DE DÓLARES EN LA TERCERA SEMANA DE DICIEMBRE",
+        "subtitle": "El saldo acumulado del mes alcanza 4.150 millones de dólares, según cifras preliminares del Gobierno.",
+        "facts": "El Ministerio de Desarrollo, Industria, Comercio y Servicios de Brasil (MDIC) divulgó el 21 de diciembre de 2026 los resultados preliminares del comercio exterior de la tercera semana del mes. Según el ministerio, el superávit semanal fue de unos 1.900 millones de dólares, con exportaciones de 7.200 millones e importaciones de 5.300 millones. El saldo acumulado del mes alcanzó 4.150 millones de dólares.",
+        "analysis": "El saldo positivo indica que las exportaciones de bienes superaron las importaciones durante el período. Para exportadores e importadores, las cifras ayudan a seguir los flujos comerciales y planificar operaciones.",
+        "counterpoint": "Las cifras son preliminares y no representan el cierre de diciembre. Un superávit comercial tampoco equivale al saldo de las cuentas externas, que incluyen servicios y rentas.",
+        "slug": "brasil-registra-un-superavit-comercial-de-1-900-millones-de-dolares-en-la-2026-12-21"
+      }
+    },
+    {
       "id": "brasil-consulta-salvaguardas-globais-2026-12-21",
       "date": "2026-12-21",
       "category": "ECONOMIA",
