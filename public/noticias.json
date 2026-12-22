@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-22T08:56:14Z",
+  "updatedAt": "2026-12-22T10:57:35Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "dino-leva-reforma-tributaria-plenario-presencial-2026-12-21",
+      "date": "2026-12-21",
+      "category": "ECONOMIA",
+      "title": "DINO LEVA JULGAMENTO DO ADIAMENTO DA REFORMA TRIBUTÁRIA AO PLENÁRIO PRESENCIAL",
+      "subtitle": "Decisão de Toffoli continua em vigor e mantém o início da cobrança dos novos tributos em março de 2027.",
+      "facts": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), pediu destaque em 21 de dezembro de 2026, em Brasília, na análise do acordo sobre a reforma tributária. Segundo UOL e Folha de S.Paulo, a medida transfere o julgamento para o plenário presencial, sem suspender a decisão de Dias Toffoli que adia a cobrança de 1º de janeiro para 1º de março de 2027. O impacto fiscal estimado para 2027 varia de R$ 8,8 bilhões a R$ 11,3 bilhões, segundo a Folha.",
+      "analysis": "A manutenção provisória do calendário dá tempo adicional às empresas para adaptar sistemas fiscais, mas a transferência do julgamento prolonga a incerteza sobre a confirmação definitiva do acordo.",
+      "counterpoint": "O pedido de destaque não revoga a decisão individual nem equivale a uma rejeição do acordo. A data da sessão presencial ainda não foi definida.",
+      "sources": [
+        {
+          "name": "UOL — 21/12/2026",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/21/flavio-dino-inicio-da-reforma-tributaria.ghtm"
+        },
+        {
+          "name": "Folha de S.Paulo — 22/12/2026",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/fux-segue-toffoli-e-vota-por-adiar-reforma-tributaria-para-marco.shtml"
+        }
+      ],
+      "en": {
+        "title": "DINO MOVES TAX REFORM DELAY REVIEW TO IN-PERSON SUPREME COURT SESSION",
+        "subtitle": "Toffoli's ruling remains effective, keeping the start of new tax collection in March 2027.",
+        "facts": "Brazilian Supreme Federal Court (STF) Justice Flávio Dino requested an in-person review of the tax reform agreement on December 21, 2026, in Brasília. According to UOL and Folha de S.Paulo, the move transfers the case to an in-person session without suspending Dias Toffoli's ruling postponing collection from January 1 to March 1, 2027. Folha reports an estimated fiscal impact of R$8.8 billion to R$11.3 billion in 2027.",
+        "analysis": "The provisional timetable gives businesses additional time to adapt tax systems, but the transfer prolongs uncertainty about final approval of the agreement.",
+        "counterpoint": "The request does not overturn the individual ruling or amount to rejection of the agreement. No date has yet been set for the in-person session."
+      },
+      "es": {
+        "title": "DINO TRASLADA AL PLENO PRESENCIAL EL JUICIO SOBRE EL APLAZAMIENTO DE LA REFORMA TRIBUTARIA",
+        "subtitle": "La decisión de Toffoli sigue vigente y mantiene el inicio del cobro de los nuevos tributos en marzo de 2027.",
+        "facts": "El magistrado Flávio Dino, del Supremo Tribunal Federal (STF) de Brasil, solicitó el 21 de diciembre de 2026, en Brasilia, trasladar al pleno presencial el examen del acuerdo sobre la reforma tributaria. Según UOL y Folha de S.Paulo, la medida no suspende la decisión de Dias Toffoli que aplaza el cobro del 1 de enero al 1 de marzo de 2027. Folha informa de un impacto fiscal estimado de entre 8.800 y 11.300 millones de reales en 2027.",
+        "analysis": "El calendario provisional concede más tiempo a las empresas para adaptar sus sistemas fiscales, pero el traslado prolonga la incertidumbre sobre la aprobación definitiva del acuerdo.",
+        "counterpoint": "La solicitud no revoca la decisión individual ni supone el rechazo del acuerdo. Todavía no se ha fijado la fecha de la sesión presencial."
+      }
+    },
     {
       "id": "camara-aprova-regras-seguranca-academias-2026-12-21",
       "date": "2026-12-21",
