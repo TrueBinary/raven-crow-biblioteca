@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-22T16:56:00Z",
+  "updatedAt": "2026-12-22T17:59:15.705Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "mdic-consulta-regras-antidumping-2026-12-22",
+      "date": "2026-12-22",
+      "category": "ECONOMIA",
+      "title": "BRASIL ABRE CONSULTA PARA REVISAR REGRAS ANTIDUMPING",
+      "subtitle": "Ministério recebe propostas para modernizar procedimentos de defesa comercial em vigor desde 2013.",
+      "facts": "O Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) anunciou em 22 de dezembro de 2026 uma consulta ao setor produtivo brasileiro sobre a revisão das regras antidumping. Segundo a Folha de S.Paulo, desde 2023 o país iniciou 208 investigações de defesa comercial e aplicou 104 medidas. A regulamentação antidumping vigente remonta a 2013.",
+      "analysis": "A revisão pode alterar os procedimentos usados por fabricantes nacionais para contestar importações consideradas desleais. Importadores e empresas que utilizam insumos estrangeiros também têm interesse na previsibilidade dos critérios e dos prazos.",
+      "counterpoint": "A consulta não altera automaticamente as tarifas nem comprova dumping em casos individuais. A proteção da indústria deve ser avaliada juntamente com os custos para compradores e cadeias produtivas.",
+      "sources": [
+        {
+          "name": "MDIC — notícias de dezembro, 22/12/2026",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/"
+        },
+        {
+          "name": "Folha de S.Paulo — 22/12/2026",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-lanca-consulta-a-setores-sobre-mudancas-nas-regras-contra-comercio-desleal.shtml"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL OPENS CONSULTATION ON ANTIDUMPING RULES",
+        "subtitle": "The ministry seeks proposals to modernize trade defense procedures in place since 2013.",
+        "facts": "Brazil's Ministry of Development, Industry, Trade and Services (MDIC) announced a consultation with domestic businesses on December 22, 2026, concerning a review of antidumping rules. According to Folha de S.Paulo, since 2023 the country has launched 208 trade defense investigations and imposed 104 measures. The current antidumping regulation dates back to 2013.",
+        "analysis": "The review could change procedures used by domestic manufacturers to challenge allegedly unfair imports. Importers and businesses relying on foreign inputs also have an interest in predictable criteria and deadlines.",
+        "counterpoint": "The consultation does not automatically change tariffs or establish dumping in individual cases. Industrial protection must be weighed against costs for buyers and supply chains."
+      },
+      "es": {
+        "title": "BRASIL ABRE CONSULTA PARA REVISAR LAS REGLAS ANTIDUMPING",
+        "subtitle": "El ministerio recibe propuestas para modernizar los procedimientos de defensa comercial vigentes desde 2013.",
+        "facts": "El Ministerio de Desarrollo, Industria, Comercio y Servicios (MDIC) de Brasil anunció el 22 de diciembre de 2026 una consulta al sector productivo nacional sobre la revisión de las reglas antidumping. Según Folha de S.Paulo, desde 2023 el país inició 208 investigaciones de defensa comercial y aplicó 104 medidas. La normativa antidumping vigente data de 2013.",
+        "analysis": "La revisión podría modificar los procedimientos utilizados por fabricantes nacionales para impugnar importaciones consideradas desleales. Los importadores y las empresas que utilizan insumos extranjeros también tienen interés en criterios y plazos previsibles.",
+        "counterpoint": "La consulta no modifica automáticamente los aranceles ni demuestra dumping en casos individuales. La protección industrial debe evaluarse junto con los costes para compradores y cadenas productivas."
+      }
+    },
     {
       "id": "brasil-aviacao-domestica-94-milhoes-passageiros-2026-12-22",
       "date": "2026-12-22",
