@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-21T19:00:04-03:00",
+  "updatedAt": "2026-12-21T21:02:26-03:00",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "toffoli-homologa-adiamento-reforma-tributaria-2026-12-21",
+      "date": "2026-12-21",
+      "category": "ECONOMIA",
+      "title": "TOFFOLI HOMOLOGA ADIAMENTO DA COBRANÇA DOS NOVOS TRIBUTOS",
+      "subtitle": "Decisão estabelece 1º de março de 2027 como início da cobrança e ainda será analisada pelo plenário do STF.",
+      "facts": "Em 21 de dezembro de 2026, o ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou acordo sobre a transição tributária brasileira. Segundo a Advocacia-Geral da União (AGU), a cobrança da Contribuição sobre Bens e Serviços (CBS), das novas alíquotas do Imposto sobre Bens e Serviços (IBS) e do Imposto Seletivo (IS) começa em 1º de março de 2027, mantendo-se até então o regime de 31 de dezembro de 2026. A decisão tem efeito imediato e será examinada pelo plenário nas ações diretas de inconstitucionalidade 8.053 e 8.071.",
+      "analysis": "O adiamento concede às empresas mais tempo para adaptar sistemas fiscais e rotinas de faturamento. A medida pode reduzir dificuldades operacionais durante a mudança de regime.",
+      "counterpoint": "A homologação não elimina as obrigações tributárias nem garante redução de custos. O plenário ainda precisa apreciar a decisão.",
+      "sources": [
+        {
+          "name": "Advocacia-Geral da União — 21/12/2026",
+          "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria"
+        }
+      ],
+      "en": {
+        "title": "TOFFOLI APPROVES DELAY IN COLLECTION OF NEW BRAZILIAN TAXES",
+        "subtitle": "The ruling sets March 1, 2027 as the collection start date and remains subject to review by the full Supreme Court.",
+        "facts": "On December 21, 2026, Brazilian Supreme Federal Court (STF) Justice Dias Toffoli approved an agreement on the country's tax transition. According to the Office of the Attorney General (AGU), collection of the Contribution on Goods and Services (CBS), the new Goods and Services Tax (IBS) rates and the Selective Tax (IS) begins on March 1, 2027, with the December 31, 2026 regime remaining in place until then. The ruling takes immediate effect and will be reviewed by the full court in constitutional cases 8,053 and 8,071.",
+        "analysis": "The delay gives businesses additional time to adapt tax systems and billing procedures. It may reduce operational difficulties during the transition.",
+        "counterpoint": "Approval does not eliminate tax obligations or guarantee lower costs. The full court has yet to review the ruling."
+      },
+      "es": {
+        "title": "TOFFOLI HOMOLOGA EL APLAZAMIENTO DEL COBRO DE LOS NUEVOS TRIBUTOS",
+        "subtitle": "La decisión fija el 1 de marzo de 2027 como inicio del cobro y aún será examinada por el pleno del Supremo Tribunal.",
+        "facts": "El 21 de diciembre de 2026, el magistrado Dias Toffoli, del Supremo Tribunal Federal (STF) de Brasil, homologó un acuerdo sobre la transición tributaria. Según la Abogacía General de la Unión (AGU), el cobro de la Contribución sobre Bienes y Servicios (CBS), las nuevas tasas del Impuesto sobre Bienes y Servicios (IBS) y el Impuesto Selectivo (IS) comenzará el 1 de marzo de 2027, manteniéndose hasta entonces el régimen del 31 de diciembre de 2026. La decisión tiene efecto inmediato y será examinada por el pleno en las acciones de inconstitucionalidad 8.053 y 8.071.",
+        "analysis": "El aplazamiento concede a las empresas más tiempo para adaptar sus sistemas fiscales y procedimientos de facturación. Puede reducir las dificultades operativas durante la transición.",
+        "counterpoint": "La homologación no elimina las obligaciones tributarias ni garantiza menores costes. El pleno todavía debe examinar la decisión."
+      }
+    },
     {
       "id": "saude-indigena-grajau-guajajara-2026-12-21",
       "date": "2026-12-21",
