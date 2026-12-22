@@ -1,6 +1,47 @@
 {
   "articles": [
     {
+      "id": "cvm-suspende-ofertas-ebinex-2026-12-22",
+      "date": "2026-12-22",
+      "category": "ECONOMIA",
+      "title": "CVM DETERMINA SUSPENSÃO DE OFERTAS DA EBINEX NO BRASIL",
+      "subtitle": "Regulador alerta para intermediação sem autorização e prevê multa diária de R$ 1 mil por descumprimento.",
+      "facts": "A Comissão de Valores Mobiliários (CVM) divulgou em 22 de dezembro de 2026 um alerta sobre a Ebinex LLC no mercado brasileiro. O Ato Declaratório 26.312, publicado em 21 de dezembro, determina a interrupção imediata das ofertas públicas de intermediação de valores mobiliários. Segundo a autarquia, a empresa não possui autorização para essa atividade e o descumprimento pode gerar multa diária de R$ 1.000.",
+      "analysis": "A medida afeta a divulgação de serviços financeiros a residentes no Brasil, inclusive em aplicativos e redes sociais. A fiscalização da autorização dos intermediários é uma forma de reduzir riscos para investidores.",
+      "counterpoint": "A ordem administrativa não estabelece por si só a ocorrência de fraude nem garante ressarcimento de eventuais perdas. A CVM orienta quem recebeu ofertas a comunicar os detalhes ao seu serviço de atendimento.",
+      "sources": [
+        {
+          "name": "CVM — alerta de 22/12/2026",
+          "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/area-tecnica-da-cvm-alerta-para-atuacao-irregular-de-ebinex-llc"
+        },
+        {
+          "name": "CVM — registro de atos declaratórios",
+          "url": "https://sistemas.cvm.gov.br/asp/cvmwww/sai/cons_tipo_ato.asp"
+        },
+        {
+          "name": "UOL — 22/12/2026",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/22/cvm-manda-ebinex-suspender-ofertas-e-preve-multa-de-r-1-mil-por-dia.ghtm"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN SECURITIES REGULATOR ORDERS EBINEX TO HALT OFFERINGS",
+        "subtitle": "The regulator warns of unauthorized brokerage and provides for a daily BRL 1,000 fine for noncompliance.",
+        "facts": "Brazil's Securities and Exchange Commission (CVM) issued a warning about Ebinex LLC on December 22, 2026. Declaratory Act 26,312, published on December 21, orders an immediate halt to public offers of securities brokerage services. The regulator says the company lacks authorization for this activity and noncompliance may trigger a daily fine of BRL 1,000.",
+        "analysis": "The measure affects marketing of financial services to Brazilian residents, including through apps and social media. Checking intermediary authorization helps reduce investor risks.",
+        "counterpoint": "The administrative order does not itself establish fraud or guarantee compensation for losses. The CVM advises recipients of offers to report details to its citizen service.",
+        "slug": "brazilian-securities-regulator-orders-ebinex-to-halt-offerings-2026-12-22"
+      },
+      "es": {
+        "title": "LA CVM DE BRASIL ORDENA SUSPENDER LAS OFERTAS DE EBINEX",
+        "subtitle": "El regulador alerta sobre intermediación no autorizada y prevé una multa diaria de 1.000 reales por incumplimiento.",
+        "facts": "La Comisión de Valores Mobiliarios (CVM) de Brasil emitió el 22 de diciembre de 2026 una alerta sobre Ebinex LLC. El Acto Declaratorio 26.312, publicado el 21 de diciembre, ordena suspender inmediatamente las ofertas públicas de intermediación de valores. Según el regulador, la empresa carece de autorización para esa actividad y el incumplimiento puede generar una multa diaria de 1.000 reales.",
+        "analysis": "La medida afecta la promoción de servicios financieros a residentes en Brasil, incluso mediante aplicaciones y redes sociales. Verificar la autorización de los intermediarios ayuda a reducir riesgos para los inversores.",
+        "counterpoint": "La orden administrativa no acredita por sí sola un fraude ni garantiza indemnización por pérdidas. La CVM recomienda comunicar los detalles de las ofertas a su servicio de atención ciudadana.",
+        "slug": "la-cvm-de-brasil-ordena-suspender-las-ofertas-de-ebinex-2026-12-22"
+      },
+      "firstSeen": "2026-12-22T20:04:31.334Z"
+    },
+    {
       "id": "pgfn-estima-quatro-milhoes-mei-perdao-dividas-2026-12-22",
       "date": "2026-12-22",
       "category": "ECONOMIA",
