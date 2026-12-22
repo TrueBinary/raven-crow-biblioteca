@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-21T22:00:46-03:00",
+  "updatedAt": "2026-12-22T02:01:39Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "epe-projecao-oferta-etanol-2036-2026-12-21",
+      "date": "2026-12-21",
+      "category": "ECONOMIA",
+      "title": "EPE PROJETA OFERTA DE ATÉ 58,6 BILHÕES DE LITROS DE ETANOL EM 2036",
+      "subtitle": "Estudo apresenta cenários de expansão da produção brasileira e investimentos em usinas.",
+      "facts": "A Empresa de Pesquisa Energética (EPE) publicou em 21 de dezembro de 2026 um estudo sobre a oferta brasileira de etanol até 2036. A instituição estima volumes entre 46 e 58,6 bilhões de litros naquele ano, conforme o cenário de crescimento. O etanol de milho poderá responder por 40% a 44% da oferta, com investimentos em novas usinas e ampliações estimados entre R$ 26,8 bilhões e R$ 52,4 bilhões.",
+      "analysis": "A expansão projetada pode ampliar as oportunidades para produtores agrícolas, usinas e fornecedores de equipamentos. A participação do milho também torna relevante o acompanhamento dos custos dos grãos e da infraestrutura de transporte.",
+      "counterpoint": "Os números representam cenários condicionais, não produção contratada ou investimentos garantidos. Preços, demanda, produtividade e decisões empresariais podem alterar os resultados.",
+      "sources": [
+        {
+          "name": "Empresa de Pesquisa Energética — 21/12/2026",
+          "url": "https://epe.gov.br/pt/imprensa/noticias/area-1"
+        }
+      ],
+      "en": {
+        "title": "EPE PROJECTS ETHANOL SUPPLY OF UP TO 58.6 BILLION LITERS IN 2036",
+        "subtitle": "The study outlines Brazilian production growth scenarios and investment in plants.",
+        "facts": "Brazil's Energy Research Company (EPE) published a study on domestic ethanol supply through 2036 on December 21, 2026. It estimates volumes of 46 to 58.6 billion liters that year, depending on the growth scenario. Corn ethanol could account for 40% to 44% of supply, with investment in new plants and expansions estimated at R$26.8 billion to R$52.4 billion.",
+        "analysis": "The projected expansion could create opportunities for farmers, plants and equipment suppliers. The role of corn also makes grain costs and transport infrastructure important to monitor.",
+        "counterpoint": "These figures are conditional scenarios, not contracted production or guaranteed investment. Prices, demand, productivity and business decisions may change the outcomes."
+      },
+      "es": {
+        "title": "LA EPE PROYECTA UNA OFERTA DE HASTA 58.600 MILLONES DE LITROS DE ETANOL EN 2036",
+        "subtitle": "El estudio presenta escenarios de expansión de la producción brasileña e inversiones en plantas.",
+        "facts": "La Empresa de Investigación Energética de Brasil (EPE) publicó el 21 de diciembre de 2026 un estudio sobre la oferta nacional de etanol hasta 2036. Estima volúmenes de entre 46.000 y 58.600 millones de litros ese año, según el escenario de crecimiento. El etanol de maíz podría representar entre el 40% y el 44% de la oferta, con inversiones en nuevas plantas y ampliaciones de entre 26.800 y 52.400 millones de reales.",
+        "analysis": "La expansión proyectada podría generar oportunidades para agricultores, plantas y proveedores de equipos. El papel del maíz también hace relevante el seguimiento de los costes de los granos y de la infraestructura de transporte.",
+        "counterpoint": "Las cifras representan escenarios condicionados, no producción contratada ni inversiones garantizadas. Los precios, la demanda, la productividad y las decisiones empresariales pueden alterar los resultados."
+      }
+    },
     {
       "id": "camara-adia-marco-legal-ia-fevereiro-2026-12-21",
       "date": "2026-12-21",
