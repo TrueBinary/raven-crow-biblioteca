@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-22T02:01:39Z",
+  "updatedAt": "2026-12-22T05:58:22Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-regulamenta-salvaguardas-bilaterais-2026-12-21",
+      "date": "2026-12-21",
+      "category": "ECONOMIA",
+      "title": "BRASIL REGULAMENTA INVESTIGAÇÕES DE SALVAGUARDAS COMERCIAIS BILATERAIS",
+      "subtitle": "Portaria define procedimentos de defesa comercial após duas etapas de participação pública.",
+      "facts": "O Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) publicou em 21 de dezembro de 2026, no Diário Oficial da União, regras para investigar e aplicar salvaguardas bilaterais no Brasil. Segundo o ministério, a elaboração recebeu 361 contribuições em duas etapas de participação pública e complementa o Decreto nº 12.866, de 4 de março de 2026. A norma disciplina petições, prazos, audiências e revisões de medidas.",
+      "analysis": "A definição dos procedimentos pode reduzir incertezas para fabricantes nacionais, importadores e exportadores. O instrumento permite proteção temporária quando importações favorecidas por acordos comerciais provocam ou ameaçam provocar prejuízo à indústria doméstica, observadas as condições de cada acordo.",
+      "counterpoint": "A portaria não cria barreiras automáticas. Cada medida depende de investigação e decisão da Câmara de Comércio Exterior, e seus efeitos sobre preços e concorrência dependerão do caso concreto.",
+      "sources": [
+        {
+          "name": "MDIC — 21/12/2026",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/investigacoes-de-salvaguardas-bilaterais-passam-a-contar-com-regras-e-prazos-definidos/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL SETS RULES FOR BILATERAL TRADE SAFEGUARD INVESTIGATIONS",
+        "subtitle": "The regulation defines trade defense procedures following two rounds of public participation.",
+        "facts": "Brazil's Ministry of Development, Industry, Trade and Services (MDIC) published rules for bilateral safeguard investigations and measures in the official gazette on December 21, 2026. The ministry says the drafting received 361 submissions across two rounds of public participation and complements Decree No. 12,866 of March 4, 2026. The rules cover petitions, deadlines, hearings and reviews.",
+        "analysis": "Clear procedures may reduce uncertainty for domestic manufacturers, importers and exporters. The instrument allows temporary protection when imports benefiting from trade agreements cause or threaten harm to domestic industry, subject to each agreement's conditions.",
+        "counterpoint": "The regulation does not automatically impose barriers. Each measure requires an investigation and a decision by the Foreign Trade Chamber; effects on prices and competition depend on the individual case."
+      },
+      "es": {
+        "title": "BRASIL REGULA LAS INVESTIGACIONES DE SALVAGUARDIAS COMERCIALES BILATERALES",
+        "subtitle": "La norma define procedimientos de defensa comercial tras dos etapas de participación pública.",
+        "facts": "El Ministerio de Desarrollo, Industria, Comercio y Servicios de Brasil (MDIC) publicó el 21 de diciembre de 2026 en el diario oficial las reglas para investigar y aplicar salvaguardias bilaterales. Según el ministerio, la elaboración recibió 361 aportaciones en dos etapas de participación pública y complementa el Decreto n.º 12.866 del 4 de marzo de 2026. La norma regula solicitudes, plazos, audiencias y revisiones.",
+        "analysis": "La definición de procedimientos puede reducir la incertidumbre para fabricantes nacionales, importadores y exportadores. El instrumento permite protección temporal cuando las importaciones favorecidas por acuerdos comerciales causan o amenazan causar perjuicios a la industria nacional, conforme a las condiciones de cada acuerdo.",
+        "counterpoint": "La norma no impone barreras automáticas. Cada medida requiere una investigación y una decisión de la Cámara de Comercio Exterior; sus efectos sobre precios y competencia dependerán del caso concreto."
+      }
+    },
     {
       "id": "epe-projecao-oferta-etanol-2036-2026-12-21",
       "date": "2026-12-21",
