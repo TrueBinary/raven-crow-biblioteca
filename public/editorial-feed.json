@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "chuvas-mato-grosso-do-sul-emergencia-2026-12-22",
+      "date": "2026-12-22",
+      "category": "BRASIL",
+      "title": "CHUVAS EM MATO GROSSO DO SUL DEIXAM 41 MUNICÍPIOS EM EMERGÊNCIA OU CALAMIDADE",
+      "subtitle": "Balanço aponta danos em cerca de 75 cidades; duas pessoas estavam desaparecidas nesta terça-feira.",
+      "facts": "Mato Grosso do Sul enfrenta enchentes e danos à infraestrutura após semanas de chuva intensa. Em 22 de dezembro de 2026, a Folha de S.Paulo informou que 41 municípios tinham decretos de emergência ou calamidade e que duas pessoas estavam desaparecidas em Dourados e Fátima do Sul. O governo estadual informou em 21 de dezembro que cerca de 75 municípios registravam danos e estimou em mais de R$ 150 milhões a recuperação de estradas e pontes.",
+      "analysis": "A interrupção de acessos compromete o atendimento médico, o abastecimento de comunidades rurais e o transporte da produção agrícola. A prioridade imediata é proteger vidas e restabelecer serviços essenciais; a reconstrução exige planejamento e fiscalização dos recursos públicos.",
+      "counterpoint": "Os números correspondem a balanços de momentos diferentes e podem mudar com novas vistorias. A estimativa de reconstrução é preliminar e não equivale ao valor efetivamente contratado.",
+      "sources": [
+        {
+          "name": "Governo de Mato Grosso do Sul — 21/12/2026",
+          "url": "https://agenciadenoticias.ms.gov.br/acoes-do-governo-de-ms-atendem-pessoas-e-cidades-atingidas-pelas-chuvas/"
+        },
+        {
+          "name": "Folha de S.Paulo — 22/12/2026",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/duas-pessoas-estao-desaparecidas-apos-fortes-chuvas-no-mato-grosso-do-sul.shtml"
+        }
+      ],
+      "en": {
+        "title": "HEAVY RAIN LEAVES 41 MUNICIPALITIES UNDER EMERGENCY OR DISASTER DECLARATIONS IN MATO GROSSO DO SUL",
+        "subtitle": "Around 75 municipalities suffered damage; two people were reported missing on Tuesday.",
+        "facts": "Brazil's Mato Grosso do Sul state is facing floods and infrastructure damage after weeks of heavy rain. On December 22, 2026, Folha de S.Paulo reported that 41 municipalities had emergency or disaster declarations and two people were missing in Dourados and Fátima do Sul. On December 21, the state government reported damage in around 75 municipalities and estimated road and bridge reconstruction costs at more than BRL 150 million.",
+        "analysis": "Disrupted access affects medical care, supplies to rural communities and agricultural transport. The immediate priority is protecting lives and restoring essential services; reconstruction requires planning and oversight of public spending.",
+        "counterpoint": "The figures come from assessments made at different times and may change after further inspections. The reconstruction estimate is preliminary and does not represent actual contracted expenditure.",
+        "slug": "heavy-rain-leaves-41-municipalities-under-emergency-or-disaster-declarations-in-2026-12-22"
+      },
+      "es": {
+        "title": "LAS LLUVIAS DEJAN 41 MUNICIPIOS EN EMERGENCIA O CALAMIDAD EN MATO GROSSO DO SUL",
+        "subtitle": "Unos 75 municipios sufrieron daños; este martes se informó de dos personas desaparecidas.",
+        "facts": "El estado brasileño de Mato Grosso do Sul enfrenta inundaciones y daños en su infraestructura tras semanas de lluvias intensas. El 22 de diciembre de 2026, Folha de S.Paulo informó que 41 municipios tenían decretos de emergencia o calamidad y que dos personas estaban desaparecidas en Dourados y Fátima do Sul. El gobierno estatal informó el 21 de diciembre de daños en unos 75 municipios y estimó en más de 150 millones de reales la reconstrucción de carreteras y puentes.",
+        "analysis": "La interrupción de los accesos afecta la atención médica, el abastecimiento rural y el transporte agrícola. La prioridad inmediata es proteger vidas y restablecer servicios esenciales; la reconstrucción requiere planificación y fiscalización del gasto público.",
+        "counterpoint": "Las cifras corresponden a balances de distintos momentos y pueden cambiar tras nuevas inspecciones. La estimación de reconstrucción es preliminar y no equivale al gasto contratado.",
+        "slug": "las-lluvias-dejan-41-municipios-en-emergencia-o-calamidad-en-mato-grosso-do-sul-2026-12-22"
+      },
+      "firstSeen": "2026-12-22T20:56:33.700Z"
+    },
+    {
       "id": "cvm-suspende-ofertas-ebinex-2026-12-22",
       "date": "2026-12-22",
       "category": "ECONOMIA",
