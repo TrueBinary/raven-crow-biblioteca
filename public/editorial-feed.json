@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "brasil-consulta-salvaguardas-globais-2026-12-21",
+      "date": "2026-12-21",
+      "category": "ECONOMIA",
+      "title": "BRASIL ABRE CONSULTA PARA REVISAR REGRAS DE SALVAGUARDAS GLOBAIS",
+      "subtitle": "Contribuições até fevereiro de 2027 ajudarão a revisar regras de defesa comercial vigentes desde 1995.",
+      "facts": "O Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) iniciou em 21 de dezembro de 2026 uma consulta no Brasil sobre a revisão das regras de salvaguardas globais. O ministério informa que o decreto vigente data de 1995 e que o prazo para contribuições termina em 19 de fevereiro de 2027. Segundo dados da Organização Mundial do Comércio (OMC) citados pelo MDIC, novas medidas adotadas pelos membros passaram de cinco em 2023 para dez em 2025.",
+      "analysis": "A revisão interessa a fabricantes nacionais e importadores, pois pode alterar a previsibilidade dos processos de defesa comercial. Regras claras ajudam empresas a avaliar riscos e planejar compras e investimentos.",
+      "counterpoint": "A consulta não altera imediatamente tarifas nem autoriza restrições automáticas. A aplicação de salvaguardas exige demonstração dos requisitos pertinentes, e os efeitos sobre concorrência e preços dependem das medidas efetivamente adotadas.",
+      "sources": [
+        {
+          "name": "MDIC — 21/12/2026",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/mdic-abre-tomada-de-subsidios-para-atualizar-regras-de-salvaguardas-globais/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL OPENS CONSULTATION ON GLOBAL SAFEGUARD RULES",
+        "subtitle": "Submissions through February 2027 will inform a review of trade defense rules in force since 1995.",
+        "facts": "Brazil's Ministry of Development, Industry, Trade and Services (MDIC) launched a consultation on global safeguard rules in Brazil on December 21, 2026. The ministry says the current decree dates from 1995 and submissions close on February 19, 2027. World Trade Organization (WTO) data cited by the ministry show that new measures adopted by members rose from five in 2023 to ten in 2025.",
+        "analysis": "The review matters to domestic manufacturers and importers because it may change the predictability of trade defense proceedings. Clear rules help businesses assess risks and plan purchases and investment.",
+        "counterpoint": "The consultation does not immediately change tariffs or authorize automatic restrictions. Safeguards require evidence that applicable conditions are met, and effects on competition and prices depend on measures actually adopted.",
+        "slug": "brazil-opens-consultation-on-global-safeguard-rules-2026-12-21"
+      },
+      "es": {
+        "title": "BRASIL ABRE UNA CONSULTA PARA REVISAR LAS REGLAS DE SALVAGUARDIAS GLOBALES",
+        "subtitle": "Las aportaciones hasta febrero de 2027 servirán para revisar las normas de defensa comercial vigentes desde 1995.",
+        "facts": "El Ministerio de Desarrollo, Industria, Comercio y Servicios de Brasil (MDIC) abrió el 21 de diciembre de 2026 una consulta en Brasil sobre las reglas de salvaguardias globales. El ministerio informa que el decreto vigente data de 1995 y que el plazo de aportaciones termina el 19 de febrero de 2027. Según datos de la Organización Mundial del Comercio (OMC) citados por el ministerio, las nuevas medidas adoptadas por sus miembros pasaron de cinco en 2023 a diez en 2025.",
+        "analysis": "La revisión interesa a fabricantes nacionales e importadores porque puede modificar la previsibilidad de los procedimientos de defensa comercial. Las reglas claras ayudan a las empresas a evaluar riesgos y planificar compras e inversiones.",
+        "counterpoint": "La consulta no modifica inmediatamente los aranceles ni autoriza restricciones automáticas. Las salvaguardias requieren demostrar el cumplimiento de las condiciones aplicables, y sus efectos sobre competencia y precios dependen de las medidas efectivamente adoptadas.",
+        "slug": "brasil-abre-una-consulta-para-revisar-las-reglas-de-salvaguardias-globales-2026-12-21"
+      }
+    },
+    {
       "id": "brasil-regulamenta-salvaguardas-bilaterais-2026-12-21",
       "date": "2026-12-21",
       "category": "ECONOMIA",
