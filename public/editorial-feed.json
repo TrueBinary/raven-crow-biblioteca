@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "df-projeto-estatal-depositos-brb-2026-12-22",
+      "date": "2026-12-22",
+      "category": "ECONOMIA",
+      "title": "DF ENVIA PROJETO PARA CRIAR ESTATAL QUE ASSUMIRÁ OBRIGAÇÕES DO BRB",
+      "subtitle": "Proposta em regime de urgência prevê gestão de depósitos judiciais e votação na Câmara Legislativa em 23 de dezembro.",
+      "facts": "O governo do Distrito Federal encaminhou em 21 de dezembro de 2026 à Câmara Legislativa um projeto para criar uma empresa pública não financeira que assumiria obrigações do Banco de Brasília (BRB). Em 22 de dezembro, o R7 informou que a proposta seria votada no dia seguinte e integra um acordo que prevê uma linha de crédito de R$ 3 bilhões da Caixa Econômica Federal. Segundo o Jornal de Brasília, trata-se do Projeto de Lei 2.567/2026, que inclui depósitos judiciais, administrativos e precatórios.",
+      "analysis": "A transferência pretende separar parte das obrigações do banco e facilitar sua recuperação patrimonial. Para depositantes e contribuintes, importa conhecer a qualidade dos ativos transferidos, as garantias oferecidas e os mecanismos de fiscalização da nova empresa.",
+      "counterpoint": "O encaminhamento não equivale à aprovação do projeto nem à liberação do crédito. A criação da empresa e a execução do acordo dependem das etapas legais e financeiras pertinentes; o custo final para o Distrito Federal permanece incerto.",
+      "sources": [
+        {
+          "name": "R7 — 22/12/2026",
+          "url": "https://noticias.r7.com/brasilia/governo-do-df-envia-projeto-de-socorro-ao-brb-a-camara-legislativa-22122026/"
+        },
+        {
+          "name": "Jornal de Brasília — 22/12/2026",
+          "url": "https://jornaldebrasilia.com.br/brasilia/cldf-atualiza-pauta-de-sessao-extraordinaria-sobre-o-brb-e-altera-inicio-para-as-15h/"
+        }
+      ],
+      "en": {
+        "title": "FEDERAL DISTRICT SUBMITS BILL TO CREATE PUBLIC COMPANY TO ASSUME BRB LIABILITIES",
+        "subtitle": "The urgent proposal covers court deposits and is scheduled for a legislative vote on December 23.",
+        "facts": "On December 21, 2026, Brazil's Federal District government submitted a bill to its legislature to create a nonfinancial public company that would assume liabilities of Banco de Brasília (BRB). On December 22, R7 reported that the bill was scheduled for a vote the following day and forms part of an agreement providing for a BRL 3 billion credit line from Caixa Econômica Federal. According to Jornal de Brasília, Bill 2,567/2026 covers judicial and administrative deposits and court-ordered payments.",
+        "analysis": "The transfer aims to separate some of the bank's liabilities and facilitate its financial recovery. Depositors and taxpayers need clarity about the quality of transferred assets, guarantees and oversight of the new company.",
+        "counterpoint": "Submitting the bill does not constitute approval or disbursement of credit. Creating the company and implementing the agreement require the relevant legal and financial steps; the final cost to the Federal District remains uncertain.",
+        "slug": "federal-district-submits-bill-to-create-public-company-to-assume-brb-liabilities-2026-12-22"
+      },
+      "es": {
+        "title": "EL DISTRITO FEDERAL PRESENTA PROYECTO PARA CREAR UNA EMPRESA PÚBLICA QUE ASUMA OBLIGACIONES DEL BRB",
+        "subtitle": "La propuesta urgente contempla depósitos judiciales y una votación legislativa prevista para el 23 de diciembre.",
+        "facts": "El gobierno del Distrito Federal de Brasil remitió el 21 de diciembre de 2026 a su Cámara Legislativa un proyecto para crear una empresa pública no financiera que asumiría obligaciones del Banco de Brasília (BRB). El 22 de diciembre, R7 informó que la propuesta se votaría al día siguiente y forma parte de un acuerdo que contempla una línea de crédito de 3.000 millones de reales de Caixa Econômica Federal. Según Jornal de Brasília, el Proyecto de Ley 2.567/2026 incluye depósitos judiciales y administrativos y pagos ordenados por tribunales.",
+        "analysis": "La transferencia busca separar parte de las obligaciones del banco y facilitar su recuperación patrimonial. Para depositantes y contribuyentes es importante conocer la calidad de los activos transferidos, las garantías y los mecanismos de supervisión de la nueva empresa.",
+        "counterpoint": "La presentación del proyecto no equivale a su aprobación ni al desembolso del crédito. La creación de la empresa y la ejecución del acuerdo requieren los pasos legales y financieros pertinentes; el coste final para el Distrito Federal sigue siendo incierto.",
+        "slug": "el-distrito-federal-presenta-proyecto-para-crear-una-empresa-publica-que-asuma-2026-12-22"
+      },
+      "firstSeen": "2026-12-22T22:05:25.846Z"
+    },
+    {
       "id": "chuvas-mato-grosso-do-sul-emergencia-2026-12-22",
       "date": "2026-12-22",
       "category": "BRASIL",
