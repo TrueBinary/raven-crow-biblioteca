@@ -2,9 +2,47 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-21T21:02:26-03:00",
+  "updatedAt": "2026-12-21T22:00:46-03:00",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "camara-adia-marco-legal-ia-fevereiro-2026-12-21",
+      "date": "2026-12-21",
+      "category": "TECNOLOGIA",
+      "title": "CÂMARA ADIA VOTAÇÃO DO MARCO DA INTELIGÊNCIA ARTIFICIAL PARA FEVEREIRO",
+      "subtitle": "Falta de acordo entre deputados transfere a análise do projeto para o início de fevereiro de 2027.",
+      "facts": "Em 21 de dezembro de 2026, em Brasília, o presidente da Câmara dos Deputados, Hugo Motta, anunciou o adiamento da votação do projeto de lei (PL) 2338/2023, que regulamenta a inteligência artificial (IA). Segundo a Agência Câmara, a análise ficou para o início de fevereiro de 2027, e o recesso parlamentar começa em 23 de dezembro. A proposta já havia deixado de ser votada no dia 17 devido ao prolongamento da sessão do Congresso Nacional.",
+      "analysis": "O adiamento amplia o tempo de negociação sobre as obrigações das empresas de tecnologia, a proteção dos usuários e os direitos autorais. Desenvolvedores, titulares de obras e organizações que utilizam sistemas automatizados continuam sem uma definição final sobre as novas regras.",
+      "counterpoint": "A transferência da votação não significa rejeição do projeto nem aprovação de seu conteúdo atual. O calendário e o texto ainda podem mudar durante a tramitação.",
+      "sources": [
+        {
+          "name": "Agência Câmara — 21/12/2026",
+          "url": "https://www.camara.leg.br/noticias/1331837-camara-adia-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-acompanhe"
+        },
+        {
+          "name": "Agência Câmara — pauta de 21/12/2026",
+          "url": "https://www.camara.leg.br/noticias/1331756-camara-pode-votar-hoje-projeto-que-institui-a-lei-geral-de-inteligencia-artificial"
+        },
+        {
+          "name": "UOL — 21/12/2026",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/21/camara-adia-para-nova-legislatura-a-votacao-de-projeto-que-regula-ia.ghtm"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S LOWER HOUSE POSTPONES AI BILL VOTE UNTIL FEBRUARY",
+        "subtitle": "A lack of agreement among lawmakers pushes consideration of the bill to early February 2027.",
+        "facts": "On December 21, 2026, in Brasília, Chamber of Deputies Speaker Hugo Motta announced the postponement of the vote on Bill 2338/2023, which regulates artificial intelligence (AI). According to Agência Câmara, consideration was moved to early February 2027, and the parliamentary recess begins on December 23. The proposal had already missed a vote on December 17 because the congressional session ran longer than expected.",
+        "analysis": "The delay provides more time to negotiate technology companies' obligations, user protection and copyright. Developers, rights holders and organizations using automated systems still lack a final definition of the new rules.",
+        "counterpoint": "Postponement does not mean the bill has been rejected or its current provisions approved. Both the timetable and the text may still change during the legislative process."
+      },
+      "es": {
+        "title": "LA CÁMARA BRASILEÑA APLAZA HASTA FEBRERO LA VOTACIÓN DE LA LEY DE IA",
+        "subtitle": "La falta de acuerdo entre diputados traslada el análisis del proyecto a principios de febrero de 2027.",
+        "facts": "El 21 de diciembre de 2026, en Brasilia, el presidente de la Cámara de Diputados, Hugo Motta, anunció el aplazamiento de la votación del proyecto de ley 2338/2023, que regula la inteligencia artificial (IA). Según Agência Câmara, el análisis quedó para principios de febrero de 2027 y el receso parlamentario comienza el 23 de diciembre. La propuesta tampoco había sido votada el día 17 debido a la prolongación de la sesión del Congreso Nacional.",
+        "analysis": "El aplazamiento amplía el tiempo de negociación sobre las obligaciones de las empresas tecnológicas, la protección de los usuarios y los derechos de autor. Desarrolladores, titulares de derechos y organizaciones que utilizan sistemas automatizados siguen sin una definición final de las nuevas reglas.",
+        "counterpoint": "El aplazamiento no significa que el proyecto haya sido rechazado ni que su contenido actual haya sido aprobado. El calendario y el texto todavía pueden cambiar durante la tramitación."
+      }
+    },
     {
       "id": "toffoli-homologa-adiamento-reforma-tributaria-2026-12-21",
       "date": "2026-12-21",
