@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-22T12:00:18.219Z",
+  "updatedAt": "2026-12-22T13:04:46.472Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "pix-recorde-331-milhoes-transacoes-2026-12-18",
+      "date": "2026-12-21",
+      "category": "ECONOMIA",
+      "title": "PIX BATE RECORDE COM 331,3 MILHÕES DE TRANSAÇÕES EM UM DIA",
+      "subtitle": "Sistema movimentou R$ 220,7 bilhões em 18 de dezembro, prazo final para a segunda parcela do décimo terceiro salário.",
+      "facts": "O Banco Central (BC) divulgou em 21 de dezembro de 2026 um novo recorde nacional de operações pelo Pix, registrado na sexta-feira, 18. Segundo os dados divulgados pela Agência Brasil e pelo SBT News, foram 331,3 milhões de transações, somando R$ 220,7 bilhões. A marca anterior, de 330,5 milhões de operações, ocorreu em 4 de dezembro.",
+      "analysis": "O volume evidencia a importância dos pagamentos instantâneos para famílias, comerciantes e instituições financeiras. Datas de concentração de pagamentos exigem capacidade operacional e mecanismos de prevenção a fraudes.",
+      "counterpoint": "O recorde coincidiu com o prazo final para pagamento da segunda parcela do décimo terceiro salário. Transferências não equivalem necessariamente a compras, e um pico diário não demonstra crescimento sustentado do consumo.",
+      "sources": [
+        {
+          "name": "Agência Brasil — 21/12/2026",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia"
+        },
+        {
+          "name": "SBT News — 21/12/2026",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/pix-atinge-novo-recorde-com-331-3-mi-de-transacoes-em-um-dia"
+        }
+      ],
+      "en": {
+        "title": "PIX SETS RECORD WITH 331.3 MILLION TRANSACTIONS IN ONE DAY",
+        "subtitle": "The system moved BRL 220.7 billion on December 18, the deadline for the second installment of Brazil's annual salary bonus.",
+        "facts": "Brazil's Central Bank (BC) announced on December 21, 2026 a new national Pix transaction record set on Friday, December 18. According to figures reported by Agência Brasil and SBT News, 331.3 million transactions totaled BRL 220.7 billion. The previous record of 330.5 million transactions was set on December 4.",
+        "analysis": "The volume highlights the importance of instant payments for households, merchants and financial institutions. Peak payment dates require operational capacity and fraud prevention mechanisms.",
+        "counterpoint": "The record coincided with the deadline for the second installment of Brazil's annual salary bonus. Transfers do not necessarily represent purchases, and a daily peak does not demonstrate sustained consumption growth."
+      },
+      "es": {
+        "title": "PIX BATE RÉCORD CON 331,3 MILLONES DE TRANSACCIONES EN UN DÍA",
+        "subtitle": "El sistema movilizó 220.700 millones de reales el 18 de diciembre, fecha límite para el segundo pago del aguinaldo.",
+        "facts": "El Banco Central de Brasil (BC) anunció el 21 de diciembre de 2026 un nuevo récord nacional de operaciones mediante Pix, registrado el viernes 18. Según los datos publicados por Agência Brasil y SBT News, 331,3 millones de transacciones sumaron 220.700 millones de reales. El récord anterior, de 330,5 millones de operaciones, se registró el 4 de diciembre.",
+        "analysis": "El volumen destaca la importancia de los pagos instantáneos para hogares, comerciantes e instituciones financieras. Las fechas de concentración de pagos requieren capacidad operativa y mecanismos de prevención del fraude.",
+        "counterpoint": "El récord coincidió con la fecha límite para el segundo pago del aguinaldo. Las transferencias no equivalen necesariamente a compras y un máximo diario no demuestra un crecimiento sostenido del consumo."
+      }
+    },
     {
       "id": "fgv-confianca-consumidor-dezembro-2026-12-22",
       "date": "2026-12-22",
