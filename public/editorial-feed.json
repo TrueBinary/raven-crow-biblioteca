@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "camara-aprova-regras-seguranca-academias-2026-12-21",
+      "date": "2026-12-21",
+      "category": "ESPORTE",
+      "title": "CÂMARA APROVA PROJETO DE SEGURANÇA PARA ACADEMIAS",
+      "subtitle": "Proposta segue ao Senado e prevê supervisão profissional, triagem de saúde e equipamentos de emergência em unidades maiores.",
+      "facts": "A Câmara dos Deputados aprovou em Brasília, em 21 de dezembro de 2026, o Projeto de Lei 6059/2026, sobre segurança em estabelecimentos comerciais de atividade física. Segundo a Agência Câmara, o texto prevê pelo menos um profissional de educação física habilitado por unidade durante o funcionamento e um desfibrilador externo automático (DEA) nas unidades com mais de mil matrículas ativas. A proposta também estabelece questionário de saúde na matrícula e renovação, com atualização anual e avaliação médica em casos previstos.",
+      "analysis": "A medida pode padronizar procedimentos de prevenção e resposta a emergências. Academias terão de avaliar custos de pessoal, treinamento e equipamentos, enquanto usuários poderão enfrentar novas etapas de matrícula.",
+      "counterpoint": "A aprovação na Câmara não torna o projeto lei: o Senado ainda precisa analisá-lo. A exigência de desfibrilador tem limite de porte e o texto trata de estabelecimentos comerciais, não de academias residenciais.",
+      "sources": [
+        {
+          "name": "Agência Câmara — 21/12/2026",
+          "url": "https://www.camara.leg.br/noticias/1331972-camara-aprova-projeto-que-exige-profissional-de-educacao-fisica-em-academias"
+        },
+        {
+          "name": "Câmara dos Deputados — notas taquigráficas de 21/12/2026",
+          "url": "https://escriba.camara.leg.br/escriba-servicosweb/html/85802"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S LOWER HOUSE PASSES GYM SAFETY BILL",
+        "subtitle": "The bill heads to the Senate and provides for professional supervision, health screening and emergency equipment at larger gyms.",
+        "facts": "Brazil's Chamber of Deputies approved Bill 6059/2026 on December 21, 2026, in Brasília, addressing safety at commercial fitness facilities. According to the chamber's news agency, each facility would need at least one qualified physical education professional during opening hours, and facilities with more than 1,000 active memberships would need an automated external defibrillator (AED). The bill also provides for health questionnaires at enrollment and renewal, annual updates and medical assessment in specified cases.",
+        "analysis": "The measure could standardize prevention and emergency response. Gyms would need to assess staffing, training and equipment costs, while users could face additional enrollment steps.",
+        "counterpoint": "Lower-house approval does not make the bill law: the Senate must still consider it. The defibrillator requirement has a size threshold, and the bill covers commercial facilities rather than residential gyms.",
+        "slug": "brazil-s-lower-house-passes-gym-safety-bill-2026-12-21"
+      },
+      "es": {
+        "title": "LA CÁMARA BRASILEÑA APRUEBA UN PROYECTO DE SEGURIDAD PARA GIMNASIOS",
+        "subtitle": "La propuesta pasa al Senado y prevé supervisión profesional, evaluación de salud y equipos de emergencia en centros grandes.",
+        "facts": "La Cámara de Diputados de Brasil aprobó en Brasilia, el 21 de diciembre de 2026, el Proyecto de Ley 6059/2026 sobre seguridad en establecimientos comerciales de actividad física. Según la agencia de noticias de la Cámara, cada centro deberá contar con al menos un profesional de educación física habilitado durante su funcionamiento y los centros con más de mil inscripciones activas deberán disponer de un desfibrilador externo automático (DEA). La propuesta también prevé cuestionarios de salud al inscribirse y renovar la matrícula, actualización anual y evaluación médica en los casos previstos.",
+        "analysis": "La medida podría uniformar los procedimientos de prevención y respuesta a emergencias. Los gimnasios deberán evaluar los costes de personal, formación y equipos, mientras que los usuarios podrían afrontar nuevos trámites de inscripción.",
+        "counterpoint": "La aprobación en la Cámara no convierte el proyecto en ley: el Senado todavía debe examinarlo. La exigencia del desfibrilador tiene un umbral de tamaño y el texto se refiere a establecimientos comerciales, no a gimnasios residenciales.",
+        "slug": "la-camara-brasilena-aprueba-un-proyecto-de-seguridad-para-gimnasios-2026-12-21"
+      }
+    },
+    {
       "id": "brasil-comercio-exterior-terceira-semana-dezembro-2026-12-21",
       "date": "2026-12-21",
       "category": "ECONOMIA",
