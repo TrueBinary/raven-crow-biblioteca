@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-22T14:02:02.691Z",
+  "updatedAt": "2026-12-22T16:56:00Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-aviacao-domestica-94-milhoes-passageiros-2026-12-22",
+      "date": "2026-12-22",
+      "category": "ECONOMIA",
+      "title": "AVIAÇÃO DOMÉSTICA BRASILEIRA SUPERA 94 MILHÕES DE PASSAGEIROS ATÉ NOVEMBRO",
+      "subtitle": "Movimento de janeiro a novembro cresceu 2,6% ante 2025, segundo divulgação oficial.",
+      "facts": "O governo brasileiro divulgou em 22 de dezembro de 2026 um recorde de passageiros em voos domésticos no país entre janeiro e novembro. Segundo a Secretaria de Comunicação Social, foram mais de 94 milhões de passageiros, alta de 2,6% ante o mesmo intervalo de 2025. Incluindo voos internacionais, o movimento superou 121 milhões de passageiros.",
+      "analysis": "A expansão da demanda favorece companhias aéreas, aeroportos e serviços turísticos, mas também exige planejamento de capacidade e atendimento nos períodos de maior movimento.",
+      "counterpoint": "Os números abrangem onze meses, não o ano completo. O volume de passageiros não demonstra, por si só, redução das tarifas, melhora da qualidade do serviço ou crescimento da rentabilidade das empresas.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social — 22/12/2026",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/com-mais-de-94-milhoes-de-passageiros-voos-domesticos-no-brasil-atingem-a-maior-marca-da-historia"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN DOMESTIC AVIATION EXCEEDS 94 MILLION PASSENGERS THROUGH NOVEMBER",
+        "subtitle": "January–November traffic rose 2.6% from 2025, according to official figures.",
+        "facts": "On December 22, 2026, Brazil's government announced record domestic air passenger traffic nationwide between January and November. According to the Secretariat of Social Communication, more than 94 million passengers were recorded, up 2.6% from the same period in 2025. Including international flights, traffic exceeded 121 million passengers.",
+        "analysis": "Growing demand benefits airlines, airports and tourism services, but also requires capacity and customer service planning during peak periods.",
+        "counterpoint": "The figures cover eleven months, not the full year. Passenger volumes alone do not demonstrate lower fares, better service quality or higher corporate profitability."
+      },
+      "es": {
+        "title": "LA AVIACIÓN NACIONAL BRASILEÑA SUPERA LOS 94 MILLONES DE PASAJEROS HASTA NOVIEMBRE",
+        "subtitle": "El tráfico de enero a noviembre creció un 2,6% frente a 2025, según datos oficiales.",
+        "facts": "El Gobierno brasileño anunció el 22 de diciembre de 2026 un récord de pasajeros en vuelos nacionales entre enero y noviembre. Según la Secretaría de Comunicación Social, se registraron más de 94 millones de pasajeros, un 2,6% más que en el mismo período de 2025. Incluidos los vuelos internacionales, el tráfico superó los 121 millones de pasajeros.",
+        "analysis": "El aumento de la demanda favorece a aerolíneas, aeropuertos y servicios turísticos, pero también exige planificar la capacidad y la atención durante los períodos de mayor movimiento.",
+        "counterpoint": "Las cifras abarcan once meses, no el año completo. El volumen de pasajeros no demuestra por sí solo una reducción de tarifas, una mejora del servicio ni una mayor rentabilidad empresarial."
+      }
+    },
     {
       "id": "arrecadacao-federal-novembro-2026-12-21",
       "date": "2026-12-21",
