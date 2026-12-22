@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "fgv-confianca-consumidor-dezembro-2026-12-22",
+      "date": "2026-12-22",
+      "category": "ECONOMIA",
+      "title": "CONFIANÇA DO CONSUMIDOR SOBE EM DEZEMBRO, MAS TERMINA 2026 ABAIXO DO ANO ANTERIOR",
+      "subtitle": "Indicador da FGV chega a 84 pontos, enquanto a avaliação das condições atuais das famílias piora.",
+      "facts": "A Fundação Getulio Vargas (FGV) divulgou nesta terça-feira, 22 de dezembro de 2026, a sondagem nacional dos consumidores brasileiros. Segundo Reuters e InfoMoney, o Índice de Confiança do Consumidor avançou 0,5 ponto ante novembro, para 84 pontos, mas ficou 5,1 pontos abaixo de dezembro de 2025. A avaliação da situação atual recuou 0,8 ponto.",
+      "analysis": "A divergência entre expectativas e condições presentes sugere cautela para varejistas que planejam estoques e campanhas para 2027. Uma melhora do ânimo não elimina as restrições financeiras das famílias.",
+      "counterpoint": "A sondagem mede percepções, não vendas realizadas. A recuperação mensal não estabelece uma tendência duradoura nem permite prever isoladamente o consumo futuro.",
+      "sources": [
+        {
+          "name": "Reuters/UOL — 22/12/2026",
+          "url": "https://economia.uol.com.br/noticias/reuters/2026/12/22/confianca-do-consumidor-do-brasil-sobe-em-dezembro-com-melhora-das-expectativas-diz-fgv.htm"
+        },
+        {
+          "name": "InfoMoney — 22/12/2026",
+          "url": "https://www.infomoney.com.br/economia/confianca-do-consumidor-melhora-em-dezembro-mas-fecha-ano-51-pontos-mais-fraca/"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN CONSUMER CONFIDENCE RISES IN DECEMBER BUT ENDS 2026 BELOW LAST YEAR",
+        "subtitle": "FGV's index reaches 84 points while households' assessment of current conditions deteriorates.",
+        "facts": "Brazil's Getulio Vargas Foundation (FGV) released its national consumer survey on Tuesday, December 22, 2026. According to Reuters and InfoMoney, the Consumer Confidence Index rose 0.5 points from November to 84 points, but remained 5.1 points below December 2025. The assessment of current conditions fell 0.8 points.",
+        "analysis": "The gap between expectations and present conditions suggests caution for retailers planning inventories and campaigns for 2027. Improved sentiment does not remove household financial constraints.",
+        "counterpoint": "The survey measures perceptions rather than actual sales. A monthly recovery does not establish a lasting trend or independently predict future consumption.",
+        "slug": "brazilian-consumer-confidence-rises-in-december-but-ends-2026-below-last-year-2026-12-22"
+      },
+      "es": {
+        "title": "LA CONFIANZA DEL CONSUMIDOR BRASILEÑO SUBE EN DICIEMBRE PERO CIERRA 2026 POR DEBAJO DEL AÑO ANTERIOR",
+        "subtitle": "El índice de la FGV llega a 84 puntos mientras empeora la valoración de las condiciones actuales de los hogares.",
+        "facts": "La Fundación Getulio Vargas (FGV) publicó el martes 22 de diciembre de 2026 su encuesta nacional de consumidores brasileños. Según Reuters e InfoMoney, el Índice de Confianza del Consumidor subió 0,5 puntos respecto a noviembre, hasta 84 puntos, pero quedó 5,1 puntos por debajo de diciembre de 2025. La valoración de la situación actual cayó 0,8 puntos.",
+        "analysis": "La diferencia entre expectativas y condiciones presentes aconseja prudencia a los comercios que planifican inventarios y campañas para 2027. La mejora del ánimo no elimina las restricciones financieras de los hogares.",
+        "counterpoint": "La encuesta mide percepciones, no ventas realizadas. La recuperación mensual no establece una tendencia duradera ni permite predecir por sí sola el consumo futuro.",
+        "slug": "la-confianza-del-consumidor-brasileno-sube-en-diciembre-pero-cierra-2026-por-2026-12-22"
+      },
+      "firstSeen": "2026-12-22T12:00:18.219Z"
+    },
+    {
       "id": "dino-leva-reforma-tributaria-plenario-presencial-2026-12-21",
       "date": "2026-12-21",
       "category": "ECONOMIA",
