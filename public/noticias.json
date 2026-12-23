@@ -2,9 +2,47 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-23T20:04:35.866Z",
+  "updatedAt": "2026-12-23T21:02:33.326Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "stf-recalcula-penas-60-condenados-dosimetria-2026-12-23",
+      "date": "2026-12-23",
+      "category": "JUSTIÇA",
+      "title": "STF RECALCULA PENAS DE MAIS 60 CONDENADOS PELO 8 DE JANEIRO",
+      "subtitle": "Com as novas decisões, chegam a 280 as execuções penais analisadas sob a Lei da Dosimetria.",
+      "facts": "O Supremo Tribunal Federal (STF) informou em 23 de dezembro de 2026 que o ministro Alexandre de Moraes recalculou as penas de mais 60 condenados pelos atos de 8 de janeiro de 2023, em Brasília. Segundo UOL e Metrópoles, o total de casos analisados sob a nova legislação chegou a 280. O plenário validou a Lei 15.402/2026 em julgamento concluído em 15 de dezembro. A análise prioriza pessoas presas e condenados a penas menores.",
+      "analysis": "As revisões afetam o tempo de cumprimento das penas e podem alterar a situação prisional dos condenados. A aplicação individual da norma também permite observar como o Judiciário interpreta as mudanças aprovadas pelo Congresso.",
+      "counterpoint": "A revisão não equivale a anistia nem assegura redução em todos os processos. O resultado depende das circunstâncias individuais e dos requisitos legais.",
+      "sources": [
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/mais-60-condenados-pelo-81-tem-pena-recalculada-apos-lei-da-dosimetria.ghtm"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/manoela-alcantara/moraes-aplica-lei-da-dosimetria-e-reduz-penas-de-mais-60-condenados-do-8-1"
+        },
+        {
+          "name": "STF",
+          "url": "https://noticias.stf.jus.br/postsnoticias/stf-valida-lei-da-dosimetria-e-entende-que-norma-nao-concede-anistia-para-crimes/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S SUPREME COURT RECALCULATES SENTENCES OF 60 MORE JANUARY 8 CONVICTS",
+        "subtitle": "The latest decisions bring the number of sentence enforcement cases reviewed under the new sentencing law to 280.",
+        "facts": "Brazil's Supreme Federal Court (STF) reported on December 23, 2026, that Justice Alexandre de Moraes had recalculated the sentences of 60 more people convicted over the January 8, 2023 events in Brasília. According to UOL and Metrópoles, the number of cases reviewed under the new legislation reached 280. The full court upheld Law 15,402/2026 in proceedings concluded on December 15. Reviews prioritize prisoners and people serving shorter sentences.",
+        "analysis": "The reviews affect sentence lengths and may change the custody status of convicted individuals. Case-by-case application also shows how the judiciary interprets changes enacted by Congress.",
+        "counterpoint": "Review does not amount to amnesty or guarantee a reduction in every case. Outcomes depend on individual circumstances and statutory requirements."
+      },
+      "es": {
+        "title": "EL SUPREMO DE BRASIL RECALCULA LAS PENAS DE OTROS 60 CONDENADOS POR EL 8 DE ENERO",
+        "subtitle": "Las nuevas decisiones elevan a 280 las ejecuciones penales revisadas bajo la nueva ley de determinación de penas.",
+        "facts": "El Supremo Tribunal Federal (STF) de Brasil informó el 23 de diciembre de 2026 que el magistrado Alexandre de Moraes recalculó las penas de otros 60 condenados por los hechos del 8 de enero de 2023 en Brasilia. Según UOL y Metrópoles, los casos analizados bajo la nueva legislación llegaron a 280. El pleno avaló la Ley 15.402/2026 en un juicio concluido el 15 de diciembre. La revisión prioriza a las personas encarceladas y a los condenados a penas menores.",
+        "analysis": "Las revisiones afectan la duración de las penas y pueden modificar la situación penitenciaria de los condenados. La aplicación individual también permite observar cómo el Poder Judicial interpreta los cambios aprobados por el Congreso.",
+        "counterpoint": "La revisión no equivale a una amnistía ni garantiza una reducción en todos los procesos. El resultado depende de las circunstancias individuales y los requisitos legales."
+      }
+    },
     {
       "id": "psb-apoia-reeleicao-alcolumbre-senado-2026-12-23",
       "date": "2026-12-23",
