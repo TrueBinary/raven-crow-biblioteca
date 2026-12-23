@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-23T22:02:28.000Z",
+  "updatedAt": "2026-12-23T23:02:36.570Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "rio-sanciona-taxa-turismo-2026-12-23",
+      "date": "2026-12-23",
+      "category": "CIDADES",
+      "title": "RIO SANCIONA TAXA DE TURISMO DE ATÉ R$ 20 POR DIA",
+      "subtitle": "Cobrança por visitante começa em 2027 e fica limitada a sete dias consecutivos.",
+      "facts": "O prefeito Eduardo Cavaliere sancionou em 23 de dezembro de 2026, no Rio de Janeiro, a lei que institui a Taxa de Promoção e Fomento ao Turismo (TPFT). Segundo Agência Brasil e InfoMoney, a cobrança diária será de R$ 20 para residentes no exterior e R$ 10 para moradores de outros estados brasileiros, limitada a sete dias consecutivos. A incidência respeitará prazo mínimo de 90 dias após a publicação. Moradores do estado e crianças menores de 12 anos estão isentos.",
+      "analysis": "A medida aumenta o custo de hospedagem para visitantes e cria obrigações de recolhimento para operadores turísticos. A receita será destinada a atividades ligadas ao turismo e à conservação da cidade.",
+      "counterpoint": "A destinação prevista não garante por si só melhorias nos serviços. O efeito sobre a demanda turística e a arrecadação dependerá da implementação e do comportamento dos visitantes.",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0"
+        },
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/brasil/rio-de-janeiro-cria-taxa-de-ate-r-20-por-diaria-para-turistas-veja-as-regras/"
+        }
+      ],
+      "en": {
+        "title": "RIO ENACTS TOURISM LEVY OF UP TO BRL 20 PER DAY",
+        "subtitle": "The visitor levy begins in 2027 and is capped at seven consecutive days.",
+        "facts": "Rio de Janeiro Mayor Eduardo Cavaliere signed legislation establishing the Tourism Promotion and Development Levy (TPFT) on December 23, 2026. According to Agência Brasil and InfoMoney, the daily charge will be BRL 20 for residents abroad and BRL 10 for residents of other Brazilian states, capped at seven consecutive days. Collection must observe a minimum 90-day period after publication. State residents and children under 12 are exempt.",
+        "analysis": "The measure raises accommodation costs for visitors and creates collection obligations for tourism operators. Revenue will support tourism-related activities and city conservation.",
+        "counterpoint": "Earmarking revenue does not itself guarantee better services. Effects on tourism demand and revenue will depend on implementation and visitor behavior."
+      },
+      "es": {
+        "title": "RÍO SANCIONA UNA TASA TURÍSTICA DE HASTA 20 REALES DIARIOS",
+        "subtitle": "El cobro por visitante comenzará en 2027 y se limitará a siete días consecutivos.",
+        "facts": "El alcalde Eduardo Cavaliere sancionó el 23 de diciembre de 2026, en Río de Janeiro, la ley que establece la Tasa de Promoción y Fomento del Turismo (TPFT). Según Agência Brasil e InfoMoney, el cobro diario será de 20 reales para residentes en el extranjero y 10 reales para residentes de otros estados brasileños, con un límite de siete días consecutivos. El cobro respetará un plazo mínimo de 90 días desde la publicación. Los residentes del estado y los menores de 12 años están exentos.",
+        "analysis": "La medida aumenta el coste del alojamiento para visitantes y crea obligaciones de recaudación para operadores turísticos. Los ingresos financiarán actividades turísticas y la conservación de la ciudad.",
+        "counterpoint": "La asignación de recursos no garantiza por sí sola mejores servicios. El efecto sobre la demanda turística y la recaudación dependerá de la implementación y del comportamiento de los visitantes."
+      }
+    },
     {
       "id": "lula-indulto-natal-decreto-13218-2026-12-23",
       "date": "2026-12-23",
