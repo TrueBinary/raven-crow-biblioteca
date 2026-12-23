@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "trabuco-confirma-equipe-fazenda-2027-2026-12-23",
+      "date": "2026-12-23",
+      "category": "ECONOMIA",
+      "title": "TRABUCO CONFIRMA EQUIPE ECONÔMICA PARA 2027",
+      "subtitle": "George Santoro, Felipe Salto, Samuel Pessôa e Laura Carvalho estão entre os nomes anunciados após reunião com Lula.",
+      "facts": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, confirmou em Brasília, em 23 de dezembro de 2026, integrantes da equipe que deverá assumir em janeiro de 2027. Segundo Estadão e Veja, George Santoro ocupará o segundo posto da pasta, a Secretaria-Executiva; Felipe Salto comandará o Tesouro Nacional, Samuel Pessôa a Secretaria de Política Econômica e Laura Carvalho a Secretaria de Reformas Econômicas. Duas chefias serão mantidas: Robinson Barreirinhas na Receita Federal e Anelize de Almeida na Procuradoria-Geral da Fazenda Nacional.",
+      "analysis": "A composição combina experiência administrativa e perspectivas econômicas distintas. As escolhas interessam a contribuintes, empresas e investidores porque essas áreas participam da formulação de políticas fiscais, da gestão da dívida e da implementação da reforma tributária.",
+      "counterpoint": "O anúncio dos nomes não equivale à posse nem define, por si só, as medidas econômicas do próximo governo. Mudanças fiscais dependerão de decisões políticas, das regras vigentes e, quando necessário, do Congresso.",
+      "sources": [
+        {
+          "name": "Estadão Conteúdo via UOL",
+          "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/23/trabuco-confirma-composicao-de-parte-de-seu-ministerio-depois-de-aval-de-lula.htm"
+        },
+        {
+          "name": "Veja",
+          "url": "https://veja.abril.com.br/economia/trabuco-anuncia-equipe-economicacom-felipe-salto-samuel-pessoa-e-laura-carvalho/"
+        }
+      ],
+      "en": {
+        "title": "TRABUCO CONFIRMS BRAZIL'S ECONOMIC TEAM FOR 2027",
+        "subtitle": "George Santoro, Felipe Salto, Samuel Pessôa and Laura Carvalho are among the choices announced after a meeting with Lula.",
+        "facts": "Brazil's incoming finance minister Luiz Carlos Trabuco confirmed members of his future team in Brasília on December 23, 2026, ahead of its expected start in January 2027. According to Estadão and Veja, George Santoro will take the ministry's number-two position as executive secretary; Felipe Salto will lead the National Treasury, Samuel Pessôa the Economic Policy Secretariat and Laura Carvalho the Economic Reforms Secretariat. Two officials will remain: Robinson Barreirinhas at the Federal Revenue Service and Anelize de Almeida at the National Treasury Attorney General's Office.",
+        "analysis": "The team combines administrative experience and differing economic perspectives. The choices matter to taxpayers, businesses and investors because these offices help shape fiscal policy, manage debt and implement tax reform.",
+        "counterpoint": "Announcing the team is not the same as taking office and does not itself determine the next government's economic measures. Fiscal changes will depend on political decisions, existing rules and, where necessary, Congress.",
+        "slug": "trabuco-confirms-brazil-s-economic-team-for-2027-2026-12-23"
+      },
+      "es": {
+        "title": "TRABUCO CONFIRMA EL EQUIPO ECONÓMICO DE BRASIL PARA 2027",
+        "subtitle": "George Santoro, Felipe Salto, Samuel Pessôa y Laura Carvalho figuran entre los nombres anunciados tras una reunión con Lula.",
+        "facts": "El futuro ministro de Hacienda de Brasil, Luiz Carlos Trabuco, confirmó en Brasilia el 23 de diciembre de 2026 integrantes del equipo que deberá asumir en enero de 2027. Según Estadão y Veja, George Santoro ocupará el segundo cargo del ministerio, la Secretaría Ejecutiva; Felipe Salto dirigirá el Tesoro Nacional, Samuel Pessôa la Secretaría de Política Económica y Laura Carvalho la Secretaría de Reformas Económicas. Se mantendrán dos responsables: Robinson Barreirinhas en la administración tributaria federal y Anelize de Almeida en la Procuraduría General de Hacienda Nacional.",
+        "analysis": "El equipo combina experiencia administrativa y distintas perspectivas económicas. Las decisiones interesan a contribuyentes, empresas e inversores porque estas áreas participan en la política fiscal, la gestión de la deuda y la aplicación de la reforma tributaria.",
+        "counterpoint": "El anuncio de los nombres no equivale a la toma de posesión ni determina por sí solo las medidas económicas del próximo gobierno. Los cambios fiscales dependerán de decisiones políticas, las normas vigentes y, cuando corresponda, el Congreso.",
+        "slug": "trabuco-confirma-el-equipo-economico-de-brasil-para-2027-2026-12-23"
+      },
+      "firstSeen": "2026-12-23T19:02:04.000Z"
+    },
+    {
       "id": "santander-lanca-oferta-permuta-2026-12-23",
       "date": "2026-12-23",
       "category": "ECONOMIA",
