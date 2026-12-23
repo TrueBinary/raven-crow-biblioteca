@@ -38,6 +38,46 @@
       "firstSeen": "2026-12-23T06:57:52.897Z"
     },
     {
+      "id": "brasil-eua-acordo-embaixadores-2026-12-22",
+      "date": "2026-12-22",
+      "category": "MUNDO",
+      "title": "BRASIL E EUA ACERTAM IMPASSE SOBRE EMBAIXADORES",
+      "subtitle": "Brasília aceita Daniel Perez e Washington promete restabelecer o visto de Maria Luiza Viotti.",
+      "facts": "Em 22 de dezembro de 2026, o governo brasileiro anunciou a aprovação diplomática de Daniel Perez para representar os Estados Unidos em Brasília. O acordo foi negociado por telefone entre Mauro Vieira e Marco Rubio, que confirmou a futura restituição do visto da embaixadora brasileira em Washington, Maria Luiza Viotti. Segundo a Band, o Senado americano aprovou Perez em 7 de agosto por 51 votos a 47. O visto de Viotti havia sido revogado em 4 de agosto.",
+      "analysis": "A normalização da representação diplomática pode facilitar o diálogo sobre comércio, documentação de autoridades e cooperação contra o crime organizado transnacional. Empresas e cidadãos com interesses nos dois países podem se beneficiar de canais institucionais mais estáveis.",
+      "counterpoint": "O anúncio não comprova que os documentos já foram emitidos nem que Perez assumiu o posto. As demais restrições de vistos e divergências comerciais ainda dependem de negociações específicas.",
+      "sources": [
+        {
+          "name": "Reuters / InfoMoney — 22/12/2026",
+          "url": "https://www.infomoney.com.br/politica/brasil-e-eua-resolvem-impasse-diplomatico-e-acertam-situacao-de-embaixadores/"
+        },
+        {
+          "name": "Band — 22/12/2026",
+          "url": "https://www.band.com.br/politica/brasil-aceita-indicacao-de-trump-para-novo-embaixador-dos-eua"
+        },
+        {
+          "name": "Agência Brasil — 22/12/2026",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL AND US REACH AGREEMENT OVER AMBASSADORS",
+        "subtitle": "Brasília approves Daniel Perez and Washington pledges to restore Maria Luiza Viotti's visa.",
+        "facts": "On December 22, 2026, Brazil announced diplomatic approval for Daniel Perez to represent the United States in Brasília. Mauro Vieira and Marco Rubio negotiated the agreement by telephone, with Rubio confirming the planned restoration of Brazilian ambassador Maria Luiza Viotti's visa in Washington. According to Band, the US Senate approved Perez on August 7 by 51 votes to 47. Viotti's visa had been revoked on August 4.",
+        "analysis": "Normalizing diplomatic representation may facilitate talks on trade, officials' travel documents and cooperation against transnational organized crime. Businesses and citizens with interests in both countries may benefit from more stable institutional channels.",
+        "counterpoint": "The announcement does not establish that documents have already been issued or that Perez has taken office. Other visa restrictions and trade disagreements still require separate negotiations.",
+        "slug": "brazil-and-us-reach-agreement-over-ambassadors-2026-12-22"
+      },
+      "es": {
+        "title": "BRASIL Y ESTADOS UNIDOS ACUERDAN RESOLVER EL IMPASSE SOBRE EMBAJADORES",
+        "subtitle": "Brasilia acepta a Daniel Perez y Washington promete restablecer el visado de Maria Luiza Viotti.",
+        "facts": "El 22 de diciembre de 2026, Brasil anunció la aprobación diplomática de Daniel Perez para representar a Estados Unidos en Brasilia. Mauro Vieira y Marco Rubio negociaron el acuerdo por teléfono, y Rubio confirmó la futura restitución del visado de la embajadora brasileña en Washington, Maria Luiza Viotti. Según Band, el Senado estadounidense aprobó a Perez el 7 de agosto por 51 votos contra 47. El visado de Viotti había sido revocado el 4 de agosto.",
+        "analysis": "La normalización de la representación diplomática puede facilitar el diálogo sobre comercio, documentación de autoridades y cooperación contra el crimen organizado transnacional. Las empresas y los ciudadanos con intereses en ambos países podrían beneficiarse de canales institucionales más estables.",
+        "counterpoint": "El anuncio no demuestra que los documentos ya se hayan emitido ni que Perez haya asumido el cargo. Las demás restricciones de visados y diferencias comerciales todavía requieren negociaciones específicas.",
+        "slug": "brasil-y-estados-unidos-acuerdan-resolver-el-impasse-sobre-embajadores-2026-12-22"
+      }
+    },
+    {
       "id": "bc-neon-exposicao-chaves-pix-2026-12-22",
       "date": "2026-12-22",
       "category": "ECONOMIA",
