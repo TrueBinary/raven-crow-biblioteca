@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-23T09:03:54.891Z",
+  "updatedAt": "2026-12-23T12:02:15.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "industria-calcadista-perde-16800-empregos-2026-12-21",
+      "date": "2026-12-21",
+      "category": "ECONOMIA",
+      "title": "INDÚSTRIA CALÇADISTA BRASILEIRA PERDE 16,8 MIL EMPREGOS EM 12 MESES",
+      "subtitle": "Levantamento aponta queda da produção e avanço das importações por plataformas internacionais.",
+      "facts": "Em 21 de dezembro de 2026, a Associação Brasileira da Indústria e Comércio de Calçados (Abicalçados) divulgou um balanço do setor no Brasil. A entidade contabilizou a perda de 16,8 mil empregos diretos nos 12 meses até outubro e retração de 6,1% da produção entre janeiro e outubro. As pequenas remessas internacionais de calçados cresceram 71% em valor até novembro, ante igual período de 2025. A Folha de S.Paulo repercutiu os dados em 23 de dezembro.",
+      "analysis": "A retração pressiona fabricantes e trabalhadores dos polos calçadistas. A entidade cobra uma avaliação governamental dos efeitos da isenção tributária sobre pequenas remessas. Mudanças tributárias também podem afetar os preços pagos pelos consumidores.",
+      "counterpoint": "A simultaneidade entre aumento das importações e perda de empregos não demonstra causalidade por si só. A avaliação governamental ainda estava pendente, segundo a associação, que representa os interesses dos fabricantes.",
+      "sources": [
+        {
+          "name": "Abicalçados — 21/12/2026",
+          "url": "https://www.abicalcados.com.br/index.php/conteudo/noticias/pequenas-remessas-de-calcados-crescem-71-e-avaliacao-de-impacto-da-isencao-segue-pendente"
+        },
+        {
+          "name": "Folha de S.Paulo via Repórter PB — 23/12/2026",
+          "url": "https://www.reporterpb.com.br/noticia-extra/2026/12/23/setor-calcadista-elimina-16-8-mil-empregos-em-um-ano-diante-do-avanco-de-importados-no-brasil/152881.html"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN FOOTWEAR INDUSTRY LOSES 16,800 JOBS IN 12 MONTHS",
+        "subtitle": "Industry figures show declining output and rising imports through international platforms.",
+        "facts": "On December 21, 2026, the Brazilian footwear industry and trade association (Abicalçados) released an assessment of the sector in Brazil. It reported 16,800 direct job losses in the 12 months through October and a 6.1% decline in output between January and October. Small international footwear shipments rose 71% in value through November compared with the same period in 2025. Folha de S.Paulo reported the figures on December 23.",
+        "analysis": "The downturn puts pressure on manufacturers and workers in footwear production hubs. The association calls for a government assessment of the tax exemption for small parcels. Tax changes could also affect consumer prices.",
+        "counterpoint": "Rising imports and job losses occurring together do not establish causation by themselves. The government assessment was still pending, according to the association, which represents manufacturers' interests."
+      },
+      "es": {
+        "title": "LA INDUSTRIA BRASILEÑA DEL CALZADO PIERDE 16.800 EMPLEOS EN 12 MESES",
+        "subtitle": "Los datos sectoriales muestran una caída de la producción y un aumento de las importaciones mediante plataformas internacionales.",
+        "facts": "El 21 de diciembre de 2026, la Asociación Brasileña de la Industria y el Comercio del Calzado (Abicalçados) divulgó un balance del sector en Brasil. La entidad registró la pérdida de 16.800 empleos directos en los 12 meses hasta octubre y una caída del 6,1% de la producción entre enero y octubre. Los pequeños envíos internacionales de calzado aumentaron un 71% en valor hasta noviembre frente al mismo período de 2025. Folha de S.Paulo difundió los datos el 23 de diciembre.",
+        "analysis": "La contracción presiona a fabricantes y trabajadores de los centros productores de calzado. La asociación pide una evaluación gubernamental de la exención tributaria para pequeños envíos. Los cambios tributarios también podrían afectar los precios al consumidor.",
+        "counterpoint": "La coincidencia entre el aumento de las importaciones y la pérdida de empleos no demuestra por sí sola una relación causal. La evaluación gubernamental seguía pendiente, según la asociación, que representa los intereses de los fabricantes."
+      }
+    },
     {
       "id": "senado-envia-ampliacao-vacina-hpv-camara-2026-12-18",
       "date": "2026-12-18",
