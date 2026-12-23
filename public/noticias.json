@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-23T00:04:34.588Z",
+  "updatedAt": "2026-12-23T04:00:02.376Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "tse-admite-acao-lula-alckmin-beneficios-eleitorais-2026-12-22",
+      "date": "2026-12-22",
+      "category": "POLÍTICA",
+      "title": "TSE ADMITE AÇÃO CONTRA LULA E ALCKMIN SOBRE BENEFÍCIOS ELEITORAIS",
+      "subtitle": "Corregedor delimita investigação sobre programas sociais e concede cinco dias para a defesa.",
+      "facts": "Em 22 de dezembro de 2026, o corregedor do Tribunal Superior Eleitoral (TSE), Ricardo Villas Bôas Cueva, recebeu uma ação de Flávio Bolsonaro contra Luiz Inácio Lula da Silva e Geraldo Alckmin por suposto abuso eleitoral no Brasil. A decisão abrange benefícios de gás, energia e dívidas de microempreendedores, além de sua divulgação eleitoral. Segundo o tribunal, a defesa tem cinco dias para responder; uma ação relacionada do Partido Novo, apresentada em 20 de outubro, questiona 35 medidas provisórias e decretos.",
+      "analysis": "O processo examina a fronteira entre políticas públicas e promoção eleitoral. A análise das provas interessa tanto aos beneficiários dos programas quanto aos candidatos e à fiscalização da igualdade de condições na disputa.",
+      "counterpoint": "A admissão da ação não comprova irregularidades nem determina cassação. A existência de benefícios sociais, isoladamente, não demonstra abuso; o julgamento depende das provas e do contraditório.",
+      "sources": [
+        {
+          "name": "Tribunal Superior Eleitoral — 22/12/2026",
+          "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Dezembro/corregedor-geral-admite-acao-contra-chapa-lula-alckmin-por-suposto-abuso-de-poder-politico-e-economico"
+        },
+        {
+          "name": "UOL — 22/12/2026",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/tse-aceita-acao-de-flavio-contra-lula-e-alckmin-e-apura-beneficios.ghtm"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN ELECTORAL COURT ACCEPTS CASE AGAINST LULA AND ALCKMIN OVER BENEFITS",
+        "subtitle": "The electoral judge defines the scope of the inquiry into social programs and gives the defense five days to respond.",
+        "facts": "On December 22, 2026, Ricardo Villas Bôas Cueva, the supervising judge of Brazil's Superior Electoral Court (TSE), accepted a case filed by Flávio Bolsonaro against Luiz Inácio Lula da Silva and Geraldo Alckmin over alleged electoral abuse. The decision covers gas and electricity benefits, microentrepreneur debt relief and their electoral promotion. According to the court, the defense has five days to respond; a related case filed by the Novo Party on October 20 challenges 35 provisional measures and decrees.",
+        "analysis": "The proceedings examine the boundary between public policy and electoral promotion. The evidence matters to program beneficiaries, candidates and oversight of fair electoral competition.",
+        "counterpoint": "Accepting the case does not establish wrongdoing or revoke electoral mandates. Social benefits alone do not establish abuse; the judgment depends on evidence and the right to respond."
+      },
+      "es": {
+        "title": "EL TSE ADMITE UNA ACCIÓN CONTRA LULA Y ALCKMIN POR BENEFICIOS ELECTORALES",
+        "subtitle": "El magistrado delimita la investigación sobre programas sociales y concede cinco días a la defensa.",
+        "facts": "El 22 de diciembre de 2026, Ricardo Villas Bôas Cueva, magistrado del Tribunal Superior Electoral (TSE) de Brasil, admitió una acción de Flávio Bolsonaro contra Luiz Inácio Lula da Silva y Geraldo Alckmin por presunto abuso electoral. La decisión abarca ayudas para gas y electricidad, alivio de deudas de microempresarios y su promoción electoral. Según el tribunal, la defensa dispone de cinco días para responder; una acción relacionada del Partido Novo, presentada el 20 de octubre, cuestiona 35 medidas provisionales y decretos.",
+        "analysis": "El proceso examina la frontera entre las políticas públicas y la promoción electoral. Las pruebas interesan a los beneficiarios, los candidatos y los responsables de fiscalizar la igualdad de condiciones electorales.",
+        "counterpoint": "La admisión de la acción no demuestra irregularidades ni implica la revocación de mandatos. Los beneficios sociales por sí solos no demuestran abuso; la sentencia depende de las pruebas y del derecho de defensa."
+      }
+    },
     {
       "id": "rio-reveillon-2027-operacao-transito-2026-12-22",
       "date": "2026-12-22",
