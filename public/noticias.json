@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-23T13:59:10.956Z",
+  "updatedAt": "2026-12-23T15:01:36.425Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "santander-lanca-oferta-permuta-2026-12-23",
+      "date": "2026-12-23",
+      "category": "ECONOMIA",
+      "title": "SANTANDER LANÇA OFERTA DE PERMUTA DE AÇÕES DA FILIAL BRASILEIRA",
+      "subtitle": "Oferta voluntária prevê troca de papéis por recibos da matriz espanhola, com leilão na B3 em janeiro.",
+      "facts": "O Banco Santander anunciou em São Paulo, em 23 de dezembro de 2026, o lançamento da oferta pública de aquisição (OPA) voluntária por permuta de ações e units do Santander Brasil. A Comissão de Valores Mobiliários (CVM) registrou a oferta em 21 de dezembro. Conforme o edital, cada unit poderá ser trocada por 0,4246 certificado de depósito de valores mobiliários (BDR) da matriz espanhola; cada ação ordinária, por 0,2124, e cada preferencial, por 0,2122. O leilão na B3 está previsto para 28 de janeiro de 2027, com habilitação até as 18h do dia útil anterior.",
+      "analysis": "A abertura formal da oferta é uma nova etapa da operação anunciada em julho e revista em novembro. Para os minoritários, a troca altera a exposição econômica: em vez de deter diretamente papéis da filial brasileira, os participantes passam a ter exposição ao grupo espanhol por recibos negociados no Brasil.",
+      "counterpoint": "A adesão é voluntária e a relação de troca pode sofrer ajustes. O valor de mercado dos recibos não é garantido. A oferta nos Estados Unidos depende dos procedimentos regulatórios locais, cuja conclusão ainda não estava confirmada no comunicado inicial.",
+      "sources": [
+        {
+          "name": "Santander — fato relevante arquivado na CVM, 23/12/2026",
+          "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1604221&numSequencia=1128927&numVersao=1"
+        },
+        {
+          "name": "Reuters — 23/12/2026",
+          "url": "https://economia.uol.com.br/noticias/reuters/2026/12/23/espanhol-santander-lanca-oferta-de-troca-de-acoes-e-units-do-santander-brasil-com-leilao-em-janeiro.htm"
+        }
+      ],
+      "en": {
+        "title": "SANTANDER LAUNCHES EXCHANGE OFFER FOR BRAZILIAN SUBSIDIARY SHARES",
+        "subtitle": "The voluntary offer exchanges securities for depositary receipts of the Spanish parent, with a B3 auction in January.",
+        "facts": "Banco Santander announced in São Paulo on December 23, 2026, the launch of a voluntary public exchange offer for Santander Brasil shares and units. Brazil's Securities and Exchange Commission (CVM) registered the offer on December 21. Under the offer terms, each unit may be exchanged for 0.4246 Brazilian Depositary Receipts (BDRs) of the Spanish parent, each common share for 0.2124 and each preferred share for 0.2122. The B3 auction is scheduled for January 28, 2027, with registration by 6 p.m. on the preceding business day.",
+        "analysis": "The formal opening is a new stage of the transaction announced in July and revised in November. For minority shareholders, the exchange changes their economic exposure from direct holdings in the Brazilian subsidiary to exposure to the Spanish group through receipts traded in Brazil.",
+        "counterpoint": "Participation is voluntary and exchange ratios may be adjusted. The market value of the receipts is not guaranteed. The US offer depends on local regulatory procedures, whose completion was not yet confirmed in the initial disclosure."
+      },
+      "es": {
+        "title": "SANTANDER LANZA UNA OFERTA DE CANJE DE ACCIONES DE SU FILIAL BRASILEÑA",
+        "subtitle": "La oferta voluntaria prevé el canje por certificados de la matriz española, con una subasta en B3 en enero.",
+        "facts": "Banco Santander anunció en São Paulo el 23 de diciembre de 2026 el lanzamiento de una oferta pública voluntaria de adquisición mediante canje de acciones y units de Santander Brasil. La Comisión de Valores Mobiliarios (CVM) de Brasil registró la oferta el 21 de diciembre. Según las condiciones, cada unit podrá canjearse por 0,4246 certificados de depósito brasileños (BDR) de la matriz española, cada acción ordinaria por 0,2124 y cada preferente por 0,2122. La subasta en B3 está prevista para el 28 de enero de 2027, con inscripción hasta las 18 horas del día hábil anterior.",
+        "analysis": "La apertura formal es una nueva etapa de la operación anunciada en julio y revisada en noviembre. Para los accionistas minoritarios, el canje modifica su exposición económica: en lugar de poseer directamente títulos de la filial brasileña, tendrán exposición al grupo español mediante certificados negociados en Brasil.",
+        "counterpoint": "La participación es voluntaria y las relaciones de canje pueden ajustarse. El valor de mercado de los certificados no está garantizado. La oferta estadounidense depende de procedimientos regulatorios locales cuya conclusión aún no se había confirmado en el comunicado inicial."
+      }
+    },
     {
       "id": "petrobras-prorroga-apuracao-precos-combustiveis-2026-12-22",
       "date": "2026-12-22",
