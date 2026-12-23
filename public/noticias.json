@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-23T19:02:04.000Z",
+  "updatedAt": "2026-12-23T20:04:35.866Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "psb-apoia-reeleicao-alcolumbre-senado-2026-12-23",
+      "date": "2026-12-23",
+      "category": "POLÍTICA",
+      "title": "PSB DECLARA APOIO À REELEIÇÃO DE ALCOLUMBRE NO SENADO",
+      "subtitle": "Quatro integrantes da futura bancada assinaram a manifestação de apoio à recondução do presidente da Casa.",
+      "facts": "O Partido Socialista Brasileiro (PSB) anunciou em 23 de dezembro de 2026 apoio à recondução de Davi Alcolumbre à presidência do Senado Federal, em Brasília, para o biênio 2027–2029. Segundo UOL e R7, quatro integrantes da bancada subscreveram a posição. A eleição está prevista para 1º de fevereiro de 2027 e exige 41 votos entre os 81 senadores. O partido justificou a decisão pela atuação institucional de Alcolumbre; Rogério Marinho e Tereza Cristina são nomes discutidos como alternativas.",
+      "analysis": "O apoio amplia a articulação partidária do atual presidente. O resultado interessa à população porque a presidência organiza a pauta legislativa e também comanda o Congresso Nacional, influenciando a tramitação de propostas.",
+      "counterpoint": "A manifestação partidária não garante votos individuais: a eleição é secreta e outras candidaturas ainda podem ganhar apoio.",
+      "sources": [
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/psb-se-junta-a-pt-e-mdb-no-apoio-a-reeleicao-de-alcolumbre.ghtm"
+        },
+        {
+          "name": "R7",
+          "url": "https://noticias.r7.com/brasilia/psb-declara-apoio-a-reeleicao-de-alcolumbre-a-presidencia-do-senado-23122026/"
+        }
+      ],
+      "en": {
+        "title": "PSB BACKS ALCOLUMBRE'S REELECTION AS BRAZILIAN SENATE PRESIDENT",
+        "subtitle": "Four members of the incoming party caucus signed a statement backing the incumbent Senate president.",
+        "facts": "Brazil's Socialist Party (PSB) announced on December 23, 2026, its support for Davi Alcolumbre to remain president of the Federal Senate in Brasília for 2027–2029. According to UOL and R7, four caucus members signed the statement. The election is scheduled for February 1, 2027, and requires 41 votes among 81 senators. The party cited Alcolumbre's institutional performance; Rogério Marinho and Tereza Cristina are being discussed as alternatives.",
+        "analysis": "The endorsement broadens the incumbent's party support. The outcome matters to the public because the Senate president organizes the legislative agenda and also chairs Congress, influencing the progress of bills.",
+        "counterpoint": "A party endorsement does not guarantee individual votes: the ballot is secret and other candidates may still gain support."
+      },
+      "es": {
+        "title": "EL PSB RESPALDA LA REELECCIÓN DE ALCOLUMBRE AL FRENTE DEL SENADO BRASILEÑO",
+        "subtitle": "Cuatro integrantes de la futura bancada firmaron una declaración de apoyo al actual presidente del Senado.",
+        "facts": "El Partido Socialista Brasileño (PSB) anunció el 23 de diciembre de 2026 su apoyo a la continuidad de Davi Alcolumbre al frente del Senado Federal, en Brasilia, durante 2027–2029. Según UOL y R7, cuatro integrantes de la bancada firmaron la declaración. La elección está prevista para el 1 de febrero de 2027 y requiere 41 votos entre 81 senadores. El partido destacó la actuación institucional de Alcolumbre; Rogério Marinho y Tereza Cristina figuran como posibles alternativas.",
+        "analysis": "El respaldo amplía el apoyo partidario del actual presidente. El resultado interesa a la ciudadanía porque la presidencia organiza la agenda legislativa y también dirige el Congreso Nacional, influyendo en la tramitación de proyectos.",
+        "counterpoint": "El respaldo partidario no garantiza votos individuales: la votación es secreta y otras candidaturas aún pueden ganar apoyo."
+      }
+    },
     {
       "id": "trabuco-confirma-equipe-fazenda-2027-2026-12-23",
       "date": "2026-12-23",
