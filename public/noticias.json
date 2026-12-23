@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-23T06:01:01.409Z",
+  "updatedAt": "2026-12-23T06:57:52.897Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "superlua-dezembro-2026-12-23",
+      "date": "2026-12-23",
+      "category": "CIÊNCIA",
+      "title": "SUPERLUA DE DEZEMBRO ATINGE FASE CHEIA NA NOITE DESTA QUARTA",
+      "subtitle": "Fenômeno poderá ser observado no Brasil entre 23 e 24 de dezembro, se o céu estiver limpo.",
+      "facts": "A Lua atingirá a fase cheia nesta quarta-feira, 23 de dezembro de 2026, às 22h28, no horário de Brasília, segundo o Observatório Nacional (ON). Nesse instante, estará a 356.740 quilômetros da Terra; a maior aproximação orbital ocorrerá às 5h29 do dia 24. A Prefeitura de Criciúma anunciou em 22 de dezembro uma sessão gratuita de observação das 20h às 21h desta quarta-feira, condicionada ao tempo.",
+      "analysis": "A proximidade entre a fase cheia e o perigeu oferece uma oportunidade de divulgação científica e observação a olho nu. Um horizonte desobstruído e pouca nebulosidade favorecem a experiência, sem necessidade de telescópio.",
+      "counterpoint": "Superlua é uma denominação popular, sem definição astronômica universal. O Observatório Nacional informa que o evento de dezembro atende aos três critérios de classificação discutidos pela instituição, mas a diferença visual pode ser discreta e nuvens podem impedir a observação.",
+      "sources": [
+        {
+          "name": "Observatório Nacional — 16/11/2026",
+          "url": "https://www.gov.br/observatorio/pt-br/assuntos/noticias/a-lua-cheia-de-24-de-novembro-e-uma-superlua-entenda-os-criterios-para-responder-a-essa-pergunta/"
+        },
+        {
+          "name": "Prefeitura de Criciúma — 22/12/2026",
+          "url": "https://www.criciuma.sc.gov.br/noticia/em-criciuma-parque-astronomico-tera-observacao-da-superlua-nesta-quarta-feira/20189"
+        }
+      ],
+      "en": {
+        "title": "DECEMBER SUPERMOON REACHES FULL PHASE ON WEDNESDAY NIGHT",
+        "subtitle": "The event may be visible in Brazil between December 23 and 24 if skies are clear.",
+        "facts": "The Moon will reach its full phase on Wednesday, December 23, 2026, at 10:28 p.m. Brasília time, according to Brazil's National Observatory (ON). It will then be 356,740 kilometers from Earth; its closest orbital approach will occur at 5:29 a.m. on December 24. On December 22, the city of Criciúma announced a free viewing session from 8 to 9 p.m. on Wednesday, weather permitting.",
+        "analysis": "The proximity of the full phase to perigee offers an opportunity for science outreach and naked-eye observation. An unobstructed horizon and limited cloud cover favor viewing without a telescope.",
+        "counterpoint": "Supermoon is a popular term without a universal astronomical definition. The National Observatory says the December event meets all three classification criteria it discusses, but the visual difference may be subtle and clouds may prevent observation."
+      },
+      "es": {
+        "title": "LA SUPERLUNA DE DICIEMBRE ALCANZA SU FASE LLENA EL MIÉRCOLES POR LA NOCHE",
+        "subtitle": "El fenómeno podrá observarse en Brasil entre el 23 y el 24 de diciembre si el cielo está despejado.",
+        "facts": "La Luna alcanzará su fase llena el miércoles 23 de diciembre de 2026 a las 22:28, hora de Brasilia, según el Observatorio Nacional de Brasil (ON). En ese momento estará a 356.740 kilómetros de la Tierra; su máxima aproximación orbital ocurrirá a las 5:29 del día 24. El Ayuntamiento de Criciúma anunció el 22 de diciembre una sesión gratuita de observación de 20 a 21 horas del miércoles, sujeta al tiempo.",
+        "analysis": "La proximidad de la fase llena al perigeo ofrece una oportunidad de divulgación científica y observación a simple vista. Un horizonte despejado y poca nubosidad favorecen la experiencia sin telescopio.",
+        "counterpoint": "Superluna es una denominación popular sin definición astronómica universal. El Observatorio Nacional indica que el fenómeno de diciembre cumple los tres criterios de clasificación que analiza, pero la diferencia visual puede ser discreta y las nubes pueden impedir la observación."
+      }
+    },
     {
       "id": "bc-neon-exposicao-chaves-pix-2026-12-22",
       "date": "2026-12-22",
