@@ -112,6 +112,42 @@
       "firstSeen": "2026-12-23T06:57:52.897Z"
     },
     {
+      "id": "brasil-supera-3-milhoes-veiculos-emplacados-2026-12-22",
+      "date": "2026-12-22",
+      "category": "ECONOMIA",
+      "title": "BRASIL SUPERA 3 MILHÕES DE VEÍCULOS EMPLACADOS PELA PRIMEIRA VEZ DESDE 2014",
+      "subtitle": "Vendas avançam mais rapidamente que a produção nacional, segundo dados da Anfavea.",
+      "facts": "O Brasil ultrapassou em 22 de dezembro de 2026 a marca de três milhões de autoveículos novos emplacados no ano, segundo dados divulgados no dia seguinte pela Associação Nacional dos Fabricantes de Veículos Automotores (Anfavea). O levantamento inclui automóveis, comerciais leves, caminhões e ônibus, mas não motocicletas. Entre janeiro e novembro, os emplacamentos cresceram 15,9% ante 2025, enquanto a produção avançou 7,7%.",
+      "analysis": "A expansão do mercado amplia oportunidades para concessionárias e serviços automotivos, mas o ritmo menor da produção local indica que o crescimento das vendas não se converte automaticamente em demanda equivalente para fornecedores brasileiros. A entidade chama atenção para a participação de importados e da montagem de componentes estrangeiros.",
+      "counterpoint": "Os números de produção e vendas até novembro não representam o fechamento anual. A montagem local de componentes importados também gera atividade econômica, e os dados agregados não permitem determinar o conteúdo nacional de cada veículo nem o efeito líquido sobre o emprego.",
+      "sources": [
+        {
+          "name": "SBT News — 23/12/2026",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/brasil-supera-3-milhoes-de-veiculos-emplacados-pela-1-vez-desde-2014"
+        },
+        {
+          "name": "Estadão Conteúdo — 23/12/2026",
+          "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/23/anfavea-brasil-supera-marca-de-3-milhoes-de-veiculos-vendidos-em-2026-maior-numero-em-12-anos.amp.htm"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL SURPASSES THREE MILLION VEHICLE REGISTRATIONS FOR FIRST TIME SINCE 2014",
+        "subtitle": "Sales are growing faster than domestic production, according to Anfavea data.",
+        "facts": "Brazil surpassed three million new motor vehicle registrations for the year on December 22, 2026, according to data released the following day by the National Association of Motor Vehicle Manufacturers (Anfavea). The figures cover passenger cars, light commercial vehicles, trucks and buses, but not motorcycles. From January through November, registrations rose 15.9% from 2025, while production increased 7.7%.",
+        "analysis": "Market expansion creates opportunities for dealerships and automotive services, but slower domestic production growth indicates that higher sales do not automatically translate into equivalent demand for Brazilian suppliers. The association highlights the role of imports and assembly using foreign components.",
+        "counterpoint": "Production and sales figures through November do not represent final annual results. Local assembly of imported components also generates economic activity, and aggregate figures cannot establish each vehicle's domestic content or the net employment effect.",
+        "slug": "brazil-surpasses-three-million-vehicle-registrations-for-first-time-since-2014-2026-12-22"
+      },
+      "es": {
+        "title": "BRASIL SUPERA LOS TRES MILLONES DE VEHÍCULOS MATRICULADOS POR PRIMERA VEZ DESDE 2014",
+        "subtitle": "Las ventas crecen más rápido que la producción nacional, según datos de Anfavea.",
+        "facts": "Brasil superó el 22 de diciembre de 2026 los tres millones de vehículos automotores nuevos matriculados en el año, según datos divulgados al día siguiente por la Asociación Nacional de Fabricantes de Vehículos Automotores (Anfavea). El registro incluye automóviles, comerciales ligeros, camiones y autobuses, pero no motocicletas. Entre enero y noviembre, las matriculaciones crecieron un 15,9% frente a 2025, mientras que la producción aumentó un 7,7%.",
+        "analysis": "La expansión del mercado amplía las oportunidades para concesionarios y servicios automotrices, pero el menor crecimiento de la producción local indica que el aumento de las ventas no se traduce automáticamente en una demanda equivalente para proveedores brasileños. La asociación destaca el papel de las importaciones y del montaje con componentes extranjeros.",
+        "counterpoint": "Las cifras de producción y ventas hasta noviembre no representan el cierre anual. El montaje local de componentes importados también genera actividad económica, y los datos agregados no permiten determinar el contenido nacional de cada vehículo ni el efecto neto sobre el empleo.",
+        "slug": "brasil-supera-los-tres-millones-de-vehiculos-matriculados-por-primera-vez-desde-2026-12-22"
+      }
+    },
+    {
       "id": "petrobras-prorroga-apuracao-precos-combustiveis-2026-12-22",
       "date": "2026-12-22",
       "category": "ECONOMIA",
