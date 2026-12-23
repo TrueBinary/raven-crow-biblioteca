@@ -75,6 +75,42 @@
       "firstSeen": "2026-12-23T06:57:52.897Z"
     },
     {
+      "id": "petrobras-prorroga-apuracao-precos-combustiveis-2026-12-22",
+      "date": "2026-12-22",
+      "category": "ECONOMIA",
+      "title": "PETROBRAS PRORROGA AVALIAÇÃO DA POLÍTICA DE COMBUSTÍVEIS ATÉ JUNHO DE 2027",
+      "subtitle": "Companhia amplia em até seis meses o prazo de avaliação da estratégia comercial de gasolina e diesel.",
+      "facts": "A Petróleo Brasileiro S.A. (Petrobras) anunciou no Rio de Janeiro, em 22 de dezembro de 2026, a extensão excepcional da avaliação de sua estratégia comercial de gasolina e diesel. Segundo o comunicado ao mercado, o prazo poderá ser ampliado em seis meses, até 30 de junho de 2027, com acompanhamento mensal e possibilidade de encerramento antecipado por combustível. A companhia atribuiu a decisão à volatilidade internacional e aos riscos geopolíticos, mantendo os fundamentos da política adotada em maio de 2023.",
+      "analysis": "A extensão permite avaliar os resultados comerciais em um intervalo maior, reduzindo a pressão para compensar diferenças acumuladas até dezembro. Para transportadores, consumidores e acionistas, importa acompanhar os preços efetivamente praticados e os efeitos sobre custos e margens.",
+      "counterpoint": "A mudança no calendário de avaliação não representa congelamento de preços nem garante redução nas bombas. O comunicado não estabelece valores futuros de reajuste; câmbio, petróleo, tributos e margens de distribuição continuam relevantes.",
+      "sources": [
+        {
+          "name": "Agência Petrobras — 22/12/2026",
+          "url": "https://agencia.petrobras.com.br/w/negocio/petrobras-aprova-extens%C3%A3o-tempor%C3%A1ria-do-per%C3%ADodo-de-apura%C3%A7%C3%A3o-da-estrat%C3%A9gia-comercial-para-diesel-e-gasolina"
+        },
+        {
+          "name": "Reuters — 22/12/2026",
+          "url": "https://br.investing.com/news/stock-market-news/petrobras-amplia-prazo-para-cumprir-politica-de-precos-de-combustiveis-2160219"
+        }
+      ],
+      "en": {
+        "title": "PETROBRAS EXTENDS FUEL PRICING STRATEGY REVIEW UNTIL JUNE 2027",
+        "subtitle": "The company extends the assessment period for its gasoline and diesel strategy by up to six months.",
+        "facts": "Petróleo Brasileiro S.A. (Petrobras) announced in Rio de Janeiro on December 22, 2026, an exceptional extension of its gasoline and diesel commercial strategy assessment. According to its market disclosure, the period may be extended by six months, until June 30, 2027, with monthly reviews and possible early termination for each fuel. The company cited international volatility and geopolitical risks while retaining the principles of its policy adopted in May 2023.",
+        "analysis": "The extension allows commercial results to be assessed over a longer interval, reducing pressure to offset accumulated differences by December. Transport operators, consumers and shareholders should monitor actual prices and their effects on costs and margins.",
+        "counterpoint": "Changing the assessment calendar does not freeze prices or guarantee cheaper fuel at the pump. The disclosure sets no future price adjustments; exchange rates, oil prices, taxes and distribution margins remain relevant.",
+        "slug": "petrobras-extends-fuel-pricing-strategy-review-until-june-2027-2026-12-22"
+      },
+      "es": {
+        "title": "PETROBRAS AMPLÍA HASTA JUNIO DE 2027 LA EVALUACIÓN DE SU POLÍTICA DE COMBUSTIBLES",
+        "subtitle": "La compañía amplía hasta seis meses el plazo de evaluación de su estrategia comercial de gasolina y diésel.",
+        "facts": "Petróleo Brasileiro S.A. (Petrobras) anunció en Río de Janeiro el 22 de diciembre de 2026 una ampliación excepcional de la evaluación de su estrategia comercial de gasolina y diésel. Según su comunicado al mercado, el plazo podrá ampliarse seis meses, hasta el 30 de junio de 2027, con revisiones mensuales y posible finalización anticipada para cada combustible. La compañía citó la volatilidad internacional y los riesgos geopolíticos, manteniendo los fundamentos de la política adoptada en mayo de 2023.",
+        "analysis": "La ampliación permite evaluar los resultados comerciales durante un intervalo mayor y reduce la presión para compensar las diferencias acumuladas hasta diciembre. Para transportistas, consumidores y accionistas, importa seguir los precios efectivos y sus efectos sobre costes y márgenes.",
+        "counterpoint": "El cambio del calendario de evaluación no supone una congelación de precios ni garantiza combustibles más baratos. El comunicado no fija ajustes futuros; el tipo de cambio, el petróleo, los impuestos y los márgenes de distribución siguen siendo relevantes.",
+        "slug": "petrobras-amplia-hasta-junio-de-2027-la-evaluacion-de-su-politica-de-2026-12-22"
+      }
+    },
+    {
       "id": "brasil-eua-acordo-embaixadores-2026-12-22",
       "date": "2026-12-22",
       "category": "MUNDO",
