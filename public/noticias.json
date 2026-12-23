@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-23T05:01:18.000Z",
+  "updatedAt": "2026-12-23T06:01:01.409Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "bc-neon-exposicao-chaves-pix-2026-12-22",
+      "date": "2026-12-22",
+      "category": "ECONOMIA",
+      "title": "BANCO CENTRAL COMUNICA EXPOSIÇÃO DE DADOS DE 471 MIL CHAVES PIX DA NEON",
+      "subtitle": "Incidente envolveu informações cadastrais entre agosto e novembro; senhas e saldos não foram expostos, segundo o BC.",
+      "facts": "O Banco Central do Brasil (BC) comunicou em 22 de dezembro de 2026 um incidente de segurança envolvendo a Neon Pagamentos. Segundo a Agência Brasil, 471.843 chaves Pix tiveram dados cadastrais potencialmente expostos entre 1º de agosto e 27 de novembro, no sétimo incidente do sistema em 2026. A autoridade informou que senhas, saldos e movimentações não foram expostos.",
+      "analysis": "A exposição de informações cadastrais aumenta a necessidade de atenção a contatos fraudulentos. Os clientes afetados devem consultar exclusivamente o aplicativo ou o internet banking da instituição para receber avisos. A investigação regulatória poderá esclarecer a extensão do incidente e as medidas corretivas necessárias.",
+      "counterpoint": "O número de chaves não equivale necessariamente ao número de pessoas afetadas. A exposição potencial não comprova a captura de todos os registros; a Neon afirma não ter identificado vazamento e informa que está adotando medidas corretivas.",
+      "sources": [
+        {
+          "name": "Agência Brasil — 22/12/2026",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix"
+        },
+        {
+          "name": "Metrópoles — 22/12/2026",
+          "url": "https://www.metropoles.com/brasil/bc-comunica-vazamento-de-dados-de-471-mil-chaves-pix-da-neon"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN CENTRAL BANK REPORTS DATA EXPOSURE INVOLVING 471,000 NEON PIX KEYS",
+        "subtitle": "The incident involved registration data between August and November; passwords and balances were not exposed, the central bank says.",
+        "facts": "Brazil's Central Bank (BC) reported a security incident involving Neon Pagamentos on December 22, 2026. According to Agência Brasil, registration data linked to 471,843 Pix keys was potentially exposed between August 1 and November 27, in the payment system's seventh incident of 2026. The authority said passwords, balances and transactions were not exposed.",
+        "analysis": "Exposure of registration information increases the need for vigilance against fraudulent contacts. Affected customers should check only the institution's app or online banking for notifications. The regulatory investigation may clarify the scope of the incident and the corrective measures required.",
+        "counterpoint": "The number of keys does not necessarily equal the number of people affected. Potential exposure does not establish that every record was captured; Neon says it has not identified a leak and is taking corrective measures."
+      },
+      "es": {
+        "title": "BANCO CENTRAL DE BRASIL COMUNICA EXPOSICIÓN DE DATOS DE 471 MIL CLAVES PIX DE NEON",
+        "subtitle": "El incidente afectó datos de registro entre agosto y noviembre; no se expusieron contraseñas ni saldos, según el banco central.",
+        "facts": "El Banco Central de Brasil (BC) comunicó el 22 de diciembre de 2026 un incidente de seguridad relacionado con Neon Pagamentos. Según Agência Brasil, los datos de registro vinculados a 471.843 claves Pix quedaron potencialmente expuestos entre el 1 de agosto y el 27 de noviembre, en el séptimo incidente del sistema en 2026. La autoridad informó que no se expusieron contraseñas, saldos ni movimientos.",
+        "analysis": "La exposición de datos de registro exige mayor atención ante contactos fraudulentos. Los clientes afectados deben consultar exclusivamente la aplicación o la banca en línea de la institución para recibir avisos. La investigación regulatoria podrá aclarar el alcance del incidente y las medidas correctivas necesarias.",
+        "counterpoint": "El número de claves no equivale necesariamente al número de personas afectadas. La exposición potencial no demuestra la captura de todos los registros; Neon afirma no haber identificado una filtración y señala que está adoptando medidas correctivas."
+      }
+    },
     {
       "id": "bh-reduz-tarifa-onibus-alimentadores-2026-12-22",
       "date": "2026-12-22",
