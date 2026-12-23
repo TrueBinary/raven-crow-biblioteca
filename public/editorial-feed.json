@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "lula-indulto-natal-decreto-13218-2026-12-23",
+      "date": "2026-12-23",
+      "category": "JUSTIÇA",
+      "title": "LULA PUBLICA INDULTO DE NATAL E EXCLUI CRIMES CONTRA A DEMOCRACIA",
+      "subtitle": "Decreto estabelece critérios para perdão e redução de penas e incorpora restrições relacionadas à Lei Antifacção.",
+      "facts": "O presidente Luiz Inácio Lula da Silva publicou em Brasília, em 23 de dezembro de 2026, o Decreto 13.218, que disciplina o indulto natalino e a comutação de penas. A norma exclui condenações por crimes contra o Estado Democrático de Direito e incorpora restrições relacionadas à Lei Antifacção. Segundo o artigo 9º, uma das hipóteses contempla penas de até oito anos por delitos sem violência ou grave ameaça, com cumprimento de um quinto da pena para não reincidentes ou um terço para reincidentes até 25 de dezembro.",
+      "analysis": "A medida estabelece parâmetros para a revisão de penas pela Justiça e pode beneficiar pessoas que atendam aos critérios legais, inclusive grupos vulneráveis. As exclusões delimitam o alcance da clemência presidencial e mantêm fora do benefício os condenados por crimes contra a ordem democrática.",
+      "counterpoint": "O decreto não determina soltura automática nem equivale à absolvição. A Justiça deve verificar os requisitos de cada caso, e o número de beneficiários efetivos ainda depende dessas decisões.",
+      "sources": [
+        {
+          "name": "Planalto — Decreto 13.218",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13218.htm"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia"
+        }
+      ],
+      "en": {
+        "title": "LULA ISSUES CHRISTMAS PARDON EXCLUDING CRIMES AGAINST DEMOCRACY",
+        "subtitle": "The decree sets criteria for pardons and sentence reductions and incorporates restrictions linked to anti-gang legislation.",
+        "facts": "President Luiz Inácio Lula da Silva issued Decree 13,218 in Brasília on December 23, 2026, regulating Christmas pardons and sentence commutations. It excludes convictions for crimes against the democratic constitutional order and incorporates restrictions linked to anti-gang legislation. Under Article 9, one eligibility category covers sentences of up to eight years for offenses without violence or serious threats, provided first-time offenders have served one fifth or repeat offenders one third by December 25.",
+        "analysis": "The measure sets parameters for judicial sentence reviews and may benefit eligible individuals, including vulnerable groups. The exclusions limit presidential clemency and keep those convicted of crimes against the democratic order outside its scope.",
+        "counterpoint": "The decree does not order automatic release or amount to acquittal. Courts must assess individual eligibility, and the actual number of beneficiaries depends on those decisions.",
+        "slug": "lula-issues-christmas-pardon-excluding-crimes-against-democracy-2026-12-23"
+      },
+      "es": {
+        "title": "LULA PUBLICA EL INDULTO NAVIDEÑO Y EXCLUYE LOS DELITOS CONTRA LA DEMOCRACIA",
+        "subtitle": "El decreto fija criterios de indulto y reducción de penas e incorpora restricciones vinculadas a la legislación contra bandas criminales.",
+        "facts": "El presidente Luiz Inácio Lula da Silva publicó en Brasilia, el 23 de diciembre de 2026, el Decreto 13.218, que regula el indulto navideño y la conmutación de penas. La norma excluye condenas por delitos contra el orden democrático constitucional e incorpora restricciones vinculadas a la legislación contra bandas criminales. Según el artículo 9, uno de los supuestos contempla penas de hasta ocho años por delitos sin violencia ni amenazas graves, con el cumplimiento de una quinta parte de la pena para no reincidentes o un tercio para reincidentes hasta el 25 de diciembre.",
+        "analysis": "La medida establece parámetros para la revisión judicial de penas y puede beneficiar a quienes cumplan los requisitos legales, incluidos grupos vulnerables. Las exclusiones limitan la clemencia presidencial y dejan fuera a los condenados por delitos contra el orden democrático.",
+        "counterpoint": "El decreto no ordena la liberación automática ni equivale a una absolución. La Justicia debe verificar los requisitos individuales y el número efectivo de beneficiarios depende de esas decisiones.",
+        "slug": "lula-publica-el-indulto-navideno-y-excluye-los-delitos-contra-la-democracia-2026-12-23"
+      },
+      "firstSeen": "2026-12-23T22:02:28.000Z"
+    },
+    {
       "id": "stf-recalcula-penas-60-condenados-dosimetria-2026-12-23",
       "date": "2026-12-23",
       "category": "JUSTIÇA",
