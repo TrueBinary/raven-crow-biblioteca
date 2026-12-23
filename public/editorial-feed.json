@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "bh-reduz-tarifa-onibus-alimentadores-2026-12-22",
+      "date": "2026-12-22",
+      "category": "CIDADES",
+      "title": "BELO HORIZONTE REDUZ À METADE TARIFA DE ÔNIBUS ALIMENTADORES",
+      "subtitle": "Passagens das linhas alimentadoras cairão de R$ 6 para R$ 3 em janeiro; tarifa predominante permanece em R$ 6,25.",
+      "facts": "A Prefeitura de Belo Horizonte, em Minas Gerais, anunciou em 22 de dezembro de 2026 uma redução nas tarifas das linhas de ônibus alimentadoras a partir de 2 de janeiro de 2027. Segundo a administração municipal, essas passagens cairão de R$ 6 para R$ 3, redução de 50%, enquanto a tarifa predominante permanecerá em R$ 6,25.",
+      "analysis": "A medida pode reduzir o custo dos deslocamentos locais para usuários das linhas alimentadoras. A manutenção da tarifa predominante evita um reajuste imediato para outros passageiros, mas o equilíbrio financeiro do sistema dependerá da demanda, dos custos operacionais e das receitas disponíveis.",
+      "counterpoint": "O desconto não abrange todas as linhas. A redução anunciada ainda não entrou em vigor, e seus efeitos sobre a quantidade de passageiros e as contas municipais precisarão ser avaliados após a implementação.",
+      "sources": [
+        {
+          "name": "Prefeitura de Belo Horizonte — 22/12/2026",
+          "url": "https://prefeitura.pbh.gov.br/noticias/prefeitura-anuncia-reducao-e-congelamento-da-tarifa-do-transporte-coletivo-em-bh-partir-de"
+        }
+      ],
+      "en": {
+        "title": "BELO HORIZONTE HALVES FEEDER BUS FARES",
+        "subtitle": "Feeder bus fares will fall from R$6 to R$3 in January; the main fare remains R$6.25.",
+        "facts": "The city government of Belo Horizonte, in Minas Gerais, Brazil, announced on December 22, 2026, a reduction in feeder bus fares effective January 2, 2027. According to the municipality, these fares will fall from R$6 to R$3, a 50% reduction, while the main fare will remain R$6.25.",
+        "analysis": "The measure could reduce local travel costs for feeder bus passengers. Keeping the main fare unchanged avoids an immediate increase for other passengers, but the system's financial balance will depend on demand, operating costs and available revenue.",
+        "counterpoint": "The discount does not cover every route. The announced reduction has not yet taken effect, and its impact on ridership and municipal finances will need to be assessed after implementation.",
+        "slug": "belo-horizonte-halves-feeder-bus-fares-2026-12-22"
+      },
+      "es": {
+        "title": "BELO HORIZONTE REDUCE A LA MITAD LA TARIFA DE AUTOBUSES ALIMENTADORES",
+        "subtitle": "Los billetes de las líneas alimentadoras bajarán de R$ 6 a R$ 3 en enero; la tarifa principal seguirá en R$ 6,25.",
+        "facts": "La alcaldía de Belo Horizonte, en Minas Gerais, Brasil, anunció el 22 de diciembre de 2026 una reducción de las tarifas de las líneas de autobuses alimentadoras a partir del 2 de enero de 2027. Según el municipio, estos billetes bajarán de R$ 6 a R$ 3, una reducción del 50%, mientras que la tarifa principal seguirá en R$ 6,25.",
+        "analysis": "La medida podría reducir el coste de los desplazamientos locales de los usuarios de las líneas alimentadoras. Mantener la tarifa principal evita un aumento inmediato para otros pasajeros, pero el equilibrio financiero del sistema dependerá de la demanda, los costes operativos y los ingresos disponibles.",
+        "counterpoint": "El descuento no abarca todas las líneas. La reducción anunciada aún no ha entrado en vigor y sus efectos sobre la cantidad de pasajeros y las cuentas municipales deberán evaluarse tras su aplicación.",
+        "slug": "belo-horizonte-reduce-a-la-mitad-la-tarifa-de-autobuses-alimentadores-2026-12-22"
+      }
+    },
+    {
       "id": "tse-admite-acao-lula-alckmin-beneficios-eleitorais-2026-12-22",
       "date": "2026-12-22",
       "category": "POLÍTICA",
