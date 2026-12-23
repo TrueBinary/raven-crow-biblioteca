@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "ipca-15-dezembro-2026-inflacao-508-2026-12-23",
+      "date": "2026-12-23",
+      "category": "ECONOMIA",
+      "title": "PRÉVIA DA INFLAÇÃO SOBE 0,67% EM DEZEMBRO E FECHA 2026 EM 5,08%",
+      "subtitle": "Alimentos, transportes e habitação pressionam o IPCA-15 divulgado nesta quarta-feira.",
+      "facts": "O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou em 23 de dezembro de 2026 o Índice Nacional de Preços ao Consumidor Amplo-15 (IPCA-15) do Brasil. O indicador avançou 0,67% no mês e acumulou 5,08% no ano, segundo os dados reproduzidos pela Reuters e pela Folha de S.Paulo. Alimentos, passagens aéreas e energia elétrica contribuíram para a pressão sobre os preços.",
+      "analysis": "A alta reduz o poder de compra quando os rendimentos não acompanham os preços e dificulta o planejamento de despesas familiares. A persistência da inflação também é relevante para as decisões de política monetária e para o custo do crédito.",
+      "counterpoint": "O IPCA-15 tem período de coleta diferente do IPCA oficial, que serve de referência para a meta de inflação. O resultado não determina sozinho a próxima decisão sobre juros nem substitui o índice fechado de dezembro.",
+      "sources": [
+        {
+          "name": "Reuters — 23/12/2026",
+          "url": "https://br.investing.com/news/economic-indicators/ipca15-sobe-067-em-dezembro-diz-ibge-2160460"
+        },
+        {
+          "name": "Folha de S.Paulo — 23/12/2026",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/ipca-15-acelera-em-dezembro-e-fecha-2026-com-alta-de-508-a-maior-desde-2022.shtml"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S INFLATION PREVIEW RISES 0.67% IN DECEMBER AND ENDS 2026 AT 5.08%",
+        "subtitle": "Food, transport and housing drive the IPCA-15 index released on Wednesday.",
+        "facts": "Brazil's Institute of Geography and Statistics (IBGE) released the Broad National Consumer Price Index-15 (IPCA-15) on December 23, 2026. The indicator rose 0.67% during the month and 5.08% over the year, according to figures reported by Reuters and Folha de S.Paulo. Food, airfares and electricity contributed to price pressures.",
+        "analysis": "Rising prices reduce purchasing power when incomes fail to keep pace and complicate household budgeting. Persistent inflation also matters for monetary policy decisions and borrowing costs.",
+        "counterpoint": "The IPCA-15 uses a different collection period from the official IPCA, which is the benchmark for the inflation target. This result alone neither determines the next interest rate decision nor replaces the final December index.",
+        "slug": "brazil-s-inflation-preview-rises-0-67-in-december-and-ends-2026-at-5-08-2026-12-23"
+      },
+      "es": {
+        "title": "EL ADELANTO DE LA INFLACIÓN BRASILEÑA SUBE UN 0,67% EN DICIEMBRE Y CIERRA 2026 EN EL 5,08%",
+        "subtitle": "Alimentos, transporte y vivienda presionan el IPCA-15 divulgado este miércoles.",
+        "facts": "El Instituto Brasileño de Geografía y Estadística (IBGE) divulgó el 23 de diciembre de 2026 el Índice Nacional de Precios al Consumidor Amplio-15 (IPCA-15) de Brasil. El indicador aumentó un 0,67% en el mes y acumuló un 5,08% en el año, según los datos difundidos por Reuters y Folha de S.Paulo. Los alimentos, los pasajes aéreos y la electricidad contribuyeron a la presión sobre los precios.",
+        "analysis": "El aumento de precios reduce el poder adquisitivo cuando los ingresos no crecen al mismo ritmo y dificulta la planificación del presupuesto familiar. La persistencia de la inflación también influye en las decisiones de política monetaria y en el costo del crédito.",
+        "counterpoint": "El IPCA-15 utiliza un período de recopilación distinto del IPCA oficial, que sirve de referencia para la meta de inflación. Este resultado por sí solo no determina la próxima decisión sobre los tipos de interés ni sustituye el índice definitivo de diciembre.",
+        "slug": "el-adelanto-de-la-inflacion-brasilena-sube-un-0-67-en-diciembre-y-cierra-2026-2026-12-23"
+      },
+      "firstSeen": "2026-12-23T13:05:51.654Z"
+    },
+    {
       "id": "superlua-dezembro-2026-12-23",
       "date": "2026-12-23",
       "category": "CIÊNCIA",
