@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "rio-reveillon-2027-operacao-transito-2026-12-22",
+      "date": "2026-12-22",
+      "category": "CIDADES",
+      "title": "RIO ANUNCIA OPERAÇÃO DE TRÂNSITO PARA RÉVEILLON DE 2027",
+      "subtitle": "Prefeitura estima cinco milhões de participantes nas festas da cidade e prevê restrições de circulação na Zona Sul.",
+      "facts": "A Prefeitura do Rio de Janeiro anunciou em 22 de dezembro de 2026 o plano de trânsito para a virada de 2027. Segundo o município, são esperadas cinco milhões de pessoas nos diferentes locais de celebração, e a Companhia de Engenharia de Tráfego do Rio (CET-Rio) mobilizará 205 profissionais. As restrições de estacionamento começam em 30 de dezembro e os bloqueios viários em 31 de dezembro.",
+      "analysis": "Moradores, turistas e comerciantes devem planejar seus deslocamentos com antecedência e consultar as orientações oficiais de transporte. A concentração de visitantes exige coordenação entre serviços municipais e operadores de transporte.",
+      "counterpoint": "O público informado é uma estimativa para toda a cidade, não uma contagem exclusiva de Copacabana. O planejamento pode sofrer alterações conforme as condições operacionais.",
+      "sources": [
+        {
+          "name": "Prefeitura do Rio — 22/12/2026",
+          "url": "https://prefeitura.rio/cet-rio/rio-reveillon-2027-conheca-a-operacao-especial-de-transito/"
+        }
+      ],
+      "en": {
+        "title": "RIO ANNOUNCES TRAFFIC PLAN FOR 2027 NEW YEAR CELEBRATIONS",
+        "subtitle": "City officials expect five million attendees across celebration venues and plan traffic restrictions in the South Zone.",
+        "facts": "Rio de Janeiro City Hall announced its traffic plan for the 2027 New Year celebrations on December 22, 2026. The municipality expects five million people across celebration venues, and Rio's traffic engineering company (CET-Rio) will deploy 205 workers. Parking restrictions begin on December 30 and road closures on December 31.",
+        "analysis": "Residents, visitors and businesses should plan journeys in advance and consult official transport guidance. Large crowds require coordination between municipal services and transport operators.",
+        "counterpoint": "The attendance figure is a citywide estimate, not a count for Copacabana alone. Plans may change depending on operational conditions.",
+        "slug": "rio-announces-traffic-plan-for-2027-new-year-celebrations-2026-12-22"
+      },
+      "es": {
+        "title": "RÍO ANUNCIA UN PLAN DE TRÁFICO PARA EL AÑO NUEVO DE 2027",
+        "subtitle": "El ayuntamiento espera cinco millones de asistentes en las celebraciones de la ciudad y prevé restricciones en la Zona Sur.",
+        "facts": "El Ayuntamiento de Río de Janeiro anunció el 22 de diciembre de 2026 su plan de tráfico para la llegada de 2027. El municipio espera cinco millones de personas en los distintos lugares de celebración y la compañía de ingeniería de tráfico de Río (CET-Rio) movilizará a 205 trabajadores. Las restricciones de estacionamiento comienzan el 30 de diciembre y los cortes de tráfico el 31.",
+        "analysis": "Los residentes, turistas y comerciantes deben planificar sus desplazamientos con antelación y consultar las indicaciones oficiales de transporte. La concentración de visitantes exige coordinación entre los servicios municipales y los operadores de transporte.",
+        "counterpoint": "La cifra de asistentes es una estimación para toda la ciudad, no exclusivamente para Copacabana. El plan puede cambiar según las condiciones operativas.",
+        "slug": "rio-anuncia-un-plan-de-trafico-para-el-ano-nuevo-de-2027-2026-12-22"
+      }
+    },
+    {
       "id": "brasil-mpox-balanco-3379-casos-2026-12-22",
       "date": "2026-12-22",
       "category": "SAÚDE",
