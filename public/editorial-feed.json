@@ -112,6 +112,38 @@
       "firstSeen": "2026-12-23T06:57:52.897Z"
     },
     {
+      "id": "abono-salarial-2026-263-milhoes-pendentes-2026-12-22",
+      "date": "2026-12-22",
+      "category": "ECONOMIA",
+      "title": "R$ 263,3 MILHÕES DO ABONO SALARIAL DE 2026 AINDA AGUARDAM SAQUE",
+      "subtitle": "Levantamento do Ministério do Trabalho aponta 239.683 pagamentos pendentes e prazo regular até 30 de dezembro.",
+      "facts": "O Ministério do Trabalho e Emprego (MTE) informou em 22 de dezembro de 2026 que 239.683 pagamentos do abono salarial permaneciam sem saque no Brasil, somando cerca de R$ 263,3 milhões. O balanço de 21 de dezembro registrou cobertura de 99,11%, e o calendário regular termina em 30 de dezembro. Em São Paulo, 33.344 pagamentos estavam pendentes.",
+      "analysis": "A proximidade do prazo torna importante que trabalhadores consultem a Carteira de Trabalho Digital ou o portal Gov.br. A retirada dos valores pode reforçar o orçamento familiar no fim do ano. O benefício de 2026 varia de R$ 136 a R$ 1.621, conforme o período trabalhado.",
+      "counterpoint": "O fim do calendário não extingue automaticamente o direito: segundo o ministério, há prazo prescricional de cinco anos desde a primeira disponibilização, sujeito aos procedimentos de regularização. O número de pagamentos pendentes não explica por que os valores não foram retirados.",
+      "sources": [
+        {
+          "name": "Ministério do Trabalho e Emprego — 22/12/2026",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/mais-de-r-263-milhoes-do-abono-salarial-2026-ainda-estao-disponiveis-para-saque"
+        }
+      ],
+      "en": {
+        "title": "BRL 263.3 MILLION IN BRAZIL'S 2026 WAGE BONUSES REMAIN UNCLAIMED",
+        "subtitle": "The labor ministry reports 239,683 outstanding payments, with the regular withdrawal period ending December 30.",
+        "facts": "Brazil's Ministry of Labor and Employment (MTE) reported on December 22, 2026, that 239,683 wage bonus payments remained unclaimed nationwide, totaling approximately BRL 263.3 million. The December 21 tally showed 99.11% coverage, and the regular withdrawal period ends December 30. São Paulo had 33,344 outstanding payments.",
+        "analysis": "With the deadline approaching, workers should check the Digital Work Card or Gov.br portal. Collecting the funds may help household budgets at year-end. The 2026 benefit ranges from BRL 136 to BRL 1,621, depending on time worked.",
+        "counterpoint": "The end of the calendar does not automatically extinguish entitlement: according to the ministry, a five-year limitation period applies from the initial availability, subject to regularization procedures. The outstanding payment count does not explain why funds remain unclaimed.",
+        "slug": "brl-263-3-million-in-brazil-s-2026-wage-bonuses-remain-unclaimed-2026-12-22"
+      },
+      "es": {
+        "title": "263,3 MILLONES DE REALES DEL ABONO SALARIAL BRASILEÑO DE 2026 SIGUEN SIN COBRARSE",
+        "subtitle": "El Ministerio de Trabajo registra 239.683 pagos pendientes y un plazo ordinario hasta el 30 de diciembre.",
+        "facts": "El Ministerio de Trabajo y Empleo (MTE) de Brasil informó el 22 de diciembre de 2026 que 239.683 pagos del abono salarial seguían sin cobrarse en el país, por unos 263,3 millones de reales. El balance del 21 de diciembre registró una cobertura del 99,11%, y el plazo ordinario termina el 30 de diciembre. São Paulo tenía 33.344 pagos pendientes.",
+        "analysis": "Ante la proximidad del plazo, conviene que los trabajadores consulten la Carteira de Trabalho Digital o el portal Gov.br. Cobrar los fondos puede reforzar el presupuesto familiar a fin de año. El beneficio de 2026 oscila entre 136 y 1.621 reales, según el tiempo trabajado.",
+        "counterpoint": "El cierre del calendario no extingue automáticamente el derecho: según el ministerio, existe un plazo de prescripción de cinco años desde la primera disponibilidad, sujeto a procedimientos de regularización. La cifra de pagos pendientes no explica por qué no se cobraron.",
+        "slug": "263-3-millones-de-reales-del-abono-salarial-brasileno-de-2026-siguen-sin-2026-12-22"
+      }
+    },
+    {
       "id": "brasil-supera-3-milhoes-veiculos-emplacados-2026-12-22",
       "date": "2026-12-22",
       "category": "ECONOMIA",
