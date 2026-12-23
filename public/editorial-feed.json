@@ -1192,6 +1192,42 @@
       }
     },
     {
+      "id": "senado-envia-ampliacao-vacina-hpv-camara-2026-12-18",
+      "date": "2026-12-18",
+      "category": "SAÚDE",
+      "title": "PROJETO PARA AMPLIAR VACINAÇÃO CONTRA HPV ATÉ 25 ANOS CHEGA À CÂMARA",
+      "subtitle": "Texto aprovado no Senado prevê ampliar a faixa etária da vacinação gratuita no SUS.",
+      "facts": "O Senado Federal encaminhou à Câmara dos Deputados, em 18 de dezembro de 2026, o Projeto de Lei 4.829/2025, conforme o registro oficial de tramitação. Em 22 de dezembro, a Rádio Senado divulgou a medida, que amplia de 9 a 14 anos para 9 a 25 anos a faixa etária prevista para vacinação gratuita contra o papilomavírus humano (HPV) no Sistema Único de Saúde (SUS). A comissão responsável aprovou o texto em 9 de dezembro.",
+      "analysis": "A ampliação pode beneficiar jovens que não receberam a vacina na faixa etária de rotina. A execução dependerá da organização dos serviços de saúde, da disponibilidade de doses e dos recursos necessários.",
+      "counterpoint": "O projeto ainda depende da análise da Câmara e das etapas legislativas seguintes. A remessa não altera imediatamente as regras vigentes nem elimina as indicações específicas já existentes.",
+      "sources": [
+        {
+          "name": "Senado Federal — tramitação do PL 4829/2025",
+          "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/170682"
+        },
+        {
+          "name": "Rádio Senado — 22/12/2026",
+          "url": "https://www12.senado.leg.br/radio/1/noticia/2026/12/22/ampliacao-da-idade-maxima-para-vacinacao-gratuita-contra-hpv-vai-a-camara"
+        }
+      ],
+      "en": {
+        "title": "BILL TO EXTEND HPV VACCINATION TO AGE 25 REACHES BRAZIL'S LOWER HOUSE",
+        "subtitle": "The Senate-approved bill would expand the age range for free vaccination in Brazil's public health system.",
+        "facts": "Brazil's Federal Senate forwarded Bill 4829/2025 to the Chamber of Deputies on December 18, 2026, according to the official legislative record. On December 22, Senate Radio reported on the measure, which would expand eligibility for free human papillomavirus (HPV) vaccination in the Unified Health System (SUS) from ages 9–14 to ages 9–25. The responsible committee approved the bill on December 9.",
+        "analysis": "The expansion could benefit young people who missed vaccination during the routine age range. Implementation would depend on the organization of health services, vaccine availability and necessary resources.",
+        "counterpoint": "The bill still requires review by the Chamber and subsequent legislative steps. Its referral does not immediately change current rules or eliminate existing specific eligibility criteria.",
+        "slug": "bill-to-extend-hpv-vaccination-to-age-25-reaches-brazil-s-lower-house-2026-12-18"
+      },
+      "es": {
+        "title": "PROYECTO PARA AMPLIAR LA VACUNACIÓN CONTRA EL VPH HASTA LOS 25 AÑOS LLEGA A LA CÁMARA",
+        "subtitle": "El texto aprobado por el Senado ampliaría la edad de acceso a la vacunación gratuita en el sistema público brasileño.",
+        "facts": "El Senado Federal de Brasil remitió a la Cámara de Diputados el Proyecto de Ley 4829/2025 el 18 de diciembre de 2026, según el registro legislativo oficial. El 22 de diciembre, Radio Senado informó sobre la medida, que ampliaría de 9 a 14 años a 9 a 25 años la edad de acceso a la vacunación gratuita contra el virus del papiloma humano (VPH) en el Sistema Único de Salud (SUS). La comisión competente aprobó el texto el 9 de diciembre.",
+        "analysis": "La ampliación podría beneficiar a jóvenes que no recibieron la vacuna en la franja de edad habitual. Su aplicación dependerá de la organización de los servicios sanitarios, la disponibilidad de dosis y los recursos necesarios.",
+        "counterpoint": "El proyecto aún requiere el análisis de la Cámara y las etapas legislativas posteriores. Su remisión no modifica inmediatamente las reglas vigentes ni elimina las indicaciones específicas existentes.",
+        "slug": "proyecto-para-ampliar-la-vacunacion-contra-el-vph-hasta-los-25-anos-llega-a-la-2026-12-18"
+      }
+    },
+    {
       "id": "brasil-aprendizagem-recorde-747-mil-2026-12-18",
       "date": "2026-12-18",
       "category": "ECONOMIA",
