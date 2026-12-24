@@ -133,6 +133,42 @@
       "firstSeen": "2026-12-24T15:02:28.647Z"
     },
     {
+      "id": "quenia-declara-fim-surto-ebola-2026-12-23",
+      "date": "2026-12-23",
+      "category": "SAÚDE",
+      "title": "QUÊNIA DECLARA FIM DO SURTO DE EBOLA APÓS 42 DIAS SEM NOVOS CASOS",
+      "subtitle": "Autoridades registraram nove infecções e manterão vigilância reforçada por mais 90 dias.",
+      "facts": "Em 23 de dezembro de 2026, o Ministério da Saúde do Quênia declarou em Nairóbi o encerramento do surto de ebola causado pelo vírus Bundibugyo. Segundo o ministério, foram 42 dias sem novos casos confirmados, após nove infecções, duas mortes e sete recuperações. A Organização Mundial da Saúde (OMS) informou que 135 contatos foram identificados e monitorados.",
+      "analysis": "O encerramento representa um avanço para a segurança sanitária regional. A identificação de contatos e o isolamento contribuíram para limitar a transmissão, com implicações para viajantes e profissionais de saúde.",
+      "counterpoint": "O encerramento do surto nacional não elimina o risco de casos importados, pois a transmissão continua na República Democrática do Congo. O governo queniano prevê outros 90 dias de vigilância reforçada.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde do Quênia",
+          "url": "https://www.health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak"
+        },
+        {
+          "name": "OMS",
+          "url": "https://www.afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases?form=FUNKUKTZPCK"
+        }
+      ],
+      "en": {
+        "title": "KENYA DECLARES EBOLA OUTBREAK OVER AFTER 42 DAYS WITHOUT NEW CASES",
+        "subtitle": "Authorities recorded nine infections and will maintain enhanced surveillance for another 90 days.",
+        "facts": "On December 23, 2026, Kenya's Ministry of Health declared the Bundibugyo Ebola outbreak over in Nairobi. According to the ministry, 42 days passed without new confirmed cases, following nine infections, two deaths and seven recoveries. The World Health Organization (WHO) reported that 135 contacts were identified and monitored.",
+        "analysis": "The end of the outbreak is a step forward for regional health security. Contact tracing and isolation helped limit transmission, with implications for travellers and healthcare workers.",
+        "counterpoint": "Ending the national outbreak does not eliminate the risk of imported cases, as transmission continues in the Democratic Republic of the Congo. Kenya plans another 90 days of enhanced surveillance.",
+        "slug": "kenya-declares-ebola-outbreak-over-after-42-days-without-new-cases-2026-12-23"
+      },
+      "es": {
+        "title": "KENIA DECLARA EL FIN DEL BROTE DE ÉBOLA TRAS 42 DÍAS SIN NUEVOS CASOS",
+        "subtitle": "Las autoridades registraron nueve infecciones y mantendrán la vigilancia reforzada durante otros 90 días.",
+        "facts": "El 23 de diciembre de 2026, el Ministerio de Salud de Kenia declaró en Nairobi el fin del brote de ébola causado por el virus Bundibugyo. Según el ministerio, transcurrieron 42 días sin nuevos casos confirmados, tras nueve infecciones, dos muertes y siete recuperaciones. La Organización Mundial de la Salud (OMS) informó que se identificaron y vigilaron 135 contactos.",
+        "analysis": "El fin del brote supone un avance para la seguridad sanitaria regional. El rastreo de contactos y el aislamiento contribuyeron a limitar la transmisión, con implicaciones para viajeros y profesionales sanitarios.",
+        "counterpoint": "El fin del brote nacional no elimina el riesgo de casos importados, pues la transmisión continúa en la República Democrática del Congo. Kenia prevé otros 90 días de vigilancia reforzada.",
+        "slug": "kenia-declara-el-fin-del-brote-de-ebola-tras-42-dias-sin-nuevos-casos-2026-12-23"
+      }
+    },
+    {
       "id": "cnh-brasil-balanco-10-milhoes-2026-12-23",
       "date": "2026-12-23",
       "category": "BRASIL",
