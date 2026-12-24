@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "deepfield-balanco-trafico-pessoas-255-vitimas-2026-12-23",
+      "date": "2026-12-23",
+      "category": "SEGURANÇA",
+      "title": "OPERAÇÃO DEEPFIELD RESGATA 255 VÍTIMAS DE TRÁFICO DE PESSOAS",
+      "subtitle": "Balanço divulgado pela Polícia Federal registra 155 suspeitos presos em ação envolvendo 14 países.",
+      "facts": "A Polícia Federal (PF) divulgou em Brasília, em 23 de dezembro de 2026, o balanço da Operação Deepfield contra o tráfico de pessoas na América Latina. Segundo a corporação, a ação concluída em 15 de novembro resgatou 255 vítimas e levou à prisão de 155 suspeitos, com participação de 14 países. No Brasil, a investigação identificou vítimas de exploração laboral no Sudeste Asiático e resultou em uma prisão.",
+      "analysis": "A cooperação internacional é importante porque o recrutamento e a exploração podem ocorrer em países diferentes. Trabalhadores atraídos por ofertas fraudulentas de emprego precisam de canais de denúncia, proteção e assistência consular.",
+      "counterpoint": "As prisões não equivalem a condenações. O balanço divulgado não permite determinar a dimensão total do tráfico de pessoas na região nem os resultados judiciais de cada investigação.",
+      "sources": [
+        {
+          "name": "Polícia Federal",
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-participa-de-operacao-internacional-de-combate-ao-trafico-de-pessoas-que-resgatou-255-vitimas-na-america-latina"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://ansabrasil.com.br/brasil/noticias/ultimo_momento/2026/12/23/operacao-contra-trafico-humano-na-america-latina-prende-155-e-resgata-255_170893ee-be2d-48d5-9074-78211787f0e8.html"
+        }
+      ],
+      "en": {
+        "title": "OPERATION DEEPFIELD RESCUES 255 HUMAN TRAFFICKING VICTIMS",
+        "subtitle": "Brazil's Federal Police reports 155 arrests in an operation involving 14 countries.",
+        "facts": "Brazil's Federal Police released the results of Operation Deepfield against human trafficking in Latin America in Brasília on December 23, 2026. According to the agency, the operation concluded on November 15, rescued 255 victims and led to the arrest of 155 suspects, involving 14 countries. In Brazil, investigators identified victims of labor exploitation in Southeast Asia and made one arrest.",
+        "analysis": "International cooperation matters because recruitment and exploitation can occur in different countries. Workers deceived by fraudulent job offers need reporting channels, protection and consular assistance.",
+        "counterpoint": "Arrests do not constitute convictions. The published results do not establish the full scale of trafficking in the region or the judicial outcomes of individual investigations.",
+        "slug": "operation-deepfield-rescues-255-human-trafficking-victims-2026-12-23"
+      },
+      "es": {
+        "title": "LA OPERACIÓN DEEPFIELD RESCATA A 255 VÍCTIMAS DE TRATA DE PERSONAS",
+        "subtitle": "La Policía Federal brasileña informa de 155 detenciones en una operación con participación de 14 países.",
+        "facts": "La Policía Federal de Brasil publicó en Brasilia, el 23 de diciembre de 2026, el balance de la Operación Deepfield contra la trata de personas en América Latina. Según la institución, la operación concluida el 15 de noviembre rescató a 255 víctimas y permitió detener a 155 sospechosos, con participación de 14 países. En Brasil, la investigación identificó víctimas de explotación laboral en el Sudeste Asiático y permitió una detención.",
+        "analysis": "La cooperación internacional es importante porque la captación y la explotación pueden ocurrir en países distintos. Los trabajadores engañados mediante ofertas laborales fraudulentas necesitan canales de denuncia, protección y asistencia consular.",
+        "counterpoint": "Las detenciones no equivalen a condenas. El balance publicado no permite determinar la magnitud total de la trata en la región ni los resultados judiciales de cada investigación.",
+        "slug": "la-operacion-deepfield-rescata-a-255-victimas-de-trata-de-personas-2026-12-23"
+      }
+    },
+    {
       "id": "inmet-alerta-vermelho-onda-calor-natal-2026-12-23",
       "date": "2026-12-23",
       "category": "MEIO AMBIENTE",
