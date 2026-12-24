@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-24T02:04:00.000Z",
+  "updatedAt": "2026-12-24T04:00:21.387Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "parana-vbp-agropecuario-216-bilhoes-2026-12-22",
+      "date": "2026-12-22",
+      "category": "ECONOMIA",
+      "title": "PARANÁ PROJETA PRODUÇÃO AGROPECUÁRIA DE R$ 216,7 BILHÕES EM 2026",
+      "subtitle": "Estimativa estadual aponta alta nominal de 1,7%, com destaque para a pecuária e o setor florestal.",
+      "facts": "O Departamento de Economia Rural (Deral) do Paraná divulgou em 22 de dezembro de 2026 sua estimativa anual do Valor Bruto da Produção (VBP) agropecuária estadual. O órgão projeta R$ 216,7 bilhões, avanço nominal de 1,7% sobre 2025. A pecuária responde por R$ 114,7 bilhões projetados, a agricultura por R$ 91,7 bilhões e o setor florestal por R$ 10,3 bilhões.",
+      "analysis": "A evolução desigual entre atividades indica que a estabilidade do agregado pode esconder dificuldades de produtores específicos. Preços e volumes influenciam a receita bruta e as decisões de investimento das cadeias rurais.",
+      "counterpoint": "A estimativa não mede lucro nem crescimento real descontada a inflação. Os números ainda podem mudar, com consolidação prevista para o primeiro semestre de 2027.",
+      "sources": [
+        {
+          "name": "Secretaria da Agricultura e do Abastecimento do Paraná",
+          "url": "https://www.agricultura.pr.gov.br/Noticia/Valor-Bruto-de-Producao-do-Parana-deve-alcancar-R-2167-bilhoes-em-2026-com-alta-de-17"
+        },
+        {
+          "name": "Banda B",
+          "url": "https://www.bandab.com.br/noticias-parana/agropecuaria-do-parana-deve-movimentar-r-2167-bilhoes-em-2026/"
+        }
+      ],
+      "en": {
+        "title": "PARANÁ PROJECTS R$216.7 BILLION IN AGRICULTURAL OUTPUT VALUE IN 2026",
+        "subtitle": "The state forecast points to nominal growth of 1.7%, led by livestock and forestry.",
+        "facts": "Paraná's Department of Rural Economics (Deral) released its annual estimate of the state's gross agricultural production value on December 22, 2026. The department projects R$216.7 billion, a nominal increase of 1.7% over 2025. Livestock accounts for a projected R$114.7 billion, crops for R$91.7 billion and forestry for R$10.3 billion.",
+        "analysis": "Uneven performance across activities suggests that stability in the aggregate can conceal difficulties for individual producers. Prices and volumes influence gross revenue and investment decisions across rural supply chains.",
+        "counterpoint": "The estimate measures neither profit nor inflation-adjusted growth. Figures remain subject to revision, with final compilation expected in the first half of 2027."
+      },
+      "es": {
+        "title": "PARANÁ PROYECTA UN VALOR DE PRODUCCIÓN AGROPECUARIA DE R$ 216.700 MILLONES EN 2026",
+        "subtitle": "La previsión estatal apunta a un crecimiento nominal del 1,7%, con destaque de la ganadería y el sector forestal.",
+        "facts": "El Departamento de Economía Rural (Deral) de Paraná divulgó el 22 de diciembre de 2026 su estimación anual del valor bruto de la producción agropecuaria estatal. El organismo proyecta R$ 216.700 millones, un aumento nominal del 1,7% respecto de 2025. La ganadería representa R$ 114.700 millones proyectados, la agricultura R$ 91.700 millones y el sector forestal R$ 10.300 millones.",
+        "analysis": "La evolución desigual entre actividades indica que la estabilidad del agregado puede ocultar dificultades de productores específicos. Los precios y volúmenes influyen en los ingresos brutos y las decisiones de inversión de las cadenas rurales.",
+        "counterpoint": "La estimación no mide beneficios ni crecimiento real descontada la inflación. Las cifras aún pueden cambiar y su consolidación está prevista para el primer semestre de 2027."
+      }
+    },
     {
       "id": "deepfield-balanco-trafico-pessoas-255-vitimas-2026-12-23",
       "date": "2026-12-23",
