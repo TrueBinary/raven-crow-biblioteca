@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-24T20:56:45.085Z",
+  "updatedAt": "2026-12-24T21:59:22.818Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "cnh-brasil-balanco-10-milhoes-2026-12-23",
+      "date": "2026-12-23",
+      "category": "BRASIL",
+      "title": "BRASIL REGISTRA 10,1 MILHÕES DE PEDIDOS DE PRIMEIRA HABILITAÇÃO",
+      "subtitle": "Balanço do Ministério dos Transportes aponta queda de 61% no custo médio e recorde de novas carteiras desde 1998.",
+      "facts": "Em 23 de dezembro de 2026, o Ministério dos Transportes divulgou o balanço do primeiro ano do programa CNH do Brasil. Segundo a pasta, 10,1 milhões de pessoas iniciaram o processo de obtenção da Carteira Nacional de Habilitação (CNH), enquanto o custo médio nas categorias A e B passou de R$ 3.103 para R$ 1.202. A Exame informou, com base no balanço, que foram emitidas 3,06 milhões de primeiras habilitações em 2026.",
+      "analysis": "A redução dos custos e a digitalização de etapas podem ampliar o acesso ao trabalho e à mobilidade, especialmente para candidatos de menor renda. O aumento da demanda também exige capacidade de atendimento dos órgãos estaduais de trânsito.",
+      "counterpoint": "Processos iniciados não equivalem a carteiras emitidas. O balanço não demonstra, por si só, efeitos sobre a segurança viária, e a implementação das regras ainda depende da atuação dos órgãos estaduais.",
+      "sources": [
+        {
+          "name": "Agência Gov / Ministério dos Transportes",
+          "url": "https://agenciagov.ebc.com.br/noticias/202612/balanco-2023-2026-cnh-do-brasil-completa-um-ano-com-recorde-historico-de-habilitacoes-e-economia-de-r-8-2-bi-para-os-cidadaos"
+        },
+        {
+          "name": "Exame",
+          "url": "https://exame.com/brasil/brasil-tem-maior-numero-de-novas-cnh-desde-1998-em-2026/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL RECORDS 10.1 MILLION FIRST-TIME DRIVING LICENCE APPLICATIONS",
+        "subtitle": "Transport Ministry figures show a 61% fall in average costs and the highest number of new licences since 1998.",
+        "facts": "On December 23, 2026, Brazil's Ministry of Transport released its first-year review of the CNH do Brasil programme. According to the ministry, 10.1 million people began applying for a national driving licence (CNH), while average costs for categories A and B fell from R$3,103 to R$1,202. Exame reported, citing the review, that 3.06 million first-time licences were issued in 2026.",
+        "analysis": "Lower costs and digital procedures may improve access to employment and mobility, particularly for lower-income applicants. Rising demand also requires sufficient capacity at state traffic agencies.",
+        "counterpoint": "Applications started are not licences issued. The review alone does not establish effects on road safety, and implementation still depends on state agencies."
+      },
+      "es": {
+        "title": "BRASIL REGISTRA 10,1 MILLONES DE SOLICITUDES DE PRIMERA LICENCIA DE CONDUCIR",
+        "subtitle": "El balance del Ministerio de Transportes señala una caída del 61% en el coste medio y un récord de nuevas licencias desde 1998.",
+        "facts": "El 23 de diciembre de 2026, el Ministerio de Transportes de Brasil divulgó el balance del primer año del programa CNH do Brasil. Según el ministerio, 10,1 millones de personas iniciaron el trámite de la licencia nacional de conducir (CNH), mientras que el coste medio de las categorías A y B bajó de 3.103 a 1.202 reales. Exame informó, con base en el balance, que se emitieron 3,06 millones de primeras licencias en 2026.",
+        "analysis": "La reducción de costes y la digitalización de trámites pueden ampliar el acceso al empleo y a la movilidad, especialmente para los solicitantes de menores ingresos. El aumento de la demanda también exige capacidad de atención de los organismos estatales de tránsito.",
+        "counterpoint": "Los trámites iniciados no equivalen a licencias emitidas. El balance no demuestra por sí solo efectos sobre la seguridad vial y la aplicación de las normas aún depende de los organismos estatales."
+      }
+    },
     {
       "id": "brasil-missao-38-bombeiros-paraguai-2026-12-24",
       "date": "2026-12-24",
