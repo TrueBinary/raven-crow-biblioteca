@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-23T23:02:36.570Z",
+  "updatedAt": "2026-12-24T00:04:00.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "inmet-alerta-vermelho-onda-calor-natal-2026-12-23",
+      "date": "2026-12-23",
+      "category": "MEIO AMBIENTE",
+      "title": "INMET EMITE ALERTA DE GRANDE PERIGO PARA ONDA DE CALOR NO NATAL",
+      "subtitle": "Aviso meteorológico vale até 28 de dezembro e aponta risco à saúde.",
+      "facts": "O Instituto Nacional de Meteorologia (Inmet) publicou em 23 de dezembro de 2026 um alerta de grande perigo para onda de calor no Brasil. O aviso vigora das 12h25 do dia 23 às 18h do dia 28 e indica risco à saúde. O instituto aponta temperaturas 5 °C acima da média por mais de cinco dias; a TV Brasil informou que 17 estados estavam sob alerta de grande perigo.",
+      "analysis": "O calor persistente exige atenção especial de serviços de saúde, trabalhadores expostos ao sol e pessoas vulneráveis. A demanda por refrigeração também pode aumentar.",
+      "counterpoint": "O alerta é uma previsão de risco, não uma medição uniforme de temperatura em todos os municípios. As condições locais podem variar e os avisos podem ser atualizados.",
+      "sources": [
+        {
+          "name": "Inmet",
+          "url": "https://portal.inmet.gov.br/"
+        },
+        {
+          "name": "TV Brasil",
+          "url": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/12/reporter-brasil-tarde-de-23-de-dezembro-de-2026-confira-integra"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ISSUES HIGH-DANGER HEATWAVE ALERT FOR CHRISTMAS",
+        "subtitle": "The weather warning runs through December 28 and identifies health risks.",
+        "facts": "Brazil's National Institute of Meteorology (Inmet) issued a high-danger heatwave warning on December 23, 2026. The warning runs from 12:25 p.m. on December 23 to 6 p.m. on December 28 and identifies health risks. The institute indicates temperatures 5°C above average for more than five days; TV Brasil reported that 17 states were under high-danger alerts.",
+        "analysis": "Persistent heat requires particular attention from health services, outdoor workers and vulnerable people. Demand for cooling may also rise.",
+        "counterpoint": "The alert forecasts risk rather than measuring uniform temperatures across municipalities. Local conditions may vary and warnings may be updated."
+      },
+      "es": {
+        "title": "BRASIL EMITE ALERTA DE GRAN PELIGRO POR OLA DE CALOR EN NAVIDAD",
+        "subtitle": "El aviso meteorológico estará vigente hasta el 28 de diciembre y señala riesgos para la salud.",
+        "facts": "El Instituto Nacional de Meteorología de Brasil (Inmet) emitió el 23 de diciembre de 2026 una alerta de gran peligro por ola de calor. El aviso rige desde las 12:25 del día 23 hasta las 18:00 del día 28 y señala riesgos para la salud. El instituto indica temperaturas 5 °C por encima de la media durante más de cinco días; TV Brasil informó que 17 estados estaban bajo alerta de gran peligro.",
+        "analysis": "El calor persistente exige especial atención de los servicios sanitarios, los trabajadores expuestos al sol y las personas vulnerables. También puede aumentar la demanda de refrigeración.",
+        "counterpoint": "La alerta pronostica riesgos y no constituye una medición uniforme de temperaturas en todos los municipios. Las condiciones locales pueden variar y los avisos pueden actualizarse."
+      }
+    },
     {
       "id": "rio-sanciona-taxa-turismo-2026-12-23",
       "date": "2026-12-23",
