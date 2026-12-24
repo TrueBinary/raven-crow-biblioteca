@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "mapa-conclui-controle-newcastle-sc-2026-12-23",
+      "date": "2026-12-23",
+      "category": "ECONOMIA",
+      "title": "BRASIL CONCLUI CONTROLE DA DOENÇA DE NEWCASTLE EM SANTA CATARINA",
+      "subtitle": "Encerramento das ações sanitárias abre caminho para negociar a retirada de restrições comerciais.",
+      "facts": "Em 23 de dezembro, o Ministério da Agricultura e Pecuária (Mapa) anunciou o fim das ações de erradicação da doença de Newcastle em Santa Catarina. Segundo o órgão, cinco granjas comerciais de perus foram afetadas entre outubro e novembro de 2026. A vigilância realizou 3.811 inspeções clínicas sem identificar sinais compatíveis com a doença.",
+      "analysis": "O encerramento das ações oferece base técnica para negociar a reabertura de mercados externos, com impacto potencial sobre produtores e exportadores de aves.",
+      "counterpoint": "A conclusão das medidas sanitárias não garante a retirada imediata das restrições por outros países. A vigilância continuará.",
+      "sources": [
+        {
+          "name": "Ministério da Agricultura e Pecuária",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-conclui-acoes-de-controle-e-erradicacao-da-doenca-de-newcastle-em-santa-catarina"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL COMPLETES NEWCASTLE DISEASE CONTROL MEASURES IN SANTA CATARINA",
+        "subtitle": "Completion of sanitary measures paves the way for talks on lifting trade restrictions.",
+        "facts": "On December 23, Brazil's Ministry of Agriculture and Livestock announced the completion of Newcastle disease eradication measures in Santa Catarina. According to the ministry, five commercial turkey farms were affected between October and November 2026. Surveillance involved 3,811 clinical inspections without detecting compatible signs.",
+        "analysis": "Completion of the measures provides a technical basis for negotiating the reopening of foreign markets, potentially affecting poultry producers and exporters.",
+        "counterpoint": "Completion of sanitary measures does not guarantee immediate removal of restrictions by other countries. Surveillance will continue.",
+        "slug": "brazil-completes-newcastle-disease-control-measures-in-santa-catarina-2026-12-23"
+      },
+      "es": {
+        "title": "BRASIL CONCLUYE EL CONTROL DE LA ENFERMEDAD DE NEWCASTLE EN SANTA CATARINA",
+        "subtitle": "El cierre de las acciones sanitarias abre la vía para negociar el levantamiento de restricciones comerciales.",
+        "facts": "El 23 de diciembre, el Ministerio de Agricultura y Ganadería de Brasil anunció el fin de las acciones de erradicación de la enfermedad de Newcastle en Santa Catarina. Según el organismo, cinco granjas comerciales de pavos resultaron afectadas entre octubre y noviembre de 2026. La vigilancia realizó 3.811 inspecciones clínicas sin detectar signos compatibles.",
+        "analysis": "La conclusión de las medidas ofrece una base técnica para negociar la reapertura de mercados externos, con posibles efectos para productores y exportadores avícolas.",
+        "counterpoint": "El cierre de las medidas sanitarias no garantiza el levantamiento inmediato de las restricciones de otros países. La vigilancia continuará.",
+        "slug": "brasil-concluye-el-control-de-la-enfermedad-de-newcastle-en-santa-catarina-2026-12-23"
+      }
+    },
+    {
       "id": "aneel-bandeira-verde-janeiro-2027-2026-12-23",
       "date": "2026-12-23",
       "category": "ECONOMIA",
