@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "ms-enchentes-auxilio-indigena-24-milhoes-2026-12-23",
+      "date": "2026-12-23",
+      "category": "BRASIL",
+      "title": "UNIÃO ANUNCIA AUXÍLIO A COMUNIDADES INDÍGENAS ATINGIDAS POR ENCHENTES EM MS",
+      "subtitle": "Crédito de R$ 24 milhões para logística alimentar está disponível à Funai; cinco mil cestas são previstas para a região de Ponta Porã.",
+      "facts": "Em 23 de dezembro de 2026, o governo federal anunciou medidas de assistência às comunidades indígenas atingidas pelas enchentes no sul de Mato Grosso do Sul. Segundo a Secretaria de Comunicação Social, a Fundação Nacional dos Povos Indígenas (Funai) dispõe de crédito extraordinário de R$ 24 milhões para logística de distribuição de alimentos, e cinco mil cestas estão previstas para comunidades atendidas pela coordenação regional de Ponta Porã. Levantamento preliminar aponta cerca de 30 mil indígenas isolados ou com graves dificuldades de deslocamento.",
+      "analysis": "A destruição de acessos dificulta o abastecimento e a assistência médica, sobretudo entre comunidades Guarani e Kaiowá. A execução do auxílio depende da identificação das necessidades locais e da capacidade de transporte.",
+      "counterpoint": "O crédito disponível à Funai não equivale a uma transferência integral já executada em Mato Grosso do Sul. A entrega das cestas ainda estava prevista para os próximos dias e a estimativa populacional é preliminar.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social — Governo Federal",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/comunidades-indigenas-afetadas-por-enchentes-em-ms-vao-receber-ajuda-do-governo-federal"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ANNOUNCES AID FOR INDIGENOUS COMMUNITIES HIT BY FLOODS IN MATO GROSSO DO SUL",
+        "subtitle": "BRL 24 million in food logistics funding is available to Funai; 5,000 food baskets are planned for the Ponta Porã region.",
+        "facts": "On December 23, 2026, Brazil's federal government announced assistance for Indigenous communities affected by flooding in southern Mato Grosso do Sul. According to the Social Communication Secretariat, the National Foundation of Indigenous Peoples (Funai) has BRL 24 million in extraordinary funding for food distribution logistics, and 5,000 food baskets are planned for communities served by its Ponta Porã regional office. A preliminary assessment identifies around 30,000 Indigenous people isolated or facing severe travel difficulties.",
+        "analysis": "Damaged access routes hinder supplies and medical care, particularly for Guarani and Kaiowá communities. Delivering aid depends on identifying local needs and transport capacity.",
+        "counterpoint": "Funding available to Funai does not mean the entire amount has already been transferred or spent in Mato Grosso do Sul. Food deliveries were still planned for the coming days, and the population estimate is preliminary.",
+        "slug": "brazil-announces-aid-for-indigenous-communities-hit-by-floods-in-mato-grosso-do-2026-12-23"
+      },
+      "es": {
+        "title": "BRASIL ANUNCIA AYUDA A COMUNIDADES INDÍGENAS AFECTADAS POR INUNDACIONES EN MATO GROSSO DO SUL",
+        "subtitle": "La Funai dispone de 24 millones de reales para logística alimentaria; se prevén 5.000 cestas para la región de Ponta Porã.",
+        "facts": "El 23 de diciembre de 2026, el gobierno federal brasileño anunció medidas de asistencia a comunidades indígenas afectadas por inundaciones en el sur de Mato Grosso do Sul. Según la Secretaría de Comunicación Social, la Fundación Nacional de los Pueblos Indígenas (Funai) dispone de un crédito extraordinario de 24 millones de reales para logística alimentaria y se prevén 5.000 cestas para comunidades atendidas por su coordinación regional de Ponta Porã. Una evaluación preliminar identifica a unos 30.000 indígenas aislados o con graves dificultades de desplazamiento.",
+        "analysis": "Los daños en las vías dificultan el abastecimiento y la atención médica, especialmente para las comunidades guaraníes y kaiowá. La entrega de ayuda depende de identificar las necesidades locales y de la capacidad de transporte.",
+        "counterpoint": "El crédito disponible para la Funai no significa que todo el importe ya se haya transferido o gastado en Mato Grosso do Sul. La entrega de cestas estaba prevista para los próximos días y la estimación poblacional es preliminar.",
+        "slug": "brasil-anuncia-ayuda-a-comunidades-indigenas-afectadas-por-inundaciones-en-mato-2026-12-23"
+      }
+    },
+    {
       "id": "atibaia-brutus-race-sete-casos-leptospirose-2026-12-23",
       "date": "2026-12-23",
       "category": "SAÚDE",
