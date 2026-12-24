@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "aneel-bandeira-verde-janeiro-2027-2026-12-23",
+      "date": "2026-12-23",
+      "category": "ECONOMIA",
+      "title": "ANEEL MANTÉM BANDEIRA VERDE PARA JANEIRO DE 2027",
+      "subtitle": "Contas de energia começam o ano sem cobrança adicional pelo sistema de bandeiras.",
+      "facts": "A Agência Nacional de Energia Elétrica (Aneel) anunciou em 23 de dezembro que a bandeira tarifária brasileira permanecerá verde em janeiro de 2027. Segundo a agência, o adicional será de R$ 0 por quilowatt-hora (kWh), diante das condições favoráveis de chuva e armazenamento hidrelétrico. A bandeira está verde desde outubro de 2026, e a tarifa adicional da bandeira amarela seria de R$ 1,885 por 100 kWh.",
+      "analysis": "A manutenção evita uma sobretaxa para famílias e empresas atendidas pelo sistema de bandeiras, favorecendo a previsibilidade das despesas no início do ano.",
+      "counterpoint": "A decisão vale para janeiro e não impede alterações futuras nas bandeiras, reajustes tarifários ou aumento da fatura por maior consumo.",
+      "sources": [
+        {
+          "name": "Aneel",
+          "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/ano-novo-comeca-com-bandeira-tarifaria-verde-em-janeiro"
+        },
+        {
+          "name": "Aneel — Bandeiras tarifárias",
+          "url": "https://www.gov.br/aneel/pt-br/assuntos/tarifas/bandeiras-tarifarias"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S ANEEL KEEPS GREEN ELECTRICITY TARIFF FLAG FOR JANUARY 2027",
+        "subtitle": "Electricity bills will start the year without a tariff flag surcharge.",
+        "facts": "Brazil's National Electric Energy Agency (Aneel) announced on December 23 that the green electricity tariff flag will remain in effect in January 2027. According to the agency, the surcharge will be R$0 per kilowatt-hour (kWh), reflecting favorable rainfall and hydropower reservoir conditions. The flag has been green since October 2026, while the yellow flag surcharge would be R$1.885 per 100 kWh.",
+        "analysis": "The decision avoids a surcharge for households and businesses covered by the flag system, improving spending predictability at the start of the year.",
+        "counterpoint": "The decision applies to January and does not prevent future flag changes, tariff adjustments or higher bills due to increased consumption.",
+        "slug": "brazil-s-aneel-keeps-green-electricity-tariff-flag-for-january-2027-2026-12-23"
+      },
+      "es": {
+        "title": "ANEEL MANTIENE LA BANDERA TARIFARIA VERDE PARA ENERO DE 2027",
+        "subtitle": "Las facturas eléctricas comenzarán el año sin recargo por el sistema de banderas.",
+        "facts": "La Agencia Nacional de Energía Eléctrica de Brasil (Aneel) anunció el 23 de diciembre que la bandera tarifaria verde seguirá vigente en enero de 2027. Según la agencia, el recargo será de R$ 0 por kilovatio-hora (kWh), debido a las condiciones favorables de lluvia y almacenamiento hidroeléctrico. La bandera está verde desde octubre de 2026 y el recargo de la bandera amarilla sería de R$ 1,885 por 100 kWh.",
+        "analysis": "La medida evita un recargo para hogares y empresas cubiertos por el sistema de banderas y facilita la previsión de gastos al inicio del año.",
+        "counterpoint": "La decisión se aplica a enero y no impide futuros cambios de bandera, ajustes tarifarios o aumentos de factura por mayor consumo.",
+        "slug": "aneel-mantiene-la-bandera-tarifaria-verde-para-enero-de-2027-2026-12-23"
+      }
+    },
+    {
       "id": "congresso-cria-cmciber-protecao-dados-ia-2026-12-23",
       "date": "2026-12-23",
       "category": "POLÍTICA",
