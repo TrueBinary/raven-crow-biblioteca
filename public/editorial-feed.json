@@ -1,6 +1,64 @@
 {
   "articles": [
     {
+      "id": "gecex-prorroga-imposto-exportacao-petroleo-2026-12-24",
+      "date": "2026-12-24",
+      "category": "ECONOMIA",
+      "title": "BRASIL PRORROGA IMPOSTO DE 12% SOBRE EXPORTAÇÃO DE PETRÓLEO",
+      "subtitle": "Resolução publicada na véspera de Natal mantém a cobrança por mais 60 dias a partir de janeiro de 2027.",
+      "facts": "Em 24 de dezembro de 2026, o Diário Oficial da União publicou a resolução do Comitê-Executivo de Gestão (Gecex) da Câmara de Comércio Exterior que estende a tributação das exportações brasileiras de petróleo bruto. Conforme a Resolução 1.012, assinada em 23 de dezembro, a alíquota de 12% permanece por 60 dias a partir de 1º de janeiro de 2027. A decisão havia sido aprovada em 16 de dezembro e abrange a posição 2709 da Nomenclatura Comum do Mercosul (NCM).",
+      "analysis": "A medida prolonga o custo tributário para exportadores e preserva uma fonte de receita federal. O governo havia associado a cobrança à segurança do abastecimento de derivados e à compensação de desonerações do diesel. O efeito sobre produtores depende dos preços internacionais e das condições contratuais.",
+      "counterpoint": "A extensão não garante redução dos preços dos combustíveis ao consumidor. O resultado depende também do câmbio, do refino e da distribuição; a norma não estabelece uma previsão de arrecadação.",
+      "sources": [
+        {
+          "name": "Estadão Conteúdo via InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/dou-oficializa-prorrogacao-por-mais-60-dias-imposto-de-12-de-exportacoes-de-petroleo/"
+        },
+        {
+          "name": "BP Money",
+          "url": "https://bpmoney.com.br/economia/imposto-12-exportacao-petroleo-prorrogado-60-dias/"
+        },
+        {
+          "name": "Resolução Gecex 1.012 — reprodução do DOU",
+          "url": "https://www.f5legis.com.br/dou/resolucao-gecex-1012-2026/"
+        }
+      ],
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Oil_platform_(Brazil)_1.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC BY 3.0 BR (https://creativecommons.org/licenses/by/3.0/br/)",
+          "credit": "Arquivo ABr / Agência Brasil",
+          "source_article": "https://commons.wikimedia.org/wiki/File:Oil_platform_(Brazil)_1.jpg",
+          "caption": "Plataforma de petróleo brasileira em fotografia de arquivo de 2 de janeiro de 2009; não retrata o anúncio atual."
+        }
+      ],
+      "en": {
+        "title": "BRAZIL EXTENDS 12% OIL EXPORT TAX",
+        "subtitle": "A resolution published on Christmas Eve extends the levy for 60 days from January 2027.",
+        "facts": "On December 24, 2026, Brazil's Official Gazette published a resolution by the Foreign Trade Chamber's Executive Management Committee (Gecex) extending taxation of Brazilian crude oil exports. Under Resolution 1,012, signed December 23, the 12% rate remains in place for 60 days from January 1, 2027. The decision was approved on December 16 and covers heading 2709 of the Mercosur Common Nomenclature (NCM).",
+        "analysis": "The measure prolongs exporters' tax costs and preserves a source of federal revenue. The government had linked the levy to security of fuel supplies and compensation for diesel tax relief. The effect on producers depends on international prices and contractual terms.",
+        "counterpoint": "The extension does not guarantee lower consumer fuel prices. Exchange rates, refining and distribution also matter; the resolution does not establish a revenue forecast.",
+        "photo_captions": {
+          "1": "Brazilian oil platform in an archive photograph dated January 2, 2009; it does not depict the current announcement."
+        },
+        "slug": "brazil-extends-12-oil-export-tax-2026-12-24"
+      },
+      "es": {
+        "title": "BRASIL PRORROGA EL IMPUESTO DEL 12% A LA EXPORTACIÓN DE PETRÓLEO",
+        "subtitle": "Una resolución publicada en Nochebuena mantiene el gravamen durante 60 días desde enero de 2027.",
+        "facts": "El 24 de diciembre de 2026, el Diario Oficial de la Unión publicó una resolución del Comité Ejecutivo de Gestión (Gecex) de la Cámara de Comercio Exterior que amplía la tributación de las exportaciones brasileñas de crudo. Según la Resolución 1.012, firmada el 23 de diciembre, la tasa del 12% se mantiene durante 60 días desde el 1 de enero de 2027. La decisión fue aprobada el 16 de diciembre y abarca la partida 2709 de la Nomenclatura Común del Mercosur (NCM).",
+        "analysis": "La medida prolonga el coste tributario de los exportadores y conserva una fuente de ingresos federales. El gobierno había vinculado el gravamen a la seguridad del suministro de derivados y a la compensación de reducciones fiscales sobre el diésel. El efecto sobre los productores depende de los precios internacionales y las condiciones contractuales.",
+        "counterpoint": "La prórroga no garantiza menores precios de combustibles para los consumidores. También influyen el tipo de cambio, el refino y la distribución; la norma no establece una previsión de recaudación.",
+        "photo_captions": {
+          "1": "Plataforma petrolera brasileña en una fotografía de archivo del 2 de enero de 2009; no muestra el anuncio actual."
+        },
+        "slug": "brasil-prorroga-el-impuesto-del-12-a-la-exportacion-de-petroleo-2026-12-24"
+      },
+      "firstSeen": "2026-12-24T15:02:28.647Z"
+    },
+    {
       "id": "mapa-conclui-controle-newcastle-sc-2026-12-23",
       "date": "2026-12-23",
       "category": "ECONOMIA",

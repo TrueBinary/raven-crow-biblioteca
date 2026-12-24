@@ -28,6 +28,7 @@
     "2026-11-07-liberdade-negativa-positiva-brand-v2"
   ],
   "covers": {
+    "gecex-prorroga-imposto-exportacao-petroleo-2026-12-24": "editorial/covers/gecex-prorroga-imposto-exportacao-petroleo-2026-12-24.svg",
     "mapa-conclui-controle-newcastle-sc-2026-12-23": "editorial/covers/mapa-conclui-controle-newcastle-sc-2026-12-23.svg",
     "aneel-bandeira-verde-janeiro-2027-2026-12-23": "editorial/covers/aneel-bandeira-verde-janeiro-2027-2026-12-23.svg",
     "congresso-cria-cmciber-protecao-dados-ia-2026-12-23": "editorial/covers/congresso-cria-cmciber-protecao-dados-ia-2026-12-23.svg",
@@ -891,7 +892,8 @@
     "funasa-150-estacoes-agua-el-nino-2026-12-07": "editorial/photos/funasa-150-estacoes-agua-el-nino-2026-12-07.jpg",
     "sudene-fne-orcamento-2027-2026-12-01": "editorial/photos/sudene-fne-orcamento-2027-2026-12-01.jpg",
     "lula-reafirma-expansao-pe-de-meia-universitario-2026-11-29": "editorial/photos/lula-reafirma-expansao-pe-de-meia-universitario-2026-11-29.jpg",
-    "brasil-recorde-106-milhoes-graduacao-censo-2025-2026-11-27": "editorial/photos/brasil-recorde-106-milhoes-graduacao-censo-2025-2026-11-27.jpg"
+    "brasil-recorde-106-milhoes-graduacao-censo-2025-2026-11-27": "editorial/photos/brasil-recorde-106-milhoes-graduacao-censo-2025-2026-11-27.jpg",
+    "gecex-prorroga-imposto-exportacao-petroleo-2026-12-24": "editorial/photos/gecex-prorroga-imposto-exportacao-petroleo-2026-12-24.jpg"
   },
   "photoVariants": {
     "cmo-creditos-roraima-regra-de-ouro-2026": {
@@ -2927,6 +2929,12 @@
       "srcset": "editorial/photos/brasil-recorde-106-milhoes-graduacao-censo-2025-2026-11-27-320.webp 320w, editorial/photos/brasil-recorde-106-milhoes-graduacao-censo-2025-2026-11-27-640.webp 640w, editorial/photos/brasil-recorde-106-milhoes-graduacao-censo-2025-2026-11-27-768.webp 768w",
       "width": 768,
       "height": 354
+    },
+    "gecex-prorroga-imposto-exportacao-petroleo-2026-12-24": {
+      "src": "editorial/photos/gecex-prorroga-imposto-exportacao-petroleo-2026-12-24-1280.webp",
+      "srcset": "editorial/photos/gecex-prorroga-imposto-exportacao-petroleo-2026-12-24-320.webp 320w, editorial/photos/gecex-prorroga-imposto-exportacao-petroleo-2026-12-24-640.webp 640w, editorial/photos/gecex-prorroga-imposto-exportacao-petroleo-2026-12-24-960.webp 960w, editorial/photos/gecex-prorroga-imposto-exportacao-petroleo-2026-12-24-1280.webp 1280w",
+      "width": 1280,
+      "height": 840
     }
   }
 }
