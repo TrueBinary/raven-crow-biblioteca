@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-24T06:58:30.623Z",
+  "updatedAt": "2026-12-24T08:58:00.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "atibaia-brutus-race-sete-casos-leptospirose-2026-12-23",
+      "date": "2026-12-23",
+      "category": "SAÚDE",
+      "title": "SÃO PAULO CONFIRMA SETE CASOS DE LEPTOSPIROSE ENTRE PARTICIPANTES DE CORRIDA EM ATIBAIA",
+      "subtitle": "Outras 41 suspeitas seguem em investigação; a origem da contaminação ainda não foi determinada.",
+      "facts": "A Secretaria Estadual da Saúde de São Paulo confirmou em 23 de dezembro de 2026 sete diagnósticos de leptospirose entre participantes da Brutus Race, disputada em Atibaia em 8 de novembro. Segundo a pasta, das 62 notificações, 41 permaneciam sob investigação e 14 haviam sido descartadas.",
+      "analysis": "O balanço reforça a importância da vigilância sanitária em competições com exposição à lama e à água. Participantes com sintomas devem procurar atendimento e informar a exposição aos profissionais de saúde.",
+      "counterpoint": "A origem da contaminação permanece desconhecida. A organização afirma que não existe conclusão técnica que estabeleça uma relação causal com a prova; os diagnósticos não demonstram, por si só, responsabilidade dos organizadores.",
+      "sources": [
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/sao-paulo/governo-confirma-7-casos-de-leptospirose-em-atibaia-apos-corrida-na-lama"
+        },
+        {
+          "name": "Estadão via UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/23/governo-de-sp-confirma-7-casos-de-leptospirose-em-atibaia.amp.htm"
+        }
+      ],
+      "en": {
+        "title": "SÃO PAULO CONFIRMS SEVEN LEPTOSPIROSIS CASES AMONG RACE PARTICIPANTS IN ATIBAIA",
+        "subtitle": "Another 41 suspected cases remain under investigation; the source of contamination is still unknown.",
+        "facts": "On December 23, 2026, the São Paulo State Health Department confirmed seven leptospirosis diagnoses among participants in the Brutus Race held in Atibaia on November 8. Of 62 notifications, the department said 41 remained under investigation and 14 had been ruled out.",
+        "analysis": "The findings highlight the importance of health surveillance at sporting events involving exposure to mud and water. Participants experiencing symptoms should seek medical attention and inform healthcare professionals about their exposure.",
+        "counterpoint": "The source of contamination remains unknown. Organizers say no technical conclusion establishes a causal link to the race; the diagnoses alone do not establish organizer liability."
+      },
+      "es": {
+        "title": "SÃO PAULO CONFIRMA SIETE CASOS DE LEPTOSPIROSIS ENTRE PARTICIPANTES DE UNA CARRERA EN ATIBAIA",
+        "subtitle": "Otros 41 casos sospechosos siguen bajo investigación; aún se desconoce el origen de la contaminación.",
+        "facts": "La Secretaría de Salud del estado de São Paulo confirmó el 23 de diciembre de 2026 siete diagnósticos de leptospirosis entre participantes de la Brutus Race, celebrada en Atibaia el 8 de noviembre. Según la secretaría, de 62 notificaciones, 41 seguían bajo investigación y 14 habían sido descartadas.",
+        "analysis": "El balance destaca la importancia de la vigilancia sanitaria en competiciones con exposición al barro y al agua. Los participantes con síntomas deben buscar atención médica e informar a los profesionales sanitarios sobre su exposición.",
+        "counterpoint": "El origen de la contaminación sigue siendo desconocido. Los organizadores afirman que no existe una conclusión técnica que establezca un vínculo causal con la carrera; los diagnósticos por sí solos no demuestran responsabilidad de los organizadores."
+      }
+    },
     {
       "id": "inmetro-natal-seguro-205-mil-produtos-irregulares-2026-12-23",
       "date": "2026-12-23",
