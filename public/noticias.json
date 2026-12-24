@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-24T05:58:35.081Z",
+  "updatedAt": "2026-12-24T06:58:30.623Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "inmetro-natal-seguro-205-mil-produtos-irregulares-2026-12-23",
+      "date": "2026-12-23",
+      "category": "ECONOMIA",
+      "title": "INMETRO IDENTIFICA MAIS DE 205 MIL PRODUTOS IRREGULARES NA OPERAÇÃO NATAL SEGURO",
+      "subtitle": "Fiscalização nacional encontrou problemas em 17,8% dos itens vistoriados em novembro.",
+      "facts": "O Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro) divulgou em 23 de dezembro de 2026 o balanço da Operação Natal Seguro, realizada em novembro no Brasil. Segundo o órgão, 205.211 dos 1.153.049 produtos inspecionados apresentaram irregularidades. Foram notificados 409 dos 2.146 estabelecimentos visitados. Entre as bicicletas infantis vistoriadas, 46,23% apresentaram problemas.",
+      "analysis": "A fiscalização ajuda a proteger consumidores e comerciantes que cumprem as normas. Conferir a certificação exigida, as advertências e a quantidade indicada na embalagem pode reduzir riscos nas compras de fim de ano.",
+      "counterpoint": "O percentual descreve os itens efetivamente fiscalizados, não uma amostra necessariamente representativa de todo o comércio. Irregularidades documentais não equivalem automaticamente a defeitos físicos.",
+      "sources": [
+        {
+          "name": "Agência Gov / Inmetro",
+          "url": "https://agenciagov.ebc.com.br/noticias/202612/natal-seguro-inmetro-identifica-mais-de-205-mil-produtos-com-irregularidades"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmetro-um-em-cada-5-produtos-de-natal-fiscalizados-estao-irregulares"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S INMETRO FINDS MORE THAN 205,000 NONCOMPLIANT PRODUCTS IN CHRISTMAS INSPECTION",
+        "subtitle": "Nationwide inspections found issues in 17.8% of items checked in November.",
+        "facts": "Brazil's National Institute of Metrology, Quality and Technology (Inmetro) released the results of its Safe Christmas operation on December 23, 2026, following nationwide inspections in November. According to the agency, 205,211 of 1,153,049 inspected products were noncompliant. Notices were issued to 409 of 2,146 businesses visited. Issues were found in 46.23% of inspected children's bicycles.",
+        "analysis": "Inspections help protect consumers and businesses that comply with regulations. Checking required certification, warnings and declared package quantities can reduce risks during holiday shopping.",
+        "counterpoint": "The percentage describes inspected items, not necessarily a representative sample of the entire retail market. Documentation violations do not automatically imply physical defects."
+      },
+      "es": {
+        "title": "INMETRO DETECTA MÁS DE 205 MIL PRODUCTOS IRREGULARES EN LA OPERACIÓN NAVIDAD SEGURA",
+        "subtitle": "La fiscalización nacional detectó problemas en el 17,8% de los artículos inspeccionados en noviembre.",
+        "facts": "El Instituto Nacional de Metrología, Calidad y Tecnología de Brasil (Inmetro) publicó el 23 de diciembre de 2026 el balance de la operación Navidad Segura, realizada en noviembre en todo el país. Según el organismo, 205.211 de los 1.153.049 productos inspeccionados presentaron irregularidades. Se notificó a 409 de los 2.146 establecimientos visitados. El 46,23% de las bicicletas infantiles inspeccionadas presentó problemas.",
+        "analysis": "La fiscalización ayuda a proteger a consumidores y comerciantes que cumplen las normas. Comprobar la certificación exigida, las advertencias y la cantidad declarada en los envases puede reducir riesgos en las compras navideñas.",
+        "counterpoint": "El porcentaje corresponde a los artículos inspeccionados, no necesariamente a una muestra representativa de todo el comercio. Las irregularidades documentales no implican automáticamente defectos físicos."
+      }
+    },
     {
       "id": "franco-da-rocha-desabamento-duas-mortes-2026-12-23",
       "date": "2026-12-23",
