@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-24T15:02:28.647Z",
+  "updatedAt": "2026-12-24T16:05:19.868Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "saude-pronon-pronas-259-projetos-2026-12-23",
+      "date": "2026-12-23",
+      "category": "SAÚDE",
+      "title": "SAÚDE APROVA 259 PROJETOS DE ONCOLOGIA E ATENÇÃO À PESSOA COM DEFICIÊNCIA",
+      "subtitle": "Seleção de 194 instituições permite captar até R$ 554,4 milhões por meio de incentivos fiscais.",
+      "facts": "Em 23 de dezembro de 2026, o Ministério da Saúde divulgou a seleção definitiva de projetos de 194 instituições em 25 unidades da federação brasileira. Segundo a pasta, as portarias 1.014 e 1.015 permitem captar até R$ 554,4 milhões para 259 iniciativas. São 146 projetos do Programa Nacional de Apoio à Atenção Oncológica (Pronon) e 113 do Programa Nacional de Apoio à Atenção da Saúde da Pessoa com Deficiência (Pronas/PCD).",
+      "analysis": "A seleção pode ampliar a oferta de atendimento especializado, pesquisa e capacitação profissional. O financiamento depende de doações incentivadas de pessoas físicas e jurídicas, direcionadas aos projetos aprovados.",
+      "counterpoint": "O teto autorizado não equivale a dinheiro já recebido. A execução depende da captação efetiva e da abertura das contas específicas, conforme orientação do ministério.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-seleciona-194-instituicoes-para-receber-recursos-destinados-a-projetos-de-oncologia-e-atencao-a-pessoa-com-deficiencia"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL APPROVES 259 CANCER CARE AND DISABILITY HEALTH PROJECTS",
+        "subtitle": "A selection of 194 institutions allows up to R$554.4 million to be raised through tax incentives.",
+        "facts": "On December 23, 2026, Brazil's Ministry of Health announced the final selection of projects from 194 institutions across 25 federal units. According to the ministry, ordinances 1,014 and 1,015 authorize fundraising of up to R$554.4 million for 259 initiatives. Of these, 146 fall under the National Oncology Care Support Program (Pronon) and 113 under the National Health Care Support Program for People with Disabilities (Pronas/PCD).",
+        "analysis": "The selection could expand specialized care, research and professional training. Funding depends on tax-incentivized donations from individuals and companies directed to approved projects.",
+        "counterpoint": "The authorized ceiling is not money already received. Implementation depends on actual fundraising and the opening of dedicated bank accounts, as directed by the ministry."
+      },
+      "es": {
+        "title": "BRASIL APRUEBA 259 PROYECTOS DE ONCOLOGÍA Y ATENCIÓN A PERSONAS CON DISCAPACIDAD",
+        "subtitle": "La selección de 194 instituciones permite captar hasta 554,4 millones de reales mediante incentivos fiscales.",
+        "facts": "El 23 de diciembre de 2026, el Ministerio de Salud de Brasil anunció la selección definitiva de proyectos de 194 instituciones en 25 unidades federativas. Según el ministerio, las ordenanzas 1.014 y 1.015 autorizan captar hasta 554,4 millones de reales para 259 iniciativas. De ellas, 146 corresponden al Programa Nacional de Apoyo a la Atención Oncológica (Pronon) y 113 al Programa Nacional de Apoyo a la Atención de la Salud de las Personas con Discapacidad (Pronas/PCD).",
+        "analysis": "La selección podría ampliar la atención especializada, la investigación y la formación profesional. La financiación depende de donaciones con incentivos fiscales de particulares y empresas destinadas a los proyectos aprobados.",
+        "counterpoint": "El límite autorizado no equivale a fondos ya recibidos. La ejecución depende de la captación efectiva y de la apertura de cuentas bancarias específicas, según las instrucciones del ministerio."
+      }
+    },
     {
       "id": "gecex-prorroga-imposto-exportacao-petroleo-2026-12-24",
       "date": "2026-12-24",
