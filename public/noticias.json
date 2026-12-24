@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-24T16:58:05.652Z",
+  "updatedAt": "2026-12-24T17:58:21.203Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "covid-19-alta-23-estados-alerta-natal-2026-12-24",
+      "date": "2026-12-24",
+      "category": "SAÚDE",
+      "title": "COVID-19 AVANÇA EM 23 UNIDADES DA FEDERAÇÃO E SAÚDE REFORÇA ALERTA",
+      "subtitle": "Ministério registra 412,3 mil casos no ano até 21 de dezembro e recomenda atualizar a vacinação antes das festas.",
+      "facts": "Em 24 de dezembro de 2026, o Ministério da Saúde reforçou o alerta sobre a covid-19 no Brasil antes das festas de fim de ano. Segundo a pasta, a tendência de crescimento dos casos de síndrome gripal por covid-19 alcançou 23 unidades da Federação até a semana encerrada em 19 de dezembro, e o país registrou 412,3 mil casos no ano até o dia 21. A Fundação Oswaldo Cruz (Fiocruz), segundo o UOL, identificou a linhagem PJ.2.1 em 273 de 411 amostras analisadas entre 15 de novembro e 12 de dezembro.",
+      "analysis": "O aumento da circulação viral durante as festas exige atenção especial à proteção de idosos e crianças pequenas. A atualização da vacinação conforme o calendário nacional, a ventilação de ambientes e a redução de contatos quando há sintomas são medidas recomendadas pelas autoridades sanitárias.",
+      "counterpoint": "A frequência da linhagem nas amostras sequenciadas não demonstra, por si só, que ela seja responsável pela alta de casos ou que provoque doença mais grave. Os dados de vigilância podem ser revisados.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-ministerio-da-saude-alerta-para-importancia-da-vacinacao-antes-das-festas-de-fim-de-ano"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2026/12/24/ministerio-alerta-para-vacinacao-contra-covid-antes-do-fim-de-ano.ghtm"
+        }
+      ],
+      "en": {
+        "title": "COVID-19 RISES IN 23 BRAZILIAN FEDERATIVE UNITS AS HEALTH MINISTRY RENEWS ALERT",
+        "subtitle": "The ministry reports 412,300 cases this year through December 21 and urges people to update vaccinations before the holidays.",
+        "facts": "On December 24, 2026, Brazil's Health Ministry renewed its COVID-19 alert ahead of the year-end holidays. According to the ministry, COVID-19-related influenza-like illness was trending upward in 23 federative units through the week ending December 19, and Brazil recorded 412,300 cases this year through December 21. According to UOL, the Oswaldo Cruz Foundation (Fiocruz) identified the PJ.2.1 lineage in 273 of 411 samples analyzed between November 15 and December 12.",
+        "analysis": "Increased viral circulation during the holidays calls for particular attention to protecting older adults and young children. Health authorities recommend keeping vaccinations current according to the national schedule, ventilating indoor spaces and reducing contact when symptomatic.",
+        "counterpoint": "The lineage's frequency in sequenced samples does not itself establish that it caused the increase in cases or produces more severe illness. Surveillance data may be revised."
+      },
+      "es": {
+        "title": "LA COVID-19 AVANZA EN 23 UNIDADES FEDERATIVAS DE BRASIL Y SALUD REFUERZA LA ALERTA",
+        "subtitle": "El ministerio registra 412.300 casos en el año hasta el 21 de diciembre y recomienda actualizar la vacunación antes de las fiestas.",
+        "facts": "El 24 de diciembre de 2026, el Ministerio de Salud de Brasil reforzó la alerta por la COVID-19 antes de las fiestas de fin de año. Según el ministerio, los cuadros gripales por COVID-19 mostraron una tendencia ascendente en 23 unidades federativas hasta la semana que terminó el 19 de diciembre, y el país registró 412.300 casos en el año hasta el día 21. Según UOL, la Fundación Oswaldo Cruz (Fiocruz) identificó el linaje PJ.2.1 en 273 de 411 muestras analizadas entre el 15 de noviembre y el 12 de diciembre.",
+        "analysis": "La mayor circulación viral durante las fiestas exige especial atención a la protección de los mayores y los niños pequeños. Las autoridades sanitarias recomiendan actualizar la vacunación según el calendario nacional, ventilar los espacios interiores y reducir los contactos cuando hay síntomas.",
+        "counterpoint": "La frecuencia del linaje en las muestras secuenciadas no demuestra por sí sola que sea responsable del aumento de casos ni que provoque una enfermedad más grave. Los datos de vigilancia pueden revisarse."
+      }
+    },
     {
       "id": "decreto-salario-minimo-1743-2027-2026-12-23",
       "date": "2026-12-23",
