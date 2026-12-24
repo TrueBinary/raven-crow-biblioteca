@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-24T04:00:21.387Z",
+  "updatedAt": "2026-12-24T05:58:35.081Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "franco-da-rocha-desabamento-duas-mortes-2026-12-23",
+      "date": "2026-12-23",
+      "category": "CIDADES",
+      "title": "DESABAMENTO EM FRANCO DA ROCHA DEIXA DUAS MORTES E MOBILIZA RESGATE",
+      "subtitle": "Adolescente de 17 anos foi resgatada com vida; buscas por um homem continuavam no balanço de quarta-feira.",
+      "facts": "Uma residência de três pavimentos desabou em Franco da Rocha, na Grande São Paulo, em 23 de dezembro de 2026, após um deslizamento de terra. Duas mulheres morreram e uma adolescente de 17 anos sobreviveu. Segundo o governo paulista, a operação mobilizou 50 bombeiros, 18 viaturas e dois cães farejadores. A Radioagência Nacional informou às 19h55 que um homem continuava desaparecido e quatro imóveis haviam sido interditados preventivamente.",
+      "analysis": "A ocorrência reforça a importância de monitorar encostas, fiscalizar construções e oferecer alternativas de moradia segura. As interdições preventivas reduzem a exposição de vizinhos enquanto equipes técnicas avaliam a estabilidade do terreno.",
+      "counterpoint": "A causa definitiva depende de perícia. O balanço das buscas corresponde à atualização de quarta-feira e pode mudar.",
+      "sources": [
+        {
+          "name": "Governo de São Paulo",
+          "url": "https://www.sp.gov.br/sp/canais-comunicacao/noticias/corpo%2Bde%2Bbombeiros%2Bde%2Bsp%2Bresgata%2Badolescente%2Bcom%2Bvida%2C%2Blocaliza%2Bduas%2Bvitimas%2Bem%2Bobito%2Be%2Bcontinua%2Bbuscas%2Bem%2Bfranco%2Bda%2Brocha"
+        },
+        {
+          "name": "Radioagência Nacional",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/desmoronamento-em-franco-da-rocha-deixa-duas-mulheres-mortas"
+        }
+      ],
+      "en": {
+        "title": "HOUSE COLLAPSE IN FRANCO DA ROCHA KILLS TWO AND PROMPTS RESCUE OPERATION",
+        "subtitle": "A 17-year-old girl survived; searches for a missing man continued in Wednesday's update.",
+        "facts": "A three-story house collapsed in Franco da Rocha, in metropolitan São Paulo, on December 23, 2026, following a landslide. Two women died and a 17-year-old girl survived. According to the São Paulo state government, the operation mobilized 50 firefighters, 18 vehicles and two search dogs. Radioagência Nacional reported at 7:55 p.m. that a man remained missing and four properties had been closed as a precaution.",
+        "analysis": "The incident underscores the importance of monitoring slopes, inspecting construction and providing safe housing alternatives. Precautionary closures reduce neighbors' exposure while technical teams assess ground stability.",
+        "counterpoint": "The definitive cause requires an expert investigation. The search figures reflect Wednesday's update and may change."
+      },
+      "es": {
+        "title": "DERRUMBE EN FRANCO DA ROCHA DEJA DOS MUERTAS Y MOVILIZA UN RESCATE",
+        "subtitle": "Una adolescente de 17 años sobrevivió; la búsqueda de un hombre continuaba según el balance del miércoles.",
+        "facts": "Una vivienda de tres plantas se derrumbó en Franco da Rocha, en el área metropolitana de São Paulo, el 23 de diciembre de 2026, tras un deslizamiento de tierra. Dos mujeres murieron y una adolescente de 17 años sobrevivió. Según el gobierno paulista, la operación movilizó a 50 bomberos, 18 vehículos y dos perros de búsqueda. Radioagência Nacional informó a las 19:55 que un hombre seguía desaparecido y cuatro inmuebles habían sido clausurados preventivamente.",
+        "analysis": "El suceso subraya la importancia de vigilar las laderas, fiscalizar las construcciones y ofrecer alternativas de vivienda segura. Las clausuras preventivas reducen la exposición de los vecinos mientras los equipos técnicos evalúan la estabilidad del terreno.",
+        "counterpoint": "La causa definitiva depende de un peritaje. El balance de las búsquedas corresponde a la actualización del miércoles y puede cambiar."
+      }
+    },
     {
       "id": "parana-vbp-agropecuario-216-bilhoes-2026-12-22",
       "date": "2026-12-22",
