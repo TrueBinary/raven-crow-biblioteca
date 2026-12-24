@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-24T16:05:19.868Z",
+  "updatedAt": "2026-12-24T16:58:05.652Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "decreto-salario-minimo-1743-2027-2026-12-23",
+      "date": "2026-12-23",
+      "category": "ECONOMIA",
+      "title": "DECRETO FIXA SALÁRIO MÍNIMO DE 2027 EM R$ 1.743",
+      "subtitle": "Piso nacional sobe R$ 122 em janeiro; decreto estabelece dois valores horários ao longo de 2027.",
+      "facts": "O governo federal publicou em edição extra do Diário Oficial da União de 23 de dezembro de 2026 o Decreto nº 13.219, que fixa o salário mínimo brasileiro de 2027 em R$ 1.743 mensais. A norma entra em vigor em 1º de janeiro. Segundo a Agência Brasil, o reajuste nominal é de R$ 122, aproximadamente 7,5% sobre os R$ 1.621 anteriores. O decreto estabelece R$ 58,10 por dia e R$ 8,30 por hora inicialmente, passando a R$ 8,72 por hora em 16 de dezembro de 2027.",
+      "analysis": "O novo piso afeta trabalhadores remunerados pelo mínimo e benefícios legalmente vinculados a ele. Empresas e órgãos públicos precisam ajustar suas previsões de despesas; a mudança do divisor horário também exige atenção das equipes de folha de pagamento.",
+      "counterpoint": "O reajuste nominal não equivale integralmente a ganho de poder de compra. Tampouco determina aumento automático para todos os salários superiores ao piso.",
+      "sources": [
+        {
+          "name": "Presidência da República — Decreto nº 13.219",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado-0"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL SETS 2027 MINIMUM WAGE AT R$1,743",
+        "subtitle": "The national wage floor rises by R$122 in January, with two hourly rates established for 2027.",
+        "facts": "Brazil's federal government published Decree No. 13,219 in an extra edition of the Official Gazette on December 23, 2026, setting the 2027 monthly minimum wage at R$1,743. It takes effect on January 1. According to Agência Brasil, the nominal increase is R$122, approximately 7.5% above the previous R$1,621. The decree sets a daily rate of R$58.10 and an initial hourly rate of R$8.30, rising to R$8.72 on December 16, 2027.",
+        "analysis": "The new floor affects minimum-wage workers and benefits legally linked to it. Businesses and public agencies need to adjust spending forecasts, while payroll teams must account for the change in the hourly divisor.",
+        "counterpoint": "The nominal increase does not translate entirely into purchasing-power gains. Nor does it automatically raise all wages above the minimum."
+      },
+      "es": {
+        "title": "BRASIL FIJA EL SALARIO MÍNIMO DE 2027 EN 1.743 REALES",
+        "subtitle": "El salario mínimo nacional aumenta 122 reales en enero y el decreto establece dos valores por hora durante 2027.",
+        "facts": "El gobierno federal brasileño publicó el Decreto n.º 13.219 en una edición extraordinaria del Diario Oficial de la Unión del 23 de diciembre de 2026, fijando el salario mínimo mensual de 2027 en 1.743 reales. La norma entra en vigor el 1 de enero. Según Agência Brasil, el aumento nominal es de 122 reales, aproximadamente un 7,5% sobre los 1.621 anteriores. El decreto fija 58,10 reales diarios y 8,30 por hora inicialmente, cifra que subirá a 8,72 el 16 de diciembre de 2027.",
+        "analysis": "El nuevo mínimo afecta a los trabajadores que lo perciben y a las prestaciones legalmente vinculadas a él. Las empresas y organismos públicos deben ajustar sus previsiones de gastos y los equipos de nómina deben considerar el cambio del divisor horario.",
+        "counterpoint": "El aumento nominal no equivale íntegramente a una mejora del poder adquisitivo ni implica un incremento automático de todos los salarios superiores al mínimo."
+      }
+    },
     {
       "id": "saude-pronon-pronas-259-projetos-2026-12-23",
       "date": "2026-12-23",
