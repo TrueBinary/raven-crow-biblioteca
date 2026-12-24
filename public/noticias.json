@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-24T17:58:21.203Z",
+  "updatedAt": "2026-12-24T20:56:45.085Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-missao-38-bombeiros-paraguai-2026-12-24",
+      "date": "2026-12-24",
+      "category": "MUNDO",
+      "title": "BRASIL AUTORIZA MISSÃO DE 38 BOMBEIROS PARA O PARAGUAI",
+      "subtitle": "Equipe de três estados apoiará a resposta às enchentes no país vizinho até 7 de janeiro de 2027.",
+      "facts": "Em 24 de dezembro de 2026, o governo brasileiro autorizou uma missão humanitária ao Paraguai para auxiliar no enfrentamento das inundações. Segundo o UOL e o Atlas Público, a designação publicada no Diário Oficial da União reúne 17 bombeiros do Paraná, 20 do Rio Grande do Sul e uma oficial da Paraíba, com autorização até 7 de janeiro de 2027, incluindo o deslocamento. O Ministério das Relações Exteriores coordena a iniciativa.",
+      "analysis": "A cooperação amplia a capacidade de resposta a emergências no país vizinho, especialmente em atividades de busca, salvamento e assistência às comunidades atingidas. A medida também demonstra a importância da coordenação regional diante de desastres que ultrapassam fronteiras.",
+      "counterpoint": "A autorização não comprova que todos os profissionais já chegaram ao Paraguai nem permite medir os resultados da operação. O ato não detalha os custos da missão.",
+      "sources": [
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/brasil-autoriza-missao-de-38-bombeiros-em-enchentes-no-paraguai.ghtm"
+        },
+        {
+          "name": "Atlas Público",
+          "url": "https://atlaspublico.com.br/noticias/presidente-designa-38-bombeiros-de-tres-estados-para-missao-115010"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL AUTHORIZES MISSION OF 38 FIREFIGHTERS TO PARAGUAY",
+        "subtitle": "A team from three Brazilian states will support the response to flooding through January 7, 2027.",
+        "facts": "On December 24, 2026, Brazil authorized a humanitarian mission to Paraguay to assist with the flood response. According to UOL and Atlas Público, the designation published in Brazil's official gazette includes 17 firefighters from Paraná, 20 from Rio Grande do Sul and one officer from Paraíba, with authorization through January 7, 2027, including travel. The Ministry of Foreign Affairs coordinates the initiative.",
+        "analysis": "The cooperation expands emergency response capacity in the neighboring country, particularly in search, rescue and assistance to affected communities. It also highlights the importance of regional coordination when disasters cross borders.",
+        "counterpoint": "The authorization does not establish that all personnel have arrived in Paraguay or allow the operation's results to be measured. The decree does not specify mission costs."
+      },
+      "es": {
+        "title": "BRASIL AUTORIZA UNA MISIÓN DE 38 BOMBEROS A PARAGUAY",
+        "subtitle": "Un equipo de tres estados brasileños apoyará la respuesta a las inundaciones hasta el 7 de enero de 2027.",
+        "facts": "El 24 de diciembre de 2026, Brasil autorizó una misión humanitaria a Paraguay para ayudar a responder a las inundaciones. Según UOL y Atlas Público, la designación publicada en el diario oficial brasileño incluye a 17 bomberos de Paraná, 20 de Rio Grande do Sul y una oficial de Paraíba, con autorización hasta el 7 de enero de 2027, incluido el traslado. El Ministerio de Relaciones Exteriores coordina la iniciativa.",
+        "analysis": "La cooperación amplía la capacidad de respuesta a emergencias en el país vecino, especialmente en tareas de búsqueda, rescate y asistencia a las comunidades afectadas. También destaca la importancia de la coordinación regional ante desastres que atraviesan fronteras.",
+        "counterpoint": "La autorización no demuestra que todo el personal haya llegado a Paraguay ni permite medir los resultados de la operación. El decreto no detalla los costos de la misión."
+      }
+    },
     {
       "id": "covid-19-alta-23-estados-alerta-natal-2026-12-24",
       "date": "2026-12-24",
