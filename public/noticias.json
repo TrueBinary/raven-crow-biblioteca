@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-24T10:02:42.011Z",
+  "updatedAt": "2026-12-24T10:57:47.041Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "csn-contrato-venda-swt-megasa-2026-12-23",
+      "date": "2026-12-23",
+      "category": "ECONOMIA",
+      "title": "CSN ASSINA CONTRATO PARA VENDER SIDERÚRGICA ALEMÃ POR 550 MILHÕES DE EUROS",
+      "subtitle": "A operação com o grupo Megasa ainda depende de uma aprovação regulatória.",
+      "facts": "A Companhia Siderúrgica Nacional (CSN) anunciou em São Paulo, em 23 de dezembro de 2026, a assinatura do contrato de venda de todas as ações da Stahlwerk Thüringen, na Alemanha, ao grupo Megasa. Segundo o fato relevante divulgado à Comissão de Valores Mobiliários (CVM), o negócio tem valor empresarial de 550 milhões de euros, sujeito a ajustes, e depende de uma aprovação regulatória. O contrato sucede o comunicado de 9 de outubro.",
+      "analysis": "A alienação integra a estratégia de desinvestimento da siderúrgica brasileira e pode contribuir para reorganizar suas finanças. A compradora ampliaria sua presença industrial europeia.",
+      "counterpoint": "O contrato não equivale à conclusão da venda. O valor empresarial não corresponde necessariamente ao caixa líquido que a CSN receberá, e a autorização restante ainda precisa ser obtida.",
+      "sources": [
+        {
+          "name": "CSN — fato relevante na CVM",
+          "url": "https://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&Tela=99&descTipo=IPE&numProtocolo=1604592&numSequencia=1129298&numVersao=1"
+        }
+      ],
+      "en": {
+        "title": "CSN SIGNS DEAL TO SELL GERMAN STEELMAKER FOR 550 MILLION EUROS",
+        "subtitle": "The transaction with Megasa still requires one regulatory approval.",
+        "facts": "On December 23, 2026, Companhia Siderúrgica Nacional (CSN) announced in São Paulo that it had signed a contract to sell all shares in Germany's Stahlwerk Thüringen to the Megasa group. According to its filing with Brazil's Securities and Exchange Commission (CVM), the enterprise value is 550 million euros, subject to adjustments, and one regulatory approval remains outstanding. The contract follows the October 9 announcement.",
+        "analysis": "The sale forms part of the Brazilian steelmaker's divestment strategy and could help reorganize its finances. The buyer would expand its European industrial presence.",
+        "counterpoint": "Signing the contract does not mean the sale has closed. Enterprise value is not necessarily the net cash CSN will receive, and the outstanding approval must still be obtained."
+      },
+      "es": {
+        "title": "CSN FIRMA CONTRATO PARA VENDER SIDERÚRGICA ALEMANA POR 550 MILLONES DE EUROS",
+        "subtitle": "La operación con el grupo Megasa todavía requiere una autorización regulatoria.",
+        "facts": "El 23 de diciembre de 2026, Companhia Siderúrgica Nacional (CSN) anunció en São Paulo la firma del contrato para vender todas las acciones de la alemana Stahlwerk Thüringen al grupo Megasa. Según el comunicado a la Comisión de Valores Mobiliarios de Brasil (CVM), el valor empresarial asciende a 550 millones de euros, sujeto a ajustes, y queda pendiente una autorización regulatoria. El contrato sucede al anuncio del 9 de octubre.",
+        "analysis": "La venta forma parte de la estrategia de desinversión de la siderúrgica brasileña y podría contribuir a reorganizar sus finanzas. El comprador ampliaría su presencia industrial europea.",
+        "counterpoint": "La firma del contrato no implica el cierre de la venta. El valor empresarial no equivale necesariamente al efectivo neto que recibirá CSN y todavía debe obtenerse la autorización pendiente."
+      }
+    },
     {
       "id": "ms-enchentes-auxilio-indigena-24-milhoes-2026-12-23",
       "date": "2026-12-23",
