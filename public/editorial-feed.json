@@ -337,6 +337,42 @@
       "firstSeen": "2026-12-23T06:57:52.897Z"
     },
     {
+      "id": "clint-eastwood-morre-aos-96-anos-2026-12-22",
+      "date": "2026-12-22",
+      "category": "CULTURA",
+      "title": "CLINT EASTWOOD MORRE AOS 96 ANOS",
+      "subtitle": "Ator e cineasta americano conquistou quatro Oscars por direção e produção.",
+      "facts": "Clint Eastwood morreu em 22 de dezembro de 2026, aos 96 anos, em Carmel, na Califórnia, segundo a porta-voz da família ouvida pela Reuters. O cineasta dirigiu e produziu Os Imperdoáveis (1992) e Menina de Ouro (2004), trabalhos pelos quais recebeu quatro Oscars. Em 2024, dirigiu Jurado Nº 2.",
+      "analysis": "Sua trajetória conecta a tradição do faroeste à produção contemporânea de Hollywood. A passagem da atuação à direção mostra como uma carreira artística pode atravessar gerações e gêneros.",
+      "counterpoint": "Os prêmios são apenas uma medida de sua influência; a recepção crítica e pública de seus filmes varia.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.uol.com.br/splash/noticias/reuters/2026/12/23/clint-eastwood-ator-e-diretor-vencedor-do-oscar-morre-aos-96-anos.htm"
+        },
+        {
+          "name": "TV Brasil",
+          "url": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/12/reporter-brasil-tarde-de-23-de-dezembro-de-2026-confira-integra"
+        }
+      ],
+      "en": {
+        "title": "CLINT EASTWOOD DIES AT 96",
+        "subtitle": "The American actor and filmmaker won four Oscars for directing and producing.",
+        "facts": "Clint Eastwood died on December 22, 2026, aged 96, in Carmel, California, according to a family spokesperson interviewed by Reuters. He directed and produced Unforgiven (1992) and Million Dollar Baby (2004), earning four Academy Awards for those works. In 2024, he directed Juror No. 2.",
+        "analysis": "His career connects the Western tradition with contemporary Hollywood filmmaking. His transition from acting to directing illustrates how an artistic career can span generations and genres.",
+        "counterpoint": "Awards are only one measure of his influence; critical and audience reception of his films varies.",
+        "slug": "clint-eastwood-dies-at-96-2026-12-22"
+      },
+      "es": {
+        "title": "CLINT EASTWOOD MUERE A LOS 96 AÑOS",
+        "subtitle": "El actor y cineasta estadounidense ganó cuatro premios Óscar por dirección y producción.",
+        "facts": "Clint Eastwood murió el 22 de diciembre de 2026, a los 96 años, en Carmel, California, según una portavoz familiar consultada por Reuters. Dirigió y produjo Sin perdón (1992) y Million Dollar Baby (2004), obras por las que recibió cuatro premios Óscar. En 2024 dirigió Jurado n.º 2.",
+        "analysis": "Su trayectoria conecta la tradición del wéstern con el cine contemporáneo de Hollywood. Su transición de la actuación a la dirección ilustra cómo una carrera artística puede abarcar generaciones y géneros.",
+        "counterpoint": "Los premios son solo una medida de su influencia; la recepción crítica y del público de sus películas varía.",
+        "slug": "clint-eastwood-muere-a-los-96-anos-2026-12-22"
+      }
+    },
+    {
       "id": "abono-salarial-2026-263-milhoes-pendentes-2026-12-22",
       "date": "2026-12-22",
       "category": "ECONOMIA",
