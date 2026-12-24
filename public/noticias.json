@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-24T10:57:47.041Z",
+  "updatedAt": "2026-12-24T11:56:36.016Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "congresso-cria-cmciber-protecao-dados-ia-2026-12-23",
+      "date": "2026-12-23",
+      "category": "POLÍTICA",
+      "title": "CONGRESSO CRIA COMISSÃO PERMANENTE DE PROTEÇÃO DE DADOS E INTELIGÊNCIA ARTIFICIAL",
+      "subtitle": "Colegiado terá 22 titulares e acompanhará também a segurança cibernética.",
+      "facts": "Em Brasília, a criação da Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER) foi formalizada pela publicação da Resolução 1/2026 do Congresso Nacional em 23 de dezembro. Segundo a Agência Senado, o grupo terá 11 senadores e 11 deputados federais, além de 22 suplentes. A proposta havia sido aprovada em 17 de dezembro.",
+      "analysis": "A estrutura permanente pode facilitar a coordenação legislativa sobre privacidade, sistemas automatizados e segurança digital, com efeitos sobre empresas, órgãos públicos e cidadãos.",
+      "counterpoint": "A criação do colegiado não equivale à aprovação de uma lei geral de inteligência artificial nem estabelece, por si só, novas obrigações para empresas.",
+      "sources": [
+        {
+          "name": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/23/congresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN CONGRESS CREATES PERMANENT DATA PROTECTION AND AI COMMITTEE",
+        "subtitle": "The committee will have 22 full members and will also monitor cybersecurity.",
+        "facts": "In Brasília, the creation of the Permanent Joint Committee for Data Protection, Artificial Intelligence and Cybersecurity (CMCIBER) was formalized by the publication of National Congress Resolution 1/2026 on December 23. According to Agência Senado, the committee will have 11 senators and 11 federal deputies, plus 22 alternates. The proposal had been approved on December 17.",
+        "analysis": "The permanent structure may improve legislative coordination on privacy, automated systems and digital security, affecting businesses, public agencies and citizens.",
+        "counterpoint": "Creating the committee does not amount to passing a general artificial intelligence law or independently impose new obligations on businesses."
+      },
+      "es": {
+        "title": "EL CONGRESO BRASILEÑO CREA UNA COMISIÓN PERMANENTE DE PROTECCIÓN DE DATOS E IA",
+        "subtitle": "El órgano tendrá 22 miembros titulares y también supervisará la ciberseguridad.",
+        "facts": "En Brasilia, la creación de la Comisión Mixta Permanente para la Protección de Datos, Inteligencia Artificial y Seguridad Cibernética (CMCIBER) se formalizó con la publicación de la Resolución 1/2026 del Congreso Nacional el 23 de diciembre. Según Agência Senado, tendrá 11 senadores y 11 diputados federales, además de 22 suplentes. La propuesta había sido aprobada el 17 de diciembre.",
+        "analysis": "La estructura permanente puede facilitar la coordinación legislativa sobre privacidad, sistemas automatizados y seguridad digital, con efectos para empresas, organismos públicos y ciudadanos.",
+        "counterpoint": "La creación de la comisión no equivale a aprobar una ley general de inteligencia artificial ni impone por sí sola nuevas obligaciones a las empresas."
+      }
+    },
     {
       "id": "csn-contrato-venda-swt-megasa-2026-12-23",
       "date": "2026-12-23",
