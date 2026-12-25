@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-25T03:00:18.101Z",
+  "updatedAt": "2026-12-25T18:00:00.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "df-sanciona-lei-estatal-brb-2026-12-24",
+      "date": "2026-12-24",
+      "category": "ECONOMIA",
+      "title": "DF SANCIONA LEI QUE AUTORIZA ESTATAL PARA REESTRUTURAR O BRB",
+      "subtitle": "Norma autoriza empresa temporária para administrar ativos e obrigações do banco.",
+      "facts": "A governadora Celina Leão sancionou em Brasília, em 24 de dezembro de 2026, a Lei 7.986/2026, que autoriza uma estatal não financeira para assumir obrigações do Banco de Brasília (BRB). Segundo a Agência Brasília, o estatuto deverá ser aprovado em até 30 dias. O Estadão informa que a Câmara Legislativa aprovou a proposta em 23 de dezembro por 17 votos a 7 e que a norma permite garantias para uma linha de liquidez de até R$ 3 bilhões.",
+      "analysis": "A separação de ativos ligados ao Banco Master e de obrigações judiciais busca preservar a operação bancária. A recuperação dos créditos e a fiscalização da estatal serão relevantes para correntistas, credores e contribuintes do Distrito Federal.",
+      "counterpoint": "A sanção autoriza a estrutura, mas não comprova a recuperação dos ativos nem elimina o risco fiscal. A empresa ainda precisa ser constituída e não poderá captar depósitos.",
+      "sources": [
+        {
+          "name": "Agência Brasília",
+          "url": "https://agenciabrasilia.df.gov.br/w/celina-leao-sanciona-lei-que-autoriza-criacao-de-empresa-publica-para-reestruturacao-do-brb?p_l_back_url=%2Ftopicos%3Fdelta%3D20&p_l_back_url_title=T%C3%B3picos"
+        },
+        {
+          "name": "Estadão Conteúdo / UOL",
+          "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/25/celina-leao-sanciona-lei-que-cria-empresa-publica-para-reestruturacao-do-brb.htm"
+        }
+      ],
+      "en": {
+        "title": "FEDERAL DISTRICT ENACTS LAW AUTHORIZING STATE COMPANY FOR BRB RESTRUCTURING",
+        "subtitle": "The law authorizes a temporary company to manage bank assets and obligations.",
+        "facts": "Governor Celina Leão signed Law 7,986/2026 in Brasília on December 24, 2026, authorizing a nonfinancial state company to assume obligations of Banco de Brasília (BRB). According to Agência Brasília, its bylaws must be approved within 30 days. Estadão reports that the legislative chamber approved the proposal on December 23 by 17 votes to 7 and that the law allows guarantees for a liquidity facility of up to BRL 3 billion.",
+        "analysis": "Separating assets linked to Banco Master and judicial obligations aims to preserve banking operations. Credit recovery and oversight of the company will matter to account holders, creditors and Federal District taxpayers.",
+        "counterpoint": "Enactment authorizes the structure but does not demonstrate asset recovery or eliminate fiscal risk. The company still needs to be established and cannot accept deposits."
+      },
+      "es": {
+        "title": "EL DISTRITO FEDERAL SANCIONA LEY QUE AUTORIZA EMPRESA ESTATAL PARA REESTRUCTURAR EL BRB",
+        "subtitle": "La norma autoriza una empresa temporal para administrar activos y obligaciones del banco.",
+        "facts": "La gobernadora Celina Leão sancionó en Brasilia, el 24 de diciembre de 2026, la Ley 7.986/2026, que autoriza una empresa estatal no financiera para asumir obligaciones del Banco de Brasília (BRB). Según Agência Brasília, su estatuto deberá aprobarse en un plazo de 30 días. Estadão informa que la Cámara Legislativa aprobó la propuesta el 23 de diciembre por 17 votos a 7 y que la norma permite garantías para una línea de liquidez de hasta 3.000 millones de reales.",
+        "analysis": "La separación de activos vinculados al Banco Master y obligaciones judiciales busca preservar la actividad bancaria. La recuperación de créditos y la supervisión de la empresa serán relevantes para titulares de cuentas, acreedores y contribuyentes del Distrito Federal.",
+        "counterpoint": "La sanción autoriza la estructura, pero no demuestra la recuperación de activos ni elimina el riesgo fiscal. La empresa todavía debe constituirse y no podrá captar depósitos."
+      }
+    },
     {
       "id": "lula-promete-tarifa-zero-fins-de-semana-2026-12-24",
       "date": "2026-12-24",
