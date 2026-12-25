@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "lula-promete-tarifa-zero-fins-de-semana-2026-12-24",
+      "date": "2026-12-24",
+      "category": "POLÍTICA",
+      "title": "LULA PROMETE TARIFA ZERO NO TRANSPORTE AOS FINS DE SEMANA",
+      "subtitle": "Proposta para 2027 inclui metrôs, mas ainda não tem financiamento definido.",
+      "facts": "Em pronunciamento de Natal transmitido no Brasil em 24 de dezembro de 2026, o presidente Luiz Inácio Lula da Silva prometeu gratuidade no transporte coletivo aos sábados e domingos a partir de 2027, incluindo metrôs. Segundo a Folha de S.Paulo, o discurso também destacou a redução da jornada semanal de 44 para 42 horas em dezembro de 2026, com previsão de 40 horas em dezembro de 2027.",
+      "analysis": "A gratuidade pode facilitar deslocamentos para lazer e trabalho nos fins de semana, especialmente para famílias de baixa renda. A implementação exigiria coordenação com os responsáveis pelos sistemas locais e definição de como remunerar os operadores.",
+      "counterpoint": "O anúncio é um compromisso político, não uma garantia de implantação. A Folha informa que a proposta de usar emendas parlamentares enfrenta resistência de prefeitos e que a fonte de financiamento ainda não está definida.",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/lula-promete-tarifa-zero-em-2027-diz-que-nao-deixara-bets-voltarem-e-admite-alta-do-custo-de-vida.shtml"
+        },
+        {
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132801/no-natal-lula-promete-tarifa-zero-no-transporte-aos-finais-de-semana"
+        }
+      ],
+      "en": {
+        "title": "LULA PROMISES FREE PUBLIC TRANSPORT ON WEEKENDS",
+        "subtitle": "The 2027 proposal includes metro services, but funding remains undecided.",
+        "facts": "In a Christmas address broadcast in Brazil on December 24, 2026, President Luiz Inácio Lula da Silva pledged free public transport on Saturdays and Sundays starting in 2027, including metro services. According to Folha de S.Paulo, the speech also highlighted the reduction of the working week from 44 to 42 hours in December 2026, with a further reduction to 40 hours planned for December 2027.",
+        "analysis": "Free fares could make weekend travel for work and leisure easier, especially for low-income families. Implementation would require coordination with local transport authorities and a mechanism to compensate operators.",
+        "counterpoint": "The announcement is a political commitment, not a guarantee of implementation. Folha reports that the proposal to use parliamentary budget amendments faces opposition from mayors and that funding remains undecided.",
+        "slug": "lula-promises-free-public-transport-on-weekends-2026-12-24"
+      },
+      "es": {
+        "title": "LULA PROMETE TRANSPORTE PÚBLICO GRATUITO LOS FINES DE SEMANA",
+        "subtitle": "La propuesta para 2027 incluye el metro, pero todavía no tiene financiación definida.",
+        "facts": "En un mensaje navideño difundido en Brasil el 24 de diciembre de 2026, el presidente Luiz Inácio Lula da Silva prometió transporte colectivo gratuito los sábados y domingos a partir de 2027, incluido el metro. Según Folha de S.Paulo, el discurso también destacó la reducción de la jornada semanal de 44 a 42 horas en diciembre de 2026, con una reducción prevista a 40 horas en diciembre de 2027.",
+        "analysis": "La gratuidad podría facilitar los desplazamientos de ocio y trabajo durante los fines de semana, especialmente para familias de bajos ingresos. Su aplicación exigiría coordinación con las autoridades locales y un mecanismo para remunerar a los operadores.",
+        "counterpoint": "El anuncio es un compromiso político, no una garantía de aplicación. Folha informa que la propuesta de utilizar enmiendas presupuestarias parlamentarias enfrenta resistencia de alcaldes y que la financiación sigue sin definirse.",
+        "slug": "lula-promete-transporte-publico-gratuito-los-fines-de-semana-2026-12-24"
+      }
+    },
+    {
       "id": "brasil-missao-38-bombeiros-paraguai-2026-12-24",
       "date": "2026-12-24",
       "category": "MUNDO",
