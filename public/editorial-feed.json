@@ -133,6 +133,42 @@
       "firstSeen": "2026-12-24T15:02:28.647Z"
     },
     {
+      "id": "brasil-registra-primeiro-bioherbicida-2026-12-23",
+      "date": "2026-12-23",
+      "category": "ECONOMIA",
+      "title": "BRASIL REGISTRA PRIMEIRO HERBICIDA BIOLÓGICO",
+      "subtitle": "Produto de origem vegetal amplia opções de controle de plantas daninhas em cafezais e pomares.",
+      "facts": "O Ministério da Agricultura e Pecuária (Mapa) anunciou em 23 de dezembro de 2026 o registro do primeiro herbicida biológico do Brasil. A formulação utiliza derivados de dendê e laranja. Segundo dados oficiais, as vendas de ingredientes ativos biológicos passaram de 90.107 toneladas em 2024 para 168.865 em 2025, alta de 87,4%.",
+      "analysis": "A autorização abre uma alternativa para produtores de café e citros e pode ajudar a diversificar o manejo de plantas resistentes. O avanço também cria oportunidades para empresas de insumos agrícolas.",
+      "counterpoint": "O registro não garante eficácia em todas as lavouras nem redução de custos. As indicações são específicas e o comunicado não informa preço ou disponibilidade comercial.",
+      "sources": [
+        {
+          "name": "Ministério da Agricultura e Pecuária",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-registra-primeiro-bioherbicida-do-brasil"
+        },
+        {
+          "name": "Agência Estado",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/24/ministerio-da-agricultura-registra-primeiro-bioherbicida-do-brasil.htm"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL REGISTERS ITS FIRST BIOLOGICAL HERBICIDE",
+        "subtitle": "Plant-derived product expands weed control options for coffee plantations and orchards.",
+        "facts": "Brazil's Ministry of Agriculture and Livestock (Mapa) announced the registration of the country's first biological herbicide on December 23, 2026. The formulation uses oil palm and orange derivatives. Official figures show sales of biological active ingredients rose from 90,107 tonnes in 2024 to 168,865 in 2025, an increase of 87.4%.",
+        "analysis": "The authorization provides another option for coffee and citrus growers and may help diversify resistant weed management. It also creates opportunities for agricultural input companies.",
+        "counterpoint": "Registration does not guarantee effectiveness across all crops or lower costs. Authorized uses are specific, and the announcement does not disclose pricing or commercial availability.",
+        "slug": "brazil-registers-its-first-biological-herbicide-2026-12-23"
+      },
+      "es": {
+        "title": "BRASIL REGISTRA SU PRIMER HERBICIDA BIOLÓGICO",
+        "subtitle": "El producto de origen vegetal amplía las opciones de control de malezas en cafetales y huertos.",
+        "facts": "El Ministerio de Agricultura y Ganadería de Brasil (Mapa) anunció el 23 de diciembre de 2026 el registro del primer herbicida biológico del país. La formulación utiliza derivados de palma aceitera y naranja. Según cifras oficiales, las ventas de ingredientes activos biológicos pasaron de 90.107 toneladas en 2024 a 168.865 en 2025, un aumento del 87,4%.",
+        "analysis": "La autorización ofrece otra opción a los productores de café y cítricos y puede ayudar a diversificar el manejo de malezas resistentes. También crea oportunidades para empresas de insumos agrícolas.",
+        "counterpoint": "El registro no garantiza eficacia en todos los cultivos ni menores costes. Los usos autorizados son específicos y el comunicado no informa del precio ni de la disponibilidad comercial.",
+        "slug": "brasil-registra-su-primer-herbicida-biologico-2026-12-23"
+      }
+    },
+    {
       "id": "quenia-declara-fim-surto-ebola-2026-12-23",
       "date": "2026-12-23",
       "category": "SAÚDE",
