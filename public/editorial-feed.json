@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "porto-belo-incendio-lar-idosos-14-mortos-2026-12-25",
+      "date": "2026-12-25",
+      "category": "CIDADES",
+      "title": "INCÊNDIO EM LAR DE IDOSOS DE PORTO BELO DEIXA 14 MORTOS",
+      "subtitle": "Balanço atualizado em Santa Catarina confirma 14 mortes; sete idosos foram resgatados com vida.",
+      "facts": "Um incêndio atingiu uma instituição de longa permanência para idosos em Porto Belo, Santa Catarina, na noite de 25 de dezembro de 2026. Segundo a NSC Total e a Folha de Florianópolis, o balanço atualizado das autoridades chegou a 14 mortes, e sete idosos foram resgatados com vida e encaminhados à rede hospitalar. As equipes controlaram as chamas e mobilizaram a perícia para identificar as vítimas e investigar a origem do fogo.",
+      "analysis": "A tragédia exige assistência às famílias e aos sobreviventes, além de atenção às condições de evacuação e proteção contra incêndios em instituições que acolhem pessoas com mobilidade reduzida. A investigação poderá orientar medidas preventivas.",
+      "counterpoint": "A causa do incêndio ainda não foi estabelecida. Os números são os divulgados pelas fontes até a madrugada de 26 de dezembro e podem ser revisados; não permitem atribuir responsabilidade antecipadamente.",
+      "sources": [
+        {
+          "name": "NSC Total",
+          "url": "https://www.nsctotal.com.br/seguranca/numero-de-mortos-em-tragedia-em-lar-de-idosos-de-porto-belo-pode-chegar-a-17-quatro-nao-foram-localizados"
+        },
+        {
+          "name": "Folha de Florianópolis",
+          "url": "https://www.folhadeflorianopolis.com.br/noticia/incendio-em-casa-de-repouso-em-porto-belo-deixa-13-mortos-e-7-feridos"
+        }
+      ],
+      "en": {
+        "title": "FIRE AT PORTO BELO CARE HOME LEAVES 14 DEAD",
+        "subtitle": "Updated figures in Santa Catarina confirm 14 deaths; seven older residents were rescued alive.",
+        "facts": "A fire struck a residential care home for older people in Porto Belo, Santa Catarina, Brazil, on the evening of December 25, 2026. According to NSC Total and Folha de Florianópolis, the updated official toll reached 14 deaths, while seven older residents were rescued alive and taken to hospitals. Crews controlled the fire and forensic specialists were mobilized to identify victims and investigate its origin.",
+        "analysis": "The tragedy calls for support for families and survivors and attention to evacuation and fire protection in facilities housing people with reduced mobility. The investigation may inform preventive measures.",
+        "counterpoint": "The cause of the fire has not been established. The figures reflect reports available early on December 26 and may be revised; they do not establish responsibility.",
+        "slug": "fire-at-porto-belo-care-home-leaves-14-dead-2026-12-25"
+      },
+      "es": {
+        "title": "INCENDIO EN RESIDENCIA DE MAYORES DE PORTO BELO DEJA 14 MUERTOS",
+        "subtitle": "El balance actualizado en Santa Catarina confirma 14 muertes; siete residentes fueron rescatados con vida.",
+        "facts": "Un incendio afectó a una residencia de mayores en Porto Belo, Santa Catarina, Brasil, la noche del 25 de diciembre de 2026. Según NSC Total y Folha de Florianópolis, el balance oficial actualizado llegó a 14 fallecidos y siete residentes fueron rescatados con vida y trasladados a hospitales. Los equipos controlaron las llamas y se movilizaron peritos para identificar a las víctimas e investigar el origen del fuego.",
+        "analysis": "La tragedia exige apoyo a las familias y supervivientes, además de atención a la evacuación y protección contra incendios en centros que alojan a personas con movilidad reducida. La investigación puede orientar medidas preventivas.",
+        "counterpoint": "La causa del incendio todavía no se ha establecido. Las cifras corresponden a los informes disponibles durante la madrugada del 26 de diciembre y pueden revisarse; no permiten atribuir responsabilidades.",
+        "slug": "incendio-en-residencia-de-mayores-de-porto-belo-deja-14-muertos-2026-12-25"
+      }
+    },
+    {
       "id": "sao-paulo-calor-recorde-natal-granizo-2026-12-25",
       "date": "2026-12-25",
       "category": "CIDADES",
