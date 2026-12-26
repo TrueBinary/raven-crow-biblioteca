@@ -41,6 +41,24 @@ class PublishedSeoTests(unittest.TestCase):
         self.assertEqual(len(urls), len(set(urls)))
         self.assertGreaterEqual(len(urls), 15)
 
+    def test_article_links_readers_to_localized_library(self):
+        targets = {"pt": "/livros", "en": "/en/library", "es": "/es/libros"}
+        counts = {lang: 0 for lang in targets}
+        missing = []
+        for entry in ET.parse(PUBLIC / "sitemap.xml").findall("s:url", NS):
+            path = urlparse(entry.findtext("s:loc", namespaces=NS)).path
+            if not re.fullmatch(r"/(?:en/|es/)?(?:noticias|news|coluna|column|columna)/[a-z0-9-]+/", path):
+                continue
+            lang = "en" if path.startswith("/en/") else "es" if path.startswith("/es/") else "pt"
+            page = (PUBLIC / path.strip("/") / "index.html").read_text(encoding="utf-8")
+            main = page.split("</main>", 1)[0].split("<main", 1)[1]
+            counts[lang] += 1
+            target = targets[lang]
+            if not re.search(r'<a\b[^>]*href="' + re.escape(target) + r'"[^>]*data-track="library"[^>]*>', main):
+                missing.append(path)
+        self.assertTrue(all(counts.values()), counts)
+        self.assertEqual(len(missing), 0, f"Article pages lacking a direct library link: {missing[:4]}")
+
     def test_robots_declares_sitemap_without_blocking_google(self):
         robots = (PUBLIC / "robots.txt").read_text(encoding="utf-8")
         self.assertIn("Sitemap: " + BASE + "/sitemap.xml", robots)

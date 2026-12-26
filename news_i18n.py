@@ -166,6 +166,13 @@ def render_article(root: Path, a: dict, lang: str, updated: str, credits: dict, 
     ld = og + '<meta property="og:type" content="article"><script type="application/ld+json">' + json.dumps(schema, ensure_ascii=False).replace("<", "\\u003c") + "</script>"
     alts = {l: url_of(base, l, local_slug(a, l)) for l in langs_of(a)}
     h = L["h"]
+    reading_title, reading_text, reading_link = {
+        "en": ("Beyond the headlines", "Explore our reading selection on philosophy, theology and economics.", "Explore the library"),
+        "es": ("Más allá de los titulares", "Explora nuestra selección de lecturas sobre filosofía, teología y economía.", "Explorar la biblioteca"),
+    }[lang]
+    library_path = f"/{lang}/{PAGE_SLUGS[lang]['livros']}"
+    reading = (f'<aside class="cta"><h2>{reading_title}</h2><p>{reading_text}</p>'
+               f'<a href="{library_path}" data-track="library" data-placement="article_end">{reading_link} ↗</a></aside>')
     page = (_head(lang, seo + " | Raven Crow", b.get("subtitle", ""), url, hreflang(pt_url, alts), css, ld)
             + '<body class="rc-news">' + _top(lang, "../../../", "../../../noticias/" + slug + "/")
             + '<main><span class="rc-pill">' + _esc(b.get("category") or L["category"]) + " / " + L["pill"] + "</span><h1>" + title_html(b["title"]) + "</h1>"
@@ -173,7 +180,7 @@ def render_article(root: Path, a: dict, lang: str, updated: str, credits: dict, 
             + "<h2>" + h[0] + "</h2><p>" + _esc(b["facts"]) + "</p>" + figs["fatos"]
             + "<h2>" + h[1] + "</h2><p>" + _esc(b["analysis"]) + "</p>" + figs["analise"]
             + "<h2>" + h[2] + "</h2><p>" + _esc(b["counterpoint"]) + "</p>" + figs["contraponto"]
-            + "<h2>" + h[3] + "</h2><ul>" + sources + "</ul>"
+            + "<h2>" + h[3] + "</h2><ul>" + sources + "</ul>" + reading
             + '<p><a href="../../../noticias/' + slug + '/" hreflang="pt-BR">Leia em português →</a></p></main>'
             + '<footer class="rc-foot"><span>' + L["foot"] + ' / <time datetime="' + _esc(a["date"]) + '">' + fmt_date(a["date"], lang) + "</time></span><b>Raven Crow</b></footer>"
             + '<script defer src="../../../raven-analytics.js"></script></body></html>')

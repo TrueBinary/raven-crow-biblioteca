@@ -136,7 +136,7 @@ for essay in ESSAYS:
  <article class="rc-col-story-body">{paragraphs}</article>
  <section class="rc-col-sources" aria-labelledby="sources-heading"><h2 id="sources-heading">Fontes e leituras</h2><ul>{sources}</ul><p>Este texto é um ensaio de interpretação. As fontes citadas permitem consultar as obras e documentos originais.</p></section>
  {newsletter_block('coluna')}
- <div class="rc-col-story-back"><a href="/coluna">← Voltar à Coluna do Corvo</a><a href="/apoie">Apoie o projeto ↗</a></div>
+ <div class="rc-col-story-back"><a href="/coluna">← Voltar à Coluna do Corvo</a><a href="/livros" data-track="library" data-placement="column_end">Conheça a biblioteca ↗</a><a href="/apoie">Apoie o projeto ↗</a></div>
 </main><footer class="rc-col-footer"><div>© Raven Crow · Opinião editorial</div><div><a href="/coluna">Outros ensaios</a> · <a href="/">Início</a></div></footer>
 <script defer src="raven-analytics.js"></script></body></html>'''
     tr={l:f"{BASE}/{l}/{section(l,'coluna')}/{slug}/" for l in COL_LANGS if essay_block(essay,l)}
@@ -150,6 +150,9 @@ for essay in ESSAYS:
         credits=dict(PHOTO_CREDITS)
         if slug in credits:credits[slug]={**credits[slug],"caption":str(b.get("photo_caption") or "")}
         paras="".join(f"<p>{h(p)}</p>" for p in b["paragraphs"])
+        library_path = {"en": "/en/library", "es": "/es/libros"}[lang]
+        library_text = {"en": "Explore the library", "es": "Explorar la biblioteca"}[lang]
+        support_path = {"en": "/en/support", "es": "/es/apoyo"}[lang]
         page=f'''{meta(b["title"],b.get("subtitle",""),lurl,article=True,base=True)}
 <body class="rc-subpage rc-column rc-column-article">{HEADER}
 <main class="rc-col-story" id="main-content">
@@ -162,7 +165,7 @@ for essay in ESSAYS:
  {photo_figure(slug,credits,PUBLIC,b["title"])}
  <article class="rc-col-story-body">{paras}</article>
  <section class="rc-col-sources" aria-labelledby="sources-heading"><h2 id="sources-heading">{L["sources"]}</h2><ul>{sources}</ul><p>{L["note"]}</p></section>
- <div class="rc-col-story-back"><a href="coluna/{slug}/" hreflang="pt-BR">{L["back"]}</a><a href="/apoie">{L["support"]}</a></div>
+ <div class="rc-col-story-back"><a href="coluna/{slug}/" hreflang="pt-BR">{L["back"]}</a><a href="{library_path}" data-track="library" data-placement="column_end">{library_text} ↗</a><a href="{support_path}">{L["support"]}</a></div>
 </main><footer class="rc-col-footer"><div>{L["foot"]}</div><div><a href="{lang}/">Raven Crow · {lang.upper()}</a> · <a href="/">Raven Crow</a></div></footer>
 <script defer src="raven-analytics.js"></script></body></html>'''
         page=page.replace('<html lang="pt-BR">',f'<html lang="{lang}">',1).replace('<base href="../../">','<base href="../../../">',1)
