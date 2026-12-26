@@ -1,6 +1,46 @@
 {
   "articles": [
     {
+      "id": "sao-paulo-calor-recorde-natal-granizo-2026-12-25",
+      "date": "2026-12-25",
+      "category": "CIDADES",
+      "title": "SÃO PAULO TEM NATAL RECORDE DE CALOR E GRANIZO ATINGE RODOVIAS",
+      "subtitle": "Mirante de Santana registra 36,6°C; temporal provoca interrupções momentâneas no tráfego.",
+      "facts": "Em 25 de dezembro de 2026, São Paulo registrou 36,6°C na estação do Mirante de Santana, a maior temperatura natalina da série iniciada em 1943, segundo a Folha de S.Paulo. A marca anterior era de 35,9°C, em 2025. Mais tarde, granizo atingiu o Rodoanel e a Rodovia dos Bandeirantes; segundo a concessionária AutoBAn, ouvida pelo UOL, houve interrupções temporárias no trânsito, sem acidentes atribuídos ao granizo.",
+      "analysis": "A combinação de calor intenso e tempestades exige atenção de viajantes e serviços de emergência durante o feriado. O Instituto Nacional de Meteorologia (Inmet) havia emitido aviso de tempestade para regiões paulistas, entre outras áreas do país.",
+      "counterpoint": "O recorde refere-se à estação do Mirante de Santana e à data de Natal, não à maior temperatura já registrada em toda a cidade. O episódio isolado não permite atribuir suas causas a um único fator climático.",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/sao-paulo-registra-366c-e-bate-novo-recorde-de-calor-nesta-sexta-25-de-natal.shtml"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/25/apos-calor-recorde-no-natal-granizo-atinge-rodovia-de-sp.ghtm"
+        },
+        {
+          "name": "Inmet",
+          "url": "https://avisos.inmet.gov.br/56811"
+        }
+      ],
+      "en": {
+        "title": "SÃO PAULO RECORDS CHRISTMAS HEAT RECORD AS HAIL HITS HIGHWAYS",
+        "subtitle": "Mirante de Santana reaches 36.6°C; a storm briefly disrupts highway traffic.",
+        "facts": "On December 25, 2026, São Paulo recorded 36.6°C at the Mirante de Santana station, the highest Christmas temperature in records dating to 1943, according to Folha de S.Paulo. The previous record was 35.9°C in 2025. Hail later struck the Rodoanel and Bandeirantes highways; operator AutoBAn told UOL that traffic was temporarily disrupted, with no accidents attributed to hail.",
+        "analysis": "Extreme heat combined with storms calls for vigilance among holiday travelers and emergency services. Brazil’s National Institute of Meteorology (Inmet) had issued a storm warning covering parts of São Paulo state and other regions.",
+        "counterpoint": "The record applies to Christmas Day at Mirante de Santana, not the highest temperature ever measured across the city. A single episode cannot establish one exclusive climatic cause.",
+        "slug": "sao-paulo-records-christmas-heat-record-as-hail-hits-highways-2026-12-25"
+      },
+      "es": {
+        "title": "SÃO PAULO REGISTRA CALOR RÉCORD EN NAVIDAD Y GRANIZO EN CARRETERAS",
+        "subtitle": "Mirante de Santana alcanza 36,6°C; una tormenta interrumpe temporalmente el tránsito.",
+        "facts": "El 25 de diciembre de 2026, São Paulo registró 36,6°C en la estación Mirante de Santana, la mayor temperatura navideña de la serie iniciada en 1943, según Folha de S.Paulo. El récord anterior era de 35,9°C en 2025. Después cayó granizo en las carreteras Rodoanel y Bandeirantes; la concesionaria AutoBAn informó a UOL de interrupciones temporales del tránsito, sin accidentes atribuidos al granizo.",
+        "analysis": "La combinación de calor extremo y tormentas exige atención de viajeros y servicios de emergencia durante las fiestas. El Instituto Nacional de Meteorología de Brasil (Inmet) había emitido un aviso de tormenta para regiones del estado de São Paulo y otras zonas del país.",
+        "counterpoint": "El récord corresponde a la estación Mirante de Santana y al día de Navidad, no a la máxima histórica de toda la ciudad. Un episodio aislado no permite atribuir sus causas a un único factor climático.",
+        "slug": "sao-paulo-registra-calor-record-en-navidad-y-granizo-en-carreteras-2026-12-25"
+      }
+    },
+    {
       "id": "df-sanciona-lei-estatal-brb-2026-12-24",
       "date": "2026-12-24",
       "category": "ECONOMIA",
