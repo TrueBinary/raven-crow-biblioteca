@@ -77,6 +77,42 @@
       }
     },
     {
+      "id": "anvisa-atualiza-protocolo-mpox-servicos-saude-2026-12-24",
+      "date": "2026-12-24",
+      "category": "SAÚDE",
+      "title": "ANVISA ATUALIZA PROTOCOLO DE MPOX NOS SERVIÇOS DE SAÚDE",
+      "subtitle": "Nova nota técnica orienta isolamento e notificação de suspeitas em até 24 horas, sem aguardar confirmação laboratorial.",
+      "facts": "A Agência Nacional de Vigilância Sanitária (Anvisa) divulgou em 24 de dezembro de 2026 novas orientações para unidades de saúde públicas e privadas no Brasil. A Nota Técnica 08/2026 substitui a 03/2022 e orienta a comunicação obrigatória de suspeitas em até 24 horas, mesmo antes do resultado laboratorial. Segundo a Secretaria de Comunicação Social, em 23 de dezembro o país acumulava casos em 24 unidades da Federação, com 1.024 registros em São Paulo e 894 no Rio de Janeiro.",
+      "analysis": "A revisão exige que gestores avaliem os fluxos de triagem, isolamento, proteção ocupacional e capacitação das equipes. A identificação precoce pode reduzir a exposição de pacientes e trabalhadores nos estabelecimentos de saúde.",
+      "counterpoint": "A publicação de orientações não demonstra, por si só, que todos os serviços tenham recursos ou treinamento suficientes para aplicá-las. Os números epidemiológicos são um retrato do período informado, não uma previsão.",
+      "sources": [
+        {
+          "name": "Anvisa",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-atualiza-orientacoes-para-prevencao-e-controle-da-mpox-nos-servicos-de-saude"
+        },
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/mpox-governo-federal-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval"
+        }
+      ],
+      "en": {
+        "title": "BRAZILIAN HEALTH REGULATOR UPDATES MPOX GUIDANCE FOR HEALTHCARE FACILITIES",
+        "subtitle": "New guidance addresses isolation and reporting suspected cases within 24 hours without waiting for laboratory confirmation.",
+        "facts": "Brazil's National Health Surveillance Agency (Anvisa) issued updated guidance for public and private healthcare facilities on December 24, 2026. Technical Note 08/2026 replaces 03/2022 and calls for mandatory reporting of suspected cases within 24 hours, even before laboratory results. According to the federal communications secretariat, as of December 23 cases had been recorded in 24 federal units, including 1,024 in São Paulo and 894 in Rio de Janeiro.",
+        "analysis": "Managers need to review triage, isolation, occupational protection and staff training procedures. Early detection may reduce exposure among patients and healthcare workers.",
+        "counterpoint": "Issuing guidance does not establish that every facility has sufficient resources or training to implement it. The epidemiological figures describe the reported period rather than predict future cases.",
+        "slug": "brazilian-health-regulator-updates-mpox-guidance-for-healthcare-facilities-2026-12-24"
+      },
+      "es": {
+        "title": "ANVISA ACTUALIZA EL PROTOCOLO DE MPOX EN CENTROS SANITARIOS",
+        "subtitle": "La nueva nota orienta el aislamiento y la notificación de sospechas en 24 horas, sin esperar confirmación de laboratorio.",
+        "facts": "La Agencia Nacional de Vigilancia Sanitaria (Anvisa) de Brasil publicó el 24 de diciembre de 2026 nuevas orientaciones para centros sanitarios públicos y privados. La Nota Técnica 08/2026 sustituye a la 03/2022 y establece la notificación obligatoria de sospechas en un plazo de 24 horas, incluso antes del resultado de laboratorio. Según la Secretaría de Comunicación Social, al 23 de diciembre había casos en 24 unidades federativas, con 1.024 registros en São Paulo y 894 en Río de Janeiro.",
+        "analysis": "Los responsables deben revisar los procedimientos de triaje, aislamiento, protección laboral y formación del personal. La detección temprana puede reducir la exposición de pacientes y trabajadores sanitarios.",
+        "counterpoint": "Publicar orientaciones no demuestra que todos los centros dispongan de recursos o formación suficientes para aplicarlas. Las cifras epidemiológicas describen el período informado y no constituyen una previsión.",
+        "slug": "anvisa-actualiza-el-protocolo-de-mpox-en-centros-sanitarios-2026-12-24"
+      }
+    },
+    {
       "id": "df-sanciona-lei-estatal-brb-2026-12-24",
       "date": "2026-12-24",
       "category": "ECONOMIA",
