@@ -1,6 +1,47 @@
 {
   "articles": [
     {
+      "id": "rio-grande-do-sul-lidera-calor-natal-2026-12-26",
+      "date": "2026-12-26",
+      "category": "MEIO AMBIENTE",
+      "title": "RIO GRANDE DO SUL LIDERA TEMPERATURAS DO BRASIL POR DOIS DIAS",
+      "subtitle": "Esperança do Sul chegou a 42,5°C no Natal, após Cruz Alta registrar 44,3°C na véspera.",
+      "facts": "O Rio Grande do Sul concentrou as maiores temperaturas medidas no Brasil em 24 e 25 de dezembro de 2026. Segundo dados do Instituto Nacional de Meteorologia (Inmet) divulgados pelo Estadão e pelo Jornal Noroeste neste sábado (26), Cruz Alta atingiu 44,3°C na quinta-feira e Esperança do Sul registrou 42,5°C na sexta-feira.",
+      "analysis": "O calor intenso amplia a necessidade de proteção de trabalhadores expostos ao sol e de pessoas vulneráveis. Também pode aumentar a demanda por água e refrigeração. O Inmet já previa redução das temperaturas em parte do estado a partir de sábado.",
+      "counterpoint": "As máximas correspondem a medições locais, não à média estadual. Dois dias de observações não bastam para atribuir o episódio a uma causa climática específica.",
+      "sources": [
+        {
+          "name": "Estadão / UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/26/rio-grande-do-sul-registra-as-maiores-temperaturas-do-pais-por-2-dias-consecutivos.amp.htm"
+        },
+        {
+          "name": "Jornal Noroeste",
+          "url": "https://jornalnoroeste.com.br/noticia/geral/com-42-5-c-rio-grande-do-sul-registra-a-maior-temperatura-do-brasil-pelo-segundo-dia-consecutivo"
+        },
+        {
+          "name": "Inmet",
+          "url": "https://portal.inmet.gov.br/noticias/semana-de-natal-ter%C3%A1-chuvas-concentradas-no-extremo-sul-do-rs-e-no-oeste-da-amaz%C3%B4nia-enquanto-calor-aumenta-no-brasil"
+        }
+      ],
+      "en": {
+        "title": "RIO GRANDE DO SUL RECORDS BRAZIL'S HIGHEST TEMPERATURES FOR TWO DAYS",
+        "subtitle": "Esperança do Sul reached 42.5°C on Christmas Day after Cruz Alta recorded 44.3°C on Christmas Eve.",
+        "facts": "Rio Grande do Sul recorded Brazil's highest measured temperatures on December 24 and 25, 2026. According to National Institute of Meteorology (Inmet) data reported by Estadão and Jornal Noroeste on Saturday (26), Cruz Alta reached 44.3°C on Thursday and Esperança do Sul recorded 42.5°C on Friday.",
+        "analysis": "Intense heat increases the need to protect outdoor workers and vulnerable people. It may also increase demand for water and cooling. Inmet had forecast lower temperatures in parts of the state from Saturday.",
+        "counterpoint": "The highs are local measurements, not statewide averages. Two days of observations are insufficient to attribute the episode to a specific climatic cause.",
+        "slug": "rio-grande-do-sul-records-brazil-s-highest-temperatures-for-two-days-2026-12-26"
+      },
+      "es": {
+        "title": "RIO GRANDE DO SUL REGISTRA LAS MAYORES TEMPERATURAS DE BRASIL DURANTE DOS DÍAS",
+        "subtitle": "Esperança do Sul alcanzó 42,5°C en Navidad, tras los 44,3°C registrados en Cruz Alta en Nochebuena.",
+        "facts": "Rio Grande do Sul registró las temperaturas más altas medidas en Brasil los días 24 y 25 de diciembre de 2026. Según datos del Instituto Nacional de Meteorología (Inmet) difundidos por Estadão y Jornal Noroeste este sábado (26), Cruz Alta alcanzó 44,3°C el jueves y Esperança do Sul registró 42,5°C el viernes.",
+        "analysis": "El calor intenso aumenta la necesidad de proteger a trabajadores al aire libre y personas vulnerables. También puede incrementar la demanda de agua y refrigeración. El Inmet ya preveía un descenso de las temperaturas en parte del estado a partir del sábado.",
+        "counterpoint": "Las máximas corresponden a mediciones locales, no a promedios estatales. Dos días de observaciones no bastan para atribuir el episodio a una causa climática específica.",
+        "slug": "rio-grande-do-sul-registra-las-mayores-temperaturas-de-brasil-durante-dos-dias-2026-12-26"
+      },
+      "firstSeen": "2026-12-26T23:02:11.000Z"
+    },
+    {
       "id": "roupa-nova-encerra-carreira-palcos-2026-12-26",
       "date": "2026-12-26",
       "category": "CULTURA",
