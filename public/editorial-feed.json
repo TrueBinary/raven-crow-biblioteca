@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "roupa-nova-encerra-carreira-palcos-2026-12-26",
+      "date": "2026-12-26",
+      "category": "CULTURA",
+      "title": "ROUPA NOVA ANUNCIA DESPEDIDA DOS PALCOS APÓS 46 ANOS",
+      "subtitle": "Grupo carioca comunica decisão coletiva de encerrar apresentações ao vivo, sem turnê de despedida prevista.",
+      "facts": "O grupo brasileiro Roupa Nova anunciou em 26 de dezembro de 2026 o encerramento de sua trajetória nos palcos. Segundo o Estadão, a banda fundada no Rio de Janeiro em 1980 tomou a decisão em conjunto após 46 anos de carreira. A formação atual reúne seis músicos, e a assessoria informou ao Metrópoles que não há planos de uma turnê de despedida.",
+      "analysis": "O encerramento das apresentações marca uma mudança para fãs e para o circuito de shows brasileiros. O repertório, associado a décadas de novelas e à música popular, permanece disponível independentemente da atividade ao vivo.",
+      "counterpoint": "O comunicado trata da despedida dos palcos. Não estabelece o destino de eventuais projetos de estúdio ou dos direitos sobre o catálogo.",
+      "sources": [
+        {
+          "name": "Estadão / UOL",
+          "url": "https://www.uol.com.br/splash/noticias/estadao-conteudo/2026/12/26/roupa-nova-anuncia-fim-da-banda-depois-de-quase-50-anos-de-carreira.htm"
+        },
+        {
+          "name": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/deixa-baixo/roupa-nova-vai-fazer-turne-de-despedida-equipe-do-grupo-se-manifesta"
+        }
+      ],
+      "en": {
+        "title": "ROUPA NOVA ANNOUNCES RETIREMENT FROM LIVE PERFORMANCES AFTER 46 YEARS",
+        "subtitle": "The Rio de Janeiro band announces a collective decision to stop performing live, with no farewell tour planned.",
+        "facts": "Brazilian band Roupa Nova announced on December 26, 2026, that it would end its live performing career. According to Estadão, the band founded in Rio de Janeiro in 1980 made the decision jointly after 46 years. Its current lineup has six musicians, and its representatives told Metrópoles that no farewell tour is planned.",
+        "analysis": "The end of live performances marks a change for fans and Brazil's concert circuit. The repertoire, associated with decades of television dramas and popular music, remains available regardless of live activity.",
+        "counterpoint": "The announcement concerns retirement from live performances. It does not establish the future of possible studio projects or rights to the catalog.",
+        "slug": "roupa-nova-announces-retirement-from-live-performances-after-46-years-2026-12-26"
+      },
+      "es": {
+        "title": "ROUPA NOVA ANUNCIA SU RETIRADA DE LOS ESCENARIOS TRAS 46 AÑOS",
+        "subtitle": "La banda de Río de Janeiro comunica su decisión colectiva de dejar los conciertos, sin una gira de despedida prevista.",
+        "facts": "El grupo brasileño Roupa Nova anunció el 26 de diciembre de 2026 el fin de su trayectoria en los escenarios. Según Estadão, la banda fundada en Río de Janeiro en 1980 tomó la decisión conjuntamente tras 46 años de carrera. Su formación actual cuenta con seis músicos y sus representantes informaron a Metrópoles que no hay planes de una gira de despedida.",
+        "analysis": "El fin de los conciertos supone un cambio para los seguidores y el circuito de espectáculos brasileño. El repertorio, vinculado a décadas de telenovelas y música popular, sigue disponible independientemente de la actividad en directo.",
+        "counterpoint": "El comunicado se refiere a la retirada de los escenarios. No determina el futuro de posibles proyectos de estudio ni de los derechos sobre el catálogo.",
+        "slug": "roupa-nova-anuncia-su-retirada-de-los-escenarios-tras-46-anos-2026-12-26"
+      },
+      "firstSeen": "2026-12-26T17:04:13.000Z"
+    },
+    {
       "id": "datafolha-avaliacao-negativa-stf-recua-40-2026-12-26",
       "date": "2026-12-26",
       "category": "JUSTIÇA",
