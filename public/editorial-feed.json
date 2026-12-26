@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "datafolha-avaliacao-negativa-stf-recua-40-2026-12-26",
+      "date": "2026-12-26",
+      "category": "JUSTIÇA",
+      "title": "DATAFOLHA: AVALIAÇÃO NEGATIVA DO STF RECUA PARA 40%",
+      "subtitle": "Pesquisa registra queda de sete pontos na avaliação negativa dos ministros desde setembro.",
+      "facts": "O Datafolha divulgou um levantamento sobre a percepção dos eleitores brasileiros a respeito do Supremo Tribunal Federal (STF), repercutido em 26 de dezembro de 2026. Segundo a Folha de S.Paulo, a avaliação ruim ou péssima passou de 47% em setembro para 40% em dezembro, enquanto a positiva avançou de 18% para 26%. A Agência O Globo informa que foram entrevistados 2.002 eleitores em 117 municípios nos dias 16 e 17 de dezembro, com margem de erro de dois pontos percentuais.",
+      "analysis": "A recuperação parcial não elimina a diferença entre avaliações negativas e positivas. Para a instituição, os resultados indicam que a percepção pública permanece dividida e que transparência e comunicação institucional continuam relevantes.",
+      "counterpoint": "O levantamento mede opiniões no período das entrevistas, não a qualidade jurídica das decisões. A pesquisa não estabelece as causas da mudança nem permite prever a avaliação futura.",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/poder/2026/12/datafolha-avaliacao-negativa-do-stf-recua-para-40-apos-recorde-historico.shtml"
+        },
+        {
+          "name": "Agência O Globo / Tribuna do Sertão",
+          "url": "https://www.tribunadosertao.com.br/poder-e-governo/2026/12/26/1053170-rejeicao-ao-stf-cai-para-40-mas-segue-elevada-apos-recorde-aponta-datafolha"
+        }
+      ],
+      "en": {
+        "title": "DATAFOLHA: NEGATIVE RATINGS OF BRAZIL'S SUPREME COURT FALL TO 40%",
+        "subtitle": "Survey records a seven-point decline in negative ratings of the justices since September.",
+        "facts": "Datafolha released a survey of Brazilian voters' views of the Federal Supreme Court (STF), reported on December 26, 2026. According to Folha de S.Paulo, negative ratings fell from 47% in September to 40% in December, while positive ratings rose from 18% to 26%. Agência O Globo reports that 2,002 voters in 117 municipalities were interviewed on December 16 and 17, with a two-percentage-point margin of error.",
+        "analysis": "The partial recovery does not eliminate the gap between negative and positive ratings. The results indicate that public opinion remains divided and that transparency and institutional communication remain relevant.",
+        "counterpoint": "The survey measures opinions during the interview period, not the legal quality of rulings. It does not establish the causes of the change or predict future ratings.",
+        "slug": "datafolha-negative-ratings-of-brazil-s-supreme-court-fall-to-40-2026-12-26"
+      },
+      "es": {
+        "title": "DATAFOLHA: LA VALORACIÓN NEGATIVA DEL SUPREMO BRASILEÑO BAJA AL 40%",
+        "subtitle": "La encuesta registra una caída de siete puntos en la valoración negativa de los magistrados desde septiembre.",
+        "facts": "Datafolha difundió una encuesta sobre la percepción de los electores brasileños respecto al Supremo Tribunal Federal (STF), publicada en medios el 26 de diciembre de 2026. Según Folha de S.Paulo, la valoración negativa pasó del 47% en septiembre al 40% en diciembre, mientras la positiva subió del 18% al 26%. Agência O Globo informa que se entrevistó a 2.002 electores en 117 municipios los días 16 y 17 de diciembre, con un margen de error de dos puntos porcentuales.",
+        "analysis": "La recuperación parcial no elimina la diferencia entre valoraciones negativas y positivas. Los resultados indican que la opinión pública sigue dividida y que la transparencia y la comunicación institucional siguen siendo relevantes.",
+        "counterpoint": "La encuesta mide opiniones durante las entrevistas, no la calidad jurídica de las decisiones. No establece las causas del cambio ni permite predecir valoraciones futuras.",
+        "slug": "datafolha-la-valoracion-negativa-del-supremo-brasileno-baja-al-40-2026-12-26"
+      },
+      "firstSeen": "2026-12-26T13:57:37.003Z"
+    },
+    {
       "id": "porto-belo-incendio-lar-idosos-14-mortos-2026-12-25",
       "date": "2026-12-25",
       "category": "CIDADES",
