@@ -106,6 +106,23 @@ class SeoBuilderTests(unittest.TestCase):
         # o sitemap da Coluna também precisa estar no robots, uma vez só, mesmo com builds repetidos
         self.assertEqual((pub / "robots.txt").read_text(encoding="utf-8").count("Sitemap: https://ravencrow.cloud/sitemap-coluna.xml"), 1)
 
+    def test_localized_news_slug_inherits_original_lastmod(self):
+        pub = self.root / "public"
+        translations = {"en": "taxation-study", "es": "estudio-de-impuestos"}
+        (pub / "news-slugs.json").write_text(json.dumps({"estudo-tributacao": translations}), encoding="utf-8")
+        expected = {}
+        for lang, section, slug in [("en", "news", translations["en"]), ("es", "noticias", translations["es"])]:
+            page = pub / lang / section / slug / "index.html"
+            page.parent.mkdir(parents=True)
+            url = "https://ravencrow.cloud/" + lang + "/" + section + "/" + slug + "/"
+            page.write_text('<html><head><link rel="canonical" href="' + url + '"></head><body>Published</body></html>', encoding="utf-8")
+            expected[url] = "2026-11-05"
+        build(self.root)
+        ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+        entries = {x.findtext("s:loc", namespaces=ns): x.findtext("s:lastmod", namespaces=ns)
+                   for x in ET.parse(pub / "sitemap.xml").getroot()}
+        self.assertEqual({url: entries.get(url) for url in expected}, expected)
+
     def test_column_sitemap_tracks_published_editions_with_true_dates(self):
         pub = self.root / "public"
         data = json.loads((pub / "coluna-ensaios.json").read_text(encoding="utf-8"))

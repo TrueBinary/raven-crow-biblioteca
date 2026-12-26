@@ -296,12 +296,19 @@ def build(root: Path, today: date | None = None) -> dict:
 
     # Translated editions (news_i18n.py, build-column.py): each page reuses the lastmod of its Portuguese original.
     mods = {u: m for u, m in entries if m}
+    news_slugs = _read_json(pub / "news-slugs.json", {})
     for lang in ("en", "es"):
+        # News translations may have their own stable, localized URL slug.
+        # Resolve that slug back to the Portuguese article before looking up lastmod.
+        original_ids = {translations[lang]: original for original, translations in news_slugs.items()
+                        if isinstance(translations, dict) and isinstance(translations.get(lang), str)}
         pages = []
         for kind in ("noticias", "coluna"):
             local = section(lang, kind)
             for f in sorted((pub / lang / local).glob("*/index.html")):
-                pages.append((BASE + "/" + lang + "/" + local + "/" + f.parent.name + "/", mods.get(BASE + "/" + kind + "/" + f.parent.name + "/")))
+                slug = f.parent.name
+                original = original_ids.get(slug, slug) if kind == "noticias" else slug
+                pages.append((BASE + "/" + lang + "/" + local + "/" + slug + "/", mods.get(BASE + "/" + kind + "/" + original + "/")))
         if (pub / lang / "index.html").is_file():
             entries.append((BASE + "/" + lang + "/", max((m for _, m in pages if m), default=None)))
         for name, slug in PAGE_SLUGS[lang].items():  # build-i18n-site.py
