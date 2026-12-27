@@ -1,5 +1,7 @@
 import json
 import re
+import shutil
+import subprocess
 import unittest
 from pathlib import Path
 
@@ -44,6 +46,19 @@ class NewsAndBooksTests(unittest.TestCase):
   for marker in ["fetch('livros.json'",'amazon.com.br/s','new URLSearchParams','whyRead','aria-pressed']:
    self.assertIn(marker,js,marker)
   self.assertNotIn('R$ 99',html)
+ def test_book_clicks_distinguish_outbound_from_library_navigation(self):
+  home=(ROOT/'index.html').read_text(encoding='utf-8')
+  catalog=(PUBLIC/'raven-books.js').read_text(encoding='utf-8')
+  for source, placement in [(home,'homepage-library'),(catalog,'livros-catalogo')]:
+   self.assertIn('article.dataset.id=book.id',source)
+   self.assertIn("link.dataset.track='book'",source)
+   self.assertIn("link.dataset.placement='"+placement+"'",source)
+  analytics=(PUBLIC/'raven-analytics.js').read_text(encoding='utf-8')
+  self.assertIn("kind === 'book' ? 'book_clicked' : 'library_clicked'",analytics)
+  self.assertIn("link.closest('[data-id]')?.dataset.id",analytics)
+ @unittest.skipUnless(shutil.which('node'), 'Node.js required for click event regression')
+ def test_catalog_book_click_events(self):
+  subprocess.run(['node',str(ROOT/'tests/test_book_tracking.cjs')],check=True,capture_output=True,text=True)
  def test_build_pipeline_includes_pages_and_agent_rules(self):
   workflow=(ROOT/'.github/workflows/site-release.yml').read_text(encoding='utf-8')
   editorial=(ROOT/'EDITORIAL.md').read_text(encoding='utf-8')

@@ -29,7 +29,7 @@ try{
   const selected=category==='todos'?books:books.filter(b=>b.category===category);
   root.replaceChildren();
   for(const book of selected){
-   const article=make('article','rc-book');
+   const article=make('article','rc-book');article.dataset.id=book.id;
    const cover=make('div','rc-book-cover');
    cover.style.setProperty('--cover-color',/^#[0-9a-fA-F]{6}$/.test(book.color||'')?book.color:'#a75d58');
    cover.setAttribute('aria-hidden','true');
@@ -44,7 +44,7 @@ try{
    const link=make('a','rc-book-cta',t.cta);
    link.href=amazonUrl(book);link.target='_blank';link.rel='noopener noreferrer sponsored';
    link.setAttribute('aria-label',t.aria[0]+book.title+t.aria[1]);
-   link.dataset.track='library';link.dataset.placement='livros-catalogo';
+   link.dataset.track='book';link.dataset.placement='livros-catalogo';
    const note=make('small','rc-book-affiliate',associateTag?t.aff:t.ext);
    meta.append(link,note);body.append(meta);article.append(cover,body);root.append(article);
   }

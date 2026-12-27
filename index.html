@@ -459,7 +459,7 @@ function renderBooks(filter='todos'){
  const container=document.getElementById('books');container.replaceChildren();
  const selected=filter==='todos'?books:books.filter(b=>b.category===filter);
  for(const book of selected){
-   const article=document.createElement('article');article.className='book';article.dataset.category=book.category;
+   const article=document.createElement('article');article.className='book';article.dataset.category=book.category;article.dataset.id=book.id;
    const cover=document.createElement('div');cover.className='cover';cover.style.setProperty('--book-color',book.color);cover.setAttribute('aria-hidden','true');
    const coverTitle=document.createElement('div');coverTitle.className='cover-title';coverTitle.textContent=book.title;cover.append(coverTitle);
    const info=document.createElement('div');
@@ -469,6 +469,7 @@ function renderBooks(filter='todos'){
    const desc=document.createElement('p');desc.className='description';desc.textContent=book.description;
    const prompt=document.createElement('p');prompt.className='prompt';const bold=document.createElement('strong');bold.textContent='Para pensar: ';prompt.append(bold,document.createTextNode(book.question));
    const link=document.createElement('a');link.className='book-link';link.href=amazonUrl(book.query);link.target='_blank';link.rel='noopener noreferrer';link.textContent='Buscar edição na Amazon ↗';link.setAttribute('aria-label','Buscar '+book.title+' de '+book.author+' na Amazon');
+   link.dataset.track='book';link.dataset.placement='homepage-library';
    if(AMAZON_ASSOCIATE_TAG.trim()){
      const notice=document.createElement('div');notice.className='small-label';notice.style.margin='8px 0';notice.textContent='Link de afiliado · publicidade';info.append(cat,title,author,desc,prompt,notice,link);
    }else{info.append(cat,title,author,desc,prompt,link)}
