@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-26T23:02:11.000Z",
+  "updatedAt": "2026-12-27T13:01:18.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "datafolha-satisfacao-viver-brasil-52-2026-12-27",
+      "date": "2026-12-27",
+      "category": "BRASIL",
+      "title": "DATAFOLHA: AVALIAÇÃO POSITIVA DO BRASIL COMO LUGAR PARA VIVER CAI A 52%",
+      "subtitle": "Pesquisa divulgada neste domingo registra o menor percentual desde 2018, com diferença expressiva entre gerações.",
+      "facts": "Pesquisa nacional do Datafolha divulgada pela Folha de S.Paulo em 27 de dezembro de 2026 mostra que 52% dos entrevistados avaliam positivamente o Brasil como lugar para morar, ante 74% em dezembro de 2023. O instituto ouviu 2.002 pessoas a partir de 16 anos nos dias 16 e 17 de dezembro; 34% deram avaliação regular e 14% negativa.",
+      "analysis": "A diferença entre os 37% de avaliações positivas entre jovens de 16 a 24 anos e os 66% entre pessoas a partir de 60 anos indica que as percepções variam conforme a geração. O resultado oferece subsídios para investigar expectativas de trabalho, renda e qualidade de vida.",
+      "counterpoint": "A pesquisa mede percepção sobre o país, não aprovação do governo nem intenção de emigrar. A margem de erro geral é de dois pontos percentuais, e o levantamento não estabelece causas para a queda.",
+      "sources": [
+        {
+          "name": "Folha de S.Paulo / Datafolha",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/satisfacao-em-viver-no-brasil-cai-a-52-e-chega-a-pior-marca-desde-2018-diz-datafolha.shtml"
+        },
+        {
+          "name": "CNN Brasil / Sim Notícias",
+          "url": "https://simnoticias.com.br/cnn-brasil/datafolha-52-dizem-estar-satisfeitos-em-viver-no-brasil-menor-indice-desde-2018/"
+        }
+      ],
+      "en": {
+        "title": "DATAFOLHA: POSITIVE RATINGS OF BRAZIL AS A PLACE TO LIVE FALL TO 52%",
+        "subtitle": "The survey released on Sunday records the lowest share since 2018, with a substantial gap between generations.",
+        "facts": "A nationwide Datafolha survey released by Folha de S.Paulo on December 27, 2026, shows that 52% of respondents rate Brazil positively as a place to live, down from 74% in December 2023. The institute interviewed 2,002 people aged 16 and over on December 16 and 17; 34% gave a fair rating and 14% a negative one.",
+        "analysis": "The gap between the 37% positive rating among people aged 16 to 24 and 66% among those aged 60 and over indicates that perceptions vary by generation. The findings provide a basis for investigating expectations about employment, income and quality of life.",
+        "counterpoint": "The survey measures perceptions of the country, not government approval or intentions to emigrate. The overall margin of error is two percentage points, and the survey does not establish the causes of the decline."
+      },
+      "es": {
+        "title": "DATAFOLHA: LA VALORACIÓN POSITIVA DE BRASIL COMO LUGAR PARA VIVIR CAE AL 52%",
+        "subtitle": "La encuesta publicada este domingo registra el porcentaje más bajo desde 2018, con una marcada diferencia entre generaciones.",
+        "facts": "Una encuesta nacional de Datafolha publicada por Folha de S.Paulo el 27 de diciembre de 2026 muestra que el 52% de los entrevistados valora positivamente Brasil como lugar para vivir, frente al 74% de diciembre de 2023. El instituto entrevistó a 2.002 personas de 16 años o más los días 16 y 17 de diciembre; el 34% dio una valoración regular y el 14% negativa.",
+        "analysis": "La diferencia entre el 37% de valoraciones positivas entre jóvenes de 16 a 24 años y el 66% entre personas de 60 años o más indica que las percepciones varían según la generación. El resultado ofrece una base para investigar las expectativas sobre empleo, ingresos y calidad de vida.",
+        "counterpoint": "La encuesta mide la percepción del país, no la aprobación del gobierno ni la intención de emigrar. El margen de error general es de dos puntos porcentuales y el estudio no establece las causas de la caída."
+      }
+    },
     {
       "id": "rio-grande-do-sul-lidera-calor-natal-2026-12-26",
       "date": "2026-12-26",
