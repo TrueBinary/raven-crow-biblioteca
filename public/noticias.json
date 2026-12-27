@@ -2,9 +2,47 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-27T13:01:18.000Z",
+  "updatedAt": "2026-12-27T12:56:04-03:00",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "inmet-prorroga-alerta-calor-1940-municipios-2026-12-27",
+      "date": "2026-12-27",
+      "category": "BRASIL",
+      "title": "INMET PRORROGA ALERTA VERMELHO DE CALOR PARA 1.940 MUNICÍPIOS",
+      "subtitle": "Novo aviso de grande perigo vale até terça-feira (29) e abrange áreas de dez estados e do Distrito Federal.",
+      "facts": "O Instituto Nacional de Meteorologia (Inmet) renovou neste domingo, 27 de dezembro, o alerta de calor extremo em parte do Brasil, com validade até as 23h59 de terça-feira (29). Segundo o SBT News, o aviso abrange 1.940 municípios; o instituto indica temperaturas 5°C acima da média durante mais de cinco dias.",
+      "analysis": "A extensão do aviso exige atenção especial de serviços de saúde, trabalhadores expostos ao sol e pessoas vulneráveis. A revisão da área de risco permite direcionar medidas preventivas aos municípios que permanecem sob alerta.",
+      "counterpoint": "O aviso é uma previsão de risco, não uma medição uniforme de temperatura em todas as cidades. A abrangência e a duração podem mudar com novas atualizações meteorológicas.",
+      "sources": [
+        {
+          "name": "Inmet",
+          "url": "https://portal.inmet.gov.br/"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/inmet-emite-alerta-vermelho-de-onda-de-calor-para-11-estados-neste-domingo"
+        },
+        {
+          "name": "Gazeta do Povo",
+          "url": "https://www.gazetadopovo.com.br/brasil/onda-de-calor-mantem-98-milhoes-sob-alerta-e-leva-inmet-a-prolongar-risco-extremo/"
+        }
+      ],
+      "en": {
+        "title": "INMET EXTENDS RED HEAT ALERT TO 1,940 MUNICIPALITIES",
+        "subtitle": "The new severe danger warning lasts through Tuesday (29) and covers parts of ten states and the Federal District.",
+        "facts": "Brazil's National Institute of Meteorology (Inmet) renewed its extreme heat warning on Sunday, December 27, for parts of the country through 11:59 p.m. on Tuesday (29). According to SBT News, the warning covers 1,940 municipalities; the institute indicates temperatures 5°C above average for more than five days.",
+        "analysis": "The extension requires particular attention from health services, outdoor workers and vulnerable people. The revised risk area helps direct preventive measures to municipalities still under warning.",
+        "counterpoint": "The warning is a risk forecast, not a uniform temperature measurement across all cities. Its coverage and duration may change with further weather updates."
+      },
+      "es": {
+        "title": "INMET PRORROGA LA ALERTA ROJA POR CALOR PARA 1.940 MUNICIPIOS",
+        "subtitle": "El nuevo aviso de gran peligro estará vigente hasta el martes (29) y abarca zonas de diez estados y del Distrito Federal.",
+        "facts": "El Instituto Nacional de Meteorología de Brasil (Inmet) renovó este domingo 27 de diciembre la alerta por calor extremo en parte del país hasta las 23:59 del martes (29). Según SBT News, el aviso abarca 1.940 municipios; el instituto indica temperaturas 5°C superiores a la media durante más de cinco días.",
+        "analysis": "La prórroga exige especial atención de los servicios sanitarios, trabajadores expuestos al sol y personas vulnerables. La revisión de la zona de riesgo permite dirigir medidas preventivas a los municipios que siguen bajo alerta.",
+        "counterpoint": "El aviso es una previsión de riesgo, no una medición uniforme de temperatura en todas las ciudades. Su alcance y duración pueden cambiar con nuevas actualizaciones meteorológicas."
+      }
+    },
     {
       "id": "datafolha-satisfacao-viver-brasil-52-2026-12-27",
       "date": "2026-12-27",
