@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-27T12:56:04-03:00",
+  "updatedAt": "2026-12-27T20:04:04.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "seis-brasileiros-retornam-russia-extradicao-2026-12-27",
+      "date": "2026-12-27",
+      "category": "BRASIL",
+      "title": "SEIS BRASILEIROS RETORNAM DA RÚSSIA E BRASIL CONCLUI EXTRADIÇÃO",
+      "subtitle": "Letícia Villar e outros cinco cidadãos chegaram a Brasília após negociações diplomáticas entre os dois países.",
+      "facts": "A atleta Letícia Villar e outros cinco brasileiros desembarcaram em Brasília na manhã de 27 de dezembro, após serem expulsos da Rússia. Em comunicado conjunto, os ministérios da Justiça e das Relações Exteriores também confirmaram a extradição de um cidadão russo, amparada por decisão definitiva do Supremo Tribunal Federal (STF) e tratado bilateral de 2002.",
+      "analysis": "O retorno encerra a detenção do grupo em território russo e evidencia a importância da assistência consular e das negociações diplomáticas para cidadãos presos no exterior.",
+      "counterpoint": "O comunicado não identifica os outros cinco brasileiros nem estabelece formalmente que a extradição foi condição para a libertação do grupo. As acusações contra o extraditado na Rússia ainda serão julgadas.",
+      "sources": [
+        {
+          "name": "Ministério da Justiça e Segurança Pública",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/nota-conjunta-mjsp-mre-retorno-de-cidadaos-brasileiros-presos-na-russia"
+        },
+        {
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/132816/itamaraty-confirma-retorno-de-seis-brasileiros-presos-na-russia"
+        }
+      ],
+      "en": {
+        "title": "SIX BRAZILIANS RETURN FROM RUSSIA AS BRAZIL COMPLETES EXTRADITION",
+        "subtitle": "Letícia Villar and five other citizens arrived in Brasília following diplomatic negotiations between the two countries.",
+        "facts": "Athlete Letícia Villar and five other Brazilians arrived in Brasília on the morning of December 27 after being expelled from Russia. In a joint statement, the justice and foreign ministries also confirmed the extradition of a Russian citizen under a final ruling by Brazil's Supreme Federal Court (STF) and a 2002 bilateral treaty.",
+        "analysis": "The return ends the group's detention in Russia and highlights the importance of consular assistance and diplomatic negotiations for citizens detained abroad.",
+        "counterpoint": "The statement does not identify the other five Brazilians or formally establish that extradition was a condition for their release. The charges against the extradited citizen in Russia have yet to be tried."
+      },
+      "es": {
+        "title": "SEIS BRASILEÑOS REGRESAN DE RUSIA Y BRASIL CONCLUYE UNA EXTRADICIÓN",
+        "subtitle": "Letícia Villar y otros cinco ciudadanos llegaron a Brasilia tras negociaciones diplomáticas entre ambos países.",
+        "facts": "La atleta Letícia Villar y otros cinco brasileños llegaron a Brasilia la mañana del 27 de diciembre tras ser expulsados de Rusia. En un comunicado conjunto, los ministerios de Justicia y Relaciones Exteriores también confirmaron la extradición de un ciudadano ruso, amparada por una decisión firme del Supremo Tribunal Federal (STF) y un tratado bilateral de 2002.",
+        "analysis": "El regreso pone fin a la detención del grupo en Rusia y destaca la importancia de la asistencia consular y las negociaciones diplomáticas para los ciudadanos detenidos en el extranjero.",
+        "counterpoint": "El comunicado no identifica a los otros cinco brasileños ni establece formalmente que la extradición fuera condición para su liberación. Las acusaciones contra el extraditado en Rusia aún deben ser juzgadas."
+      }
+    },
     {
       "id": "inmet-prorroga-alerta-calor-1940-municipios-2026-12-27",
       "date": "2026-12-27",
