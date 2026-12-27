@@ -52,3 +52,14 @@ body.rc-books{background:var(--rb-bg);color:var(--rb-white);margin:0;font:16px/1
 @media(max-width:900px){.rc-books-list{grid-template-columns:1fr}.rc-book{grid-template-columns:142px minmax(0,1fr)}.rc-book-cover{width:142px}}
 @media(max-width:630px){.rc-books-main{padding:0 18px 60px}.rc-books-hero{padding:40px 0 33px}.rc-books-hero h1{font-size:clamp(60px,13vw,85px)}.rc-books-collection{padding-top:35px}.rc-books-intro{display:block}.rc-books-intro>p{margin:16px 0}.rc-books-filters{gap:7px}.rc-books-filters button{font-size:11px;padding:9px 11px}.rc-books-list{gap:12px}.rc-book{grid-template-columns:104px minmax(0,1fr);gap:14px;padding:16px 13px}.rc-book-cover{width:104px;min-height:159px;padding:13px 10px}.rc-book-cover strong{font-size:21px}.rc-book-cover-author{font-size:8px}.rc-book-cover-stripe{font-size:6px}.rc-book-content h3{font-size:clamp(26px,6.3vw,36px)}.rc-book-description{font-size:12px}.rc-book-reason{padding-left:9px}.rc-book-reason p{font-size:11px}.rc-book-cta{font-size:11px;padding:10px 11px}.rc-books-next{padding:28px 19px;margin:40px 0 22px}.rc-books-disclosure{padding:20px}.rc-books-footer{padding:22px 18px}}
 @media(max-width:390px){.rc-book{grid-template-columns:84px minmax(0,1fr);gap:11px}.rc-book-cover{width:84px;min-height:142px}.rc-book-cover strong{font-size:18px}.rc-books-hero h1{font-size:59px}}
+
+/* Short editorial routes into the existing catalogue. */
+.rc-reading-paths{margin:0 0 24px}
+.rc-reading-paths h3{font:900 28px/1.1 'Barlow Condensed',Impact,sans-serif;margin:0 0 12px}
+.rc-reading-paths ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.rc-reading-paths li{min-width:0;padding:13px 15px;border:1px solid #3c373c;border-radius:4px;background:#141417}
+.rc-reading-paths a{display:inline-block;color:#ff9da1;font-weight:800;text-decoration:underline;text-underline-offset:3px;line-height:1.35}
+.rc-reading-paths p{font-size:12px;color:#d1c9cb;margin:7px 0 0;line-height:1.5}
+.rc-reading-paths a:focus-visible{outline-offset:3px}
+#books-heading{scroll-margin-top:100px}
+@media(max-width:630px){.rc-reading-paths ul{grid-template-columns:1fr}.rc-reading-paths li{padding:10px 12px}}

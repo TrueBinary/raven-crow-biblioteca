@@ -70,6 +70,14 @@ page='''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 </section>
 <section class="rc-books-collection" aria-labelledby="books-heading">
 <div class="rc-books-intro"><div><p class="rc-books-eyebrow">LEITURAS COM PROPÓSITO</p><h2 id="books-heading">O que ler — e por quê?</h2></div><p>Uma seleção comentada. Cada indicação explica o conteúdo e <strong>Por que vale a leitura</strong> de cada título, além de indicar onde consultar edições.</p></div>
+<section class="rc-reading-paths" aria-labelledby="reading-paths-heading">
+<h3 id="reading-paths-heading">Por onde começar?</h3>
+<ul>
+<li><a href="/livros?autor=mises#books-heading">Economia e inflação</a><p>Comece por As Seis Lições; avance para Ação Humana se quiser estudar a teoria com mais profundidade. Compare com outras escolas econômicas.</p></li>
+<li><a href="/livros?autor=platao#books-heading">Filosofia e justiça</a><p>Leia Apologia de Sócrates e depois Críton. A República é uma etapa mais longa para explorar justiça, educação e governo.</p></li>
+<li><a href="/livros?autor=tomas#books-heading">Razão, fé e bem comum</a><p>Comece por Do Reino para pensar o governo; use O Ente e a Essência para estudar metafísica antes de consultar temas da Suma Teológica.</p></li>
+</ul>
+</section>
 <div class="rc-books-filters" role="group" aria-label="Filtrar livros por autor">
 <button type="button" data-category="todos" aria-pressed="true">Todos</button>'''
 for cat,author in CATS.items():

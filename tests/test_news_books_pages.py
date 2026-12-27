@@ -46,6 +46,13 @@ class NewsAndBooksTests(unittest.TestCase):
   for marker in ["fetch('livros.json'",'amazon.com.br/s','new URLSearchParams','whyRead','aria-pressed']:
    self.assertIn(marker,js,marker)
   self.assertNotIn('R$ 99',html)
+ def test_library_has_localized_reading_paths(self):
+  expected={'livros.html':('Por onde começar?','/livros'), 'en/library.html':('Where to start?','/en/library'), 'es/libros.html':('¿Por dónde empezar?','/es/libros')}
+  for path, (title, url) in expected.items():
+   html=(PUBLIC/path).read_text(encoding='utf-8')
+   self.assertIn(title,html,path)
+   for category in ('mises','platao','tomas'):
+    self.assertIn('href="'+url+'?autor='+category+'#books-heading"',html,path)
  def test_book_clicks_distinguish_outbound_from_library_navigation(self):
   home=(ROOT/'index.html').read_text(encoding='utf-8')
   catalog=(PUBLIC/'raven-books.js').read_text(encoding='utf-8')

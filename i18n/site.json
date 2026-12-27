@@ -1426,5 +1426,33 @@
  "— São Tomás de Aquino: Textos de filosofia política medieval sobre governo, bem comum, legitimidade e tirania. A edição pode reunir outros escritos além do tratado Do Reino.": {
   "en": "— Thomas Aquinas: Texts of medieval political philosophy on government, the common good, legitimacy and tyranny. The edition may include other writings besides the treatise Do Reino.",
   "es": "— Tomás de Aquino: Textos de filosofía política medieval sobre gobierno, bien común, legitimidad y tiranía. La edición puede reunir otros escritos además del tratado Do Reino."
+ },
+ "Por onde começar?": {
+  "en": "Where to start?",
+  "es": "¿Por dónde empezar?"
+ },
+ "Economia e inflação": {
+  "en": "Economics and inflation",
+  "es": "Economía e inflación"
+ },
+ "Comece por As Seis Lições; avance para Ação Humana se quiser estudar a teoria com mais profundidade. Compare com outras escolas econômicas.": {
+  "en": "Start with Economic Policy: Thoughts for Today and Tomorrow; move on to Human Action if you want to explore the theory in more depth. Compare it with other schools of economics.",
+  "es": "Empieza por Las seis lecciones; sigue con La acción humana si quieres profundizar en la teoría. Compárala con otras escuelas económicas."
+ },
+ "Filosofia e justiça": {
+  "en": "Philosophy and justice",
+  "es": "Filosofía y justicia"
+ },
+ "Leia Apologia de Sócrates e depois Críton. A República é uma etapa mais longa para explorar justiça, educação e governo.": {
+  "en": "Read Apology, then Crito. The Republic is a longer next step for exploring justice, education and government.",
+  "es": "Lee Apología de Sócrates y luego Critón. La República es un paso más largo para explorar la justicia, la educación y el gobierno."
+ },
+ "Razão, fé e bem comum": {
+  "en": "Reason, faith and the common good",
+  "es": "Razón, fe y bien común"
+ },
+ "Comece por Do Reino para pensar o governo; use O Ente e a Essência para estudar metafísica antes de consultar temas da Suma Teológica.": {
+  "en": "Start with On Kingship to reflect on government; use On Being and Essence to study metaphysics before consulting topics in the Summa Theologiae.",
+  "es": "Empieza por Del reino para reflexionar sobre el gobierno; estudia metafísica con El ente y la esencia antes de consultar temas de la Suma teológica."
  }
 }

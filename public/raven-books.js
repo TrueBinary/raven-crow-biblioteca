@@ -53,7 +53,8 @@ try{
   buttons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.category===category)));
  }
  buttons.forEach(button=>button.addEventListener('click',()=>render(button.dataset.category)));
- render();
+ const requestedCategory=new URLSearchParams(location.search).get("autor");
+ render(books.some(book=>book.category===requestedCategory)?requestedCategory:"todos");
 }catch(error){
  root.replaceChildren(make('p','rc-book-empty',t.error));
  const a=make('a','rc-book-back',t.back);a.href=t.home;root.append(a);

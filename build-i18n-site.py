@@ -60,8 +60,9 @@ class Translator:
         if re.match(r"^(?:[a-z]+:|//|#|data:)", url):
             return url
         path, _, frag = url.partition("#")
+        path, query_sep, query = path.partition("?")
         path = path if path.startswith("/") else "/" + path
-        frag = "#" + frag if frag else ""
+        frag = (query_sep + query if query_sep else "") + ("#" + frag if frag else "")
         if path == "/":
             return f"/{self.lang}/" + frag
         if path.lstrip("/") in PAGE_SLUGS[self.lang]:

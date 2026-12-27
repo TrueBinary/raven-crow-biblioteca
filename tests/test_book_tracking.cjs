@@ -28,5 +28,13 @@ for(const [lang,path] of [['pt','/livros'],['en','/en/library'],['es','/es/libro
  const nav=elem('a');nav.href='https://ravencrow.cloud'+path;nav.dataset.track='library';nav.dataset.placement='article_end';listener({target:nav});
  assert.equal(events.at(-1).event,'library_clicked');assert.equal(events.length,16);
  console.log(lang, '15 book_clicked + 1 library_clicked, no network');
+ for (const category of ['mises','platao','tomas','unknown']) {
+  const nextGrid=elem('div');
+  const nextDocument={...document,getElementById(id){return id==='book-grid'?nextGrid:id==='book-count'?count:null}};
+  const filtered=vm.createContext({document:nextDocument,location:new URL('https://ravencrow.cloud'+path+'?autor='+category+'#books-heading'),URL,URLSearchParams,fetch:async()=>({ok:true,json:async()=>feed})});
+  await vm.runInContext(fs.readFileSync(rootPath+'public/raven-books.js','utf8'),filtered);
+  assert.deepEqual(nextGrid.children.map(el=>el.dataset.id),feed.books.filter(b=>category==='unknown'||b.category===category).map(b=>b.id));
+ }
+
 }
 })().catch(e=>{console.error(e);process.exitCode=1});
