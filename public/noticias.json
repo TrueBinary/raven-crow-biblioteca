@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-27T20:04:04.000Z",
+  "updatedAt": "2026-12-28T00:02:49.465Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "justica-lacra-reveillon-araxas-sao-sebastiao-2026-12-27",
+      "date": "2026-12-27",
+      "category": "BRASIL",
+      "title": "JUSTIÇA ORDENA LACRAÇÃO DE RÉVEILLON EM SÃO SEBASTIÃO E ELEVA MULTA",
+      "subtitle": "Decisão de 27 de dezembro prevê multa de R$ 1 milhão por noite de festa realizada em desacordo com a suspensão.",
+      "facts": "A Justiça paulista determinou neste domingo (27) a interdição do espaço do Réveillon Araxás, em Boraceia, São Sebastião. Segundo Tamoios News e A Tribuna, a ordem elevou a multa para R$ 1 milhão por noite de evento realizado e manteve a suspensão da programação, prevista para seis noites. A controvérsia envolve intervenções em Área de Preservação Permanente (APP) e a falta de comprovação das autorizações ambientais necessárias.",
+      "analysis": "A decisão afeta compradores de ingressos, trabalhadores e fornecedores do festival. A autorização municipal para um evento e a vistoria de segurança não substituem as exigências ambientais aplicáveis ao terreno.",
+      "counterpoint": "A medida é provisória e pode ser revista judicialmente. A ordem de interdição não equivale à comprovação de que a lacração já ocorreu, nem estabelece responsabilidade criminal definitiva.",
+      "sources": [
+        {
+          "name": "A Tribuna",
+          "url": "https://www.atribuna.com.br/cidades/litoral-norte/reveillon-e-suspenso-em-cidade-do-litoral-de-s-o-paulo-justica-determina-interdic-o-da-festa-1.541656"
+        },
+        {
+          "name": "Tamoios News",
+          "url": "https://tamoiosnews.com.br/justica-determina-lacracao-do-reveillon-araxas-e-eleva-multa-para-r-1-milhao-por-noite-de-evento-realizado/"
+        }
+      ],
+      "en": {
+        "title": "COURT ORDERS NEW YEAR FESTIVAL SITE SEALED IN SÃO SEBASTIÃO AND RAISES FINE",
+        "subtitle": "The December 27 ruling sets a fine of R$1 million per night held in breach of the suspension.",
+        "facts": "On Sunday, December 27, a São Paulo court ordered the closure of the Araxás New Year festival site in Boraceia, São Sebastião. According to Tamoios News and A Tribuna, the order raised the fine to R$1 million per night held and maintained the suspension of the six-night program. The dispute concerns work in a Permanent Preservation Area (APP) and insufficient evidence of required environmental permits.",
+        "analysis": "The ruling affects ticket holders, workers and festival suppliers. Municipal event authorization and safety inspections do not replace environmental requirements applicable to the site.",
+        "counterpoint": "The measure is provisional and may be reviewed by the courts. The closure order does not establish that the site has already been sealed or that criminal liability has been conclusively determined."
+      },
+      "es": {
+        "title": "JUSTICIA ORDENA CLAUSURAR FESTIVAL DE AÑO NUEVO EN SÃO SEBASTIÃO Y ELEVA MULTA",
+        "subtitle": "La resolución del 27 de diciembre fija una multa de un millón de reales por noche celebrada pese a la suspensión.",
+        "facts": "La Justicia de São Paulo ordenó este domingo 27 la clausura del recinto del festival Araxás en Boraceia, São Sebastião. Según Tamoios News y A Tribuna, la orden elevó la multa a un millón de reales por noche celebrada y mantuvo la suspensión del programa de seis noches. La controversia se refiere a intervenciones en un Área de Preservación Permanente (APP) y a la falta de acreditación de los permisos ambientales necesarios.",
+        "analysis": "La resolución afecta a compradores de entradas, trabajadores y proveedores del festival. La autorización municipal y la inspección de seguridad no sustituyen los requisitos ambientales aplicables al terreno.",
+        "counterpoint": "La medida es provisional y puede revisarse judicialmente. La orden no demuestra que el recinto ya haya sido clausurado ni establece responsabilidad penal definitiva."
+      }
+    },
     {
       "id": "seis-brasileiros-retornam-russia-extradicao-2026-12-27",
       "date": "2026-12-27",
