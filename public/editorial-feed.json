@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "saude-projeta-953-municipios-alerta-calor-2026-12-28",
+      "date": "2026-12-28",
+      "category": "SAÚDE",
+      "title": "SAÚDE PROJETA ALERTA DE CALOR EM 953 MUNICÍPIOS ATÉ O ANO-NOVO",
+      "subtitle": "Ministério prevê aumento de 97% nos municípios sob alerta e orienta a preparação da rede de saúde.",
+      "facts": "O Ministério da Saúde divulgou em 28 de dezembro de 2026 uma projeção de risco sanitário associado ao calor no Brasil até o dia 31. Segundo o órgão, 483 municípios estavam sob alerta na segunda-feira, número que pode chegar a 953 no fim do ano. A previsão inclui 10 municípios em nível extremo, 721 em nível severo e 222 em nível baixo.",
+      "analysis": "O crescimento previsto exige atenção dos gestores do Sistema Único de Saúde (SUS), sobretudo para idosos, crianças e trabalhadores expostos ao sol. O painel combina indicadores térmicos e vulnerabilidade, permitindo orientar a preparação local. A pasta recomenda hidratação e redução da exposição ao calor.",
+      "counterpoint": "Os números são projeções, não registros de internações. A classificação sanitária não equivale ao aviso meteorológico do Instituto Nacional de Meteorologia (Inmet), e pode mudar com as atualizações diárias.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-alerta-para-aumento-do-calor-e-reforca-medidas-de-protecao-para-o-ano-novo"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/quase-mil-cidades-devem-ter-alerta-de-calor-ate-o-fim-do-ano.shtml"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL HEALTH MINISTRY FORECASTS HEAT ALERTS IN 953 MUNICIPALITIES",
+        "subtitle": "The ministry expects a 97% rise in municipalities under alert and urges health services to prepare.",
+        "facts": "On December 28, 2026, Brazil's Ministry of Health released a forecast of heat-related health risks through December 31. According to the ministry, 483 municipalities were under alert on Monday, a figure expected to reach 953 by year-end. The forecast includes 10 municipalities at extreme risk, 721 at severe risk and 222 at low risk.",
+        "analysis": "The projected increase calls for preparation by managers of the Unified Health System (SUS), especially for older people, children and outdoor workers. The dashboard combines heat indicators and vulnerability to guide local readiness. The ministry recommends hydration and reduced heat exposure.",
+        "counterpoint": "These figures are forecasts, not hospitalization records. The health classification is distinct from the weather warnings issued by the National Institute of Meteorology (Inmet) and may change with daily updates.",
+        "slug": "brazil-health-ministry-forecasts-heat-alerts-in-953-municipalities-2026-12-28"
+      },
+      "es": {
+        "title": "SALUD DE BRASIL PREVÉ ALERTAS POR CALOR EN 953 MUNICIPIOS",
+        "subtitle": "El ministerio prevé un aumento del 97% de los municipios en alerta y pide preparar los servicios sanitarios.",
+        "facts": "El Ministerio de Salud de Brasil divulgó el 28 de diciembre de 2026 una previsión de riesgos sanitarios asociados al calor hasta el día 31. Según el organismo, 483 municipios estaban en alerta el lunes, cifra que podría llegar a 953 al finalizar el año. La previsión incluye 10 municipios en nivel extremo, 721 en nivel severo y 222 en nivel bajo.",
+        "analysis": "El aumento previsto exige preparación de los gestores del Sistema Único de Salud (SUS), especialmente para mayores, niños y trabajadores expuestos al sol. El panel combina indicadores térmicos y vulnerabilidad para orientar la preparación local. El ministerio recomienda hidratarse y reducir la exposición al calor.",
+        "counterpoint": "Las cifras son previsiones, no registros de hospitalizaciones. La clasificación sanitaria es distinta de los avisos meteorológicos del Instituto Nacional de Meteorología (Inmet) y puede cambiar con las actualizaciones diarias.",
+        "slug": "salud-de-brasil-preve-alertas-por-calor-en-953-municipios-2026-12-28"
+      },
+      "firstSeen": "2026-12-28T20:00:10.819Z"
+    },
+    {
       "id": "fgv-inflacao-acelera-cinco-capitais-2026-12-28",
       "date": "2026-12-28",
       "category": "ECONOMIA",
