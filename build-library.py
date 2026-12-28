@@ -78,6 +78,14 @@ page='''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <li><a href="/livros?autor=tomas#books-heading">Razão, fé e bem comum</a><p>Comece por Do Reino para pensar o governo; use O Ente e a Essência para estudar metafísica antes de consultar temas da Suma Teológica.</p></li>
 </ul>
 </section>
+<details class="rc-reading-exercise">
+<summary>Exercício de 2 minutos: inflação e poder de compra</summary>
+<p>Imagine uma cesta com R$ 60 em alimentação e R$ 40 em transporte. A alimentação sobe 10% e o transporte cai 5%. A cesta ficou mais cara ou mais barata?</p>
+<p>Resposta: R$ 66 + R$ 38 = R$ 104. A cesta subiu 4%, embora um dos preços tenha caído. Um índice de inflação mede a variação de uma cesta com pesos diferentes; o gasto de cada pessoa pode fugir da média.</p>
+<p>Repita o exercício com três despesas do seu mês. Os números acima são ilustrativos, não dados oficiais. Consulte a explicação do IBGE para conhecer a metodologia.</p>
+<p><a href="https://www.ibge.gov.br/explica/inflacao.php" rel="noopener noreferrer" target="_blank">Entenda o IPCA no IBGE ↗</a></p>
+<p class="rc-reading-support">Este exercício e a curadoria são gratuitos. <a href="/apoie">Conheça o apoio voluntário ao Raven Crow ↗</a></p>
+</details>
 <div class="rc-books-filters" role="group" aria-label="Filtrar livros por autor">
 <button type="button" data-category="todos" aria-pressed="true">Todos</button>'''
 for cat,author in CATS.items():

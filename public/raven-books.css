@@ -63,3 +63,11 @@ body.rc-books{background:var(--rb-bg);color:var(--rb-white);margin:0;font:16px/1
 .rc-reading-paths a:focus-visible{outline-offset:3px}
 #books-heading{scroll-margin-top:100px}
 @media(max-width:630px){.rc-reading-paths ul{grid-template-columns:1fr}.rc-reading-paths li{padding:10px 12px}}
+
+/* A short original exercise, closed by default; no purchase or signup required. */
+.rc-reading-exercise{margin:0 0 24px;padding:13px 16px;border:1px solid #51464b;border-radius:4px;background:#141417}
+.rc-reading-exercise summary{font-weight:800;color:#f7f4ed;cursor:pointer;line-height:1.5}
+.rc-reading-exercise summary:focus-visible{outline:3px solid #e55e49;outline-offset:4px}
+.rc-reading-exercise p{font-size:14px;line-height:1.6;color:#d1c9cb;margin:12px 0 0;max-width:78ch}
+.rc-reading-exercise a{color:#ff9da1;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.rc-reading-exercise .rc-reading-support{border-top:1px solid #35353b;padding-top:10px;margin-top:14px}

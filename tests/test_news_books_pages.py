@@ -53,6 +53,20 @@ class NewsAndBooksTests(unittest.TestCase):
    self.assertIn(title,html,path)
    for category in ('mises','platao','tomas'):
     self.assertIn('href="'+url+'?autor='+category+'#books-heading"',html,path)
+ def test_library_has_free_inflation_exercise_in_each_edition(self):
+  expected={'livros.html':('Exercício de 2 minutos: inflação e poder de compra','/apoie'),
+            'en/library.html':('Two-minute exercise: inflation and purchasing power','/en/support'),
+            'es/libros.html':('Ejercicio de 2 minutos: inflación y poder adquisitivo','/es/apoyo')}
+  for path,(title,support) in expected.items():
+   html=(PUBLIC/path).read_text(encoding='utf-8')
+   panel=re.search(r'<details class="rc-reading-exercise".*?</details>',html,re.S)
+   self.assertIsNotNone(panel,path)
+   content=panel.group(0)
+   self.assertIn(title,content,path)
+   self.assertIn('https://www.ibge.gov.br/explica/inflacao.php',content,path)
+   self.assertIn(f'href="{support}"',content,path)
+   self.assertNotIn('data-track="pix"',content,path)
+   self.assertNotIn('https://pixgg.com/',content,path)
  def test_book_clicks_distinguish_outbound_from_library_navigation(self):
   home=(ROOT/'index.html').read_text(encoding='utf-8')
   catalog=(PUBLIC/'raven-books.js').read_text(encoding='utf-8')
