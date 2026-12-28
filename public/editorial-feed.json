@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "fgv-inflacao-acelera-cinco-capitais-2026-12-28",
+      "date": "2026-12-28",
+      "category": "ECONOMIA",
+      "title": "INFLAÇÃO ACELERA EM CINCO DAS SETE CAPITAIS MONITORADAS PELA FGV",
+      "subtitle": "Porto Alegre registra a maior variação, de 2,12%, enquanto Brasília tem a menor, de 0,15%.",
+      "facts": "A Fundação Getulio Vargas (FGV) divulgou em 28 de dezembro de 2026 o recorte por capitais do Índice de Preços ao Consumidor Semanal (IPC-S) da terceira quadrissemana de dezembro no Brasil. Cinco das sete capitais monitoradas tiveram aceleração. Segundo a FGV, Porto Alegre registrou alta de 2,12%, com influência da energia elétrica residencial, enquanto Brasília apresentou 0,15%. O índice agregado passou de 0,76% para 0,82% e acumulou 4,91% em 12 meses.",
+      "analysis": "A diferença entre as capitais evidencia que a pressão sobre o orçamento doméstico não é uniforme. A alta da eletricidade em Porto Alegre pode pesar especialmente sobre famílias com menor margem para ajustar despesas essenciais.",
+      "counterpoint": "O indicador cobre uma amostra de capitais e uma janela móvel de preços. Não representa a inflação de todos os municípios nem antecipa necessariamente o resultado mensal do índice oficial de inflação.",
+      "sources": [
+        {
+          "name": "FGV IBRE",
+          "url": "https://portalibre.fgv.br/noticias/inflacao-acelera-em-cinco-das-sete-capitais-componentes-do-ipc-s-16"
+        },
+        {
+          "name": "Estadão/UOL",
+          "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/28/ipc-s-acelera-em-5-das-7-capitais-pesquisadas-na-3-quadrissemana-de-dezembro.htm"
+        }
+      ],
+      "en": {
+        "title": "INFLATION ACCELERATES IN FIVE OF SEVEN CAPITALS TRACKED BY FGV",
+        "subtitle": "Porto Alegre records the highest increase, at 2.12%, while Brasília has the lowest, at 0.15%.",
+        "facts": "Fundação Getulio Vargas (FGV) released the city breakdown of Brazil's Weekly Consumer Price Index (IPC-S) for the third four-week period of December on December 28, 2026. Inflation accelerated in five of the seven capitals tracked. According to FGV, Porto Alegre recorded a 2.12% increase, influenced by residential electricity prices, while Brasília recorded 0.15%. The aggregate index rose from 0.76% to 0.82%, with a 12-month increase of 4.91%.",
+        "analysis": "Differences between cities show that pressure on household budgets is uneven. Rising electricity prices in Porto Alegre may particularly affect households with little room to adjust essential spending.",
+        "counterpoint": "The indicator covers a sample of capitals and a rolling price window. It does not represent inflation in every municipality or necessarily predict the monthly official inflation index.",
+        "slug": "inflation-accelerates-in-five-of-seven-capitals-tracked-by-fgv-2026-12-28"
+      },
+      "es": {
+        "title": "LA INFLACIÓN SE ACELERA EN CINCO DE LAS SIETE CAPITALES ANALIZADAS POR LA FGV",
+        "subtitle": "Porto Alegre registra la mayor subida, del 2,12%, mientras Brasilia presenta la menor, del 0,15%.",
+        "facts": "La Fundación Getulio Vargas (FGV) publicó el 28 de diciembre de 2026 el desglose por capitales del Índice de Precios al Consumidor Semanal (IPC-S) de Brasil correspondiente al tercer período móvil de cuatro semanas de diciembre. La inflación se aceleró en cinco de las siete capitales analizadas. Según la FGV, Porto Alegre registró una subida del 2,12%, influida por la electricidad residencial, mientras Brasilia presentó un 0,15%. El índice agregado pasó del 0,76% al 0,82% y acumuló un 4,91% en doce meses.",
+        "analysis": "Las diferencias entre capitales muestran que la presión sobre los presupuestos familiares es desigual. El encarecimiento de la electricidad en Porto Alegre puede afectar especialmente a los hogares con poco margen para ajustar sus gastos esenciales.",
+        "counterpoint": "El indicador abarca una muestra de capitales y una ventana móvil de precios. No representa la inflación de todos los municipios ni anticipa necesariamente el resultado mensual del índice oficial de inflación.",
+        "slug": "la-inflacion-se-acelera-en-cinco-de-las-siete-capitales-analizadas-por-la-fgv-2026-12-28"
+      },
+      "firstSeen": "2026-12-28T12:03:21.976Z"
+    },
+    {
       "id": "campo-de-marte-retoma-voos-comerciais-2026-12-27",
       "date": "2026-12-27",
       "category": "BRASIL",
