@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-28T14:01:52.106Z",
+  "updatedAt": "2026-12-28T19:04:54.455Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "vale-cultura-eventos-esportivos-lei-2026-12-23",
+      "date": "2026-12-23",
+      "category": "CULTURA",
+      "title": "VALE-CULTURA PASSA A COBRIR EVENTOS ESPORTIVOS",
+      "subtitle": "Lei amplia as opções de uso do benefício mensal de R$ 50 concedido voluntariamente por empresas.",
+      "facts": "A Lei 15.596, sancionada em 23 de dezembro de 2026 no Brasil, incluiu eventos esportivos entre os usos do vale-cultura. Segundo a Agência Senado, o benefício mensal é de R$ 50 e prioriza trabalhadores com renda de até cinco salários mínimos. O Congresso derrubou o veto ao projeto em 17 de dezembro. Para essa faixa de renda, o desconto em folha pode chegar a R$ 5.",
+      "analysis": "A mudança amplia as opções de lazer dos trabalhadores que recebem o benefício e pode favorecer a demanda por ingressos esportivos. O saldo também pode continuar sendo usado em atividades culturais.",
+      "counterpoint": "A adesão das empresas é facultativa e a lei não aumenta o valor mensal do benefício. O Executivo havia vetado a proposta por considerar que ela poderia prejudicar os objetivos de acesso à cultura.",
+      "sources": [
+        {
+          "name": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/vale-cultura-ja-pode-ser-usado-em-eventos-esportivos"
+        },
+        {
+          "name": "Agência Senado — derrubada do veto",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/vale-cultura-tambem-podera-ser-utilizado-em-eventos-esportivos"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL EXPANDS CULTURE VOUCHERS TO SPORTING EVENTS",
+        "subtitle": "The law expands the uses of the R$50 monthly benefit voluntarily offered by employers.",
+        "facts": "Law 15,596, signed in Brazil on December 23, 2026, added sporting events to the eligible uses of culture vouchers. According to the Senate News Agency, the monthly benefit is R$50 and prioritizes workers earning up to five minimum wages. Congress overturned the veto on December 17. Payroll deductions for this income group may reach R$5.",
+        "analysis": "The change expands leisure options for recipients and could support demand for sports tickets. Balances remain available for cultural activities.",
+        "counterpoint": "Employer participation is voluntary and the law does not increase the monthly benefit. The executive had vetoed the proposal over concerns about cultural access objectives."
+      },
+      "es": {
+        "title": "BRASIL AMPLÍA EL VALE CULTURAL A EVENTOS DEPORTIVOS",
+        "subtitle": "La ley amplía los usos del beneficio mensual de R$ 50 que las empresas ofrecen voluntariamente.",
+        "facts": "La Ley 15.596, sancionada en Brasil el 23 de diciembre de 2026, incorporó los eventos deportivos a los usos del vale cultural. Según la Agencia Senado, el beneficio mensual es de R$ 50 y prioriza a trabajadores que ganan hasta cinco salarios mínimos. El Congreso revocó el veto el 17 de diciembre. Para ese grupo, el descuento salarial puede alcanzar R$ 5.",
+        "analysis": "El cambio amplía las opciones de ocio de los beneficiarios y podría favorecer la demanda de entradas deportivas. El saldo sigue disponible para actividades culturales.",
+        "counterpoint": "La participación empresarial es voluntaria y la ley no aumenta el importe mensual. El Ejecutivo había vetado la propuesta por considerar que podía perjudicar los objetivos de acceso a la cultura."
+      }
+    },
     {
       "id": "petrobras-edf-usina-eolica-bahia-2026-12-23",
       "date": "2026-12-23",
