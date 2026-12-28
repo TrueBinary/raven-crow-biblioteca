@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-28T12:03:21.976Z",
+  "updatedAt": "2026-12-28T14:01:52.106Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "petrobras-edf-usina-eolica-bahia-2026-12-23",
+      "date": "2026-12-23",
+      "category": "ECONOMIA",
+      "title": "PETROBRAS E EDF PREVEEM USINA EÓLICA DE R$ 1,2 BILHÃO NA BAHIA",
+      "subtitle": "Projeto de 167,4 MW deverá abastecer a Transpetro e tem início de operação previsto para 2029.",
+      "facts": "A Petrobras anunciou em 23 de dezembro de 2026 um acordo com a EDF power solutions para construir uma usina eólica na Bahia. Segundo a estatal, o empreendimento terá capacidade de 167,4 megawatts e investimento estimado de R$ 1,2 bilhão. A Petrobras terá participação de 50% e prevê pagar R$ 82 milhões pelo desenvolvimento já realizado, sujeito a ajustes. A operação comercial é prevista para 2029.",
+      "analysis": "A geração destinada à Transpetro poderá reduzir custos de energia da subsidiária e diversificar as fontes de receita da Petrobras. A divisão do investimento também distribui a exposição financeira entre as parceiras.",
+      "counterpoint": "A conclusão da operação depende de aprovações regulatórias. O financiamento ainda será definido, e a estimativa de investimento não garante o custo final nem o cumprimento do cronograma.",
+      "sources": [
+        {
+          "name": "Agência Petrobras",
+          "url": "https://agencia.petrobras.com.br/w/negocio/petrobras-e-edf-power-solutions-firmam-parceria-para-implanta%C3%A7%C3%A3o-de-usina-e%C3%B3lica-na-bahia"
+        }
+      ],
+      "en": {
+        "title": "PETROBRAS AND EDF PLAN R$1.2 BILLION WIND FARM IN BAHIA",
+        "subtitle": "The 167.4 MW project is expected to supply Transpetro and begin operations in 2029.",
+        "facts": "Petrobras announced an agreement with EDF power solutions on December 23, 2026, to build a wind farm in Bahia, Brazil. According to Petrobras, the project will have a capacity of 167.4 megawatts and an estimated investment of R$1.2 billion. Petrobras will hold a 50% stake and expects to pay R$82 million for development already completed, subject to adjustments. Commercial operations are expected in 2029.",
+        "analysis": "Power generation for Transpetro could reduce the subsidiary's energy costs and diversify Petrobras's revenue sources. Sharing the investment also distributes financial exposure between the partners.",
+        "counterpoint": "Closing depends on regulatory approvals. Financing remains to be determined, and the investment estimate does not guarantee final costs or adherence to the schedule."
+      },
+      "es": {
+        "title": "PETROBRAS Y EDF PREVÉN UN PARQUE EÓLICO DE R$ 1.200 MILLONES EN BAHÍA",
+        "subtitle": "El proyecto de 167,4 MW abastecerá a Transpetro y prevé iniciar operaciones en 2029.",
+        "facts": "Petrobras anunció el 23 de diciembre de 2026 un acuerdo con EDF power solutions para construir un parque eólico en Bahía, Brasil. Según Petrobras, el proyecto tendrá una capacidad de 167,4 megavatios y una inversión estimada de R$ 1.200 millones. Petrobras tendrá una participación del 50% y prevé pagar R$ 82 millones por el desarrollo ya realizado, sujeto a ajustes. La operación comercial está prevista para 2029.",
+        "analysis": "La generación destinada a Transpetro podría reducir los costes energéticos de la filial y diversificar las fuentes de ingresos de Petrobras. Compartir la inversión también distribuye la exposición financiera entre los socios.",
+        "counterpoint": "El cierre depende de autorizaciones regulatorias. La financiación aún está por definir y la inversión estimada no garantiza el coste final ni el cumplimiento del calendario."
+      }
+    },
     {
       "id": "fgv-inflacao-acelera-cinco-capitais-2026-12-28",
       "date": "2026-12-28",
