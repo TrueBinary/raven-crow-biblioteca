@@ -70,7 +70,7 @@
 /* Raven Crow: leituras relacionadas nas matérias e na Coluna. Essas páginas já carregam este arquivo,
    então o bloco chega a todas elas sem regenerar nenhuma página. */
 (function () {
-  if (!/\/(noticias|coluna)\/[a-z0-9-]+\/?$/.test(location.pathname)) return;
+  if (!/^\/(?:noticias|coluna|en\/(?:news|column)|es\/(?:noticias|columna))\/[a-z0-9-]+\/?$/.test(location.pathname)) return;
   const s = document.createElement('script');
   s.defer = true;
   s.src = new URL('raven-related.js', document.currentScript && document.currentScript.src || location.origin + '/').href;

@@ -1,17 +1,45 @@
 /* Raven Crow: até 3 leituras relacionadas ao fim de cada matéria e de cada texto da Coluna, montadas no navegador
    a partir do editorial-feed.json e do coluna-ensaios.json. Texto novo entra sozinho; nenhuma página precisa ser regenerada. */
 (function () {
-  const STOP = new Set('para pela pelo pelos pelas como mais isso essa esse esta este quem qual seus suas sobre entre contra depois antes porque quando ainda essas esses estas estes outra outro outras outros sendo segundo seria podem pode nesta neste diz'.split(' '));
+  const STOP = new Set('that this with from about into have will would their there these those they which when where what also more than after before para pela pelo pelos pelas como mais isso essa esse esta este quem qual seus suas sobre entre contra depois antes porque quando ainda essas esses estas estes outra outro outras outros sendo segundo seria podem pode nesta neste diz'.split(' '));
   const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   const words = s => new Set(norm(s).split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !/^\d+$/.test(w) && !STOP.has(w)));
   const shared = (a, b) => { let n = 0; for (const w of a) if (b.has(w)) n++; return n; };
 
-  // notícias e textos da Coluna num formato só: {kind, id, category, title, subtitle, date, image}
-  function pool(feed, column) {
-    const news = (feed && Array.isArray(feed.articles) ? feed.articles : []).map(a => Object.assign({}, a, {kind: 'noticias'}));
-    const essays = (column && Array.isArray(column.essays) ? column.essays : [])
-      .map(e => ({kind: 'coluna', id: e.id, category: e.section || e.eyebrow, title: e.title, subtitle: e.subtitle, date: e.date, image: e.image}));
-    return news.concat(essays).filter(a => a && typeof a.id === 'string' && /^[a-z0-9-]+$/.test(a.id) && a.title);
+  // Routes mirror news_i18n.SECTIONS. Keep the original ID for images, dedupe and analytics.
+  const sections = {pt:{noticias:'noticias',coluna:'coluna'},en:{noticias:'news',coluna:'column'},es:{noticias:'noticias',coluna:'columna'}};
+  const labels = {
+    pt:{related:'Leia também',column:'Mais da Coluna',news:'Mais notícias',columnTag:'Coluna',newsTag:'Notícia'},
+    en:{related:'Read also',column:'More from the column',news:'More news',columnTag:'Column',newsTag:'News'},
+    es:{related:'Lee también',column:'Más de la columna',news:'Más noticias',columnTag:'Columna',newsTag:'Noticia'}
+  };
+  const slugOK = s => typeof s === 'string' && /^[a-z0-9-]+$/.test(s);
+  const complete = s => typeof s === 'string' && s.trim().length > 0;
+  function pageRef(path) {
+    const m = path.match(/^\/(?:(en|es)\/)?(noticias|coluna|news|column|columna)\/([a-z0-9-]+)\/?$/);
+    if (!m) return null;
+    const lang = m[1] || 'pt';
+    const kind = Object.keys(sections[lang]).find(k => sections[lang][k] === m[2]);
+    return kind ? {lang,kind,slug:m[3]} : null;
+  }
+  function articlePath(a, lang='pt') {
+    return (lang === 'pt' ? '' : '/' + lang) + '/' + sections[lang][a.kind] + '/' + (a.slug || a.id) + '/';
+  }
+  // Match the Python builders: require complete translated news/essay bodies.
+  function pool(feed, column, lang='pt') {
+    const news = (feed && Array.isArray(feed.articles) ? feed.articles : []).filter(Boolean).map(a => ({...a,kind:'noticias'}));
+    const essays = (column && Array.isArray(column.essays) ? column.essays : []).filter(Boolean).map(a => ({...a,kind:'coluna',category:a.section || a.eyebrow}));
+    return news.concat(essays).filter(a => slugOK(a.id) && complete(a.title)).flatMap(a => {
+      if (lang === 'pt') return [{...a,slug:a.id}];
+      const b = a[lang];
+      if (!b || !complete(b.title)) return [];
+      const isNews = a.kind === 'noticias';
+      if (isNews ? !['facts','analysis','counterpoint'].every(k => complete(b[k])) :
+          !Array.isArray(b.paragraphs) || !b.paragraphs.length || !b.paragraphs.every(complete)) return [];
+      const slug = isNews && slugOK(b.slug) ? b.slug : a.id;
+      return [{...a,slug,title:b.title,subtitle:b.subtitle || '',category:(isNews ? b.category : b.section || b.eyebrow) ||
+        ''}];
+    });
   }
 
   // mesma editoria vale 3, cada palavra forte em comum (id, título, subtítulo) vale 1; sem relação (< 2) não entra
@@ -36,9 +64,9 @@
     return typeof cover === 'string' && /^editorial\/covers\/[a-z0-9-]+\.svg$/.test(cover) ? cover : null;
   }
 
-  if (typeof module !== 'undefined') { module.exports = {pool, pickRelated, imagePath}; return; }
+  if (typeof module !== 'undefined') { module.exports = {pool, pickRelated, imagePath, pageRef, articlePath}; return; }
 
-  const match = location.pathname.match(/\/(noticias|coluna)\/([a-z0-9-]+)\/?$/);
+  const match = pageRef(location.pathname);
   const main = document.querySelector('main');
   if (!match || !main) return;
   const base = new URL('.', document.currentScript && document.currentScript.src || location.origin + '/');
@@ -48,8 +76,8 @@
   (async function () {
     const [feed, column, assets] = await Promise.all([
       json('editorial-feed.json', {cache: 'no-store'}), json('coluna-ensaios.json', {cache: 'no-store'}), json('editorial-images.json')]);
-    const articles = pool(feed, column);
-    const current = articles.find(a => a.kind === match[1] && a.id === match[2]);
+    const articles = pool(feed, column, match.lang);
+    const current = articles.find(a => a.kind === match.kind && a.slug === match.slug);
     if (!current) return;
     // pega o dobro e só mostra o que abre de verdade: nunca link quebrado
     let candidates = pickRelated(current, articles, 6), fallback = false;
@@ -59,7 +87,7 @@
       candidates = articles.filter(a => a.kind === current.kind && a.id !== current.id)
         .sort((x, y) => String(y.date).localeCompare(String(x.date))).slice(0, 6);
     }
-    const url = a => new URL(a.kind + '/' + a.id + '/', base);
+    const url = a => new URL(articlePath(a, match.lang), base);
     const alive = await Promise.all(candidates.map(a => fetch(url(a), {method: 'HEAD'}).then(r => r.ok, () => false)));
     const picks = candidates.filter((_, i) => alive[i]).slice(0, 3);
     if (!picks.length) return;
@@ -80,9 +108,10 @@
     const box = el('section', 'rc-related');
     box.setAttribute('aria-labelledby', 'rc-related-h');
     const h = el('h2'); h.id = 'rc-related-h';
-    if (!fallback) h.append('Leia ', el('em', '', 'também'));
-    else if (current.kind === 'coluna') h.append('Mais da ', el('em', '', 'Coluna'));
-    else h.append('Mais ', el('em', '', 'notícias'));
+    const t = labels[match.lang];
+    const heading = !fallback ? t.related : current.kind === 'coluna' ? t.column : t.news;
+    const split = heading.lastIndexOf(' ');
+    h.append(heading.slice(0,split+1), el('em','',heading.slice(split+1)));
     const grid = el('div', 'rc-related-grid');
     const logo = new URL('raven-logo.webp', base).href;
     picks.forEach((a, i) => {
@@ -93,7 +122,7 @@
       img.src = path ? new URL(path, base).href : logo; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
       img.width = 320; img.height = 180;
       img.onerror = () => { img.onerror = null; img.classList.add('rc-related-logo'); img.src = logo; };
-      const label = (a.kind === 'coluna' ? 'Coluna · ' : '') + (a.category || 'Notícia');
+      const label = (a.kind === 'coluna' && a.category && a.category !== t.columnTag ? t.columnTag + ' · ' : '') + (a.category || (a.kind === 'coluna' ? t.columnTag : t.newsTag));
       link.append(img, el('span', 'rc-related-cat', label), el('span', 'rc-related-title', a.title));
       link.addEventListener('click', () => {
         if (window.posthog && window.posthog.capture) window.posthog.capture('related_article_clicked',
