@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-28T20:00:10.819Z",
+  "updatedAt": "2026-12-28T22:05:35.009Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "banco-central-concurso-150-vagas-2026-12-28",
+      "date": "2026-12-28",
+      "category": "ECONOMIA",
+      "title": "BANCO CENTRAL ABRE CONCURSOS COM 150 VAGAS PARA TÉCNICOS E AUDITORES",
+      "subtitle": "Editais oferecem 50 vagas de nível médio e 100 de nível superior; inscrições para técnicos começam em janeiro.",
+      "facts": "O Banco Central do Brasil (BCB) divulgou em 28 de dezembro de 2026 editais de concursos públicos para técnicos e auditores. Os documentos oficiais oferecem 50 vagas para técnicos e 100 para auditores. Para técnicos, a remuneração inicial é de R$ 8.300 por 40 horas semanais, com inscrições de 4 de janeiro a 4 de fevereiro de 2027 e prova prevista para 11 de abril.",
+      "analysis": "A seleção amplia as oportunidades de ingresso na autarquia. O cargo técnico exige ensino médio, enquanto o de auditor exige graduação em qualquer área. Entre os perfis de auditor estão supervisão, política econômica, inteligência de dados e segurança cibernética, áreas relevantes para a atuação regulatória e tecnológica do banco.",
+      "counterpoint": "A abertura dos concursos não significa contratação imediata. Os candidatos precisam cumprir as etapas e requisitos dos editais; datas previstas podem sofrer alterações. Para técnicos, a cidade da prova não garante a lotação futura.",
+      "sources": [
+        {
+          "name": "Banco Central do Brasil — edital de técnico",
+          "url": "https://www.bcb.gov.br/content/acessoinformacao/concurso_2026/Edital-tecnico_bcb-2026.pdf"
+        },
+        {
+          "name": "Banco Central do Brasil — edital de auditor",
+          "url": "https://www.bcb.gov.br/content/acessoinformacao/concurso_2026/Edital-auditor_bcb-2026.pdf"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL CENTRAL BANK ANNOUNCES 150 TECHNICIAN AND AUDITOR VACANCIES",
+        "subtitle": "The notices offer 50 secondary-school and 100 university-level positions; technician applications begin in January.",
+        "facts": "On December 28, 2026, the Central Bank of Brazil (BCB) released recruitment notices for technicians and auditors. The official documents offer 50 technician and 100 auditor positions. Technicians start at BRL 8,300 for a 40-hour workweek, with applications from January 4 to February 4, 2027, and an exam provisionally scheduled for April 11.",
+        "analysis": "The recruitment expands opportunities to join the institution. Technicians need a secondary-school qualification, while auditors need a university degree in any field. Auditor profiles include supervision, economic policy, data intelligence and cybersecurity, areas relevant to the bank's regulatory and technological work.",
+        "counterpoint": "The notices do not mean immediate hiring. Applicants must meet the requirements and complete the selection stages; provisional dates may change. For technicians, the exam city does not guarantee their eventual posting."
+      },
+      "es": {
+        "title": "BANCO CENTRAL DE BRASIL CONVOCA 150 PLAZAS PARA TÉCNICOS Y AUDITORES",
+        "subtitle": "Las convocatorias ofrecen 50 plazas de nivel medio y 100 de nivel universitario; la inscripción para técnicos comienza en enero.",
+        "facts": "El Banco Central de Brasil (BCB) publicó el 28 de diciembre de 2026 convocatorias para técnicos y auditores. Los documentos oficiales ofrecen 50 plazas de técnico y 100 de auditor. Para técnicos, la remuneración inicial es de 8.300 reales por 40 horas semanales, con inscripciones del 4 de enero al 4 de febrero de 2027 y examen previsto para el 11 de abril.",
+        "analysis": "La selección amplía las oportunidades de ingreso en la institución. El cargo técnico exige educación secundaria y el de auditor requiere un título universitario en cualquier área. Los perfiles de auditor incluyen supervisión, política económica, inteligencia de datos y ciberseguridad, áreas relevantes para la actividad regulatoria y tecnológica del banco.",
+        "counterpoint": "Las convocatorias no implican contratación inmediata. Los candidatos deben cumplir los requisitos y superar las etapas de selección; las fechas previstas pueden cambiar. Para técnicos, la ciudad del examen no garantiza el destino laboral."
+      }
+    },
     {
       "id": "saude-projeta-953-municipios-alerta-calor-2026-12-28",
       "date": "2026-12-28",
