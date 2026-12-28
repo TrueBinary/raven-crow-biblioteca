@@ -67,6 +67,16 @@ class NewsAndBooksTests(unittest.TestCase):
    self.assertIn(f'href="{support}"',content,path)
    self.assertNotIn('data-track="pix"',content,path)
    self.assertNotIn('https://pixgg.com/',content,path)
+ def test_home_exercise_link_resolves_to_visible_summary_in_each_language(self):
+  editions=[(ROOT/'index.html',PUBLIC/'livros.html','/livros'),
+            (PUBLIC/'en/index.html',PUBLIC/'en/library.html','/en/library'),
+            (PUBLIC/'es/index.html',PUBLIC/'es/libros.html','/es/libros')]
+  for home,library,url in editions:
+   home_html=home.read_text(encoding='utf-8')
+   library_html=library.read_text(encoding='utf-8')
+   self.assertRegex(home_html,r'<a\b[^>]*href="'+url+r'#inflation-exercise"[^>]*data-track="library"[^>]*data-placement="homepage-inflation-exercise"[^>]*>',home)
+   self.assertEqual(library_html.count('id="inflation-exercise"'),1,library)
+   self.assertRegex(library_html,r'<details class="rc-reading-exercise">\s*<summary id="inflation-exercise">',library)
  def test_book_clicks_distinguish_outbound_from_library_navigation(self):
   home=(ROOT/'index.html').read_text(encoding='utf-8')
   catalog=(PUBLIC/'raven-books.js').read_text(encoding='utf-8')
