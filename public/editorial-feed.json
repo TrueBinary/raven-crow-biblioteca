@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "campo-de-marte-retoma-voos-comerciais-2026-12-27",
+      "date": "2026-12-27",
+      "category": "BRASIL",
+      "title": "CAMPO DE MARTE RETOMA VOOS COMERCIAIS APÓS NOVE DÉCADAS",
+      "subtitle": "Azul Conecta inicia ligação sazonal entre São Paulo e Angra dos Reis, com voos diários até 3 de janeiro.",
+      "facts": "O aeroporto Campo de Marte, na zona norte de São Paulo, voltou a oferecer voos comerciais regulares em 27 de dezembro de 2026, com a Azul Conecta. A ligação atende Angra dos Reis e segue para Jacarepaguá, no Rio de Janeiro. Segundo a Airway, a aeronave dispõe de nove assentos para passageiros e o primeiro trecho tem duração prevista de 1h25, com frequência diária até 3 de janeiro de 2027.",
+      "analysis": "A rota amplia as opções de acesso à Costa Verde durante a alta temporada e testa a viabilidade de ligações regionais a partir de um aeroporto tradicionalmente voltado à aviação geral.",
+      "counterpoint": "A operação é sazonal e tem capacidade limitada. A retomada não garante a manutenção de frequências durante todo o ano nem a abertura de outras rotas.",
+      "sources": [
+        {
+          "name": "Airway",
+          "url": "https://www.airway.com.br/campo-de-marte-volta-a-ter-voos-comerciais-apos-hiato-de-nove-decadas/"
+        },
+        {
+          "name": "Estadão/UOL",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/27/apos-90-anos-campo-de-marte-volta-a-oferecer-voos-comerciais-veja-precos.htm"
+        }
+      ],
+      "en": {
+        "title": "CAMPO DE MARTE RESUMES COMMERCIAL FLIGHTS AFTER NINE DECADES",
+        "subtitle": "Azul Conecta launches a seasonal route between São Paulo and Angra dos Reis, with daily flights until January 3.",
+        "facts": "Campo de Marte Airport in northern São Paulo resumed scheduled commercial passenger services on December 27, 2026, with Azul Conecta. The route serves Angra dos Reis and continues to Jacarepaguá in Rio de Janeiro. According to Airway, the aircraft has nine passenger seats and the first leg is scheduled to take 1 hour and 25 minutes, with daily flights until January 3, 2027.",
+        "analysis": "The route expands access to the Costa Verde during peak season and tests the viability of regional services from an airport traditionally focused on general aviation.",
+        "counterpoint": "The service is seasonal and has limited capacity. Its resumption does not guarantee year-round flights or additional routes.",
+        "slug": "campo-de-marte-resumes-commercial-flights-after-nine-decades-2026-12-27"
+      },
+      "es": {
+        "title": "CAMPO DE MARTE RETOMA LOS VUELOS COMERCIALES TRAS NUEVE DÉCADAS",
+        "subtitle": "Azul Conecta inaugura una ruta estacional entre São Paulo y Angra dos Reis, con vuelos diarios hasta el 3 de enero.",
+        "facts": "El aeropuerto Campo de Marte, en el norte de São Paulo, retomó los vuelos comerciales regulares el 27 de diciembre de 2026 con Azul Conecta. La ruta conecta Angra dos Reis y continúa hacia Jacarepaguá, en Río de Janeiro. Según Airway, la aeronave dispone de nueve plazas para pasajeros y el primer tramo tiene una duración prevista de una hora y 25 minutos, con vuelos diarios hasta el 3 de enero de 2027.",
+        "analysis": "La ruta amplía las opciones de acceso a la Costa Verde durante la temporada alta y pone a prueba la viabilidad de conexiones regionales desde un aeropuerto tradicionalmente dedicado a la aviación general.",
+        "counterpoint": "La operación es estacional y tiene capacidad limitada. La reanudación no garantiza vuelos durante todo el año ni nuevas rutas.",
+        "slug": "campo-de-marte-retoma-los-vuelos-comerciales-tras-nueve-decadas-2026-12-27"
+      }
+    },
+    {
       "id": "justica-lacra-reveillon-araxas-sao-sebastiao-2026-12-27",
       "date": "2026-12-27",
       "category": "BRASIL",
