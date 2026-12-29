@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "petrobras-p82-chega-buzios-2026-12-29",
+      "date": "2026-12-29",
+      "category": "ECONOMIA",
+      "title": "PETROBRAS RECEBE PLATAFORMA P-82 NO CAMPO DE BÚZIOS",
+      "subtitle": "Unidade chega após 72 dias de viagem e tem início de produção previsto para 2027.",
+      "facts": "A Petrobras anunciou em 29 de dezembro de 2026 a chegada da P-82 ao campo de Búzios, na Bacia de Santos. A unidade viajou 72 dias desde Singapura e deverá operar em 2027. Segundo a companhia, sua capacidade nominal é de 225 mil barris de petróleo e 12 milhões de metros cúbicos de gás por dia. O projeto prevê 16 poços, dos quais nove produtores e sete injetores.",
+      "analysis": "A expansão pode ampliar a oferta brasileira de petróleo e a demanda por serviços offshore. A fabricação de módulos no Espírito Santo também beneficia a cadeia naval nacional.",
+      "counterpoint": "A chegada não equivale ao início da produção. O comissionamento e a conexão dos poços ainda precisam ser concluídos; capacidade nominal não é garantia de produção efetiva.",
+      "sources": [
+        {
+          "name": "Agência Petrobras",
+          "url": "https://agencia.petrobras.com.br/pt/w/institucional/petrobras-platform-p-82-b%C3%BAzios-10-arrives-at-the-b%C3%BAzios-field"
+        },
+        {
+          "name": "Estadão",
+          "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/29/petrobras-informa-que-plataforma-p-82-chegou-ao-campo-de-buzios.amp.htm"
+        }
+      ],
+      "en": {
+        "title": "PETROBRAS RECEIVES P-82 PLATFORM AT BÚZIOS FIELD",
+        "subtitle": "The unit arrives after a 72-day voyage and is expected to start production in 2027.",
+        "facts": "On December 29, 2026, Petrobras announced that P-82 had arrived at the Búzios field in the Santos Basin. The unit traveled for 72 days from Singapore and is expected to operate in 2027. According to the company, its nominal daily capacity is 225,000 barrels of oil and 12 million cubic meters of gas. The project includes 16 wells, nine production and seven injection wells.",
+        "analysis": "The expansion could increase Brazilian oil supply and demand for offshore services. Module manufacturing in Espírito Santo also benefits the domestic shipbuilding supply chain.",
+        "counterpoint": "Arrival does not mean production has started. Commissioning and well connections remain necessary; nominal capacity does not guarantee actual output.",
+        "slug": "petrobras-receives-p-82-platform-at-buzios-field-2026-12-29"
+      },
+      "es": {
+        "title": "PETROBRAS RECIBE LA PLATAFORMA P-82 EN EL CAMPO DE BÚZIOS",
+        "subtitle": "La unidad llega tras 72 días de viaje y tiene previsto iniciar la producción en 2027.",
+        "facts": "Petrobras anunció el 29 de diciembre de 2026 la llegada de la P-82 al campo de Búzios, en la cuenca de Santos. La unidad viajó 72 días desde Singapur y deberá operar en 2027. Según la empresa, su capacidad nominal diaria es de 225.000 barriles de petróleo y 12 millones de metros cúbicos de gas. El proyecto contempla 16 pozos, nueve productores y siete inyectores.",
+        "analysis": "La expansión podría aumentar la oferta brasileña de petróleo y la demanda de servicios offshore. La fabricación de módulos en Espírito Santo también beneficia a la cadena naval nacional.",
+        "counterpoint": "La llegada no equivale al inicio de la producción. Aún deben completarse la puesta en servicio y la conexión de los pozos; la capacidad nominal no garantiza la producción efectiva.",
+        "slug": "petrobras-recibe-la-plataforma-p-82-en-el-campo-de-buzios-2026-12-29"
+      },
+      "firstSeen": "2026-12-29T19:56:01.171Z"
+    },
+    {
       "id": "fgv-igpm-fecha-2026-alta-673-2026-12-29",
       "date": "2026-12-29",
       "category": "ECONOMIA",
