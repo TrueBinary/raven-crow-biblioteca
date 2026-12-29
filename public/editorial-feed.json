@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "tesouro-deficit-primario-novembro-2026-12-29",
+      "date": "2026-12-29",
+      "category": "ECONOMIA",
+      "title": "DÉFICIT PRIMÁRIO DO GOVERNO CENTRAL CAI PARA R$ 9,1 BILHÕES EM NOVEMBRO",
+      "subtitle": "Resultado negativo diminui cerca de 55% ante novembro de 2025, mas contas federais seguem deficitárias no acumulado do ano.",
+      "facts": "O Tesouro Nacional divulgou em Brasília, em 29 de dezembro de 2026, o resultado primário do Governo Central de novembro. Segundo os dados reportados pela Reuters e pela Agência Brasil, o déficit foi de R$ 9,061 bilhões, ante R$ 20,148 bilhões no mesmo mês de 2025. Entre janeiro e novembro, o saldo negativo acumulado chegou a aproximadamente R$ 47 bilhões.",
+      "analysis": "A melhora mensal reflete receitas crescendo mais rapidamente que despesas. A arrecadação ligada ao petróleo contribuiu para o resultado, relevante para o planejamento orçamentário e a avaliação das contas federais.",
+      "counterpoint": "O resultado primário não inclui juros da dívida pública. A redução do déficit mensal não representa superávit anual nem garante estabilização da dívida; a apuração da meta fiscal também considera exclusões legais de despesas.",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/governo-central-tem-deficit-primario-de-r9061-bi-em-novembro.htm"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S CENTRAL GOVERNMENT PRIMARY DEFICIT FALLS TO R$9.1 BILLION IN NOVEMBER",
+        "subtitle": "The shortfall fell about 55% from November 2025, but federal accounts remain in deficit for the year to date.",
+        "facts": "Brazil's National Treasury released the central government's November primary balance in Brasília on December 29, 2026. According to figures reported by Reuters and Agência Brasil, the deficit was R$9.061 billion, compared with R$20.148 billion in November 2025. The cumulative shortfall from January through November was approximately R$47 billion.",
+        "analysis": "The monthly improvement reflects revenue growing faster than expenditure. Oil-related revenue contributed to the result, which matters for budget planning and assessments of federal finances.",
+        "counterpoint": "The primary balance excludes interest on public debt. A smaller monthly deficit does not mean an annual surplus or guarantee debt stabilization; fiscal target calculations also account for legally excluded spending.",
+        "slug": "brazil-s-central-government-primary-deficit-falls-to-r-9-1-billion-in-november-2026-12-29"
+      },
+      "es": {
+        "title": "EL DÉFICIT PRIMARIO DEL GOBIERNO CENTRAL DE BRASIL BAJA A R$ 9.100 MILLONES EN NOVIEMBRE",
+        "subtitle": "El saldo negativo cayó cerca del 55% frente a noviembre de 2025, pero las cuentas federales siguen en déficit en el acumulado anual.",
+        "facts": "El Tesoro Nacional de Brasil publicó en Brasilia, el 29 de diciembre de 2026, el resultado primario del Gobierno Central de noviembre. Según los datos difundidos por Reuters y Agência Brasil, el déficit fue de R$ 9.061 millones, frente a R$ 20.148 millones en noviembre de 2025. Entre enero y noviembre, el saldo negativo acumulado alcanzó aproximadamente R$ 47.000 millones.",
+        "analysis": "La mejora mensual refleja un crecimiento de los ingresos superior al del gasto. Los ingresos vinculados al petróleo contribuyeron al resultado, relevante para la planificación presupuestaria y la evaluación de las finanzas federales.",
+        "counterpoint": "El resultado primario excluye los intereses de la deuda pública. Un déficit mensual menor no implica un superávit anual ni garantiza la estabilización de la deuda; el cálculo de la meta fiscal también contempla gastos excluidos por ley.",
+        "slug": "el-deficit-primario-del-gobierno-central-de-brasil-baja-a-r-9-100-millones-en-2026-12-29"
+      },
+      "firstSeen": "2026-12-29T20:58:00.000Z"
+    },
+    {
       "id": "petrobras-p82-chega-buzios-2026-12-29",
       "date": "2026-12-29",
       "category": "ECONOMIA",
