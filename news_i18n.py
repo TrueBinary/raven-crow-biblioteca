@@ -138,6 +138,19 @@ def url_of(base: str, lang: str, slug: str) -> str:
     return f"{base}/{lang}/{section(lang, 'noticias')}/{slug}/"
 
 
+def inflation_exercise_link(article: dict, lang: str) -> str:
+    """Recommend the introductory exercise only when inflation is a headline topic."""
+    if not re.search(r"\b(?:inflação|ipca|igp-m)\b", str(article.get("title", "")), re.I):
+        return ""
+    path, label = {
+        "pt": ("/livros", "Pratique inflação e poder de compra em 2 minutos"),
+        "en": ("/en/library", "Try a two-minute exercise on inflation and purchasing power"),
+        "es": ("/es/libros", "Practica la inflación y el poder adquisitivo en 2 minutos"),
+    }[lang]
+    return (f'<p><a href="{path}#inflation-exercise" data-track="library" '
+            f'data-placement="article-inflation-exercise">{label} ↗</a></p>')
+
+
 def render_article(root: Path, a: dict, lang: str, updated: str, credits: dict, css: str, base: str, title_html, corpus: str = "") -> str:
     """Write public/<lang>/noticias/<id>/index.html and return its URL."""
     b, slug, L = block(a, lang), a["id"], LANGS[lang]
@@ -172,7 +185,8 @@ def render_article(root: Path, a: dict, lang: str, updated: str, credits: dict, 
     }[lang]
     library_path = f"/{lang}/{PAGE_SLUGS[lang]['livros']}"
     reading = (f'<aside class="cta"><h2>{reading_title}</h2><p>{reading_text}</p>'
-               f'<a href="{library_path}" data-track="library" data-placement="article_end">{reading_link} ↗</a></aside>')
+               f'<a href="{library_path}" data-track="library" data-placement="article_end">{reading_link} ↗</a>'
+               + inflation_exercise_link(a, lang) + "</aside>")
     page = (_head(lang, seo + " | Raven Crow", b.get("subtitle", ""), url, hreflang(pt_url, alts), css, ld)
             + '<body class="rc-news">' + _top(lang, "../../../", "../../../noticias/" + slug + "/")
             + '<main><span class="rc-pill">' + _esc(b.get("category") or L["category"]) + " / " + L["pill"] + "</span><h1>" + title_html(b["title"]) + "</h1>"

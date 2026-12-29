@@ -77,6 +77,17 @@ class NewsAndBooksTests(unittest.TestCase):
    self.assertRegex(home_html,r'<a\b[^>]*href="'+url+r'#inflation-exercise"[^>]*data-track="library"[^>]*data-placement="homepage-inflation-exercise"[^>]*>',home)
    self.assertEqual(library_html.count('id="inflation-exercise"'),1,library)
    self.assertRegex(library_html,r'<details class="rc-reading-exercise">\s*<summary id="inflation-exercise">',library)
+ def test_inflation_articles_offer_matching_free_exercise_only(self):
+  pairs=(
+   ('noticias/fgv-inflacao-acelera-cinco-capitais-2026-12-28','noticias/banco-central-concurso-150-vagas-2026-12-28','/livros'),
+   ('en/news/inflation-accelerates-in-five-of-seven-capitals-tracked-by-fgv-2026-12-28','en/news/brazil-central-bank-announces-150-technician-and-auditor-vacancies-2026-12-28','/en/library'),
+   ('es/noticias/la-inflacion-se-acelera-en-cinco-de-las-siete-capitales-analizadas-por-la-fgv-2026-12-28','es/noticias/banco-central-de-brasil-convoca-150-plazas-para-tecnicos-y-auditores-2026-12-28','/es/libros'),
+  )
+  for yes,no,url in pairs:
+   good=(PUBLIC/yes/'index.html').read_text(encoding='utf-8')
+   other=(PUBLIC/no/'index.html').read_text(encoding='utf-8')
+   self.assertIn(f'href="{url}#inflation-exercise" data-track="library" data-placement="article-inflation-exercise"',good,yes)
+   self.assertNotIn('article-inflation-exercise',other,no)
  def test_book_clicks_distinguish_outbound_from_library_navigation(self):
   home=(ROOT/'index.html').read_text(encoding='utf-8')
   catalog=(PUBLIC/'raven-books.js').read_text(encoding='utf-8')
