@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-29T14:58:35.000Z",
+  "updatedAt": "2026-12-29T14:03:25-03:00",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "fgv-igpm-fecha-2026-alta-673-2026-12-29",
+      "date": "2026-12-29",
+      "category": "ECONOMIA",
+      "title": "IGP-M FECHA 2026 COM ALTA DE 6,73%",
+      "subtitle": "Índice de referência para aluguéis sobe 0,43% em dezembro, abaixo dos 1,24% de novembro.",
+      "facts": "A Fundação Getulio Vargas (FGV) divulgou em 29 de dezembro de 2026, no Brasil, o resultado do Índice Geral de Preços – Mercado (IGP-M). O indicador avançou 0,43% no mês e encerrou o ano com alta de 6,73%, segundo a instituição. Em 2025, havia registrado queda anual de 1,05%. A redução dos preços de matérias-primas contribuiu para a desaceleração mensal.",
+      "analysis": "O resultado anual pode elevar despesas de locatários e empresas com contratos vinculados ao indicador. A desaceleração mensal não elimina a pressão acumulada durante o ano.",
+      "counterpoint": "O reajuste efetivo depende da cláusula contratual, da data de aniversário e de eventuais negociações. O IGP-M não representa exclusivamente a inflação enfrentada pelas famílias.",
+      "sources": [
+        {
+          "name": "FGV IBRE",
+          "url": "https://portalibre.fgv.br/noticias/igp-m-sobe-043-em-dezembro"
+        },
+        {
+          "name": "Reuters / InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/igp-m-desacelera-menos-do-que-o-esperado-em-dezembro-e-acumula-alta-de-673-no-ano/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S IGP-M PRICE INDEX ENDS 2026 UP 6.73%",
+        "subtitle": "The rent benchmark rose 0.43% in December, down from 1.24% in November.",
+        "facts": "Brazil's Getulio Vargas Foundation (FGV) released its General Market Price Index (IGP-M) results on December 29, 2026. According to the institution, the index rose 0.43% in December and 6.73% over the year. In 2025 it had fallen 1.05% annually. Lower raw material prices contributed to the monthly slowdown.",
+        "analysis": "The annual increase may raise expenses for tenants and businesses with contracts linked to the index. The monthly slowdown does not erase accumulated price pressure.",
+        "counterpoint": "Actual adjustments depend on contract terms, anniversary dates and negotiations. The IGP-M does not exclusively measure household inflation."
+      },
+      "es": {
+        "title": "EL ÍNDICE IGP-M DE BRASIL CIERRA 2026 CON UN ALZA DEL 6,73%",
+        "subtitle": "El indicador de referencia para alquileres subió un 0,43% en diciembre, frente al 1,24% de noviembre.",
+        "facts": "La Fundación Getulio Vargas (FGV) divulgó el 29 de diciembre de 2026 en Brasil los resultados del Índice General de Precios del Mercado (IGP-M). Según la institución, el indicador subió un 0,43% en diciembre y un 6,73% en el año. En 2025 había caído un 1,05% anual. La reducción de los precios de materias primas contribuyó a la desaceleración mensual.",
+        "analysis": "El resultado anual puede elevar los gastos de inquilinos y empresas con contratos vinculados al indicador. La desaceleración mensual no elimina la presión acumulada durante el año.",
+        "counterpoint": "El ajuste efectivo depende de las cláusulas contractuales, las fechas de renovación y las negociaciones. El IGP-M no mide exclusivamente la inflación de los hogares."
+      }
+    },
     {
       "id": "ibge-desemprego-5-novembro-2026-12-29",
       "date": "2026-12-29",
