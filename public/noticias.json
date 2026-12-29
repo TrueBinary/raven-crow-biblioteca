@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-28T22:00:00-03:00",
+  "updatedAt": "2026-12-29T02:02:59.181Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "lei-simbolo-acessibilidade-visao-monocular-2026-12-23",
+      "date": "2026-12-28",
+      "category": "SAÚDE",
+      "title": "LEI CRIA SÍMBOLO NACIONAL DE ACESSIBILIDADE PARA VISÃO MONOCULAR",
+      "subtitle": "Norma promulgada em 23 de dezembro padroniza a sinalização de locais acessíveis e serviços prioritários.",
+      "facts": "O Brasil instituiu um símbolo nacional de acessibilidade para pessoas com visão monocular por meio da Lei 15.597/2026, promulgada em 23 de dezembro, segundo a Agência Senado em 28 de dezembro. A medida decorre do Projeto de Lei 3.294/2021, cujo veto integral foi derrubado pelo Congresso em 17 de dezembro de 2026. A sinalização deve ser visível em locais e serviços acessíveis, sem alterações no desenho oficial.",
+      "analysis": "A padronização pode facilitar o reconhecimento de necessidades de atendimento de pessoas cuja deficiência visual nem sempre é aparente. Estabelecimentos públicos e privados abrangidos pela norma precisam adequar a sinalização.",
+      "counterpoint": "A identificação visual não elimina barreiras físicas nem garante atendimento adequado. O Executivo havia defendido uma representação unificada da acessibilidade ao vetar o projeto em 2025.",
+      "sources": [
+        {
+          "name": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/lei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular"
+        },
+        {
+          "name": "Agência Senado — derrubada do veto",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/pessoas-com-visao-monocular-terao-simbolo-de-acessibilidade-especifico"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL CREATES NATIONAL ACCESSIBILITY SYMBOL FOR MONOCULAR VISION",
+        "subtitle": "The law promulgated on December 23 standardizes signs for accessible locations and priority services.",
+        "facts": "Brazil established a national accessibility symbol for people with monocular vision through Law 15597/2026, promulgated on December 23, according to the Senate news agency on December 28. The measure stems from Bill 3294/2021, whose full veto Congress overturned on December 17, 2026. Signs must be visible in accessible locations and services, without changes to the official design.",
+        "analysis": "Standardization may help identify the service needs of people whose visual disability is not always apparent. Public and private establishments covered by the law need to adapt their signage.",
+        "counterpoint": "Visual identification does not remove physical barriers or guarantee adequate service. The executive had advocated a unified accessibility representation when vetoing the bill in 2025."
+      },
+      "es": {
+        "title": "BRASIL CREA UN SÍMBOLO NACIONAL DE ACCESIBILIDAD PARA LA VISIÓN MONOCULAR",
+        "subtitle": "La ley promulgada el 23 de diciembre uniforma la señalización de lugares accesibles y servicios prioritarios.",
+        "facts": "Brasil instituyó un símbolo nacional de accesibilidad para personas con visión monocular mediante la Ley 15597/2026, promulgada el 23 de diciembre, según la Agencia Senado el 28 de diciembre. La medida deriva del Proyecto de Ley 3294/2021, cuyo veto total fue revocado por el Congreso el 17 de diciembre de 2026. La señalización debe ser visible en lugares y servicios accesibles, sin modificaciones del diseño oficial.",
+        "analysis": "La uniformización puede facilitar el reconocimiento de las necesidades de atención de personas cuya discapacidad visual no siempre es evidente. Los establecimientos públicos y privados sujetos a la norma deben adaptar su señalización.",
+        "counterpoint": "La identificación visual no elimina las barreras físicas ni garantiza una atención adecuada. El Ejecutivo había defendido una representación unificada de la accesibilidad al vetar el proyecto en 2025."
+      }
+    },
     {
       "id": "veto-equoterapia-praticas-integrativas-sus-2026-12-28",
       "date": "2026-12-28",
