@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "ibge-desemprego-5-novembro-2026-12-29",
+      "date": "2026-12-29",
+      "category": "ECONOMIA",
+      "title": "DESEMPREGO CAI A 5% E OCUPAÇÃO BATE RECORDE NO BRASIL",
+      "subtitle": "Pesquisa do IBGE aponta 103,8 milhões de ocupados no trimestre encerrado em novembro.",
+      "facts": "O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou em 29 de dezembro de 2026 os resultados da Pesquisa Nacional por Amostra de Domicílios Contínua no Brasil. O desemprego ficou em 5% entre setembro e novembro, ante 5,3% no trimestre encerrado em agosto. Segundo o instituto, havia 103,8 milhões de ocupados e 5,5 milhões de desocupados; o rendimento médio real atingiu R$ 3.843.",
+      "analysis": "O aumento da ocupação e da renda pode favorecer o consumo das famílias. A redução da desocupação também indica maior absorção de trabalhadores pelo mercado.",
+      "counterpoint": "O IBGE aponta influência sazonal do segundo semestre. A informalidade ainda alcança 37,4% dos ocupados, e a diferença anual na taxa de desemprego não foi estatisticamente significativa. Os dados representam um trimestre móvel, não apenas novembro.",
+      "sources": [
+        {
+          "name": "Agência Gov — IBGE",
+          "url": "https://agenciagov.ebc.com.br/noticias/202612/ibge-desocupacao-cai-para-5-e-atinge-menor-taxa-da-serie-historica"
+        },
+        {
+          "name": "Reuters / InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/desemprego-no-brasil-cai-a-50-em-novembro-menor-nivel-da-serie/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S UNEMPLOYMENT FALLS TO 5% AS EMPLOYMENT HITS RECORD",
+        "subtitle": "IBGE survey shows 103.8 million employed people in the quarter ending in November.",
+        "facts": "Brazil's Institute of Geography and Statistics (IBGE) released its continuous household survey results on December 29, 2026. Unemployment stood at 5% from September to November, down from 5.3% in the quarter ending in August. According to the institute, 103.8 million people were employed and 5.5 million were unemployed; average real earnings reached BRL 3,843.",
+        "analysis": "Higher employment and earnings may support household consumption. Lower unemployment also indicates greater absorption of workers into the labor market.",
+        "counterpoint": "IBGE notes seasonal effects in the second half of the year. Informal employment still accounts for 37.4% of employed people, and the annual difference in unemployment was not statistically significant. The figures cover a rolling quarter, not November alone.",
+        "slug": "brazil-s-unemployment-falls-to-5-as-employment-hits-record-2026-12-29"
+      },
+      "es": {
+        "title": "EL DESEMPLEO BAJA AL 5% Y LA OCUPACIÓN MARCA UN RÉCORD EN BRASIL",
+        "subtitle": "La encuesta del IBGE registra 103,8 millones de ocupados en el trimestre terminado en noviembre.",
+        "facts": "El Instituto Brasileño de Geografía y Estadística (IBGE) divulgó el 29 de diciembre de 2026 los resultados de su encuesta continua de hogares en Brasil. El desempleo fue del 5% entre septiembre y noviembre, frente al 5,3% del trimestre terminado en agosto. Según el instituto, había 103,8 millones de ocupados y 5,5 millones de desempleados; el ingreso real medio alcanzó 3.843 reales.",
+        "analysis": "El aumento de la ocupación y los ingresos puede favorecer el consumo de los hogares. La reducción del desempleo también indica una mayor absorción de trabajadores por el mercado laboral.",
+        "counterpoint": "El IBGE señala efectos estacionales del segundo semestre. La informalidad aún representa el 37,4% de los ocupados y la diferencia anual del desempleo no fue estadísticamente significativa. Los datos corresponden a un trimestre móvil, no solo a noviembre.",
+        "slug": "el-desempleo-baja-al-5-y-la-ocupacion-marca-un-record-en-brasil-2026-12-29"
+      },
+      "firstSeen": "2026-12-29T14:58:35.000Z"
+    },
+    {
       "id": "congresso-convoca-posse-presidencial-5-janeiro-2026-12-29",
       "date": "2026-12-29",
       "category": "POLÍTICA",
