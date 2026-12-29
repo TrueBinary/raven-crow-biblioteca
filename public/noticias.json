@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-29T06:55:56.000Z",
+  "updatedAt": "2026-12-29T10:01:54.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "sus-censo-nacional-mamografia-cancer-mama-2026-12-18",
+      "date": "2026-12-29",
+      "category": "SAÚDE",
+      "title": "SUS LANÇA CENSO NACIONAL SOBRE MAMOGRAFIA E CÂNCER DE MAMA",
+      "subtitle": "Levantamento federal busca identificar capacidade de atendimento e gargalos na rede pública até janeiro de 2027.",
+      "facts": "O Ministério da Saúde anunciou em 18 de dezembro de 2026 um levantamento nacional sobre os serviços de diagnóstico e tratamento do câncer de mama no Sistema Único de Saúde (SUS), no Brasil. Segundo a pasta, a coleta utiliza três questionários e termina em 16 de janeiro de 2027. Devem participar administrações estaduais e municipais e prestadores de serviços, inclusive onde não há mamógrafos ou onde equipamentos estão parados.",
+      "analysis": "O diagnóstico poderá orientar investimentos em manutenção, pessoal e encaminhamento de pacientes. Identificar a capacidade efetiva dos serviços, e não apenas os equipamentos cadastrados, ajuda a localizar desigualdades regionais e obstáculos ao atendimento.",
+      "counterpoint": "O censo ainda não apresenta resultados nem garante novos equipamentos ou redução imediata das filas. A qualidade do diagnóstico dependerá da participação dos gestores e da consistência das informações fornecidas.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-lanca-censo-para-mapear-a-mamografia-e-a-linha-de-cuidado-do-cancer-de-mama-no-sus/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL LAUNCHES NATIONAL CENSUS OF MAMMOGRAPHY AND BREAST CANCER CARE",
+        "subtitle": "The federal survey seeks to identify service capacity and bottlenecks in public healthcare by January 2027.",
+        "facts": "Brazil's Health Ministry announced a nationwide survey of breast cancer diagnosis and treatment services in the Unified Health System (SUS) on December 18, 2026. According to the ministry, the survey uses three questionnaires and closes on January 16, 2027. State and municipal authorities and service providers are expected to participate, including areas without mammography machines and facilities with inactive equipment.",
+        "analysis": "The findings could guide investment in maintenance, staffing and patient referrals. Measuring actual service capacity rather than registered equipment alone helps identify regional disparities and barriers to care.",
+        "counterpoint": "The census has not yet produced results and does not guarantee new equipment or an immediate reduction in waiting lists. Its quality will depend on participation and the consistency of submitted information."
+      },
+      "es": {
+        "title": "BRASIL LANZA UN CENSO NACIONAL DE MAMOGRAFÍA Y ATENCIÓN DEL CÁNCER DE MAMA",
+        "subtitle": "El estudio federal busca identificar la capacidad asistencial y los obstáculos de la red pública hasta enero de 2027.",
+        "facts": "El Ministerio de Salud de Brasil anunció el 18 de diciembre de 2026 un estudio nacional sobre los servicios de diagnóstico y tratamiento del cáncer de mama en el Sistema Único de Salud (SUS). Según el ministerio, la encuesta utiliza tres cuestionarios y concluye el 16 de enero de 2027. Deben participar autoridades estatales y municipales y prestadores de servicios, incluso en zonas sin mamógrafos o con equipos inactivos.",
+        "analysis": "Los resultados podrían orientar inversiones en mantenimiento, personal y derivación de pacientes. Medir la capacidad real de los servicios, y no solo los equipos registrados, ayuda a identificar desigualdades regionales y barreras de acceso.",
+        "counterpoint": "El censo todavía no ofrece resultados ni garantiza nuevos equipos o una reducción inmediata de las listas de espera. Su calidad dependerá de la participación y la coherencia de los datos aportados."
+      }
+    },
     {
       "id": "fazenda-propoe-revisao-beneficios-tributarios-547-bilhoes-2026-12-28",
       "date": "2026-12-29",
