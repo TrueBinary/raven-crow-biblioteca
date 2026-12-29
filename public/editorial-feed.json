@@ -1,6 +1,47 @@
 {
   "articles": [
     {
+      "id": "sao-silvestre-antecipa-largadas-calor-2026-12-28",
+      "date": "2026-12-29",
+      "category": "ESPORTES",
+      "title": "SÃO SILVESTRE ANTECIPA LARGADAS POR CAUSA DO CALOR",
+      "subtitle": "A corrida de 31 de dezembro em São Paulo começará às 5h50, após recomendação da confederação de atletismo.",
+      "facts": "A organização da 101ª Corrida Internacional de São Silvestre anunciou em 28 de dezembro de 2026 novos horários para a prova de 31 de dezembro, em São Paulo. Segundo a Agência Brasil e o ge, a saída dos cadeirantes passou de 7h25 para 5h50, enquanto os grupos de elite feminina e masculina começarão às 6h e 6h10, respectivamente. A Confederação Brasileira de Atletismo (CBAt) havia solicitado a antecipação em duas horas, admitindo um mínimo de 90 minutos.",
+      "analysis": "A mudança reduz a exposição dos corredores às horas mais quentes e exige ajustes no deslocamento dos participantes e na operação de apoio. A confederação também solicitou confirmação dos protocolos de segurança e do planejamento médico.",
+      "counterpoint": "A antecipação não elimina o risco térmico. As condições efetivas no dia da corrida e a execução das medidas de assistência continuam relevantes.",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-silvestre-antecipa-largada-por-causa-do-calor-veja-novos-horarios"
+        },
+        {
+          "name": "ge",
+          "url": "https://ge.globo.com/atletismo/noticia/2026/12/28/sao-silvestre-antecipa-largadas-de-olho-na-onda-de-calor-em-sao-paulo-confira-horarios.ghtml"
+        },
+        {
+          "name": "CBAt",
+          "url": "https://cbat.org.br/noticia/107592/nota-oficial-101-corrida-internacional-de-sao-silvestre"
+        }
+      ],
+      "en": {
+        "title": "SÃO SILVESTRE MOVES START TIMES FORWARD DUE TO HEAT",
+        "subtitle": "The December 31 race in São Paulo will begin at 5:50 a.m. following a recommendation from the athletics federation.",
+        "facts": "Organizers of the 101st São Silvestre International Road Race announced revised start times on December 28, 2026, for the December 31 event in São Paulo. According to Agência Brasil and ge, the wheelchair start moved from 7:25 to 5:50 a.m., while the women's and men's elite groups will start at 6:00 and 6:10 a.m., respectively. The Brazilian Athletics Confederation (CBAt) had requested a two-hour advance, accepting a minimum of 90 minutes.",
+        "analysis": "The change reduces runners' exposure to the hottest hours and requires adjustments to participant travel and support operations. The federation also requested confirmation of safety protocols and medical planning.",
+        "counterpoint": "An earlier start does not eliminate heat-related risks. Actual conditions on race day and implementation of support measures remain important.",
+        "slug": "sao-silvestre-moves-start-times-forward-due-to-heat-2026-12-28"
+      },
+      "es": {
+        "title": "LA SAN SILVESTRE ADELANTA LAS SALIDAS POR EL CALOR",
+        "subtitle": "La carrera del 31 de diciembre en São Paulo comenzará a las 5:50 tras una recomendación de la confederación de atletismo.",
+        "facts": "La organización de la 101ª Carrera Internacional de San Silvestre anunció el 28 de diciembre de 2026 nuevos horarios para la prueba del 31 de diciembre en São Paulo. Según Agência Brasil y ge, la salida de los participantes en silla de ruedas pasó de las 7:25 a las 5:50, mientras que las élites femenina y masculina saldrán a las 6:00 y 6:10, respectivamente. La Confederación Brasileña de Atletismo (CBAt) había solicitado un adelanto de dos horas, con un mínimo aceptable de 90 minutos.",
+        "analysis": "El cambio reduce la exposición de los corredores a las horas más calurosas y exige ajustes en los desplazamientos y las operaciones de apoyo. La confederación también solicitó confirmar los protocolos de seguridad y la planificación médica.",
+        "counterpoint": "Adelantar la salida no elimina el riesgo térmico. Las condiciones reales del día de la carrera y la ejecución de las medidas de asistencia siguen siendo importantes.",
+        "slug": "la-san-silvestre-adelanta-las-salidas-por-el-calor-2026-12-28"
+      },
+      "firstSeen": "2026-12-29T05:03:00.000Z"
+    },
+    {
       "id": "mp-1409-credito-precatorios-fundef-2026-12-24",
       "date": "2026-12-29",
       "category": "ECONOMIA",
