@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "brasil-reciprocidade-ue-aves-mel-2026-12-29",
+      "date": "2026-12-29",
+      "category": "ECONOMIA",
+      "title": "BRASIL PEDE CONTRAMEDIDAS COMERCIAIS CONTRA A UNIÃO EUROPEIA",
+      "subtitle": "Pedido de reciprocidade busca responder às restrições europeias à carne de aves e ao mel brasileiros.",
+      "facts": "Os ministérios da Agricultura e Pecuária e das Relações Exteriores anunciaram em Brasília, em 29 de dezembro de 2026, que haviam protocolado no dia anterior um pedido de contramedidas provisórias contra a União Europeia (UE). A iniciativa invoca a Lei nº 15.122/2025 e contesta restrições relacionadas ao Regulamento europeu 2019/6. Segundo dados ministeriais publicados pela Folha de S.Paulo, as exportações agropecuárias brasileiras ao bloco alcançaram US$ 17,2 bilhões entre maio e novembro, crescimento de 13,9% em relação ao mesmo período de 2025.",
+      "analysis": "A abertura do procedimento amplia a pressão diplomática para recuperar o acesso ao mercado europeu de produtores de aves e mel. Uma eventual resposta comercial também pode afetar importadores brasileiros e fornecedores europeus, dependendo dos produtos escolhidos.",
+      "counterpoint": "O pedido não equivale à imposição de tarifas ou sanções. As normas europeias buscam controlar o uso de antimicrobianos na produção animal; o governo brasileiro contesta a manutenção das barreiras após uma auditoria favorável. O resultado do procedimento permanece em aberto.",
+      "sources": [
+        {
+          "name": "Ministério da Agricultura e Pecuária",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/acionamento-da-lei-de-reciprocidade-economica-em-relacao-a-uniao-europeia-"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-aciona-lei-de-reciprocidade-contra-uniao-europeia-por-restricoes-ao-agro-brasileiro.shtml"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL REQUESTS TRADE COUNTERMEASURES AGAINST THE EUROPEAN UNION",
+        "subtitle": "The reciprocity request seeks to address European restrictions on Brazilian poultry meat and honey.",
+        "facts": "Brazil's agriculture and foreign affairs ministries announced in Brasília on December 29, 2026, that they had filed a request for provisional countermeasures against the European Union (EU) the previous day. The initiative invokes Law 15,122/2025 and challenges restrictions associated with European Regulation 2019/6. Ministry figures published by Folha de S.Paulo show Brazilian agricultural exports to the bloc reached US$17.2 billion between May and November, up 13.9% from the same period in 2025.",
+        "analysis": "The procedure increases diplomatic pressure to restore European market access for poultry and honey producers. Any eventual trade response could also affect Brazilian importers and European suppliers, depending on the products selected.",
+        "counterpoint": "The request does not impose tariffs or sanctions. European rules seek to control antimicrobial use in animal production; Brazil disputes the continuation of restrictions following a favorable audit. The outcome remains open.",
+        "slug": "brazil-requests-trade-countermeasures-against-the-european-union-2026-12-29"
+      },
+      "es": {
+        "title": "BRASIL SOLICITA CONTRAMEDIDAS COMERCIALES CONTRA LA UNIÓN EUROPEA",
+        "subtitle": "La solicitud de reciprocidad busca responder a las restricciones europeas a la carne de aves y la miel brasileñas.",
+        "facts": "Los ministerios brasileños de Agricultura y Ganadería y de Relaciones Exteriores anunciaron en Brasilia el 29 de diciembre de 2026 que el día anterior habían presentado una solicitud de contramedidas provisionales contra la Unión Europea (UE). La iniciativa invoca la Ley 15.122/2025 y cuestiona restricciones vinculadas al Reglamento europeo 2019/6. Según cifras ministeriales publicadas por Folha de S.Paulo, las exportaciones agropecuarias brasileñas al bloque alcanzaron US$ 17.200 millones entre mayo y noviembre, un aumento del 13,9% respecto al mismo período de 2025.",
+        "analysis": "El procedimiento aumenta la presión diplomática para recuperar el acceso al mercado europeo de los productores de aves y miel. Una eventual respuesta comercial también podría afectar a importadores brasileños y proveedores europeos, según los productos seleccionados.",
+        "counterpoint": "La solicitud no supone la imposición de aranceles ni sanciones. Las normas europeas buscan controlar el uso de antimicrobianos en la producción animal; Brasil cuestiona la continuidad de las restricciones tras una auditoría favorable. El resultado sigue abierto.",
+        "slug": "brasil-solicita-contramedidas-comerciales-contra-la-union-europea-2026-12-29"
+      },
+      "firstSeen": "2026-12-29T23:03:24.000Z"
+    },
+    {
       "id": "tesouro-deficit-primario-novembro-2026-12-29",
       "date": "2026-12-29",
       "category": "ECONOMIA",
