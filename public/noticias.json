@@ -2,9 +2,47 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-29T10:01:54.000Z",
+  "updatedAt": "2026-12-29T12:02:10.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "lei-15601-contrato-primeiro-emprego-2026-12-29",
+      "date": "2026-12-29",
+      "category": "ECONOMIA",
+      "title": "LEI CRIA CONTRATO DE PRIMEIRO EMPREGO PARA JOVENS DE 18 A 29 ANOS",
+      "subtitle": "Nova modalidade prevê vagas adicionais, contratos de até dois anos e encargos diferenciados.",
+      "facts": "O Brasil publicou em 29 de dezembro de 2026 a Lei 15.601, promulgada no dia anterior após a rejeição do veto presidencial pelo Congresso. A norma altera a Consolidação das Leis do Trabalho (CLT) para instituir uma modalidade destinada a jovens de 18 a 29 anos sem emprego formal anterior, observados os requisitos educacionais. Segundo o Jornal.adv e o Atlas Público, os contratos duram de 6 a 24 meses e o limite geral é de 10% do quadro de empregados, com regras específicas para empresas pequenas. Os depósitos do Fundo de Garantia do Tempo de Serviço (FGTS) serão de 2%, 4% ou 6%, conforme o empregador.",
+      "analysis": "A redução dos encargos pode facilitar a entrada de jovens sem experiência no mercado formal. A exigência de vagas adicionais procura evitar a substituição de trabalhadores existentes; empresas precisarão acompanhar o quadro de pessoal e os requisitos de escolaridade.",
+      "counterpoint": "A redução dos depósitos do FGTS também diminui a reserva acumulada pelo trabalhador. A criação efetiva de empregos dependerá da demanda, da fiscalização e das normas complementares; a lei não garante contratação ou efetivação.",
+      "sources": [
+        {
+          "name": "Planalto — legislação de 2026",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/_leis2026.htm"
+        },
+        {
+          "name": "Jornal.adv",
+          "url": "https://jornal.adv.br/2026/12/29/lei-15601-2026-contrato-primeiro-emprego-em-vigor-fgts-2-4-6-por-cento-patronal-10-por-cento-novos-postos/"
+        },
+        {
+          "name": "Atlas Público",
+          "url": "https://atlaspublico.com.br/noticias/lei-15-601-promulgada-pelo-senado-apos-veto-derrubado-cria-115627"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL CREATES FIRST-JOB CONTRACT FOR YOUNG PEOPLE AGED 18 TO 29",
+        "subtitle": "The new arrangement requires additional jobs, allows contracts of up to two years and provides differentiated payroll charges.",
+        "facts": "Brazil published Law 15,601 on December 29, 2026, following its promulgation the previous day after Congress overturned the presidential veto. It amends the Consolidation of Labor Laws (CLT) to establish a contract for people aged 18 to 29 without previous formal employment, subject to educational requirements. According to Jornal.adv and Atlas Público, contracts last 6 to 24 months and the general cap is 10% of the workforce, with special rules for small employers. Employment severance fund (FGTS) deposits will be 2%, 4% or 6%, depending on the employer.",
+        "analysis": "Lower payroll charges could help inexperienced young people enter formal employment. The requirement for additional jobs seeks to prevent replacement of existing workers; employers will need to monitor staffing and educational requirements.",
+        "counterpoint": "Lower FGTS deposits also reduce workers' accumulated reserves. Actual job creation will depend on demand, enforcement and supplementary rules; the law guarantees neither hiring nor permanent employment."
+      },
+      "es": {
+        "title": "BRASIL CREA UN CONTRATO DE PRIMER EMPLEO PARA JÓVENES DE 18 A 29 AÑOS",
+        "subtitle": "La nueva modalidad exige puestos adicionales, permite contratos de hasta dos años y establece cargas diferenciadas.",
+        "facts": "Brasil publicó el 29 de diciembre de 2026 la Ley 15.601, promulgada el día anterior tras el rechazo del veto presidencial por el Congreso. La norma modifica la Consolidación de las Leyes del Trabajo (CLT) para establecer un contrato para jóvenes de 18 a 29 años sin empleo formal previo, sujeto a requisitos educativos. Según Jornal.adv y Atlas Público, los contratos duran de 6 a 24 meses y el límite general es del 10% de la plantilla, con reglas especiales para pequeñas empresas. Los depósitos del Fondo de Garantía por Tiempo de Servicio (FGTS) serán del 2%, 4% o 6%, según el empleador.",
+        "analysis": "La reducción de las cargas laborales podría facilitar el ingreso de jóvenes sin experiencia al empleo formal. La exigencia de puestos adicionales busca evitar la sustitución de trabajadores existentes; las empresas deberán controlar la plantilla y los requisitos educativos.",
+        "counterpoint": "La reducción de los depósitos del FGTS también disminuye la reserva acumulada por el trabajador. La creación efectiva de empleo dependerá de la demanda, la fiscalización y las normas complementarias; la ley no garantiza contratación ni empleo indefinido."
+      }
+    },
     {
       "id": "sus-censo-nacional-mamografia-cancer-mama-2026-12-18",
       "date": "2026-12-29",
