@@ -106,6 +106,53 @@ class SeoBuilderTests(unittest.TestCase):
         # o sitemap da Coluna também precisa estar no robots, uma vez só, mesmo com builds repetidos
         self.assertEqual((pub / "robots.txt").read_text(encoding="utf-8").count("Sitemap: https://ravencrow.cloud/sitemap-coluna.xml"), 1)
 
+    def test_news_sitemap_includes_only_complete_canonical_recent_translations(self):
+        from datetime import date
+        pub = self.root / "public"
+        source = pub / "noticias.json"
+        data = json.loads(source.read_text(encoding="utf-8"))
+        data["articles"][0]["en"] = {"title": "Taxation debate", "facts": "Facts",
+                                     "analysis": "Analysis", "counterpoint": "Counterpoint"}
+        data["articles"][0]["es"] = {"title": "Debate tributario", "facts": "Hechos",
+                                     "analysis": "Análisis", "counterpoint": "Contrapunto"}
+        source.write_text(json.dumps(data), encoding="utf-8")
+        (pub / "news-slugs.json").write_text(json.dumps(
+            {"estudo-tributacao": {"en": "taxation-debate", "es": "debate-tributario"}}),
+            encoding="utf-8")
+        prefix = "https://ravencrow.cloud/"
+        for path in ("en/news/taxation-debate", "es/noticias/debate-tributario"):
+            page = pub / path / "index.html"
+            page.parent.mkdir(parents=True)
+            canonical = prefix + path + "/" if path.startswith("en/") else prefix + "noticias/estudo-tributacao/"
+            page.write_text('<html><head><link rel="canonical" href="' + canonical +
+                            '"></head><body>Published</body></html>', encoding="utf-8")
+        build(self.root, today=date(2026, 11, 7))
+        ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9",
+              "n": "http://www.google.com/schemas/sitemap-news/0.9"}
+        def entries():
+            return {u.findtext("s:loc", namespaces=ns): (
+                u.findtext(".//n:language", namespaces=ns),
+                u.findtext(".//n:title", namespaces=ns),
+                u.findtext(".//n:publication_date", namespaces=ns))
+                for u in ET.parse(pub / "sitemap-news.xml").getroot()}
+        self.assertEqual(entries(), {
+            prefix + "noticias/estudo-tributacao/": ("pt", "Debate sobre tributos", "2026-11-05"),
+            prefix + "en/news/taxation-debate/": ("en", "Taxation debate", "2026-11-05"),
+        })
+        spanish = pub / "es/noticias/debate-tributario/index.html"
+        spanish.write_text('<html><head><link rel="canonical" href="' +
+                           prefix + 'es/noticias/debate-tributario/"></head><body>Published</body></html>',
+                           encoding="utf-8")
+        build(self.root, today=date(2026, 11, 7))
+        self.assertEqual(entries()[prefix + "es/noticias/debate-tributario/"],
+                         ("es", "Debate tributario", "2026-11-05"))
+        data["articles"][0]["es"]["facts"] = ""
+        source.write_text(json.dumps(data), encoding="utf-8")
+        build(self.root, today=date(2026, 11, 7))
+        self.assertNotIn(prefix + "es/noticias/debate-tributario/", entries())
+        build(self.root, today=date(2026, 11, 9))
+        self.assertEqual(entries(), {})
+
     def test_localized_news_slug_inherits_original_lastmod(self):
         pub = self.root / "public"
         translations = {"en": "taxation-study", "es": "estudio-de-impuestos"}

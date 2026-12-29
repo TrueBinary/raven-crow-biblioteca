@@ -12,7 +12,7 @@ from pathlib import Path
 import re
 from xml.sax.saxutils import escape as xml_escape
 
-from news_i18n import PAGE_SLUGS, section
+from news_i18n import PAGE_SLUGS, block, local_slug, section
 from plain_title import plain_title, article_text
 
 BASE = "https://ravencrow.cloud"
@@ -199,8 +199,14 @@ def build(root: Path, today: date | None = None) -> dict:
 
     linked_news = []
     recent_news = []
+    news_day = today or datetime.now(timezone(timedelta(hours=-3))).date()
+    oldest_news = (news_day - timedelta(days=2)).isoformat()
     first_seen = _first_seen(pub)
     corpus = "\n".join(article_text(x) for x in news.values())
+    news_slugs = _read_json(pub / "news-slugs.json", {})
+    translated_corpus = {lang: "\n".join(article_text(x[lang]) for x in news.values()
+                                           if isinstance(x.get(lang), dict))
+                         for lang in ("en", "es")}
     for slug, item in sorted(news.items(), key=lambda kv: (kv[1].get("date", ""), kv[0]), reverse=True):
         title = plain_title(item.get("title", ""), article_text(item), corpus)  # buscadores e IAs citam como está
         url = BASE + "/noticias/" + slug + "/"
@@ -236,7 +242,22 @@ def build(root: Path, today: date | None = None) -> dict:
                   published=published_at, modified=modified_at, image=image)
         entries.append((url, modified))
         linked_news.append((url, title))
-        recent_news.append((url, title, published))
+        recent_news.append((url, title, published, "pt"))
+        if not oldest_news <= published <= news_day.isoformat():
+            continue
+        translations = news_slugs.get(slug, {})
+        for lang in ("en", "es"):
+            translated = block(item, lang)
+            if not translated:
+                continue
+            mapped = translations.get(lang) if isinstance(translations, dict) else None
+            localized_slug = mapped if isinstance(mapped, str) and SLUG.fullmatch(mapped) else local_slug(item, lang)
+            local = section(lang, "noticias")
+            localized_url = BASE + f"/{lang}/{local}/{localized_slug}/"
+            page = pub / lang / local / localized_slug / "index.html"
+            if _published(page, localized_url):
+                translated_title = plain_title(translated["title"], article_text(translated), translated_corpus[lang])
+                recent_news.append((localized_url, translated_title, published, lang))
 
     for slug, item in sorted(essays.items()):
         url = BASE + "/coluna/" + slug + "/"
@@ -296,7 +317,6 @@ def build(root: Path, today: date | None = None) -> dict:
 
     # Translated editions (news_i18n.py, build-column.py): each page reuses the lastmod of its Portuguese original.
     mods = {u: m for u, m in entries if m}
-    news_slugs = _read_json(pub / "news-slugs.json", {})
     for lang in ("en", "es"):
         # News translations may have their own stable, localized URL slug.
         # Resolve that slug back to the Portuguese article before looking up lastmod.
@@ -374,13 +394,13 @@ def _write_news_sitemap(pub: Path, items, today=None):
     """Google News sitemap: only articles published in the last two days (max 1000), refreshed on every build."""
     today = today or datetime.now(timezone(timedelta(hours=-3))).date()  # Brasília, sem horário de verão
     oldest = (today - timedelta(days=2)).isoformat()
-    recent = [x for x in items if x[2] >= oldest][:1000]
+    recent = [x for x in items if oldest <= x[2] <= today.isoformat()][:1000]
     rows = ['<?xml version="1.0" encoding="UTF-8"?>',
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
             'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">']
-    for url, title, published in recent:
+    for url, title, published, lang in recent:
         rows.append("  <url><loc>" + xml_escape(url) + "</loc><news:news><news:publication>"
-                    "<news:name>Raven Crow</news:name><news:language>pt</news:language></news:publication>"
+                    "<news:name>Raven Crow</news:name><news:language>" + lang + "</news:language></news:publication>"
                     "<news:publication_date>" + published + "</news:publication_date>"
                     "<news:title>" + xml_escape(title) + "</news:title></news:news></url>")
     rows.append("</urlset>")
