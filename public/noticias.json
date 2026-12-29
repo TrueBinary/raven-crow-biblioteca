@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-29T05:03:00.000Z",
+  "updatedAt": "2026-12-29T06:55:56.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "fazenda-propoe-revisao-beneficios-tributarios-547-bilhoes-2026-12-28",
+      "date": "2026-12-29",
+      "category": "ECONOMIA",
+      "title": "FAZENDA PROPÕE REVISÃO DE R$ 547 BILHÕES EM BENEFÍCIOS TRIBUTÁRIOS",
+      "subtitle": "Relatório divulgado em 28 de dezembro propõe metas e avaliações periódicas para incentivos fiscais federais.",
+      "facts": "O Ministério da Fazenda divulgou em 28 de dezembro de 2026, no Brasil, um relatório sobre a gestão dos incentivos fiscais federais. Segundo a pasta, os benefícios somam R$ 547 bilhões anuais e, entre 138 itens analisados, 39 não tinham órgão gestor definido. O trabalho subsidia a regulamentação da Lei Complementar 224/2025, que prevê avaliações periódicas.",
+      "analysis": "A proposta busca vincular a manutenção das renúncias fiscais a resultados mensuráveis. Empresas beneficiárias e gestores públicos poderão enfrentar novas exigências de acompanhamento, enquanto contribuintes poderão obter mais transparência sobre o custo dessas políticas.",
+      "counterpoint": "O relatório não extingue automaticamente incentivos nem representa uma economia imediata de R$ 547 bilhões. A regulamentação e as avaliações individuais determinarão os efeitos concretos.",
+      "sources": [
+        {
+          "name": "Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/relatorio-coordenado-pela-spe-subsidia-processo-de-governanca-de-gastos-tributarios"
+        }
+      ],
+      "en": {
+        "title": "FINANCE MINISTRY PROPOSES REVIEW OF R$547 BILLION IN TAX BENEFITS",
+        "subtitle": "A report released on December 28 proposes targets and periodic evaluations for federal tax incentives.",
+        "facts": "Brazil's Finance Ministry released a report on federal tax incentive management on December 28, 2026. According to the ministry, benefits total R$547 billion annually, and 39 of the 138 items reviewed had no designated managing agency. The report supports implementation of Complementary Law 224/2025, which provides for periodic evaluations.",
+        "analysis": "The proposal seeks to link continued tax relief to measurable outcomes. Beneficiary companies and public managers may face new monitoring requirements, while taxpayers may gain greater transparency about the cost of these policies.",
+        "counterpoint": "The report does not automatically abolish incentives or deliver immediate savings of R$547 billion. Regulations and individual evaluations will determine the actual effects."
+      },
+      "es": {
+        "title": "HACIENDA PROPONE REVISAR 547.000 MILLONES DE REALES EN BENEFICIOS FISCALES",
+        "subtitle": "Un informe divulgado el 28 de diciembre propone metas y evaluaciones periódicas para los incentivos fiscales federales.",
+        "facts": "El Ministerio de Hacienda de Brasil publicó el 28 de diciembre de 2026 un informe sobre la gestión de los incentivos fiscales federales. Según el ministerio, los beneficios suman 547.000 millones de reales anuales y 39 de los 138 elementos analizados carecían de organismo gestor definido. El informe respalda la reglamentación de la Ley Complementaria 224/2025, que prevé evaluaciones periódicas.",
+        "analysis": "La propuesta busca vincular la continuidad de las exenciones fiscales a resultados medibles. Las empresas beneficiarias y los gestores públicos podrían afrontar nuevas exigencias de seguimiento, mientras los contribuyentes podrían obtener mayor transparencia sobre el coste de estas políticas.",
+        "counterpoint": "El informe no elimina automáticamente los incentivos ni supone un ahorro inmediato de 547.000 millones de reales. La reglamentación y las evaluaciones individuales determinarán los efectos concretos."
+      }
+    },
     {
       "id": "sao-silvestre-antecipa-largadas-calor-2026-12-28",
       "date": "2026-12-29",
