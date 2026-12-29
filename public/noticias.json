@@ -2,9 +2,47 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-29T12:02:10.000Z",
+  "updatedAt": "2026-12-29T12:57:54.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "congresso-convoca-posse-presidencial-5-janeiro-2026-12-29",
+      "date": "2026-12-29",
+      "category": "POLÍTICA",
+      "title": "CONGRESSO CONVOCA SESSÃO DE POSSE PRESIDENCIAL PARA 5 DE JANEIRO",
+      "subtitle": "Ato publicado nesta terça-feira confirma solenidade de Lula e Alckmin às 9h30, em Brasília.",
+      "facts": "O presidente do Congresso Nacional, Davi Alcolumbre, convocou a sessão de posse de Luiz Inácio Lula da Silva e Geraldo Alckmin em Brasília. Segundo o Diário do Grande ABC, o ato foi publicado em 29 de dezembro de 2026 e marca a cerimônia para 5 de janeiro de 2027, às 9h30. A Agência Senado informou que a mudança de data decorre da Emenda Constitucional 111, de 2021, e que a organização realizou um ensaio em 27 de dezembro.",
+      "analysis": "A convocação formaliza a próxima etapa da transição entre mandatos. A mudança do feriado de Ano-Novo para um dia útil exige planejamento de serviços públicos, transporte e cobertura jornalística na capital.",
+      "counterpoint": "A convocação não equivale à posse efetiva. A programação complementar pode sofrer ajustes e a realização do compromisso constitucional ainda está prevista para janeiro.",
+      "sources": [
+        {
+          "name": "Diário do Grande ABC",
+          "url": "https://www.dgabc.com.br/Editoria/politica/2/Lista"
+        },
+        {
+          "name": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/27/em-ensaio-geral-senado-ajusta-detalhes-para-a-posse-presidencial-de-lula"
+        },
+        {
+          "name": "Agência Senado — mudança de datas",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/governadores-tomam-posse-em-nova-data-em-2027-quatro-sao-senadores"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S CONGRESS CALLS PRESIDENTIAL INAUGURATION SESSION FOR JANUARY 5",
+        "subtitle": "The notice published Tuesday confirms the ceremony for Lula and Alckmin at 9:30 a.m. in Brasília.",
+        "facts": "Brazilian Congress President Davi Alcolumbre called the inauguration session for Luiz Inácio Lula da Silva and Geraldo Alckmin in Brasília. According to Diário do Grande ABC, the notice was published on December 29, 2026, scheduling the ceremony for January 5, 2027, at 9:30 a.m. Senate News reported that the date change follows Constitutional Amendment 111 of 2021 and that organizers held a rehearsal on December 27.",
+        "analysis": "The notice formalizes the next stage of the transition between terms. Moving the event from New Year's Day to a working day requires planning for public services, transport and news coverage in the capital.",
+        "counterpoint": "Calling the session does not itself constitute inauguration. Additional arrangements may change, and the constitutional oath is still scheduled for January."
+      },
+      "es": {
+        "title": "EL CONGRESO DE BRASIL CONVOCA LA INVESTIDURA PRESIDENCIAL PARA EL 5 DE ENERO",
+        "subtitle": "El acto publicado este martes confirma la ceremonia de Lula y Alckmin a las 9:30 en Brasilia.",
+        "facts": "El presidente del Congreso Nacional de Brasil, Davi Alcolumbre, convocó la sesión de investidura de Luiz Inácio Lula da Silva y Geraldo Alckmin en Brasilia. Según Diário do Grande ABC, el acto se publicó el 29 de diciembre de 2026 y fija la ceremonia para el 5 de enero de 2027 a las 9:30. La Agencia Senado informó que el cambio de fecha deriva de la Enmienda Constitucional 111 de 2021 y que los organizadores realizaron un ensayo el 27 de diciembre.",
+        "analysis": "La convocatoria formaliza la siguiente etapa de la transición entre mandatos. El traslado de la ceremonia del feriado de Año Nuevo a un día laborable exige planificación de servicios públicos, transporte y cobertura periodística en la capital.",
+        "counterpoint": "La convocatoria no equivale a la investidura efectiva. La programación complementaria puede cambiar y el juramento constitucional sigue previsto para enero."
+      }
+    },
     {
       "id": "lei-15601-contrato-primeiro-emprego-2026-12-29",
       "date": "2026-12-29",
