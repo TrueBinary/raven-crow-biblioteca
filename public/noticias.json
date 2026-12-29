@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-28T22:05:35.009Z",
+  "updatedAt": "2026-12-28T22:00:00-03:00",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "veto-equoterapia-praticas-integrativas-sus-2026-12-28",
+      "date": "2026-12-28",
+      "category": "SAÚDE",
+      "title": "LULA VETA INCLUSÃO DA EQUOTERAPIA NAS PRÁTICAS INTEGRATIVAS DO SUS",
+      "subtitle": "Governo argumenta que a técnica já integra a rede pública como recurso de reabilitação.",
+      "facts": "A Agência Senado informou em 28 de dezembro de 2026 que o presidente Luiz Inácio Lula da Silva vetou integralmente a proposta de inclusão da equoterapia nas práticas integrativas do Sistema Único de Saúde (SUS), no Brasil. O projeto 3.446/2019, aprovado pelo Senado em 2 de dezembro, alteraria a Lei 13.830/2019, que regulamenta a atividade. O Executivo sustentou que o tratamento já está previsto no SUS como recurso de reabilitação.",
+      "analysis": "A decisão mantém a distinção administrativa entre reabilitação e práticas integrativas. Para pacientes e prestadores, a questão central continua sendo a disponibilidade efetiva do atendimento, que utiliza cavalos em atividades interdisciplinares.",
+      "counterpoint": "O veto não equivale à proibição da equoterapia nem garante que todos os pacientes tenham acesso ao serviço. A proposta também previa instrumentos de cooperação para ampliar a oferta.",
+      "sources": [
+        {
+          "name": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/vetada-inclusao-de-equoterapia-entre-praticas-terapeuticas-do-sus"
+        },
+        {
+          "name": "Senado Federal — PL 3446/2019",
+          "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/163448"
+        }
+      ],
+      "en": {
+        "title": "LULA VETOES INCLUSION OF EQUINE THERAPY IN BRAZIL'S INTEGRATIVE HEALTH PRACTICES",
+        "subtitle": "The government argues that the therapy is already covered by the public health system as a rehabilitation resource.",
+        "facts": "On December 28, 2026, Brazil's Senate news agency reported that President Luiz Inácio Lula da Silva fully vetoed a proposal to include equine therapy in the integrative practices of Brazil's Unified Health System (SUS). Bill 3446/2019, approved by the Senate on December 2, would amend Law 13830/2019 regulating the activity. The executive argued that the therapy is already provided for as a rehabilitation resource.",
+        "analysis": "The decision maintains the administrative distinction between rehabilitation and integrative practices. For patients and providers, actual access to treatment, which uses horses in interdisciplinary activities, remains the central issue.",
+        "counterpoint": "The veto does not ban equine therapy or guarantee access for every patient. The proposal also envisaged cooperation mechanisms to expand provision."
+      },
+      "es": {
+        "title": "LULA VETA LA INCLUSIÓN DE LA EQUINOTERAPIA EN LAS PRÁCTICAS INTEGRATIVAS DEL SUS",
+        "subtitle": "El Gobierno sostiene que la técnica ya está contemplada en la red pública como recurso de rehabilitación.",
+        "facts": "El 28 de diciembre de 2026, la Agencia Senado informó que el presidente Luiz Inácio Lula da Silva vetó íntegramente la propuesta de incluir la equinoterapia en las prácticas integrativas del Sistema Único de Salud (SUS) de Brasil. El proyecto 3446/2019, aprobado por el Senado el 2 de diciembre, modificaría la Ley 13830/2019, que regula la actividad. El Ejecutivo sostuvo que el tratamiento ya está previsto como recurso de rehabilitación.",
+        "analysis": "La decisión mantiene la distinción administrativa entre rehabilitación y prácticas integrativas. Para pacientes y prestadores, la cuestión central sigue siendo el acceso efectivo al tratamiento, que utiliza caballos en actividades interdisciplinarias.",
+        "counterpoint": "El veto no prohíbe la equinoterapia ni garantiza el acceso de todos los pacientes. La propuesta también contemplaba mecanismos de cooperación para ampliar la oferta."
+      }
+    },
     {
       "id": "banco-central-concurso-150-vagas-2026-12-28",
       "date": "2026-12-28",
