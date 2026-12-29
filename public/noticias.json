@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-29T02:02:59.181Z",
+  "updatedAt": "2026-12-29T03:57:16.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "mp-1409-credito-precatorios-fundef-2026-12-24",
+      "date": "2026-12-29",
+      "category": "ECONOMIA",
+      "title": "MP ABRE R$ 3,02 BILHÕES PARA PRECATÓRIOS DO FUNDEF",
+      "subtitle": "Crédito extraordinário antecipa parcelas de dívidas judiciais da educação com recursos de dotações da saúde.",
+      "facts": "O governo federal publicou em 24 de dezembro de 2026, no Diário Oficial da União, a Medida Provisória 1.409/2026. Segundo a Agência Senado, o crédito de R$ 3.023.168.294 antecipa a última parcela de precatórios do Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério (Fundef). Em 28 de dezembro, o Congresso encaminhou a medida à comissão mista de orçamento. O crédito decorre do cancelamento de dotações do Fundo Nacional de Saúde.",
+      "analysis": "A antecipação permite financiar obrigações judiciais relacionadas à complementação federal do antigo fundo educacional. A origem orçamentária dos recursos exige acompanhamento da execução das despesas de saúde e da destinação dos pagamentos.",
+      "counterpoint": "A abertura do crédito não comprova que os pagamentos já foram efetuados nem permite concluir que serviços de saúde sofrerão cortes. A medida tem eficácia imediata, mas ainda depende de apreciação parlamentar.",
+      "sources": [
+        {
+          "name": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/medida-provisoria-abre-credito-de-r-3-bilhoes-para-precatorios-do-fundef"
+        },
+        {
+          "name": "Senado Federal — tramitação",
+          "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177256/pdf#page=1"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL OPENS BRL 3.02 BILLION IN CREDIT FOR FUNDEF COURT-ORDERED PAYMENTS",
+        "subtitle": "Extraordinary credit brings forward education-related court payments using health budget appropriations.",
+        "facts": "Brazil's federal government published Provisional Measure 1409/2026 in the Official Gazette on December 24, 2026. According to the Senate news agency, the BRL 3,023,168,294 credit brings forward the final installment of court-ordered payments involving the Fund for the Maintenance and Development of Elementary Education and Teacher Appreciation (Fundef). On December 28, Congress referred the measure to its joint budget committee. The credit comes from canceled National Health Fund appropriations.",
+        "analysis": "The measure provides funding for judicial obligations related to federal contributions to the former education fund. The source of the funding warrants monitoring health expenditure and the allocation of payments.",
+        "counterpoint": "Opening the credit does not prove that payments have been made or that health services will be cut. The measure takes effect immediately but still requires congressional consideration."
+      },
+      "es": {
+        "title": "BRASIL ABRE UN CRÉDITO DE 3.020 MILLONES DE REALES PARA DEUDAS JUDICIALES DEL FUNDEF",
+        "subtitle": "El crédito extraordinario adelanta pagos judiciales de educación con partidas presupuestarias de salud.",
+        "facts": "El gobierno federal brasileño publicó el 24 de diciembre de 2026 la Medida Provisional 1409/2026 en el Diario Oficial de la Unión. Según la Agencia Senado, el crédito de 3.023.168.294 reales adelanta la última cuota de pagos judiciales del Fondo de Mantenimiento y Desarrollo de la Enseñanza Fundamental y de Valorización del Magisterio (Fundef). El 28 de diciembre, el Congreso remitió la medida a la comisión mixta de presupuesto. El crédito procede de la anulación de partidas del Fondo Nacional de Salud.",
+        "analysis": "La medida permite financiar obligaciones judiciales relacionadas con las aportaciones federales al antiguo fondo educativo. El origen de los recursos exige vigilar la ejecución del gasto sanitario y el destino de los pagos.",
+        "counterpoint": "La apertura del crédito no demuestra que los pagos se hayan realizado ni que se recorten servicios sanitarios. La medida tiene vigencia inmediata, pero aún requiere examen parlamentario."
+      }
+    },
     {
       "id": "lei-simbolo-acessibilidade-visao-monocular-2026-12-23",
       "date": "2026-12-28",
