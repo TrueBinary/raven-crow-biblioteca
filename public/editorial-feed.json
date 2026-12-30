@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "senatran-notificacoes-multas-digitais-janeiro-2027-2026-12-30",
+      "date": "2026-12-30",
+      "category": "BRASIL",
+      "title": "NOTIFICAÇÕES DE MULTAS PASSAM AO FORMATO DIGITAL EM JANEIRO",
+      "subtitle": "Motoristas serão incluídos automaticamente no sistema eletrônico, mas poderão optar por correspondência postal.",
+      "facts": "O Ministério dos Transportes informou em 29 de dezembro de 2026 que as notificações de trânsito no Brasil serão prioritariamente digitais a partir de 1º de janeiro de 2027. A Lei nº 14.440/2022 prevê a inclusão automática no Sistema de Notificação Eletrônica (SNE), com possibilidade de cancelamento. Segundo o Departamento Estadual de Trânsito do Rio Grande do Sul, a ciência da notificação ocorre após 30 dias nas condições previstas pelo sistema. O ministério confirma a manutenção do desconto de 40% para quem reconhecer a infração, renunciar à defesa e ao recurso e pagar no prazo.",
+      "analysis": "A mudança reduz a dependência de correspondências físicas e exige que proprietários e condutores acompanhem os canais digitais da Secretaria Nacional de Trânsito (Senatran). A atualização dos contatos pode evitar a perda de prazos administrativos.",
+      "counterpoint": "A digitalização não elimina o direito de contestar multas nem obriga todos a abandonar o papel. Quem preferir correspondência pode cancelar a adesão; notificações eletrônicas anteriores continuam válidas.",
+      "sources": [
+        {
+          "name": "Ministério dos Transportes",
+          "url": "https://www.gov.br/transportes/pt-br/assuntos/noticias/2026/12/notificacoes-de-multas-de-transito-passam-a-ser-digitais-a-partir-de-1o-de-janeiro-de-2027"
+        },
+        {
+          "name": "DetranRS",
+          "url": "https://www4.detran.rs.gov.br/notificacao-de-infracao-de-transito-sera-eletronica-em-todo-o-brasil-a-partir-de-1-de-janeiro"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL SWITCHES TRAFFIC FINE NOTICES TO DIGITAL DELIVERY IN JANUARY",
+        "subtitle": "Drivers will be enrolled automatically in the electronic system but may opt for postal delivery.",
+        "facts": "Brazil's Ministry of Transport announced on December 29, 2026, that traffic notices will default to digital delivery from January 1, 2027. Law 14,440/2022 provides for automatic enrollment in the Electronic Notification System (SNE), with an opt-out option. According to the Rio Grande do Sul state traffic department, notice is deemed received after 30 days under the system's rules. The ministry confirms that a 40% discount remains available to those who acknowledge the violation, waive defense and appeal, and pay on time.",
+        "analysis": "The change reduces reliance on physical mail and requires owners and drivers to monitor the National Traffic Secretariat (Senatran) digital channels. Keeping contact information current can help prevent missed administrative deadlines.",
+        "counterpoint": "Digital delivery does not eliminate the right to contest fines or require everyone to abandon paper. Those preferring postal delivery may opt out; earlier electronic notices remain valid.",
+        "slug": "brazil-switches-traffic-fine-notices-to-digital-delivery-in-january-2026-12-30"
+      },
+      "es": {
+        "title": "BRASIL DIGITALIZA LAS NOTIFICACIONES DE MULTAS DE TRÁNSITO EN ENERO",
+        "subtitle": "Los conductores serán inscritos automáticamente en el sistema electrónico, pero podrán optar por el correo postal.",
+        "facts": "El Ministerio de Transportes de Brasil informó el 29 de diciembre de 2026 que las notificaciones de tránsito serán digitales por defecto desde el 1 de enero de 2027. La Ley 14.440/2022 prevé la inscripción automática en el Sistema de Notificación Electrónica (SNE), con opción de cancelarla. Según el departamento de tránsito de Rio Grande do Sul, la notificación se considera recibida después de 30 días conforme a las reglas del sistema. El ministerio confirma que se mantiene el descuento del 40% para quienes reconozcan la infracción, renuncien a la defensa y al recurso y paguen a tiempo.",
+        "analysis": "El cambio reduce la dependencia del correo físico y exige que propietarios y conductores consulten los canales digitales de la Secretaría Nacional de Tránsito (Senatran). Actualizar los datos de contacto puede evitar la pérdida de plazos administrativos.",
+        "counterpoint": "La digitalización no elimina el derecho a impugnar multas ni obliga a todos a abandonar el papel. Quienes prefieran el correo postal pueden cancelar la inscripción; las notificaciones electrónicas anteriores siguen siendo válidas.",
+        "slug": "brasil-digitaliza-las-notificaciones-de-multas-de-transito-en-enero-2026-12-30"
+      },
+      "firstSeen": "2026-12-30T07:57:12Z"
+    },
+    {
       "id": "antt-mortes-rodovias-concedidas-natal-2026-12-30",
       "date": "2026-12-30",
       "category": "BRASIL",
