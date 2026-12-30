@@ -2,9 +2,49 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-30T18:04:32.299Z",
+  "updatedAt": "2026-12-30T18:59:50.589Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-sancao-lei-streaming-cotas-2026-12-30",
+      "date": "2026-12-30",
+      "category": "ECONOMIA",
+      "title": "BRASIL SANCIONA LEI DO STREAMING COM VETOS",
+      "subtitle": "Regulação prevê cota gradual de obras nacionais e nova contribuição sobre serviços audiovisuais.",
+      "facts": "O presidente Luiz Inácio Lula da Silva sancionou em 29 de dezembro de 2026 a Lei 15.616, que regula serviços audiovisuais digitais no Brasil. Segundo o Ministério da Cultura, a cota de catálogo começa em 2% e chega a 10%, com pelo menos metade reservada a conteúdo brasileiro independente. A sanção vetou a dispensa automática para catálogos com mais de 700 obras elegíveis e criou uma nova modalidade da Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional (Condecine).",
+      "analysis": "A mudança pode ampliar a demanda por produções independentes e alterar os custos de conformidade das plataformas. O efeito sobre preços de assinaturas e diversidade de títulos dependerá das decisões comerciais e da regulamentação.",
+      "counterpoint": "A lei prevê entrada em vigor um ano após a publicação e admite dispensas em condições específicas. Os vetos ainda podem ser apreciados pelo Congresso; não há garantia de aumento imediato da produção ou de repasse de custos aos consumidores.",
+      "sources": [
+        {
+          "name": "Ministério da Cultura",
+          "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/vetos-ao-pl-do-streaming-fortalecem-a-producao-audiovisual-independente-e-dao-efetividade-a-cota-de-obras-brasileiras"
+        },
+        {
+          "name": "Presidência da República — Lei 15.616",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15616.htm"
+        },
+        {
+          "name": "Presidência da República — Mensagem 1.023",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/msg/vep/vep-1023-26.htm"
+        }
+      ],
+      "en": {
+        "category": "ECONOMY",
+        "title": "BRAZIL SIGNS STREAMING LAW WITH VETOES",
+        "subtitle": "The rules introduce a gradual domestic content quota and a new audiovisual services levy.",
+        "facts": "President Luiz Inácio Lula da Silva signed Law 15,616 on December 29, 2026, regulating digital audiovisual services in Brazil. According to the Ministry of Culture, the catalogue quota starts at 2% and rises to 10%, with at least half reserved for independent Brazilian content. The president vetoed an automatic exemption for catalogues exceeding 700 eligible works, and the law creates a new form of the Contribution for the Development of the National Film Industry (Condecine).",
+        "analysis": "The change could increase demand for independent productions and alter platforms' compliance costs. Effects on subscription prices and title diversity will depend on business decisions and implementing regulations.",
+        "counterpoint": "The law takes effect one year after publication and allows exemptions under specific conditions. Congress may still review the vetoes; neither an immediate increase in production nor the passing of costs to consumers is guaranteed."
+      },
+      "es": {
+        "category": "ECONOMÍA",
+        "title": "BRASIL SANCIONA LA LEY DE STREAMING CON VETOS",
+        "subtitle": "La regulación introduce una cuota gradual de obras nacionales y una nueva contribución audiovisual.",
+        "facts": "El presidente Luiz Inácio Lula da Silva sancionó el 29 de diciembre de 2026 la Ley 15.616, que regula los servicios audiovisuales digitales en Brasil. Según el Ministerio de Cultura, la cuota del catálogo comienza en el 2% y llega al 10%, con al menos la mitad reservada a contenidos brasileños independientes. El presidente vetó la exención automática para catálogos con más de 700 obras elegibles y la ley crea una nueva modalidad de la Contribución para el Desarrollo de la Industria Cinematográfica Nacional (Condecine).",
+        "analysis": "El cambio podría aumentar la demanda de producciones independientes y modificar los costes de cumplimiento de las plataformas. Los efectos sobre los precios de suscripción y la diversidad de títulos dependerán de las decisiones comerciales y la reglamentación.",
+        "counterpoint": "La ley entra en vigor un año después de su publicación y admite exenciones en condiciones específicas. El Congreso aún puede examinar los vetos; no se garantiza un aumento inmediato de la producción ni el traslado de costes a los consumidores."
+      }
+    },
     {
       "id": "novo-caged-perda-12751-empregos-novembro-2026-12-30",
       "date": "2026-12-30",
