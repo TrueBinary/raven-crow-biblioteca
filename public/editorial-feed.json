@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "antt-mortes-rodovias-concedidas-natal-2026-12-30",
+      "date": "2026-12-30",
+      "category": "BRASIL",
+      "title": "MORTES CAEM 41,4% NAS RODOVIAS CONCEDIDAS NO NATAL",
+      "subtitle": "Balanço da ANTT aponta redução de acidentes mesmo com maior movimento nas estradas.",
+      "facts": "A Agência Nacional de Transportes Terrestres (ANTT) divulgou em 28 de dezembro o balanço das rodovias federais concedidas no Brasil entre 23 e 27 de dezembro de 2026. Nas concessões comparáveis, a agência contabilizou 34 mortes, ante 58 em 2025, e 1.218 acidentes, ante 1.264.",
+      "analysis": "A redução da mortalidade, apesar do crescimento do tráfego, oferece um indicador favorável para o planejamento da segurança viária e da assistência aos viajantes no Ano Novo.",
+      "counterpoint": "O levantamento não representa todas as rodovias brasileiras nem demonstra isoladamente quais medidas causaram a melhora. Incluindo as novas concessões, o total de mortes em 2026 foi de 43.",
+      "sources": [
+        {
+          "name": "ANTT",
+          "url": "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/balanco-da-antt-aponta-queda-de-41-4-nas-mortes-em-rodovias-concedidas-durante-o-natal/"
+        },
+        {
+          "name": "Agência iNFRA",
+          "url": "https://agenciainfra.com/blog/antt-rodovias-concedidas-tem-queda-de-414-de-mortes-durante-o-natal/"
+        }
+      ],
+      "en": {
+        "title": "DEATHS FALL 41.4% ON BRAZILIAN CONCESSION HIGHWAYS OVER CHRISTMAS",
+        "subtitle": "The transport regulator reports fewer crashes despite increased traffic.",
+        "facts": "Brazil's National Land Transport Agency (ANTT) released its federal concession highway report on December 28, covering December 23–27, 2026. On comparable concessions, the agency counted 34 deaths versus 58 in 2025, and 1,218 crashes versus 1,264.",
+        "analysis": "Lower mortality despite increased traffic provides a favorable indicator for road safety planning and traveler assistance over New Year.",
+        "counterpoint": "The survey does not cover every Brazilian highway or establish which measures caused the improvement. Including new concessions, the 2026 death toll was 43.",
+        "slug": "deaths-fall-41-4-on-brazilian-concession-highways-over-christmas-2026-12-30"
+      },
+      "es": {
+        "title": "LAS MUERTES BAJAN UN 41,4% EN CARRETERAS CONCESIONADAS DURANTE NAVIDAD",
+        "subtitle": "El regulador brasileño registra menos accidentes pese al aumento del tráfico.",
+        "facts": "La Agencia Nacional de Transportes Terrestres (ANTT) de Brasil publicó el 28 de diciembre su balance de carreteras federales concesionadas entre el 23 y el 27 de diciembre de 2026. En las concesiones comparables registró 34 muertes frente a 58 en 2025 y 1.218 accidentes frente a 1.264.",
+        "analysis": "La menor mortalidad pese al aumento del tráfico aporta un indicador favorable para planificar la seguridad vial y la asistencia a viajeros durante Año Nuevo.",
+        "counterpoint": "El estudio no abarca todas las carreteras brasileñas ni demuestra qué medidas causaron la mejora. Al incluir las nuevas concesiones, el total de fallecidos en 2026 fue de 43.",
+        "slug": "las-muertes-bajan-un-41-4-en-carreteras-concesionadas-durante-navidad-2026-12-30"
+      },
+      "firstSeen": "2026-12-30T06:56:28.000Z"
+    },
+    {
       "id": "licenca-paternidade-dez-dias-janeiro-2027-2026-12-29",
       "date": "2026-12-29",
       "category": "BRASIL",
