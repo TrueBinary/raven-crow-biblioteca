@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-30T07:57:12Z",
+  "updatedAt": "2026-12-30T12:00:00Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "rio-forca-nacional-sus-calor-extremo-2026-12-30",
+      "date": "2026-12-30",
+      "category": "SAÚDE",
+      "title": "FORÇA NACIONAL DO SUS É ACIONADA PARA ENFRENTAR CALOR NO RIO",
+      "subtitle": "Mobilização federal reforça a capacidade de atendimento das redes locais durante a onda de calor.",
+      "facts": "O Ministério da Saúde anunciou em 29 de dezembro de 2026 a mobilização da Força Nacional do Sistema Único de Saúde (FN-SUS) no Rio de Janeiro. A medida busca apoiar a capital e a região metropolitana no atendimento relacionado ao calor extremo. Segundo a pasta, 953 municípios brasileiros devem estar sob alerta até 31 de dezembro, dos quais 721 em nível severo. A base regional fluminense integra uma rede de nove bases distribuídas pelo país.",
+      "analysis": "O apoio federal pode ajudar os serviços locais a organizar o atendimento e prevenir complicações, sobretudo entre idosos e pessoas vulneráveis. A coordenação com municípios e estado será importante para direcionar equipes conforme a demanda.",
+      "counterpoint": "O acionamento não demonstra, por si só, que a capacidade hospitalar aumentou ou que os atendimentos já melhoraram. Os números nacionais são previsões de alerta, não contagens de pacientes.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-aciona-forca-nacional-do-sus-para-enfrentamento-as-ondas-de-calor-extremo-no-rio-de-janeiro-rj"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL MOBILIZES NATIONAL HEALTH FORCE TO ADDRESS RIO HEAT",
+        "subtitle": "Federal support aims to strengthen local healthcare services during the heatwave.",
+        "facts": "Brazil's Ministry of Health announced on December 29, 2026, the mobilization of the National Force of the Unified Health System (FN-SUS) in Rio de Janeiro. The measure aims to support the capital and metropolitan area in treating heat-related conditions. According to the ministry, 953 Brazilian municipalities are expected to be under alert by December 31, including 721 at severe level. Rio's regional base is part of a nationwide network of nine bases.",
+        "analysis": "Federal support may help local services organize care and prevent complications, especially among older and vulnerable people. Coordination with municipal and state authorities will be important to allocate teams according to demand.",
+        "counterpoint": "Mobilization alone does not establish that hospital capacity has increased or care has improved. National figures are alert forecasts, not patient counts."
+      },
+      "es": {
+        "title": "BRASIL MOVILIZA LA FUERZA NACIONAL DE SALUD ANTE EL CALOR EN RÍO",
+        "subtitle": "El apoyo federal busca reforzar la capacidad asistencial local durante la ola de calor.",
+        "facts": "El Ministerio de Salud de Brasil anunció el 29 de diciembre de 2026 la movilización de la Fuerza Nacional del Sistema Único de Salud (FN-SUS) en Río de Janeiro. La medida busca apoyar a la capital y su área metropolitana en la atención relacionada con el calor extremo. Según el ministerio, 953 municipios brasileños estarán previsiblemente en alerta hasta el 31 de diciembre, 721 de ellos en nivel severo. La base regional de Río integra una red nacional de nueve bases.",
+        "analysis": "El apoyo federal puede ayudar a organizar la atención local y prevenir complicaciones, especialmente entre mayores y personas vulnerables. La coordinación con autoridades municipales y estatales será importante para distribuir equipos según la demanda.",
+        "counterpoint": "La movilización no demuestra por sí sola que haya aumentado la capacidad hospitalaria o mejorado la atención. Las cifras nacionales son previsiones de alerta, no recuentos de pacientes."
+      }
+    },
     {
       "id": "senatran-notificacoes-multas-digitais-janeiro-2027-2026-12-30",
       "date": "2026-12-30",
