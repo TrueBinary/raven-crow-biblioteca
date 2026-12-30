@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-30T18:59:50.589Z",
+  "updatedAt": "2026-12-30T21:02:00.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "santos-morte-goleiro-diogenes-buzios-2026-12-30",
+      "date": "2026-12-30",
+      "category": "ESPORTES",
+      "title": "GOLEIRO DIÓGENES DO SANTOS MORRE APÓS ACIDENTE EM BÚZIOS",
+      "subtitle": "Corpo foi localizado em 30 de dezembro; Polícia Civil e Marinha investigam o acidente.",
+      "facts": "O goleiro Diógenes Vinicius da Silva, do Santos, foi encontrado morto em 30 de dezembro de 2026 após um acidente náutico ocorrido no dia anterior em Búzios, no Rio de Janeiro. Segundo a agência EFE, o atleta tinha 25 anos e quatro pessoas morreram no acidente. O clube decretou três dias de luto. A TV Brasil informou que a Polícia Civil e a Marinha investigam as causas.",
+      "analysis": "A perda afeta familiares, companheiros e torcedores. A investigação poderá esclarecer questões de segurança no transporte turístico marítimo.",
+      "counterpoint": "As causas e eventuais responsabilidades ainda dependem da investigação.",
+      "sources": [
+        {
+          "name": "EFE / Heraldo",
+          "url": "https://www.heraldo.es/noticias/deportes/2026/12/30/muere-portero-santos-diogenes-vinicius-da-silva-conmocion-brasil-accidente-lanchas-mar-2080935.html"
+        },
+        {
+          "name": "TV Brasil",
+          "url": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/12/reporter-brasil-tarde-de-30-de-dezembro-de-2026-assista-na-integra"
+        }
+      ],
+      "en": {
+        "title": "SANTOS GOALKEEPER DIÓGENES DIES AFTER BOATING ACCIDENT IN BÚZIOS",
+        "subtitle": "His body was found on December 30; civil police and the navy are investigating.",
+        "facts": "Santos goalkeeper Diógenes Vinicius da Silva was found dead on December 30, 2026, following a boating accident the previous day in Búzios, Rio de Janeiro. According to EFE, the player was 25 and four people died in the accident. The club declared three days of mourning. TV Brasil reported that civil police and the navy are investigating the causes.",
+        "analysis": "The loss affects relatives, teammates and supporters. The investigation may clarify safety issues in maritime tourist transport.",
+        "counterpoint": "The causes and any responsibility remain subject to investigation."
+      },
+      "es": {
+        "title": "MUERE EL PORTERO DEL SANTOS DIÓGENES TRAS UN ACCIDENTE EN BÚZIOS",
+        "subtitle": "Su cuerpo fue localizado el 30 de diciembre; la Policía Civil y la Marina investigan.",
+        "facts": "El portero del Santos Diógenes Vinicius da Silva fue hallado muerto el 30 de diciembre de 2026 tras un accidente náutico ocurrido el día anterior en Búzios, Río de Janeiro. Según EFE, el jugador tenía 25 años y cuatro personas fallecieron en el accidente. El club decretó tres días de luto. TV Brasil informó que la Policía Civil y la Marina investigan las causas.",
+        "analysis": "La pérdida afecta a familiares, compañeros y aficionados. La investigación podría aclarar cuestiones de seguridad en el transporte turístico marítimo.",
+        "counterpoint": "Las causas y posibles responsabilidades siguen pendientes de investigación."
+      }
+    },
     {
       "id": "brasil-sancao-lei-streaming-cotas-2026-12-30",
       "date": "2026-12-30",
