@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-29T23:03:24.000Z",
+  "updatedAt": "2026-12-30T00:00:05.254Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "banco-brasil-indicacao-rossano-maranhao-2026-12-29",
+      "date": "2026-12-29",
+      "category": "ECONOMIA",
+      "title": "BANCO DO BRASIL CONFIRMA INDICAÇÃO DE ROSSANO MARANHÃO À PRESIDÊNCIA",
+      "subtitle": "Executivo deverá suceder Tarciana Medeiros após avaliação dos órgãos de governança da instituição.",
+      "facts": "O Banco do Brasil confirmou em 29 de dezembro de 2026, em comunicado ao mercado, que o Ministério da Fazenda encaminhou a indicação de Rossano Maranhão pelo presidente Luiz Inácio Lula da Silva. O executivo deverá substituir Tarciana Medeiros, que permanece no cargo até a posse do sucessor. Segundo a Reuters, Maranhão comandou o banco entre 2004 e 2006; a instituição enfrenta aumento da inadimplência no crédito rural e reduziu pela metade sua previsão de lucro anual.",
+      "analysis": "A sucessão interessa a acionistas, funcionários e produtores rurais que dependem do financiamento bancário. A gestão futura terá de conciliar a recuperação da qualidade do crédito com a função econômica de um banco controlado pelo Estado.",
+      "counterpoint": "A indicação ainda não constitui posse: depende da avaliação dos órgãos de governança e do cumprimento das exigências legais. A experiência anterior do executivo não garante melhora dos resultados nem determina mudanças imediatas nas condições de financiamento.",
+      "sources": [
+        {
+          "name": "Banco do Brasil",
+          "url": "https://imprensa.bb.com.br/fato-relevante-indicacao-presidente-bb/"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/finance/lula-brings-back-maranhao-lead-lender-banco-do-brasil-amid-earnings-crisis-2026-12-29/"
+        }
+      ],
+      "en": {
+        "title": "BANCO DO BRASIL CONFIRMS ROSSANO MARANHÃO NOMINATION AS CEO",
+        "subtitle": "The executive is expected to succeed Tarciana Medeiros following a review by the bank's governance bodies.",
+        "facts": "Banco do Brasil confirmed in a market disclosure on December 29, 2026, that the Finance Ministry had forwarded President Luiz Inácio Lula da Silva's nomination of Rossano Maranhão. He is expected to replace Tarciana Medeiros, who remains in office until her successor takes over. According to Reuters, Maranhão led the bank from 2004 to 2006; the lender faces rising agricultural loan delinquencies and has halved its annual profit forecast.",
+        "analysis": "The succession matters to shareholders, employees and farmers who rely on bank financing. The next management team will need to balance improved credit quality with the economic role of a state-controlled bank.",
+        "counterpoint": "The nomination does not constitute an appointment to office: governance review and legal requirements remain outstanding. The executive's previous experience guarantees neither better results nor immediate changes to financing terms."
+      },
+      "es": {
+        "title": "BANCO DO BRASIL CONFIRMA LA DESIGNACIÓN PROPUESTA DE ROSSANO MARANHÃO",
+        "subtitle": "El ejecutivo sucedería a Tarciana Medeiros tras la evaluación de los órganos de gobierno de la entidad.",
+        "facts": "Banco do Brasil confirmó el 29 de diciembre de 2026, mediante un comunicado al mercado, que el Ministerio de Hacienda había remitido la candidatura de Rossano Maranhão propuesta por el presidente Luiz Inácio Lula da Silva. El ejecutivo sustituiría a Tarciana Medeiros, quien seguirá en el cargo hasta la toma de posesión de su sucesor. Según Reuters, Maranhão dirigió el banco entre 2004 y 2006; la entidad afronta una mayor morosidad en el crédito agrícola y redujo a la mitad su previsión de beneficio anual.",
+        "analysis": "La sucesión interesa a accionistas, empleados y productores rurales que dependen del crédito bancario. La futura dirección deberá conciliar la mejora de la calidad crediticia con la función económica de un banco controlado por el Estado.",
+        "counterpoint": "La propuesta no equivale a una toma de posesión: aún requiere la evaluación de los órganos de gobierno y el cumplimiento de los requisitos legales. La experiencia previa del ejecutivo no garantiza mejores resultados ni cambios inmediatos en las condiciones de financiación."
+      }
+    },
     {
       "id": "brasil-reciprocidade-ue-aves-mel-2026-12-29",
       "date": "2026-12-29",
