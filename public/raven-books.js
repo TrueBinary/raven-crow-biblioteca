@@ -16,6 +16,7 @@ try{
  if(!response.ok)throw Error('library unavailable');
  const feed=await response.json();
  const books=Array.isArray(feed.books)?feed.books:[];
+ if(!books.length)throw Error('library empty');
  const associateTag=typeof feed.associateTag==='string'?feed.associateTag.trim():'';
  const amazonUrl=(book)=>{
   const url=new URL('https://www.amazon.com.br/s');
@@ -52,10 +53,12 @@ try{
   if(count)count.textContent=selected.length+' '+(selected.length===1?t.one:t.many);
   buttons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.category===category)));
  }
- buttons.forEach(button=>button.addEventListener('click',()=>render(button.dataset.category)));
+ buttons.forEach(button=>{button.disabled=false;button.addEventListener('click',()=>render(button.dataset.category))});
  const requestedCategory=new URLSearchParams(location.search).get("autor");
  render(books.some(book=>book.category===requestedCategory)?requestedCategory:"todos");
 }catch(error){
+ // The initial catalogue is generated into the HTML, so a feed outage cannot remove it.
+ if(Array.from(root.children).some(child=>child.dataset.id))return;
  root.replaceChildren(make('p','rc-book-empty',t.error));
  const a=make('a','rc-book-back',t.back);a.href=t.home;root.append(a);
 }

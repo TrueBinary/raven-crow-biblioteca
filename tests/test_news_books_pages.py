@@ -46,6 +46,23 @@ class NewsAndBooksTests(unittest.TestCase):
   for marker in ["fetch('livros.json'",'amazon.com.br/s','new URLSearchParams','whyRead','aria-pressed']:
    self.assertIn(marker,js,marker)
   self.assertNotIn('R$ 99',html)
+ def test_library_catalogue_is_available_before_javascript(self):
+  from html import unescape
+  from urllib.parse import urlparse, parse_qs
+  for page, data in [('livros.html','livros.json'),('en/library.html','en/livros.json'),('es/libros.html','es/livros.json')]:
+   html=(PUBLIC/page).read_text(encoding='utf-8')
+   feed=json.loads((PUBLIC/data).read_text(encoding='utf-8'))
+   cards=re.findall(r'<article class="rc-book" data-id="([^"]+)"[^>]*>(.*?)</article>',html,re.S)
+   self.assertEqual([ident for ident,_ in cards],[b['id'] for b in feed['books']],page)
+   for (ident,card), book in zip(cards,feed['books']):
+    self.assertIn(book['whyRead'],unescape(card),ident)
+    self.assertIn('data-track="book"',card,ident)
+    self.assertIn('data-placement="livros-catalogo"',card,ident)
+    href=re.search(r'<a[^>]+href="([^"]+)"[^>]*>',card)
+    self.assertIsNotNone(href,ident)
+    url=urlparse(unescape(href.group(1)))
+    self.assertEqual(url.netloc,'www.amazon.com.br',ident)
+    self.assertEqual(parse_qs(url.query).get('tag'),[feed['associateTag']] if feed['associateTag'] else None,ident)
  def test_library_has_localized_reading_paths(self):
   expected={'livros.html':('Por onde começar?','/livros'), 'en/library.html':('Where to start?','/en/library'), 'es/libros.html':('¿Por dónde empezar?','/es/libros')}
   for path, (title, url) in expected.items():

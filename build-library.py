@@ -5,6 +5,7 @@ The source-of-truth titles, authors and search URLs remain in index.html.
 """
 from pathlib import Path
 from html import escape
+from urllib.parse import urlencode
 import json
 import re
 
@@ -48,7 +49,31 @@ payload={'schemaVersion':1,'source':'index.html — Biblioteca do Corvo','associ
 header_match=re.search(r'<header class="rc-global-header">.*?</header>',home,re.S)
 if not header_match:raise ValueError("Shared header not found")
 header=header_match.group(0)
-noscript=''.join('<li><strong>'+escape(b['title'])+'</strong> — '+escape(b['author'])+': '+escape(b['description'])+'</li>' for b in books)
+def render_book(book):
+    slug=escape(book['id'])
+    title=escape(book['title'])
+    author=escape(book['author'])
+    color=book.get('color','')
+    if not re.fullmatch(r'#[0-9a-fA-F]{6}',color):
+        color='#a75d58'
+    params={'k':book.get('query') or book['title']+' '+book['author']}
+    if ASSOCIATE_TAG:
+        params['tag']=ASSOCIATE_TAG
+    url=escape('https://www.amazon.com.br/s?'+urlencode(params))
+    note='Link de afiliado · ver condições' if ASSOCIATE_TAG else 'Busca externa · preços não verificados'
+    return (f'<article class="rc-book" data-id="{slug}">'
+            f'<div class="rc-book-cover" style="--cover-color:{color}" aria-hidden="true">'
+            f'<span class="rc-book-cover-stripe">RAVEN CROW / LEITURA</span><strong>{title}</strong>'
+            f'<span class="rc-book-cover-author">{author}</span></div>'
+            f'<div class="rc-book-content"><div class="rc-book-category">{escape(CATS[book["category"]])}</div>'
+            f'<h3 id="book-{slug}-title">{title}</h3><p class="rc-book-author">{author}</p>'
+            f'<p class="rc-book-description">{escape(book["description"])}</p>'
+            f'<section class="rc-book-reason"><h4>Por que vale a leitura</h4><p>{escape(book["whyRead"])}</p></section>'
+            f'<div class="rc-book-bottom"><a class="rc-book-cta" id="book-{slug}-cta" href="{url}" '
+            f'target="_blank" rel="noopener noreferrer sponsored" aria-labelledby="book-{slug}-cta book-{slug}-title" '
+            f'data-track="book" data-placement="livros-catalogo">Consultar edições na Amazon Brasil ↗</a>'
+            f'<small class="rc-book-affiliate">{note}</small></div></div></article>')
+cards=''.join(render_book(b) for b in books)
 page='''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090a0c">
 <title>Biblioteca do Corvo — Livros para pensar | Raven Crow</title>
@@ -87,12 +112,11 @@ page='''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <p class="rc-reading-support">Este exercício e a curadoria são gratuitos. <a href="/apoie">Conheça o apoio voluntário ao Raven Crow ↗</a></p>
 </details>
 <div class="rc-books-filters" role="group" aria-label="Filtrar livros por autor">
-<button type="button" data-category="todos" aria-pressed="true">Todos</button>'''
+<button type="button" data-category="todos" aria-pressed="true" disabled>Todos</button>'''
 for cat,author in CATS.items():
-    page+='<button type="button" data-category="'+cat+'" aria-pressed="false">'+escape(author)+'</button>'
+    page+='<button type="button" data-category="'+cat+'" aria-pressed="false" disabled>'+escape(author)+'</button>'
 page+='''</div>
-<div class="rc-books-list" id="book-grid" aria-live="polite"><p class="rc-books-loading">Carregando seleção...</p></div>
-<noscript><ul class="rc-books-noscript">'''+noscript+'''</ul></noscript>
+<div class="rc-books-list" id="book-grid" aria-live="polite">'''+cards+'''</div>
 </section>
 <section class="rc-books-next"><p class="rc-books-eyebrow">LEIA ANTES DE ESCOLHER</p><h2>Um livro não precisa confirmar o que você já pensa.</h2><p>Os autores desta lista têm perspectivas distintas e, em alguns casos, controversas. Compare interpretações, consulte o texto original e forme seu próprio juízo.</p>
 <a href="/coluna">Explore a Coluna do Corvo ↗</a></section>

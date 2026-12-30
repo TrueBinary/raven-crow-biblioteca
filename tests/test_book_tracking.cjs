@@ -36,5 +36,18 @@ for(const [lang,path] of [['pt','/livros'],['en','/en/library'],['es','/es/libro
   assert.deepEqual(nextGrid.children.map(el=>el.dataset.id),feed.books.filter(b=>category==='unknown'||b.category===category).map(b=>b.id));
  }
 
+ const fallbackGrid=elem('div');
+ const fallbackCard=elem('article');fallbackCard.dataset.id=feed.books[0].id;
+ fallbackGrid.append(fallbackCard);
+ const fallbackDoc={...document,getElementById(id){return id==='book-grid'?fallbackGrid:id==='book-count'?count:null}};
+ const offline=vm.createContext({document:fallbackDoc,location:new URL('https://ravencrow.cloud'+path),URL,URLSearchParams,fetch:async()=>({ok:false})});
+ await vm.runInContext(fs.readFileSync(rootPath+'public/raven-books.js','utf8'),offline);
+ assert.equal(fallbackGrid.children[0],fallbackCard,'Keep the server-rendered catalogue when the data request fails');
+ const emptyGrid=elem('div');const emptyFallback=elem('article');emptyFallback.dataset.id=feed.books[0].id;emptyGrid.append(emptyFallback);
+ const emptyDoc={...document,getElementById(id){return id==='book-grid'?emptyGrid:id==='book-count'?count:null}};
+ const emptyContext=vm.createContext({document:emptyDoc,location:new URL('https://ravencrow.cloud'+path),URL,URLSearchParams,fetch:async()=>({ok:true,json:async()=>({books:[]})})});
+ await vm.runInContext(fs.readFileSync(rootPath+'public/raven-books.js','utf8'),emptyContext);
+ assert.equal(emptyGrid.children[0],emptyFallback,'Empty feed must not erase the initial catalogue');
+
 }
 })().catch(e=>{console.error(e);process.exitCode=1});
