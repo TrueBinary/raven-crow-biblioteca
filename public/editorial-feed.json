@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "novo-caged-perda-12751-empregos-novembro-2026-12-30",
+      "date": "2026-12-30",
+      "category": "ECONOMIA",
+      "title": "BRASIL PERDE 12.751 EMPREGOS FORMAIS EM NOVEMBRO",
+      "subtitle": "Saldo acumulado de janeiro a novembro permanece positivo em 1,248 milhão de vínculos.",
+      "facts": "O Ministério do Trabalho e Emprego divulgou nesta quarta-feira (30), no Brasil, o balanço de novembro de 2026 do Novo Cadastro Geral de Empregados e Desempregados (Novo Caged). O país perdeu 12.751 postos líquidos no mês, enquanto o acumulado de janeiro a novembro atingiu 1.248.384 vagas, expansão de 2,65%, segundo a pasta.",
+      "analysis": "O contraste entre o resultado mensal e o acumulado mostra que a expansão do emprego formal não foi uniforme ao longo do ano. Construção e indústria registraram perdas em novembro, enquanto comércio e serviços tiveram saldo positivo.",
+      "counterpoint": "O resultado de um mês pode refletir fatores sazonais e não demonstra, isoladamente, uma tendência de recessão. O cadastro acompanha vínculos formais e não mede diretamente o desemprego de toda a população.",
+      "sources": [
+        {
+          "name": "Ministério do Trabalho e Emprego",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/brasil-registra-saldo-positivo-de-1-2-milhao-de-empregos-formais-de-janeiro-a-novembro-de-2026"
+        }
+      ],
+      "en": {
+        "category": "ECONOMY",
+        "title": "BRAZIL LOSES 12,751 FORMAL JOBS IN NOVEMBER",
+        "subtitle": "Net formal employment growth from January through November remains positive at 1.248 million jobs.",
+        "facts": "Brazil's Ministry of Labor and Employment released November 2026 results from the New General Register of Employed and Unemployed Workers (Novo Caged) on Wednesday, December 30. The country lost 12,751 net jobs during the month, while the January–November total reached 1,248,384 net jobs, a 2.65% increase, according to the ministry.",
+        "analysis": "The contrast between the monthly and cumulative results shows that formal employment growth was uneven throughout the year. Construction and industry lost jobs in November, while commerce and services posted net gains.",
+        "counterpoint": "A single month's result may reflect seasonal factors and does not establish a recession trend on its own. The register tracks formal employment relationships and does not directly measure unemployment across the population.",
+        "slug": "brazil-loses-12-751-formal-jobs-in-november-2026-12-30"
+      },
+      "es": {
+        "category": "ECONOMÍA",
+        "title": "BRASIL PIERDE 12.751 EMPLEOS FORMALES EN NOVIEMBRE",
+        "subtitle": "El saldo acumulado de enero a noviembre sigue siendo positivo, con 1,248 millones de puestos.",
+        "facts": "El Ministerio de Trabajo y Empleo de Brasil publicó este miércoles 30 de diciembre los resultados de noviembre de 2026 del Nuevo Registro General de Empleados y Desempleados (Novo Caged). El país perdió 12.751 puestos netos en el mes, mientras que el acumulado de enero a noviembre alcanzó 1.248.384 empleos, un aumento del 2,65%, según el ministerio.",
+        "analysis": "El contraste entre el resultado mensual y el acumulado muestra que el crecimiento del empleo formal fue desigual durante el año. La construcción y la industria perdieron puestos en noviembre, mientras que el comercio y los servicios registraron saldos positivos.",
+        "counterpoint": "El resultado de un solo mes puede reflejar factores estacionales y no demuestra por sí solo una tendencia recesiva. El registro sigue los vínculos laborales formales y no mide directamente el desempleo de toda la población.",
+        "slug": "brasil-pierde-12-751-empleos-formales-en-noviembre-2026-12-30"
+      },
+      "firstSeen": "2026-12-30T18:04:32.299Z"
+    },
+    {
       "id": "brasil-calendario-federal-feriados-2027-2026-12-30",
       "date": "2026-12-30",
       "category": "BRASIL",
