@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-30T12:00:00Z",
+  "updatedAt": "2026-12-30T15:00:23Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-premio-jogadoras-copa-feminina-1995-2026-12-30",
+      "date": "2026-12-30",
+      "category": "ESPORTES",
+      "title": "LEI AUTORIZA PRÊMIO DE R$ 500 MIL A JOGADORAS DA COPA DE 1995",
+      "subtitle": "Reconhecimento às atletas da seleção brasileira depende de disponibilidade orçamentária e financeira.",
+      "facts": "O presidente Luiz Inácio Lula da Silva sancionou em Brasília, em 28 de dezembro de 2026, a Lei 15.606, publicada no dia 29. A norma autoriza uma premiação individual de R$ 500 mil às titulares e reservas brasileiras que disputaram a Copa do Mundo Feminina de 1995, na Suécia, organizada pela Federação Internacional de Futebol (FIFA). Segundo o Congresso em Foco, são 20 atletas, o que representa R$ 10 milhões em potenciais pagamentos. O Ministério do Esporte é responsável pela execução; sucessores de atletas falecidas poderão requerer habilitação judicial.",
+      "analysis": "A medida reconhece uma geração que representou o país antes da expansão da estrutura profissional do futebol feminino. Para as beneficiárias, o prêmio pode representar um reforço financeiro relevante.",
+      "counterpoint": "A autorização legal não equivale a pagamento realizado. A execução depende de recursos disponíveis e da identificação das beneficiárias e eventuais sucessores.",
+      "sources": [
+        {
+          "name": "Presidência da República",
+          "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15606.htm"
+        },
+        {
+          "name": "Congresso em Foco",
+          "url": "https://www.congressoemfoco.com.br/noticia/?p=99664"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL AUTHORIZES R$500,000 AWARD FOR 1995 WOMEN'S WORLD CUP PLAYERS",
+        "subtitle": "Recognition for Brazil's former national team players is subject to budget and funding availability.",
+        "facts": "President Luiz Inácio Lula da Silva signed Law 15,606 in Brasília on December 28, 2026; it was published the following day. It authorizes an individual award of R$500,000 for Brazilian starters and substitutes at the 1995 Women's World Cup in Sweden, organized by the International Federation of Association Football (FIFA). According to Congresso em Foco, 20 players are eligible, representing R$10 million in potential payments. The Ministry of Sport is responsible for implementation; successors of deceased players may seek judicial authorization.",
+        "analysis": "The measure recognizes a generation that represented Brazil before the expansion of professional women's football infrastructure. The award could provide substantial financial support to recipients.",
+        "counterpoint": "Legal authorization does not mean payments have been made. Implementation depends on available funding and identification of recipients and any successors."
+      },
+      "es": {
+        "title": "BRASIL AUTORIZA UN PREMIO DE R$ 500 MIL A LAS JUGADORAS DEL MUNDIAL DE 1995",
+        "subtitle": "El reconocimiento a las exjugadoras de la selección brasileña depende de la disponibilidad presupuestaria y financiera.",
+        "facts": "El presidente Luiz Inácio Lula da Silva sancionó en Brasilia el 28 de diciembre de 2026 la Ley 15.606, publicada al día siguiente. La norma autoriza un premio individual de R$ 500 mil a las titulares y suplentes brasileñas del Mundial Femenino de 1995 en Suecia, organizado por la Federación Internacional de Fútbol Asociación (FIFA). Según Congresso em Foco, son 20 jugadoras, lo que representa R$ 10 millones en posibles pagos. El Ministerio de Deportes es responsable de la ejecución; los sucesores de jugadoras fallecidas podrán solicitar autorización judicial.",
+        "analysis": "La medida reconoce a una generación que representó al país antes de la expansión de la estructura profesional del fútbol femenino. El premio podría aportar un respaldo económico importante a las beneficiarias.",
+        "counterpoint": "La autorización legal no significa que los pagos se hayan realizado. La ejecución depende de los recursos disponibles y de la identificación de las beneficiarias y sus posibles sucesores."
+      }
+    },
     {
       "id": "rio-forca-nacional-sus-calor-extremo-2026-12-30",
       "date": "2026-12-30",
