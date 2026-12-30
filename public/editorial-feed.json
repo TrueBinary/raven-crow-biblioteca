@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "brasil-lei-alerta-pri-desaparecidos-2026-12-30",
+      "date": "2026-12-30",
+      "category": "SEGURANÇA",
+      "title": "BRASIL TORNA OBRIGATÓRIO ALERTA POR CELULAR PARA DESAPARECIMENTOS",
+      "subtitle": "Lei cria o Alerta Pri para crianças, adolescentes, idosos e pessoas com deficiência.",
+      "facts": "O Brasil publicou em 30 de dezembro de 2026 a Lei 15.619, sancionada no dia 29, que institui o Alerta Pri. A norma modifica quatro leis e determina avisos gratuitos pelas operadoras de telefonia na região do desaparecimento de pessoas dos quatro grupos protegidos. Segundo o Senado, a iniciativa deriva do Projeto de Lei 3.543/2025 e homenageia Priscila Belfort, desaparecida em 2004.",
+      "analysis": "A distribuição regional de avisos pode ampliar a participação da população nas buscas e reduzir o intervalo entre a comunicação às autoridades e a divulgação pública. Operadoras e órgãos de segurança precisarão coordenar seus procedimentos.",
+      "counterpoint": "A vigência da lei não significa que todos os sistemas estejam imediatamente integrados. A coordenação e a validação dos avisos dependem de regulamentação e de autoridade designada pelo Executivo.",
+      "sources": [
+        {
+          "name": "Diário Oficial da União",
+          "url": "https://www.in.gov.br/web/dou/-/lei-n-15.619-de-29-de-dezembro-de-2026-753318123"
+        },
+        {
+          "name": "Agência Senado",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/alerta-no-celular-vai-divulgar-desaparecimento-de-idosos-criancas-e-pcds"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL MAKES MOBILE ALERTS MANDATORY FOR MISSING PERSONS",
+        "subtitle": "The Alerta Pri law covers children, adolescents, older people and people with disabilities.",
+        "facts": "Brazil published Law 15,619 on December 30, 2026, after its enactment on December 29, establishing Alerta Pri. It amends four laws and requires mobile operators to send free alerts in the area where people from the four protected groups go missing. According to the Senate, the initiative originated in Bill 3,543/2025 and honors Priscila Belfort, who disappeared in 2004.",
+        "analysis": "Regional alerts may broaden public participation in searches and shorten the interval between reporting to authorities and public notification. Mobile operators and security agencies will need to coordinate their procedures.",
+        "counterpoint": "The law taking effect does not mean all systems are immediately integrated. Alert coordination and validation depend on regulations and an authority designated by the executive branch.",
+        "slug": "brazil-makes-mobile-alerts-mandatory-for-missing-persons-2026-12-30"
+      },
+      "es": {
+        "title": "BRASIL HACE OBLIGATORIAS LAS ALERTAS MÓVILES POR DESAPARICIONES",
+        "subtitle": "La ley Alerta Pri protege a niños, adolescentes, personas mayores y personas con discapacidad.",
+        "facts": "Brasil publicó el 30 de diciembre de 2026 la Ley 15.619, promulgada el día 29, que establece Alerta Pri. La norma modifica cuatro leyes y exige a las operadoras móviles enviar avisos gratuitos en la zona donde desaparezcan personas de los cuatro grupos protegidos. Según el Senado, la iniciativa procede del Proyecto de Ley 3.543/2025 y homenajea a Priscila Belfort, desaparecida en 2004.",
+        "analysis": "Los avisos regionales pueden ampliar la participación ciudadana en las búsquedas y reducir el intervalo entre la notificación a las autoridades y la difusión pública. Las operadoras y los organismos de seguridad deberán coordinar sus procedimientos.",
+        "counterpoint": "La entrada en vigor de la ley no implica que todos los sistemas estén integrados de inmediato. La coordinación y validación de los avisos dependen de la reglamentación y de una autoridad designada por el Ejecutivo.",
+        "slug": "brasil-hace-obligatorias-las-alertas-moviles-por-desapariciones-2026-12-30"
+      },
+      "firstSeen": "2026-12-30T22:03:47.967Z"
+    },
+    {
       "id": "santos-morte-goleiro-diogenes-buzios-2026-12-30",
       "date": "2026-12-30",
       "category": "ESPORTES",
