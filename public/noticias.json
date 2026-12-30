@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-30T15:00:23Z",
+  "updatedAt": "2026-12-30T16:03:33.976Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-calendario-federal-feriados-2027-2026-12-30",
+      "date": "2026-12-30",
+      "category": "BRASIL",
+      "title": "GOVERNO FEDERAL DEFINE CALENDÁRIO DE FERIADOS DE 2027",
+      "subtitle": "Portaria prevê dez feriados nacionais e dez pontos facultativos, com duas datas restritas a Brasília.",
+      "facts": "O Ministério da Gestão e da Inovação em Serviços Públicos publicou em 29 de dezembro de 2026 a Portaria 10.334, que define o calendário de 2027 da administração federal brasileira. Segundo o ministério, são dez feriados nacionais e dez pontos facultativos, dois deles restritos a Brasília. Em 4 de janeiro, a dispensa abrange unidades na Esplanada dos Ministérios; em 5 de janeiro, alcança unidades federais em Brasília por causa da posse presidencial. O ponto facultativo do Dia do Servidor será observado em 1º de novembro.",
+      "analysis": "A divulgação permite organizar atendimentos, viagens e prazos administrativos. O calendário ajuda cidadãos e empresas a antecipar períodos de expediente reduzido.",
+      "counterpoint": "Ponto facultativo federal não equivale a feriado obrigatório para empresas privadas. A portaria preserva serviços essenciais e não substitui regras estaduais ou municipais aplicáveis.",
+      "sources": [
+        {
+          "name": "Diário Oficial da União",
+          "url": "https://www.in.gov.br/en/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987"
+        },
+        {
+          "name": "Ministério da Gestão e da Inovação em Serviços Públicos",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL SETS FEDERAL HOLIDAY CALENDAR FOR 2027",
+        "subtitle": "The order lists ten national holidays and ten optional days off, two restricted to Brasília.",
+        "facts": "Brazil's Ministry of Management and Innovation in Public Services published Order 10,334 on December 29, 2026, setting the federal administration's 2027 calendar. The ministry lists ten national holidays and ten optional days off, two restricted to Brasília. On January 4, the exemption covers offices on the Ministries Esplanade; on January 5, it covers federal offices in Brasília for the presidential inauguration. Public Servants' Day will be observed on November 1.",
+        "analysis": "The calendar helps organize appointments, travel and administrative deadlines. Citizens and businesses can anticipate periods of reduced office hours.",
+        "counterpoint": "Federal optional days off are not mandatory holidays for private businesses. The order preserves essential services and does not replace applicable state or municipal rules."
+      },
+      "es": {
+        "title": "BRASIL FIJA EL CALENDARIO FEDERAL DE FESTIVOS DE 2027",
+        "subtitle": "La norma contempla diez festivos nacionales y diez días de descanso facultativo, dos limitados a Brasilia.",
+        "facts": "El Ministerio de Gestión e Innovación en Servicios Públicos de Brasil publicó el 29 de diciembre de 2026 la orden 10.334, que fija el calendario de la administración federal para 2027. Según el ministerio, hay diez festivos nacionales y diez días de descanso facultativo, dos limitados a Brasilia. El 4 de enero la dispensa abarca oficinas de la Explanada de los Ministerios; el 5 de enero alcanza las oficinas federales de Brasilia por la investidura presidencial. El Día del Servidor Público se celebrará el 1 de noviembre.",
+        "analysis": "El calendario permite organizar citas, viajes y plazos administrativos. Ciudadanos y empresas pueden anticipar períodos de atención reducida.",
+        "counterpoint": "Los días de descanso facultativo federal no son festivos obligatorios para empresas privadas. La norma preserva los servicios esenciales y no sustituye las reglas estatales o municipales aplicables."
+      }
+    },
     {
       "id": "brasil-premio-jogadoras-copa-feminina-1995-2026-12-30",
       "date": "2026-12-30",
