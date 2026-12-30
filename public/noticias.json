@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-30T00:00:05.254Z",
+  "updatedAt": "2026-12-30T01:00:30.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "licenca-paternidade-dez-dias-janeiro-2027-2026-12-29",
+      "date": "2026-12-29",
+      "category": "BRASIL",
+      "title": "LICENÇA-PATERNIDADE PASSA A DEZ DIAS EM JANEIRO",
+      "subtitle": "Novo benefício previdenciário poderá ser solicitado a partir de 1º de janeiro de 2027.",
+      "facts": "A licença-paternidade será ampliada no Brasil em 1º de janeiro de 2027, conforme a Lei 15.371 e o decreto publicado em 23 de dezembro de 2026. Segundo o Instituto Nacional do Seguro Social (INSS), o afastamento será de 10 dias em 2027 e 15 em 2028, podendo chegar a 20 em 2029. O benefício também contempla segurados autônomos e casos de adoção ou guarda judicial para adoção.",
+      "analysis": "A mudança amplia o tempo disponível para os cuidados familiares e estende a proteção de renda a trabalhadores fora do emprego formal. Empresas e trabalhadores precisam observar as regras de solicitação e pagamento aplicáveis a cada categoria.",
+      "counterpoint": "A ampliação para 20 dias depende do cumprimento da condição fiscal prevista em lei. O pagamento exige qualidade de segurado, e seu valor varia conforme a categoria previdenciária.",
+      "sources": [
+        {
+          "name": "INSS",
+          "url": "https://www.gov.br/inss/pt-br/noticias/salario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027"
+        },
+        {
+          "name": "Câmara dos Deputados",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15371-31-marco-2026-798908-publicacaooriginal-178711-pl.html"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL EXTENDS PATERNITY LEAVE TO TEN DAYS IN JANUARY",
+        "subtitle": "The new social security benefit can be requested starting January 1, 2027.",
+        "facts": "Brazil will extend paternity leave on January 1, 2027, under Law 15,371 and the decree published on December 23, 2026. According to the National Social Security Institute (INSS), leave will last 10 days in 2027 and 15 in 2028, potentially reaching 20 in 2029. The benefit also covers insured self-employed workers and adoption or judicial custody for adoption.",
+        "analysis": "The change increases the time available for family care and extends income protection beyond formal employment. Employers and workers need to follow the application and payment rules for each category.",
+        "counterpoint": "The increase to 20 days depends on the fiscal condition established by law. Payment requires insured status, and the amount varies by social security category."
+      },
+      "es": {
+        "title": "BRASIL AMPLÍA A DIEZ DÍAS EL PERMISO DE PATERNIDAD EN ENERO",
+        "subtitle": "La nueva prestación de la seguridad social podrá solicitarse desde el 1 de enero de 2027.",
+        "facts": "Brasil ampliará el permiso de paternidad el 1 de enero de 2027, conforme a la Ley 15.371 y al decreto publicado el 23 de diciembre de 2026. Según el Instituto Nacional del Seguro Social (INSS), el permiso será de 10 días en 2027 y 15 en 2028, y podrá alcanzar 20 en 2029. La prestación también cubre a trabajadores autónomos asegurados y casos de adopción o guarda judicial con fines de adopción.",
+        "analysis": "El cambio amplía el tiempo disponible para el cuidado familiar y extiende la protección de ingresos más allá del empleo formal. Empresas y trabajadores deben observar las reglas de solicitud y pago de cada categoría.",
+        "counterpoint": "La ampliación a 20 días depende de la condición fiscal establecida por ley. El pago exige la condición de asegurado y su cuantía varía según la categoría de seguridad social."
+      }
+    },
     {
       "id": "banco-brasil-indicacao-rossano-maranhao-2026-12-29",
       "date": "2026-12-29",
