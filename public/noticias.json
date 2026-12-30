@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-30T22:03:47.967Z",
+  "updatedAt": "2026-12-30T23:57:48.614Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "cgu-ocde-ia-ouvidorias-2026-12-30",
+      "date": "2026-12-30",
+      "category": "TECNOLOGIA",
+      "title": "OCDE SELECIONA TRÊS PROJETOS DE IA DAS OUVIDORIAS BRASILEIRAS",
+      "subtitle": "Iniciativas da CGU passam a integrar observatório internacional de políticas de inteligência artificial.",
+      "facts": "A Controladoria-Geral da União (CGU) anunciou em 30 de dezembro de 2026, no Brasil, a seleção de três iniciativas de inteligência artificial pela Organização para a Cooperação e Desenvolvimento Econômico (OCDE). Os projetos analisam tendências, detectam alterações incomuns no volume de manifestações e relacionam relatos a serviços públicos. Em comunicado de 10 de dezembro, a CGU informou que mais de 3 mil órgãos e entidades utilizam o Fala.BR.",
+      "analysis": "A análise automatizada pode ajudar gestores a identificar problemas recorrentes e direcionar recursos para serviços com maior demanda. A utilidade depende da qualidade dos dados e da capacidade de transformar alertas em providências.",
+      "counterpoint": "A inclusão no observatório não comprova ganhos de produtividade ou qualidade do atendimento. A supervisão humana, a proteção de dados e a avaliação de erros continuam necessárias.",
+      "sources": [
+        {
+          "name": "CGU — reconhecimento internacional",
+          "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/experiencias-da-cgu-no-uso-de-inteligencia-artificial-em-ouvidorias-recebem-reconhecimento-da-ocde"
+        },
+        {
+          "name": "CGU — Fala.BR",
+          "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-inicia-testes-para-registro-de-manifestacoes-no-fala-br-pelo-whatsapp-e-anuncia-novas-funcionalidades-da-plataforma"
+        }
+      ],
+      "en": {
+        "title": "OECD SELECTS THREE AI PROJECTS FROM BRAZILIAN PUBLIC OMBUDSMAN OFFICES",
+        "subtitle": "CGU initiatives join an international observatory of artificial intelligence policies.",
+        "facts": "Brazil's Office of the Comptroller General (CGU) announced on December 30, 2026, that the Organisation for Economic Co-operation and Development (OECD) had selected three artificial intelligence initiatives. The projects analyze trends, detect unusual changes in submission volumes and connect reports to public services. In a December 10 statement, the CGU said more than 3,000 agencies and entities use Fala.BR.",
+        "analysis": "Automated analysis may help managers identify recurring problems and direct resources toward services with greater demand. Its usefulness depends on data quality and the ability to turn alerts into action.",
+        "counterpoint": "Inclusion in the observatory does not establish productivity or service quality gains. Human oversight, data protection and error assessment remain necessary."
+      },
+      "es": {
+        "title": "LA OCDE SELECCIONA TRES PROYECTOS DE IA DE LAS OFICINAS DE ATENCIÓN CIUDADANA BRASILEÑAS",
+        "subtitle": "Las iniciativas de la CGU se incorporan a un observatorio internacional de políticas de inteligencia artificial.",
+        "facts": "La Contraloría General de la Unión (CGU) anunció el 30 de diciembre de 2026 en Brasil la selección de tres iniciativas de inteligencia artificial por la Organización para la Cooperación y el Desarrollo Económicos (OCDE). Los proyectos analizan tendencias, detectan cambios inusuales en el volumen de comunicaciones y vinculan los relatos con servicios públicos. En un comunicado del 10 de diciembre, la CGU informó que más de 3.000 organismos y entidades utilizan Fala.BR.",
+        "analysis": "El análisis automatizado puede ayudar a identificar problemas recurrentes y dirigir recursos hacia servicios con mayor demanda. Su utilidad depende de la calidad de los datos y de la capacidad de convertir alertas en acciones.",
+        "counterpoint": "La inclusión en el observatorio no demuestra mejoras de productividad ni de calidad de atención. La supervisión humana, la protección de datos y la evaluación de errores siguen siendo necesarias."
+      }
+    },
     {
       "id": "brasil-lei-alerta-pri-desaparecidos-2026-12-30",
       "date": "2026-12-30",
