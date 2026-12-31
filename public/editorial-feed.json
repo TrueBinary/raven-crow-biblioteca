@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "sao-paulo-recorde-calor-dezembro-374-2026-12-30",
+      "date": "2026-12-30",
+      "category": "BRASIL",
+      "title": "SÃO PAULO REGISTRA 37,4°C E BATE RECORDE DE CALOR PARA DEZEMBRO",
+      "subtitle": "Estação do Mirante de Santana supera marca mensal anterior de 37,2°C.",
+      "facts": "Em 30 de dezembro de 2026, a estação do Mirante de Santana, em São Paulo, registrou 37,4°C, segundo dados do Instituto Nacional de Meteorologia (Inmet) divulgados pela Climatempo e pela Folha de S.Paulo. A máxima superou os 37,2°C observados em 28 de dezembro de 2025 e 29 de dezembro de 2026, estabelecendo um recorde mensal na série iniciada em 1943.",
+      "analysis": "O calor prolongado aumenta a exposição de trabalhadores ao ar livre e de pessoas vulneráveis ao estresse térmico. A situação exige atenção dos serviços de saúde e dos organizadores de eventos de fim de ano.",
+      "counterpoint": "O recorde é específico de dezembro e da estação do Mirante de Santana. A máxima absoluta dessa estação permanece em 37,8°C, registrada em outubro de 2014; outras estações possuem séries distintas.",
+      "sources": [
+        {
+          "name": "Climatempo — 30/12/2026",
+          "url": "https://www.climatempo.com.br/noticia/calor/cidade-de-sao-paulo-bate-recorde-historico-de-calor-para-dezembro"
+        },
+        {
+          "name": "Folha de S.Paulo — 30/12/2026",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/cidade-de-sao-paulo-chega-a-374c-e-bate-recorde-historico-de-calor-em-dezembro-nesta-quarta-30.shtml"
+        }
+      ],
+      "en": {
+        "title": "SÃO PAULO REACHES 37.4°C, SETTING DECEMBER HEAT RECORD",
+        "subtitle": "The Mirante de Santana weather station surpasses its previous December high of 37.2°C.",
+        "facts": "On December 30, 2026, the Mirante de Santana weather station in São Paulo recorded 37.4°C, according to National Institute of Meteorology (Inmet) data reported by Climatempo and Folha de S.Paulo. The reading exceeded the 37.2°C recorded on December 28, 2025, and December 29, 2026, setting a monthly record in a series dating back to 1943.",
+        "analysis": "Prolonged heat increases outdoor workers’ and vulnerable people’s exposure to heat stress. Health services and year-end event organizers need to pay particular attention.",
+        "counterpoint": "The record applies specifically to December and the Mirante de Santana station. Its all-time high remains 37.8°C, recorded in October 2014; other stations have separate historical records.",
+        "slug": "sao-paulo-reaches-37-4c-setting-december-heat-record-2026-12-30"
+      },
+      "es": {
+        "title": "SÃO PAULO ALCANZA 37,4°C Y BATE EL RÉCORD DE CALOR DE DICIEMBRE",
+        "subtitle": "La estación de Mirante de Santana supera la máxima mensual anterior de 37,2°C.",
+        "facts": "El 30 de diciembre de 2026, la estación meteorológica de Mirante de Santana, en São Paulo, registró 37,4°C, según datos del Instituto Nacional de Meteorología (Inmet) difundidos por Climatempo y Folha de S.Paulo. La temperatura superó los 37,2°C del 28 de diciembre de 2025 y del 29 de diciembre de 2026, estableciendo un récord mensual en la serie iniciada en 1943.",
+        "analysis": "El calor prolongado aumenta la exposición al estrés térmico de los trabajadores al aire libre y las personas vulnerables. Los servicios sanitarios y los organizadores de eventos de fin de año deben prestar especial atención.",
+        "counterpoint": "El récord corresponde específicamente a diciembre y a la estación de Mirante de Santana. Su máxima absoluta sigue siendo de 37,8°C, registrada en octubre de 2014; otras estaciones tienen series históricas diferentes.",
+        "slug": "sao-paulo-alcanza-37-4c-y-bate-el-record-de-calor-de-diciembre-2026-12-30"
+      }
+    },
+    {
       "id": "temporal-rio-grande-do-sul-2026-12-30",
       "date": "2026-12-30",
       "category": "BRASIL",
