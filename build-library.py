@@ -111,6 +111,13 @@ page='''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <p><a href="https://www.ibge.gov.br/explica/inflacao.php" rel="noopener noreferrer" target="_blank">Entenda o IPCA no IBGE ↗</a></p>
 <p class="rc-reading-support">Este exercício e a curadoria são gratuitos. <a href="/apoie">Conheça o apoio voluntário ao Raven Crow ↗</a></p>
 </details>
+<section class="rc-reading-exercise rc-ebook-offer" aria-labelledby="ebook-offer-title">
+<p class="rc-books-eyebrow">GUIA DIGITAL ORIGINAL · EDIÇÃO PILOTO</p>
+<h3 id="ebook-offer-title">Economia sem manchete</h3>
+<p>Sete dias de exercícios para entender inflação, juros e poder de compra. PDF em português, 11 páginas, com referências e acesso imediato após o pagamento.</p>
+<p>Preço do guia: R$ 14,90. No Pix, total de R$ 15,89 com a taxa da Cakto; confira o valor final no checkout.</p>
+<p><a class="rc-book-cta" href="https://pay.cakto.com.br/38buga7_1590375" data-track="ebook" data-placement="library-ebook" rel="noopener noreferrer">Conhecer a oferta e comprar na Cakto ↗</a></p>
+</section>
 <div class="rc-books-filters" role="group" aria-label="Filtrar livros por autor">
 <button type="button" data-category="todos" aria-pressed="true" disabled>Todos</button>'''
 for cat,author in CATS.items():

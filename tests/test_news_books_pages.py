@@ -84,6 +84,20 @@ class NewsAndBooksTests(unittest.TestCase):
    self.assertIn(f'href="{support}"',content,path)
    self.assertNotIn('data-track="pix"',content,path)
    self.assertNotIn('https://pixgg.com/',content,path)
+ def test_ebook_offer_clear_price_language_and_checkout(self):
+  expected={'livros.html':'PDF em português','en/library.html':'PDF in Portuguese','es/libros.html':'PDF en portugués'}
+  for page, language in expected.items():
+   html=(PUBLIC/page).read_text(encoding='utf-8')
+   offer=re.search(r'<section class="rc-reading-exercise rc-ebook-offer".*?</section>',html,re.S)
+   self.assertIsNotNone(offer,page)
+   panel=offer.group(0)
+   self.assertIn(language,panel,page)
+   self.assertIn('R$ 14,90',panel,page)
+   self.assertIn('R$ 15,89',panel,page)
+   self.assertIn('href="https://pay.cakto.com.br/38buga7_1590375"',panel,page)
+   self.assertIn('data-track="ebook" data-placement="library-ebook"',panel,page)
+   self.assertGreater(offer.start(),html.index('</details>',html.index('id="inflation-exercise"')),page)
+   self.assertEqual(html.count('https://pay.cakto.com.br/38buga7_1590375'),1,page)
  def test_home_exercise_link_resolves_to_visible_summary_in_each_language(self):
   editions=[(ROOT/'index.html',PUBLIC/'livros.html','/livros'),
             (PUBLIC/'en/index.html',PUBLIC/'en/library.html','/en/library'),

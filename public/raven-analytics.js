@@ -21,7 +21,7 @@
     const kind = link.dataset.track || (url.hostname === 'pixgg.com' ? 'pix' :
       url.hostname.endsWith('amazon.com.br') ? 'book' : null);
     if (!kind || !window.posthog?.capture) return;
-    window.posthog.capture(kind === 'pix' ? 'pix_clicked' : kind === 'book' ? 'book_clicked' : 'library_clicked',
+    window.posthog.capture(kind === 'ebook' ? 'ebook_checkout_clicked' : kind === 'pix' ? 'pix_clicked' : kind === 'book' ? 'book_clicked' : 'library_clicked',
       {placement:link.dataset.placement || location.pathname, destination_host:url.hostname,
        book_id:link.closest('[data-id]')?.dataset.id || null});
   });

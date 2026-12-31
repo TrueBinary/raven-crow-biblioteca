@@ -27,7 +27,9 @@ for(const [lang,path] of [['pt','/livros'],['en','/en/library'],['es','/es/libro
  }
  const nav=elem('a');nav.href='https://ravencrow.cloud'+path;nav.dataset.track='library';nav.dataset.placement='article_end';listener({target:nav});
  assert.equal(events.at(-1).event,'library_clicked');assert.equal(events.length,16);
- console.log(lang, '15 book_clicked + 1 library_clicked, no network');
+ const offer=elem('a');offer.href='https://pay.cakto.com.br/38buga7_1590375';offer.dataset.track='ebook';offer.dataset.placement='library-ebook';listener({target:offer});
+ assert.equal(events.at(-1).event,'ebook_checkout_clicked');assert.equal(events.at(-1).destination_host,'pay.cakto.com.br');assert.equal(events.at(-1).placement,'library-ebook');assert.equal(events.at(-1).book_id,null);assert.equal(events.length,17);
+ console.log(lang, '15 book_clicked + 1 library_clicked + 1 ebook_checkout_clicked, no network');
  for (const category of ['mises','platao','tomas','unknown']) {
   const nextGrid=elem('div');
   const nextDocument={...document,getElementById(id){return id==='book-grid'?nextGrid:id==='book-count'?count:null}};

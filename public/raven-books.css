@@ -71,3 +71,8 @@ body.rc-books{background:var(--rb-bg);color:var(--rb-white);margin:0;font:16px/1
 .rc-reading-exercise p{font-size:14px;line-height:1.6;color:#d1c9cb;margin:12px 0 0;max-width:78ch}
 .rc-reading-exercise a{color:#ff9da1;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 .rc-reading-exercise .rc-reading-support{border-top:1px solid #35353b;padding-top:10px;margin-top:14px}
+
+/* Original paid guide, separate from the free catalogue. */
+.rc-ebook-offer h3{font:900 clamp(28px,4vw,38px)/1.1 'Barlow Condensed',Impact,sans-serif;margin:10px 0 0}
+.rc-ebook-offer .rc-book-cta{color:#fff;text-decoration:none;max-width:100%;box-sizing:border-box}
+.rc-ebook-offer .rc-book-cta:focus-visible{outline:3px solid #ff9da1;outline-offset:3px}
