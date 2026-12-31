@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-31T16:57:05.000Z",
+  "updatedAt": "2026-12-31T17:57:00.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "bc-autoriza-grafeno-quick-soft-duplicatas-2026-12-31",
+      "date": "2026-12-31",
+      "category": "ECONOMIA",
+      "title": "BANCO CENTRAL AUTORIZA GRAFENO E QUICK SOFT A ESCRITURAR DUPLICATAS",
+      "subtitle": "Duas empresas recebem autorização para operar títulos digitais de crédito vinculados a vendas a prazo.",
+      "facts": "O Banco Central do Brasil (BC) autorizou a Quick Soft e a SPC Grafeno a escriturar duplicatas eletrônicas, em decisões de 29 de dezembro de 2026 divulgadas no Diário Oficial da União em 31 de dezembro. Segundo o aviso, são dois processos, de números 308397 e 309226. A SPC Grafeno informou que sua operação assistida está prevista até 15 de janeiro de 2027.",
+      "analysis": "A escrituração digital permite acompanhar direitos de recebimento de vendas a prazo e pode facilitar a análise de garantias por instituições financeiras. Fornecedores e compradores podem se beneficiar de registros mais rastreáveis, enquanto a entrada de novos operadores amplia as alternativas de infraestrutura.",
+      "counterpoint": "A autorização não garante redução imediata dos juros nem elimina fraudes. Os benefícios dependem da integração entre sistemas, da qualidade dos dados e da adoção pelas empresas.",
+      "sources": [
+        {
+          "name": "Jurídico em Pauta — reprodução do Diário Oficial da União",
+          "url": "https://juridicoempauta.com.br/materia/1493016-avisos-departamento-de-organizacao-do-sistema-financeiro"
+        },
+        {
+          "name": "Jornal de Brasília / Estadão Conteúdo",
+          "url": "https://jornaldebrasilia.com.br/noticias/economia/bc-autoriza-spc-grafeno-e-quick-soft-a-atuarem-como-escrituradoras-de-duplicatas/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S CENTRAL BANK AUTHORIZES GRAFENO AND QUICK SOFT TO RECORD ELECTRONIC TRADE RECEIVABLES",
+        "subtitle": "Two companies receive authorization to administer digital credit instruments linked to deferred-payment sales.",
+        "facts": "The Central Bank of Brazil (BC) authorized Quick Soft and SPC Grafeno to record electronic trade receivables in decisions dated December 29, 2026 and published in the Official Gazette on December 31. The notice identifies two proceedings, numbered 308397 and 309226. SPC Grafeno said its supervised operating phase is scheduled to last until January 15, 2027.",
+        "analysis": "Digital recording allows payment claims arising from deferred-payment sales to be tracked and may help financial institutions assess collateral. Suppliers and buyers may benefit from more traceable records, while new operators expand infrastructure choices.",
+        "counterpoint": "Authorization does not guarantee an immediate reduction in interest rates or eliminate fraud. Benefits depend on system integration, data quality and business adoption."
+      },
+      "es": {
+        "title": "EL BANCO CENTRAL DE BRASIL AUTORIZA A GRAFENO Y QUICK SOFT A ESCRITURAR DUPLICATAS",
+        "subtitle": "Dos empresas reciben autorización para gestionar títulos digitales de crédito vinculados a ventas a plazo.",
+        "facts": "El Banco Central de Brasil (BC) autorizó a Quick Soft y SPC Grafeno a escriturar duplicatas electrónicas mediante decisiones del 29 de diciembre de 2026 publicadas en el Diario Oficial de la Unión el 31 de diciembre. El aviso identifica dos expedientes, numerados 308397 y 309226. SPC Grafeno informó que su fase de operación asistida está prevista hasta el 15 de enero de 2027.",
+        "analysis": "La escrituración digital permite rastrear derechos de cobro derivados de ventas a plazo y puede facilitar la evaluación de garantías por entidades financieras. Proveedores y compradores pueden beneficiarse de registros más trazables, mientras nuevos operadores amplían las opciones de infraestructura.",
+        "counterpoint": "La autorización no garantiza una reducción inmediata de los intereses ni elimina el fraude. Los beneficios dependen de la integración de sistemas, la calidad de los datos y la adopción empresarial."
+      }
+    },
     {
       "id": "para-incendios-100-milhoes-60-contratacoes-2026-12-31",
       "date": "2026-12-31",
