@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-31T11:04:26.000Z",
+  "updatedAt": "2026-12-31T11:55:10.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "porto-alegre-cancela-reveillon-palco-2026-12-30",
+      "date": "2026-12-30",
+      "category": "CIDADES",
+      "title": "PORTO ALEGRE CANCELA RÉVEILLON APÓS VENDAVAL DESTRUIR PALCO",
+      "subtitle": "Shows do Parque Harmonia foram remarcados para 3 de janeiro de 2027 após avaliação técnica de segurança.",
+      "facts": "A Prefeitura de Porto Alegre cancelou em 30 de dezembro de 2026 a festa da virada prevista para o dia seguinte no Parque Harmonia, após um vendaval destruir o palco. A administração municipal remarcou os shows para 3 de janeiro de 2027, das 16h à meia-noite, com abertura dos portões às 15h. Segundo a prefeitura, as rajadas ultrapassaram 107 km/h na região do aeroporto Salgado Filho e chegaram a 93 km/h na estação municipal do bairro Guarujá.",
+      "analysis": "A mudança afeta moradores, turistas, artistas e trabalhadores envolvidos na celebração. A decisão de cancelar a festa na data original prioriza a segurança da montagem e do público, enquanto a transferência busca preservar as apresentações contratadas.",
+      "counterpoint": "A nova programação é uma previsão anunciada pela prefeitura, não uma garantia de realização. O comunicado não quantifica prejuízos financeiros nem confirma a realização de fogos na nova data.",
+      "sources": [
+        {
+          "name": "Prefeitura de Porto Alegre",
+          "url": "https://prefeitura.poa.br/gp/noticias/festa-do-reveillon-e-cancelada-devido-danos-causados-por-fortes-ventos"
+        },
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/31/porto-alegre-cancelamento-festa-reveillon.ghtm"
+        }
+      ],
+      "en": {
+        "title": "PORTO ALEGRE CANCELS NEW YEAR'S EVE EVENT AFTER WIND DESTROYS STAGE",
+        "subtitle": "Shows at Harmonia Park were rescheduled for January 3, 2027, following a technical safety assessment.",
+        "facts": "On December 30, 2026, Porto Alegre city hall canceled the New Year's Eve celebration scheduled for the following day at Harmonia Park after strong winds destroyed the stage. The city rescheduled the shows for January 3, 2027, from 4 p.m. to midnight, with gates opening at 3 p.m. According to city hall, gusts exceeded 107 km/h near Salgado Filho Airport and reached 93 km/h at the municipal monitoring station in Guarujá.",
+        "analysis": "The change affects residents, tourists, performers and workers involved in the celebration. Canceling the original event prioritizes the safety of construction crews and the audience, while rescheduling aims to preserve the contracted performances.",
+        "counterpoint": "The revised schedule is a plan announced by city hall, not a guarantee that the event will take place. The announcement does not quantify financial losses or confirm fireworks on the new date."
+      },
+      "es": {
+        "title": "PORTO ALEGRE CANCELA EL FIN DE AÑO TRAS LA DESTRUCCIÓN DEL ESCENARIO POR EL VIENTO",
+        "subtitle": "Los conciertos del Parque Harmonia se reprogramaron para el 3 de enero de 2027 tras una evaluación técnica de seguridad.",
+        "facts": "El Ayuntamiento de Porto Alegre canceló el 30 de diciembre de 2026 la celebración de fin de año prevista para el día siguiente en el Parque Harmonia, después de que fuertes vientos destruyeran el escenario. Los conciertos se trasladaron al 3 de enero de 2027, de las 16 horas a la medianoche, con apertura de puertas a las 15 horas. Según el Ayuntamiento, las ráfagas superaron los 107 km/h cerca del aeropuerto Salgado Filho y alcanzaron 93 km/h en la estación municipal del barrio Guarujá.",
+        "analysis": "El cambio afecta a residentes, turistas, artistas y trabajadores vinculados a la celebración. La cancelación en la fecha original prioriza la seguridad del montaje y del público, mientras que la reprogramación busca mantener las actuaciones contratadas.",
+        "counterpoint": "La nueva programación es una previsión anunciada por el Ayuntamiento, no una garantía de realización. El comunicado no cuantifica las pérdidas económicas ni confirma fuegos artificiales para la nueva fecha."
+      }
+    },
     {
       "id": "lula-completa-41-ministerios-2026-12-30",
       "date": "2026-12-30",
