@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "dengue-alerta-866-mil-casos-temporada-2027-2026-12-31",
+      "date": "2026-12-31",
+      "category": "SAÚDE",
+      "title": "SAÚDE ALERTA PARA RISCO DE ALTA DA DENGUE EM 2027",
+      "subtitle": "Projeção citada pelo Ministério da Saúde estima 866 mil casos prováveis na temporada.",
+      "facts": "Em 30 de dezembro de 2026, o Ministério da Saúde reforçou a prevenção da dengue no Brasil diante do risco de aumento da transmissão no início de 2027. Segundo a pasta, o Infodengue estima 866 mil casos prováveis na temporada. Até 12 de dezembro de 2026, foram registrados 544.358 casos prováveis, 66,4% abaixo do mesmo período de 2025.",
+      "analysis": "O alerta permite que municípios planejem equipes e ações de vigilância antes do aumento sazonal. A eliminação de criadouros e a vacinação dos grupos elegíveis pelo Sistema Único de Saúde (SUS) integram a resposta.",
+      "counterpoint": "A estimativa não é uma contagem de casos futuros. A evolução depende das condições climáticas, da circulação viral e da efetividade das medidas de controle.",
+      "sources": [
+        {
+          "name": "Ministério da Saúde",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-reforca-prevencao-contra-dengue-diante-do-periodo-de-sazonalidade-das-arboviroses"
+        }
+      ],
+      "en": {
+        "title": "HEALTH MINISTRY WARNS OF DENGUE RISK IN 2027",
+        "subtitle": "A forecast cited by Brazil's Health Ministry estimates 866,000 probable cases during the season.",
+        "facts": "On December 30, 2026, Brazil's Health Ministry reinforced dengue prevention amid the risk of increased transmission in early 2027. According to the ministry, Infodengue estimates 866,000 probable cases during the season. By December 12, 2026, 544,358 probable cases had been recorded, 66.4% below the same period in 2025.",
+        "analysis": "The warning allows municipalities to plan staffing and surveillance before the seasonal increase. Eliminating breeding sites and vaccinating eligible groups through the Unified Health System (SUS) are part of the response.",
+        "counterpoint": "The estimate is not a count of future cases. Outcomes depend on weather, viral circulation and the effectiveness of control measures.",
+        "slug": "health-ministry-warns-of-dengue-risk-in-2027-2026-12-31"
+      },
+      "es": {
+        "title": "SALUD ALERTA DEL RIESGO DE AUMENTO DEL DENGUE EN 2027",
+        "subtitle": "Una proyección citada por el Ministerio de Salud de Brasil estima 866.000 casos probables durante la temporada.",
+        "facts": "El 30 de diciembre de 2026, el Ministerio de Salud de Brasil reforzó la prevención del dengue ante el riesgo de mayor transmisión a comienzos de 2027. Según el ministerio, Infodengue estima 866.000 casos probables durante la temporada. Hasta el 12 de diciembre de 2026 se registraron 544.358 casos probables, un 66,4% menos que en el mismo período de 2025.",
+        "analysis": "La alerta permite a los municipios planificar personal y vigilancia antes del aumento estacional. La eliminación de criaderos y la vacunación de grupos elegibles mediante el Sistema Único de Salud (SUS) forman parte de la respuesta.",
+        "counterpoint": "La estimación no es un recuento de casos futuros. La evolución depende del clima, la circulación viral y la eficacia de las medidas de control.",
+        "slug": "salud-alerta-del-riesgo-de-aumento-del-dengue-en-2027-2026-12-31"
+      },
+      "firstSeen": "2026-12-31T20:56:50.000Z"
+    },
+    {
       "id": "rio-bonito-buscas-dois-vereadores-2026-12-31",
       "date": "2026-12-31",
       "category": "SEGURANÇA",
