@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "para-incendios-100-milhoes-60-contratacoes-2026-12-31",
+      "date": "2026-12-31",
+      "category": "MEIO AMBIENTE",
+      "title": "GOVERNO ANUNCIA R$ 100 MILHÕES PARA COMBATER INCÊNDIOS NO PARÁ",
+      "subtitle": "Pacote prevê 60 contratações emergenciais e reforço das operações contra o fogo no oeste paraense.",
+      "facts": "Uma comitiva federal anunciou em Santarém, no Pará, durante a agenda de 30 e 31 de dezembro de 2026, novas medidas contra os incêndios florestais. Segundo a prefeitura, o pacote prevê crédito suplementar de R$ 100 milhões para o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) e o Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), além de 60 contratações emergenciais. A assistência da Força Nacional do Sistema Único de Saúde (SUS) também deverá continuar.",
+      "analysis": "O reforço busca atender comunidades expostas à fumaça e ampliar a capacidade de combate em áreas de difícil acesso. A concentração de novos focos em municípios vizinhos exige redistribuição de equipes e apoio aéreo, sem abandonar as áreas anteriormente atingidas.",
+      "counterpoint": "O anúncio de crédito e contratações não comprova que todos os recursos já foram executados ou que os profissionais chegaram ao campo. A evolução dos incêndios depende também das condições meteorológicas, da logística e da prevenção de novas queimadas.",
+      "sources": [
+        {
+          "name": "Prefeitura de Santarém",
+          "url": "https://santarem.pa.gov.br/noticias/governo-e-administracao/comitiva-federal-anuncia-medidas-apos-demandas-da-prefeitura-de-santarem-sobre-queimadas-ocqplz"
+        },
+        {
+          "name": "O Liberal / Agência Estado",
+          "url": "https://www.oliberal.com/para/governo-anuncia-r-100-milhoes-para-combater-incendios-no-oeste-do-para-1.1208829"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL ANNOUNCES BRL 100 MILLION TO FIGHT WILDFIRES IN PARÁ",
+        "subtitle": "The package includes 60 emergency hires and stronger firefighting operations in western Pará.",
+        "facts": "A federal delegation announced new wildfire response measures in Santarém, Pará, during its December 30–31, 2026 visit. According to the city government, the package includes BRL 100 million in supplementary funding for the Brazilian Institute of Environment and Renewable Natural Resources (Ibama) and the Chico Mendes Institute for Biodiversity Conservation (ICMBio), as well as 60 emergency hires. Assistance from the National Force of Brazil's Unified Health System (SUS) is also expected to continue.",
+        "analysis": "The measures aim to support communities exposed to smoke and expand firefighting capacity in hard-to-reach areas. New fire concentrations in neighboring municipalities require teams and aerial support to be redistributed without abandoning previously affected areas.",
+        "counterpoint": "Announced funding and hiring do not establish that all funds have been spent or personnel deployed. Fire conditions also depend on weather, logistics and prevention of new fires.",
+        "slug": "brazil-announces-brl-100-million-to-fight-wildfires-in-para-2026-12-31"
+      },
+      "es": {
+        "title": "BRASIL ANUNCIA 100 MILLONES DE REALES PARA COMBATIR INCENDIOS EN PARÁ",
+        "subtitle": "El paquete prevé 60 contrataciones de emergencia y refuerzos contra el fuego en el oeste de Pará.",
+        "facts": "Una delegación federal anunció nuevas medidas contra los incendios forestales en Santarém, Pará, durante su visita del 30 y 31 de diciembre de 2026. Según la alcaldía, el paquete prevé un crédito suplementario de 100 millones de reales para el Instituto Brasileño del Medio Ambiente y de los Recursos Naturales Renovables (Ibama) y el Instituto Chico Mendes de Conservación de la Biodiversidad (ICMBio), además de 60 contrataciones de emergencia. También está prevista la continuidad de la asistencia de la Fuerza Nacional del Sistema Único de Salud (SUS).",
+        "analysis": "El refuerzo busca atender a las comunidades expuestas al humo y ampliar la capacidad de combate en zonas de difícil acceso. Los nuevos focos en municipios vecinos requieren redistribuir equipos y apoyo aéreo sin abandonar las zonas previamente afectadas.",
+        "counterpoint": "El anuncio de créditos y contrataciones no demuestra que todos los fondos se hayan ejecutado ni que el personal haya llegado al terreno. La evolución de los incendios depende también del clima, la logística y la prevención de nuevas quemas.",
+        "slug": "brasil-anuncia-100-millones-de-reales-para-combatir-incendios-en-para-2026-12-31"
+      },
+      "firstSeen": "2026-12-31T16:57:05.000Z"
+    },
+    {
       "id": "gasolina-desoneracao-janeiro-079-2026-12-31",
       "date": "2026-12-31",
       "category": "ECONOMIA",
