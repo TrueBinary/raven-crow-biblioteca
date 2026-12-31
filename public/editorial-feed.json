@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "temporal-rio-grande-do-sul-2026-12-30",
+      "date": "2026-12-30",
+      "category": "BRASIL",
+      "title": "TEMPORAL NO RIO GRANDE DO SUL DEIXA DOIS MORTOS E 1,2 MILHÃO DE CLIENTES SEM LUZ NO PICO",
+      "subtitle": "Vendaval interrompe serviços e mobiliza gabinete estadual de resposta a desastres.",
+      "facts": "Um temporal atingiu o Rio Grande do Sul em 30 de dezembro de 2026, provocando duas mortes, segundo o jornal Zero Hora. A publicação informou rajadas de 107,4 km/h em Porto Alegre e um pico de 1,2 milhão de clientes sem energia nas duas concessionárias. Na mesma noite, o governo estadual reuniu o Gabinete Integrado de Gerenciamento de Desastres para coordenar a resposta.",
+      "analysis": "A interrupção simultânea de energia, telefonia e transportes dificulta o atendimento à população e a retomada das atividades. A coordenação entre municípios, concessionárias e equipes de emergência é especialmente relevante durante as festas de fim de ano.",
+      "counterpoint": "Os levantamentos estaduais ainda eram preliminares. O pico de clientes sem energia não representa necessariamente o total que permanece sem fornecimento; os números podem mudar conforme o restabelecimento da rede.",
+      "sources": [
+        {
+          "name": "Zero Hora — 30/12/2026",
+          "url": "https://gauchazh.clicrbs.com.br/geral/noticia/2026/12/temporal-com-vento-acima-de-100-km-h-provoca-duas-mortes-e-transtornos-no-rs-cmyapenlr00z9017ugnzkmcsv.html"
+        },
+        {
+          "name": "Defesa Civil do Rio Grande do Sul — 30/12/2026",
+          "url": "https://www.defesacivil.rs.gov.br/governo-do-estado-mobiliza-orgaos-para-atendimento-aos-municipios-atingidos-pelas-tempestades-no-rs"
+        }
+      ],
+      "en": {
+        "title": "STORM IN SOUTHERN BRAZIL KILLS TWO AND LEAVES 1.2 MILLION CUSTOMERS WITHOUT POWER AT PEAK",
+        "subtitle": "Severe winds disrupt services and prompt a coordinated state disaster response.",
+        "facts": "A storm struck Rio Grande do Sul, Brazil, on December 30, 2026, killing two people, according to Zero Hora newspaper. It reported gusts of 107.4 km/h in Porto Alegre and a peak of 1.2 million customers without electricity across two utilities. That evening, the state government convened its integrated disaster management cabinet to coordinate the response.",
+        "analysis": "Simultaneous disruptions to electricity, telecommunications and transport complicate assistance and recovery. Coordination among municipalities, utilities and emergency teams is particularly important during the year-end holidays.",
+        "counterpoint": "State assessments were still preliminary. The peak number of customers without power does not necessarily represent the number still affected; figures may change as service is restored.",
+        "slug": "storm-in-southern-brazil-kills-two-and-leaves-1-2-million-customers-without-2026-12-30"
+      },
+      "es": {
+        "title": "TEMPORAL EN EL SUR DE BRASIL DEJA DOS MUERTOS Y HASTA 1,2 MILLONES DE CLIENTES SIN LUZ",
+        "subtitle": "Los fuertes vientos interrumpen servicios y movilizan al gabinete estatal de respuesta a desastres.",
+        "facts": "Un temporal azotó Rio Grande do Sul, Brasil, el 30 de diciembre de 2026 y causó dos muertes, según el diario Zero Hora. El medio informó de ráfagas de 107,4 km/h en Porto Alegre y un máximo de 1,2 millones de clientes sin electricidad entre dos distribuidoras. Esa noche, el gobierno estatal reunió a su gabinete integrado de gestión de desastres para coordinar la respuesta.",
+        "analysis": "Las interrupciones simultáneas de electricidad, telefonía y transporte dificultan la asistencia y la recuperación. La coordinación entre municipios, distribuidoras y equipos de emergencia es especialmente importante durante las fiestas de fin de año.",
+        "counterpoint": "Los balances estatales todavía eran preliminares. El máximo de clientes sin luz no equivale necesariamente al número que sigue afectado; las cifras pueden cambiar a medida que se restablezca el servicio.",
+        "slug": "temporal-en-el-sur-de-brasil-deja-dos-muertos-y-hasta-1-2-millones-de-clientes-2026-12-30"
+      }
+    },
+    {
       "id": "bc-divida-bruta-836-pib-novembro-2026-12-30",
       "date": "2026-12-30",
       "category": "ECONOMIA",
