@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "rs-defesa-civil-157-municipios-temporais-2026-12-31",
+      "date": "2026-12-31",
+      "category": "BRASIL",
+      "title": "DEFESA CIVIL NACIONAL MONITORA 157 MUNICÍPIOS GAÚCHOS APÓS TEMPORAIS",
+      "subtitle": "Governo federal mantém alerta laranja enquanto o estado coordena assistência e recuperação de serviços.",
+      "facts": "Em 31 de dezembro de 2026, a Defesa Civil Nacional informou que acompanha 157 municípios do Rio Grande do Sul atingidos por temporais. O Centro Nacional de Gerenciamento de Riscos e Desastres (Cenad) opera em alerta laranja. Na reunião estadual de 30 de dezembro, a Defesa Civil informou que o órgão rodoviário registrou sete interdições totais e seis parciais por queda de árvores.",
+      "analysis": "A coordenação entre União, estado e municípios pode facilitar a distribuição de assistência humanitária e o restabelecimento de serviços essenciais. Bloqueios rodoviários dificultam deslocamentos e entregas de suprimentos.",
+      "counterpoint": "Os levantamentos estaduais são preliminares e podem mudar. O nível operacional do Cenad não significa que todos os municípios estejam sob o mesmo risco meteorológico.",
+      "sources": [
+        {
+          "name": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/"
+        },
+        {
+          "name": "Defesa Civil do Rio Grande do Sul",
+          "url": "https://www.defesacivil.rs.gov.br/governo-do-estado-mobiliza-orgaos-para-atendimento-aos-municipios-atingidos-pelas-tempestades-no-rs"
+        }
+      ],
+      "en": {
+        "title": "NATIONAL CIVIL DEFENSE MONITORS 157 MUNICIPALITIES IN SOUTHERN BRAZIL AFTER STORMS",
+        "subtitle": "Federal authorities maintain an orange operational alert as the state coordinates relief and service restoration.",
+        "facts": "On December 31, 2026, Brazil's National Civil Defense reported monitoring 157 municipalities affected by storms in Rio Grande do Sul. The National Center for Risk and Disaster Management (Cenad) is operating at orange alert level. At a state meeting on December 30, Civil Defense reported that the road authority had recorded seven full and six partial road closures due to fallen trees.",
+        "analysis": "Coordination among federal, state and municipal authorities can facilitate humanitarian assistance and restoration of essential services. Road closures complicate travel and supply deliveries.",
+        "counterpoint": "State assessments are preliminary and may change. Cenad's operational alert does not mean every municipality faces the same weather risk.",
+        "slug": "national-civil-defense-monitors-157-municipalities-in-southern-brazil-after-2026-12-31"
+      },
+      "es": {
+        "title": "DEFENSA CIVIL NACIONAL MONITOREA 157 MUNICIPIOS DEL SUR DE BRASIL TRAS TEMPORALES",
+        "subtitle": "El gobierno federal mantiene la alerta naranja mientras el estado coordina la asistencia y la recuperación de servicios.",
+        "facts": "El 31 de diciembre de 2026, la Defensa Civil Nacional de Brasil informó que monitorea 157 municipios de Rio Grande do Sul afectados por temporales. El Centro Nacional de Gestión de Riesgos y Desastres (Cenad) opera en alerta naranja. En una reunión estatal del 30 de diciembre, la Defensa Civil informó que el organismo vial registró siete cierres totales y seis parciales por caída de árboles.",
+        "analysis": "La coordinación entre las autoridades federales, estatales y municipales puede facilitar la asistencia humanitaria y el restablecimiento de servicios esenciales. Los cierres viales dificultan los desplazamientos y la entrega de suministros.",
+        "counterpoint": "Los balances estatales son preliminares y pueden cambiar. El nivel operativo del Cenad no significa que todos los municipios afronten el mismo riesgo meteorológico.",
+        "slug": "defensa-civil-nacional-monitorea-157-municipios-del-sur-de-brasil-tras-2026-12-31"
+      },
+      "firstSeen": "2026-12-31T22:56:13.000Z"
+    },
+    {
       "id": "dengue-alerta-866-mil-casos-temporada-2027-2026-12-31",
       "date": "2026-12-31",
       "category": "SAÚDE",
