@@ -2,9 +2,47 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-31T05:04:29.000Z",
+  "updatedAt": "2026-12-31T06:04:04.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "bc-divida-bruta-836-pib-novembro-2026-12-30",
+      "date": "2026-12-30",
+      "category": "ECONOMIA",
+      "title": "DÍVIDA BRUTA BRASILEIRA ATINGE 83,6% DO PIB EM NOVEMBRO",
+      "subtitle": "Banco Central aponta dívida de R$ 11,4 trilhões e avanço de 5,4 pontos percentuais no ano.",
+      "facts": "O Banco Central do Brasil divulgou em 30 de dezembro as estatísticas fiscais nacionais de novembro de 2026. A dívida bruta do governo geral chegou a R$ 11,4 trilhões, ou 83,6% do Produto Interno Bruto (PIB), alta mensal de 0,3 ponto percentual segundo a série atualizada. Os juros nominais do setor público somaram R$ 101 bilhões no mês e R$ 1,2298 trilhão em doze meses.",
+      "analysis": "A incorporação de juros explica parte importante do aumento do endividamento. Uma trajetória persistente de alta pode reduzir a margem fiscal para investimentos e serviços públicos e elevar a sensibilidade do orçamento ao custo de financiamento.",
+      "counterpoint": "A relação dívida/PIB também depende do crescimento nominal da economia e de revisões estatísticas. O dado de outubro divulgado anteriormente era de 83,7%; a comparação mensal deve usar a série revisada do Banco Central, que aponta 83,3% para outubro. O indicador isolado não demonstra insolvência.",
+      "sources": [
+        {
+          "name": "Banco Central do Brasil — nota de 30/12/2026",
+          "url": "https://www.bcb.gov.br/content/estatisticas/hist_estatisticasfiscais/202612_Texto_de_estatisticas_fiscais.pdf"
+        },
+        {
+          "name": "Reuters — InfoMoney, 30/12/2026",
+          "url": "https://www.infomoney.com.br/economia/divida-bruta-sobe-a-836-do-pib-em-novembro-maior-nivel-desde-2021/"
+        },
+        {
+          "name": "Observatório de Taxas — série revisada, 30/12/2026",
+          "url": "https://observatoriodetaxas.tec.br/noticias/divida-bruta-novembro-2026-83-6-por-cento/"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S GROSS DEBT REACHES 83.6% OF GDP IN NOVEMBER",
+        "subtitle": "Central bank reports BRL 11.4 trillion in debt and a 5.4 percentage-point increase this year.",
+        "facts": "Brazil's central bank released national fiscal statistics for November 2026 on December 30. General government gross debt reached BRL 11.4 trillion, or 83.6% of gross domestic product (GDP), up 0.3 percentage points on the month according to the updated series. Public-sector nominal interest totaled BRL 101 billion in November and BRL 1.2298 trillion over twelve months.",
+        "analysis": "Accrued interest accounts for a substantial part of the increase in debt. A sustained rise could narrow fiscal room for investment and public services and make the budget more sensitive to funding costs.",
+        "counterpoint": "The debt-to-GDP ratio also depends on nominal economic growth and statistical revisions. October's previously published figure was 83.7%; monthly comparisons should use the central bank's revised series, which puts October at 83.3%. The indicator alone does not establish insolvency."
+      },
+      "es": {
+        "title": "LA DEUDA BRUTA DE BRASIL ALCANZA EL 83,6% DEL PIB EN NOVIEMBRE",
+        "subtitle": "El banco central informa de 11,4 billones de reales de deuda y un aumento anual de 5,4 puntos porcentuales.",
+        "facts": "El Banco Central de Brasil publicó el 30 de diciembre las estadísticas fiscales nacionales de noviembre de 2026. La deuda bruta del gobierno general alcanzó 11,4 billones de reales, equivalentes al 83,6% del producto interno bruto (PIB), con un aumento mensual de 0,3 puntos porcentuales según la serie actualizada. Los intereses nominales del sector público sumaron 101.000 millones de reales en noviembre y 1,2298 billones en doce meses.",
+        "analysis": "Los intereses devengados explican una parte importante del aumento de la deuda. Una subida persistente podría reducir el margen fiscal para inversiones y servicios públicos y aumentar la sensibilidad del presupuesto al coste de financiación.",
+        "counterpoint": "La relación deuda/PIB también depende del crecimiento nominal de la economía y de las revisiones estadísticas. El dato de octubre publicado anteriormente era del 83,7%; la comparación mensual debe utilizar la serie revisada del banco central, que sitúa octubre en el 83,3%. El indicador por sí solo no demuestra insolvencia."
+      }
+    },
     {
       "id": "ibovespa-fechamento-anual-2026-2026-12-30",
       "date": "2026-12-30",
