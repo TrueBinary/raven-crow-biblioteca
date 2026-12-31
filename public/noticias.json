@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-31T17:57:00.000Z",
+  "updatedAt": "2026-12-31T19:01:28.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "rio-bonito-buscas-dois-vereadores-2026-12-31",
+      "date": "2026-12-31",
+      "category": "SEGURANÇA",
+      "title": "POLÍCIA FAZ BUSCAS CONTRA DOIS VEREADORES NO CASO RIO BONITO",
+      "subtitle": "Investigação sobre a morte do prefeito Marcos Abrahão apura possível ligação entre disputas políticas e o homicídio.",
+      "facts": "A Polícia Civil do Rio de Janeiro cumpriu mandados de busca e apreensão em 31 de dezembro de 2026 contra dois vereadores de Rio Bonito, em diligências realizadas também em Maricá. Segundo a Rádio Nacional, a investigação trata do assassinato do prefeito Marcos Abrahão, ocorrido em 9 de dezembro. A Tribuna informa que duas pessoas já haviam sido presas no decorrer do inquérito.",
+      "analysis": "A nova etapa procura esclarecer se as disputas pelo comando da prefeitura tiveram relação com o homicídio. A coleta de documentos e dados pode ajudar a distinguir conflitos políticos de eventual responsabilidade criminal. A população depende da continuidade dos serviços municipais e de uma investigação independente.",
+      "counterpoint": "Mandados de busca não equivalem a condenação. A defesa de Aliomar Guimarães nega envolvimento e afirma que ele está à disposição das autoridades, segundo A Tribuna. A investigação permanece aberta e a responsabilidade individual ainda precisa ser demonstrada.",
+      "sources": [
+        {
+          "name": "Rádio Nacional / EBC",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/vereadores-sao-investigados-pelo-assassinato-do-prefeito-de-rio-bonito"
+        },
+        {
+          "name": "A Tribuna RJ",
+          "url": "https://www.atribunarj.com.br/materia/policia-civil-faz-operacao-na-casa-de-dois-vereadores-de-rio-bonito"
+        }
+      ],
+      "en": {
+        "title": "POLICE SEARCH TWO COUNCILLORS IN RIO BONITO CASE",
+        "subtitle": "The investigation into Mayor Marcos Abrahão's death examines a possible link between political disputes and the killing.",
+        "facts": "Rio de Janeiro Civil Police executed search warrants on December 31, 2026 targeting two Rio Bonito councillors, with searches also conducted in Maricá. According to Rádio Nacional, the investigation concerns the killing of Mayor Marcos Abrahão on December 9. A Tribuna reports that two people had already been arrested during the inquiry.",
+        "analysis": "The new phase seeks to establish whether disputes over control of the municipal government were linked to the killing. Documents and data may help distinguish political conflicts from potential criminal responsibility. Residents depend on continuity of municipal services and an independent investigation.",
+        "counterpoint": "Search warrants do not constitute convictions. According to A Tribuna, Aliomar Guimarães's defence denies involvement and says he is available to authorities. The inquiry remains open and individual responsibility has yet to be established."
+      },
+      "es": {
+        "title": "LA POLICÍA REGISTRA INMUEBLES DE DOS CONCEJALES EN EL CASO RIO BONITO",
+        "subtitle": "La investigación de la muerte del alcalde Marcos Abrahão examina un posible vínculo entre disputas políticas y el homicidio.",
+        "facts": "La Policía Civil de Río de Janeiro ejecutó órdenes de registro e incautación el 31 de diciembre de 2026 contra dos concejales de Rio Bonito, con diligencias también en Maricá. Según Rádio Nacional, la investigación aborda el asesinato del alcalde Marcos Abrahão, ocurrido el 9 de diciembre. A Tribuna informa que dos personas ya habían sido detenidas durante la investigación.",
+        "analysis": "La nueva fase busca esclarecer si las disputas por el control del gobierno municipal estuvieron relacionadas con el homicidio. Los documentos y datos pueden ayudar a distinguir conflictos políticos de una eventual responsabilidad penal. La población depende de la continuidad de los servicios municipales y de una investigación independiente.",
+        "counterpoint": "Las órdenes de registro no equivalen a condenas. Según A Tribuna, la defensa de Aliomar Guimarães niega su participación y afirma que está a disposición de las autoridades. La investigación sigue abierta y la responsabilidad individual aún debe demostrarse."
+      }
+    },
     {
       "id": "bc-autoriza-grafeno-quick-soft-duplicatas-2026-12-31",
       "date": "2026-12-31",
