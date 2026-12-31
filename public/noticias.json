@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-31T11:55:10.000Z",
+  "updatedAt": "2026-12-31T12:59:02.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "agu-editais-170-vagas-carreiras-juridicas-2026-12-30",
+      "date": "2026-12-30",
+      "category": "JUSTIÇA",
+      "title": "AGU PUBLICA EDITAIS PARA 170 VAGAS EM CARREIRAS JURÍDICAS",
+      "subtitle": "Seleção exige aprovação em exame nacional prévio, com inscrições em janeiro de 2027.",
+      "facts": "A Advocacia-Geral da União (AGU) divulgou em 30 de dezembro de 2026, no Brasil, os editais de seleção para quatro carreiras jurídicas federais. Segundo a instituição, são 170 vagas: 50 para cada uma das carreiras de advogado da União, procurador da Fazenda Nacional e procurador federal, além de 20 para procurador do Banco Central. As inscrições para o Exame Nacional da Advocacia Pública (ENAP) estão previstas de 6 a 28 de janeiro de 2027, com taxa de R$ 96 e prova em 21 de março.",
+      "analysis": "O exame comum permite concentrar a habilitação inicial dos interessados nas quatro carreiras. Após essa etapa, a inscrição nos concursos terá taxa única de R$ 375, permitindo disputar as quatro provas objetivas antes da escolha definitiva de carreira.",
+      "counterpoint": "A aprovação no exame nacional não garante nomeação nem acrescenta pontos à classificação. Os candidatos ainda precisam cumprir os requisitos e superar as etapas específicas de cada concurso.",
+      "sources": [
+        {
+          "name": "Advocacia-Geral da União",
+          "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/agu-publica-editais-de-concursos-com-170-vagas-para-carreiras-juridicas"
+        },
+        {
+          "name": "Edital matriz AGU",
+          "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/agu-publica-editais-de-concursos-com-170-vagas-para-carreiras-juridicas/EDITALAGUCSAGUN1MATRIZ.pdf"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S ATTORNEY GENERAL'S OFFICE ANNOUNCES 170 LEGAL CAREER VACANCIES",
+        "subtitle": "Applicants must first pass a national qualifying exam, with registration in January 2027.",
+        "facts": "Brazil's Attorney General's Office (AGU) released recruitment notices for four federal legal careers on December 30, 2026. The agency announced 170 vacancies: 50 each for federal government attorneys, National Treasury attorneys and federal agency attorneys, plus 20 for Central Bank attorneys. Registration for the National Public Advocacy Examination (ENAP) is scheduled for January 6–28, 2027, with a BRL 96 fee and an examination on March 21.",
+        "analysis": "The common exam consolidates initial qualification for the four careers. Subsequently, a single BRL 375 registration fee will allow applicants to take all four objective tests before making their final career choice.",
+        "counterpoint": "Passing the national exam neither guarantees appointment nor adds ranking points. Applicants must still meet the requirements and pass the specific stages of each recruitment process."
+      },
+      "es": {
+        "title": "LA ABOGACÍA GENERAL DE LA UNIÓN DE BRASIL CONVOCA 170 PLAZAS JURÍDICAS",
+        "subtitle": "La selección exige aprobar un examen nacional previo, con inscripciones en enero de 2027.",
+        "facts": "La Abogacía General de la Unión (AGU) publicó el 30 de diciembre de 2026, en Brasil, las convocatorias para cuatro carreras jurídicas federales. Según la institución, hay 170 plazas: 50 para cada una de las carreras de abogado de la Unión, procurador de Hacienda Nacional y procurador federal, además de 20 para procurador del Banco Central. La inscripción al Examen Nacional de la Abogacía Pública (ENAP) está prevista del 6 al 28 de enero de 2027, con una tasa de 96 reales y prueba el 21 de marzo.",
+        "analysis": "El examen común concentra la habilitación inicial de los aspirantes a las cuatro carreras. Posteriormente, una tasa única de 375 reales permitirá realizar las cuatro pruebas objetivas antes de elegir definitivamente una carrera.",
+        "counterpoint": "Aprobar el examen nacional no garantiza un nombramiento ni suma puntos a la clasificación. Los aspirantes todavía deben cumplir los requisitos y superar las etapas específicas de cada concurso."
+      }
+    },
     {
       "id": "porto-alegre-cancela-reveillon-palco-2026-12-30",
       "date": "2026-12-30",
