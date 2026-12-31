@@ -1,6 +1,46 @@
 {
   "articles": [
     {
+      "id": "lula-completa-41-ministerios-2026-12-30",
+      "date": "2026-12-30",
+      "category": "POLÍTICA",
+      "title": "LULA COMPLETA EQUIPE DE 41 MINISTÉRIOS PARA O QUARTO MANDATO",
+      "subtitle": "Anúncio dos 21 nomes restantes encerra a formação do primeiro escalão; posse ministerial está prevista para 5 de janeiro.",
+      "facts": "Em Brasília, em 30 de dezembro de 2026, o presidente Luiz Inácio Lula da Silva concluiu a escolha da equipe ministerial do próximo mandato. Segundo a Agência Brasil, foram anunciados 21 nomes, somados aos 20 anteriormente confirmados, totalizando 41 pastas. Rafael Fonteles foi indicado para a Educação, João Campos para Ciência e Tecnologia e Jorge Viana para o Meio Ambiente. O Planalto prevê a posse dos ministros em 5 de janeiro de 2027.",
+      "analysis": "A distribuição das pastas entre diferentes partidos busca ampliar o apoio legislativo ao governo. A composição também define os responsáveis pela execução das políticas públicas, enquanto a coordenação entre ministérios será importante para evitar sobreposição de atribuições.",
+      "counterpoint": "A indicação dos ministros não demonstra, por si só, aumento de despesas nem garante maioria parlamentar. Esses efeitos dependerão da estrutura administrativa efetiva, do orçamento e das votações no Congresso.",
+      "sources": [
+        {
+          "name": "Agência Gov — via Planalto",
+          "url": "https://agenciagov.ebc.com.br/noticias/202612/com-rafael-fonteles-no-mec-lula-define-todo-o-novo-ministerio"
+        },
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/saiba-mais-governo-divulga-lista-completa-dos-ministros-no-novo-mandato-de-lula.htm"
+        }
+      ],
+      "en": {
+        "title": "LULA COMPLETES 41-MINISTRY TEAM FOR FOURTH TERM",
+        "subtitle": "The announcement of the remaining 21 nominees completes the cabinet lineup, with ministers due to take office on January 5.",
+        "facts": "In Brasília on December 30, 2026, President Luiz Inácio Lula da Silva completed the selection of his next cabinet. According to Agência Brasil, 21 nominees were announced, joining 20 previously confirmed names for a total of 41 ministries. Rafael Fonteles was nominated for Education, João Campos for Science and Technology, and Jorge Viana for the Environment. The presidential office expects ministers to take office on January 5, 2027.",
+        "analysis": "Allocating ministries among different parties aims to broaden legislative support for the government. The lineup also determines who will implement public policies, while coordination among ministries will be important to prevent overlapping responsibilities.",
+        "counterpoint": "The nominations alone neither demonstrate higher spending nor guarantee a parliamentary majority. Those outcomes will depend on the actual administrative structure, budget and congressional votes.",
+        "slug": "lula-completes-41-ministry-team-for-fourth-term-2026-12-30"
+      },
+      "es": {
+        "title": "LULA COMPLETA SU EQUIPO DE 41 MINISTERIOS PARA EL CUARTO MANDATO",
+        "subtitle": "El anuncio de los 21 nombres restantes completa el gabinete, cuya toma de posesión está prevista para el 5 de enero.",
+        "facts": "En Brasilia, el 30 de diciembre de 2026, el presidente Luiz Inácio Lula da Silva concluyó la selección del gabinete de su próximo mandato. Según Agência Brasil, se anunciaron 21 nombres que se suman a los 20 confirmados anteriormente, para un total de 41 ministerios. Rafael Fonteles fue designado para Educación, João Campos para Ciencia y Tecnología y Jorge Viana para Medio Ambiente. La Presidencia prevé la toma de posesión de los ministros el 5 de enero de 2027.",
+        "analysis": "La distribución de ministerios entre distintos partidos busca ampliar el apoyo legislativo al Gobierno. La composición también define quiénes ejecutarán las políticas públicas, mientras que la coordinación entre ministerios será importante para evitar la duplicación de competencias.",
+        "counterpoint": "Los nombramientos por sí solos no demuestran un aumento del gasto ni garantizan una mayoría parlamentaria. Esos resultados dependerán de la estructura administrativa efectiva, del presupuesto y de las votaciones en el Congreso.",
+        "slug": "lula-completa-su-equipo-de-41-ministerios-para-el-cuarto-mandato-2026-12-30"
+      }
+    },
+    {
       "id": "reveillon-11-capitais-134-milhoes-2026-12-30",
       "date": "2026-12-30",
       "category": "ECONOMIA",
