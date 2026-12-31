@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-30T23:57:48.614Z",
+  "updatedAt": "2026-12-31T02:04:25.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-seguranca-publica-18-bilhao-2027-2026-12-30",
+      "date": "2026-12-30",
+      "category": "SEGURANÇA",
+      "title": "UNIÃO RESERVA R$ 1,8 BILHÃO PARA SEGURANÇA PÚBLICA EM 2027",
+      "subtitle": "Recursos empenhados em 2026 incluem a aquisição de 1.948 viaturas e a modernização das polícias.",
+      "facts": "O Ministério da Justiça anunciou em Brasília, em 30 de dezembro de 2026, a reserva de R$ 1,8 bilhão para investimentos em segurança pública em 2027. Segundo a pasta, R$ 693,3 milhões serão destinados à aquisição de 1.948 viaturas para os estados. Os recursos foram empenhados em 2026 e serão administrados pelo novo Ministério da Segurança Pública.",
+      "analysis": "A renovação das frotas pode melhorar a disponibilidade de veículos para as polícias estaduais. A distribuição dos recursos entre União e estados exigirá coordenação para atender às necessidades locais.",
+      "counterpoint": "O empenho não equivale à entrega dos equipamentos. Os efeitos sobre a segurança dependerão da execução das compras, da manutenção das frotas e da avaliação dos resultados.",
+      "sources": [
+        {
+          "name": "Ministério da Justiça — anúncio de 30/12/2026",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-lula-garante-r-1-8-bilhao-para-a-seguranca-publica-em-2027"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL SETS ASIDE BRL 1.8 BILLION FOR PUBLIC SECURITY IN 2027",
+        "subtitle": "Funds committed in 2026 include the purchase of 1,948 vehicles and police modernization.",
+        "facts": "Brazil's Ministry of Justice announced in Brasília on December 30, 2026, that BRL 1.8 billion had been set aside for public security investment in 2027. According to the ministry, BRL 693.3 million will fund the purchase of 1,948 vehicles for the states. The funds were committed in 2026 and will be administered by the new Ministry of Public Security.",
+        "analysis": "Fleet renewal may improve vehicle availability for state police forces. Allocating resources between federal and state authorities will require coordination to address local needs.",
+        "counterpoint": "A budget commitment does not mean equipment has been delivered. Security outcomes will depend on procurement, fleet maintenance and evaluation."
+      },
+      "es": {
+        "title": "BRASIL RESERVA 1.800 MILLONES DE REALES PARA SEGURIDAD PÚBLICA EN 2027",
+        "subtitle": "Los fondos comprometidos en 2026 incluyen la compra de 1.948 vehículos y la modernización policial.",
+        "facts": "El Ministerio de Justicia de Brasil anunció en Brasilia el 30 de diciembre de 2026 la reserva de 1.800 millones de reales para inversiones en seguridad pública en 2027. Según el ministerio, 693,3 millones de reales financiarán la compra de 1.948 vehículos para los estados. Los fondos se comprometieron en 2026 y serán administrados por el nuevo Ministerio de Seguridad Pública.",
+        "analysis": "La renovación de las flotas puede mejorar la disponibilidad de vehículos para las policías estatales. La distribución de recursos entre la Unión y los estados exigirá coordinación para atender las necesidades locales.",
+        "counterpoint": "El compromiso presupuestario no equivale a la entrega de equipos. Los resultados dependerán de las compras, el mantenimiento de las flotas y la evaluación de sus efectos."
+      }
+    },
     {
       "id": "cgu-ocde-ia-ouvidorias-2026-12-30",
       "date": "2026-12-30",
