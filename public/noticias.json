@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-31T12:59:02.000Z",
+  "updatedAt": "2026-12-31T15:05:16.897Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "gasolina-desoneracao-janeiro-079-2026-12-31",
+      "date": "2026-12-31",
+      "category": "ECONOMIA",
+      "title": "GOVERNO PRORROGA DESONERAÇÃO DA GASOLINA COM DESCONTO MENOR EM JANEIRO",
+      "subtitle": "Benefício cai de R$ 0,89 para R$ 0,79 por litro; desoneração do etanol hidratado permanece integral.",
+      "facts": "O governo federal brasileiro anunciou em 31 de dezembro de 2026 a extensão da desoneração da gasolina até 31 de janeiro de 2027, por meio do Decreto 13.226/2026. Segundo o Ministério da Fazenda, citado pela agência eixos e pelo Estadão, a redução tributária passa de R$ 0,89 para R$ 0,79 por litro, com impacto fiscal mensal estimado em R$ 1,78 bilhão, ante R$ 2 bilhões. A desoneração do etanol hidratado permanece integral.",
+      "analysis": "A redução do benefício diminui o custo fiscal estimado em R$ 220 milhões na comparação entre as projeções mensais. Para motoristas e empresas de transporte, a retomada parcial da tributação pode pressionar os custos de abastecimento.",
+      "counterpoint": "A diferença tributária de R$ 0,10 por litro não equivale necessariamente a um aumento idêntico nas bombas. Mistura de etanol, margens comerciais, câmbio e preços do petróleo também influenciam o preço final. A medida tem prazo definido até o fim de janeiro.",
+      "sources": [
+        {
+          "name": "agência eixos",
+          "url": "https://eixos.com.br/combustiveis-e-bioenergia/governo-prorroga-desoneracao-sobre-gasolina-e-etanol-ate-o-fim-de-janeiro/"
+        },
+        {
+          "name": "Estadão Conteúdo / UOL",
+          "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/31/fazenda-desconto-por-litro-da-gasolina-cai-de-r-089-para-r-079-por-litro-de-11-a-311.htm"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL EXTENDS GASOLINE TAX RELIEF WITH A SMALLER JANUARY DISCOUNT",
+        "subtitle": "Relief falls from BRL 0.89 to BRL 0.79 per liter; hydrated ethanol retains its full tax relief.",
+        "facts": "Brazil's federal government announced on December 31, 2026, an extension of gasoline tax relief through January 31, 2027, under Decree 13,226/2026. According to the Finance Ministry, cited by agência eixos and Estadão, relief falls from BRL 0.89 to BRL 0.79 per liter, with an estimated monthly fiscal impact of BRL 1.78 billion, down from BRL 2 billion. Hydrated ethanol retains full tax relief.",
+        "analysis": "The smaller benefit reduces the estimated fiscal cost by BRL 220 million between the monthly projections. For motorists and transport companies, the partial restoration of taxation may increase fueling costs.",
+        "counterpoint": "The BRL 0.10 per liter tax difference does not necessarily translate into an identical increase at the pump. Ethanol blending, commercial margins, exchange rates and oil prices also affect retail prices. The measure runs through the end of January."
+      },
+      "es": {
+        "title": "BRASIL PRORROGA LA EXENCIÓN FISCAL DE LA GASOLINA CON UN DESCUENTO MENOR EN ENERO",
+        "subtitle": "El beneficio baja de 0,89 a 0,79 reales por litro; el etanol hidratado mantiene la exención íntegra.",
+        "facts": "El Gobierno federal brasileño anunció el 31 de diciembre de 2026 la prórroga de la desgravación de la gasolina hasta el 31 de enero de 2027 mediante el Decreto 13.226/2026. Según el Ministerio de Hacienda, citado por agência eixos y Estadão, el beneficio baja de 0,89 a 0,79 reales por litro, con un impacto fiscal mensual estimado de 1.780 millones de reales, frente a 2.000 millones. El etanol hidratado mantiene la exención íntegra.",
+        "analysis": "La reducción del beneficio disminuye el coste fiscal estimado en 220 millones de reales entre las proyecciones mensuales. Para conductores y empresas de transporte, la recuperación parcial de la tributación puede elevar los costes de abastecimiento.",
+        "counterpoint": "La diferencia tributaria de 0,10 reales por litro no implica necesariamente un aumento idéntico en las estaciones de servicio. La mezcla de etanol, los márgenes comerciales, el tipo de cambio y el petróleo también influyen en el precio final. La medida tiene vigencia hasta finales de enero."
+      }
+    },
     {
       "id": "agu-editais-170-vagas-carreiras-juridicas-2026-12-30",
       "date": "2026-12-30",
