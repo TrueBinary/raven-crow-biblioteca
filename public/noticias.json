@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-31T09:00:42.000Z",
+  "updatedAt": "2026-12-31T10:01:54.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "reveillon-11-capitais-134-milhoes-2026-12-30",
+      "date": "2026-12-30",
+      "category": "ECONOMIA",
+      "title": "RÉVEILLON DE 11 CAPITAIS TEM PÚBLICO ESTIMADO EM MAIS DE 13,4 MILHÕES",
+      "subtitle": "Ministério do Turismo reúne projeções municipais para a chegada de 2027, com destaque para Fortaleza e Rio de Janeiro.",
+      "facts": "Em 30 de dezembro de 2026, o Ministério do Turismo divulgou uma compilação das estimativas locais para festas públicas de Ano-Novo em 11 capitais brasileiras. A previsão supera 13,4 milhões de participações, com 2,7 milhões em Fortaleza e 2,5 milhões no Rio de Janeiro. Para Recife, a administração municipal estima movimentação econômica de R$ 1,28 bilhão durante a programação.",
+      "analysis": "A concentração de visitantes tende a elevar a demanda por hospedagem, alimentação e transporte. Para as administrações locais, o desafio é compatibilizar a atividade econômica com serviços públicos adequados e acesso gratuito às celebrações.",
+      "counterpoint": "Os números são projeções, não resultados observados. Algumas cidades contabilizam festivais de vários dias, portanto a soma não representa necessariamente pessoas distintas nem público simultâneo. O impacto econômico previsto também não equivale à receita líquida.",
+      "sources": [
+        {
+          "name": "Ministério do Turismo — 30/12/2026",
+          "url": "https://www.gov.br/turismo/pt-br/assuntos/noticias/capitais-brasileiras-devem-reunir-mais-de-13-4-milhoes-de-pessoas-em-festas-de-reveillon"
+        }
+      ],
+      "en": {
+        "title": "NEW YEAR CELEBRATIONS IN 11 BRAZILIAN CAPITALS EXPECT OVER 13.4 MILLION ATTENDANCES",
+        "subtitle": "Brazil’s Tourism Ministry compiles local forecasts for the arrival of 2027, led by Fortaleza and Rio de Janeiro.",
+        "facts": "On December 30, 2026, Brazil’s Tourism Ministry released a compilation of local forecasts for public New Year celebrations in 11 state capitals. Expected attendance exceeds 13.4 million, including 2.7 million in Fortaleza and 2.5 million in Rio de Janeiro. Recife’s municipal administration estimates R$1.28 billion in economic activity during its festivities.",
+        "analysis": "The influx of visitors is likely to increase demand for accommodation, food and transport. Local authorities face the challenge of balancing economic activity with adequate public services and free access to celebrations.",
+        "counterpoint": "These figures are forecasts, not observed outcomes. Some cities count festivals spanning several days, so the total does not necessarily represent unique individuals or simultaneous attendance. Estimated economic activity is not equivalent to net revenue."
+      },
+      "es": {
+        "title": "LAS FIESTAS DE AÑO NUEVO EN 11 CAPITALES BRASILEÑAS PREVÉN MÁS DE 13,4 MILLONES DE ASISTENCIAS",
+        "subtitle": "El Ministerio de Turismo reúne previsiones locales para la llegada de 2027, encabezadas por Fortaleza y Río de Janeiro.",
+        "facts": "El 30 de diciembre de 2026, el Ministerio de Turismo de Brasil publicó una recopilación de previsiones locales para las fiestas públicas de Año Nuevo en 11 capitales estatales. La asistencia prevista supera los 13,4 millones, incluidos 2,7 millones en Fortaleza y 2,5 millones en Río de Janeiro. La administración municipal de Recife estima una actividad económica de 1.280 millones de reales durante su programación.",
+        "analysis": "La concentración de visitantes probablemente aumentará la demanda de alojamiento, alimentación y transporte. Las autoridades locales afrontan el reto de conciliar la actividad económica con servicios públicos adecuados y el acceso gratuito a las celebraciones.",
+        "counterpoint": "Las cifras son previsiones, no resultados observados. Algunas ciudades contabilizan festivales de varios días, por lo que la suma no representa necesariamente personas distintas ni asistencia simultánea. La actividad económica estimada tampoco equivale a ingresos netos."
+      }
+    },
     {
       "id": "sao-paulo-recorde-calor-dezembro-374-2026-12-30",
       "date": "2026-12-30",
