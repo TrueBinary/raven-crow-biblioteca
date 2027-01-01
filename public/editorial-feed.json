@@ -336,6 +336,9 @@
         "facts": "Rio de Janeiro Civil Police executed search warrants on December 31, 2026 targeting two Rio Bonito councillors, with searches also conducted in Maricá. According to Rádio Nacional, the investigation concerns the killing of Mayor Marcos Abrahão on December 9. A Tribuna reports that two people had already been arrested during the inquiry.",
         "analysis": "The new phase seeks to establish whether disputes over control of the municipal government were linked to the killing. Documents and data may help distinguish political conflicts from potential criminal responsibility. Residents depend on continuity of municipal services and an independent investigation.",
         "counterpoint": "Search warrants do not constitute convictions. According to A Tribuna, Aliomar Guimarães's defence denies involvement and says he is available to authorities. The inquiry remains open and individual responsibility has yet to be established.",
+        "photo_captions": {
+          "1": "File photo: Rio Bonito, Rio de Janeiro, March 2012; not the operation or anyone involved."
+        },
         "slug": "police-search-two-councillors-in-rio-bonito-case-2026-12-31"
       },
       "es": {
@@ -344,8 +347,22 @@
         "facts": "La Policía Civil de Río de Janeiro ejecutó órdenes de registro e incautación el 31 de diciembre de 2026 contra dos concejales de Rio Bonito, con diligencias también en Maricá. Según Rádio Nacional, la investigación aborda el asesinato del alcalde Marcos Abrahão, ocurrido el 9 de diciembre. A Tribuna informa que dos personas ya habían sido detenidas durante la investigación.",
         "analysis": "La nueva fase busca esclarecer si las disputas por el control del gobierno municipal estuvieron relacionadas con el homicidio. Los documentos y datos pueden ayudar a distinguir conflictos políticos de una eventual responsabilidad penal. La población depende de la continuidad de los servicios municipales y de una investigación independiente.",
         "counterpoint": "Las órdenes de registro no equivalen a condenas. Según A Tribuna, la defensa de Aliomar Guimarães niega su participación y afirma que está a disposición de las autoridades. La investigación sigue abierta y la responsabilidad individual aún debe demostrarse.",
+        "photo_captions": {
+          "1": "Foto de archivo: Rio Bonito, Río de Janeiro, marzo de 2012; no muestra la operación ni a sus implicados."
+        },
         "slug": "la-policia-registra-inmuebles-de-dos-concejales-en-el-caso-rio-bonito-2026-12-31"
       },
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cidade_de_Rio_Bonito.jpg/1280px-Cidade_de_Rio_Bonito.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "Public domain",
+          "credit": "Junius",
+          "source_article": "https://commons.wikimedia.org/wiki/File:Cidade_de_Rio_Bonito.jpg",
+          "caption": "Foto de arquivo: vista de Rio Bonito (RJ), março de 2012; não retrata a operação ou seus envolvidos."
+        }
+      ],
       "firstSeen": "2026-12-31T19:01:28.000Z"
     },
     {
@@ -373,6 +390,9 @@
         "facts": "The Central Bank of Brazil (BC) authorized Quick Soft and SPC Grafeno to record electronic trade receivables in decisions dated December 29, 2026 and published in the Official Gazette on December 31. The notice identifies two proceedings, numbered 308397 and 309226. SPC Grafeno said its supervised operating phase is scheduled to last until January 15, 2027.",
         "analysis": "Digital recording allows payment claims arising from deferred-payment sales to be tracked and may help financial institutions assess collateral. Suppliers and buyers may benefit from more traceable records, while new operators expand infrastructure choices.",
         "counterpoint": "Authorization does not guarantee an immediate reduction in interest rates or eliminate fraud. Benefits depend on system integration, data quality and business adoption.",
+        "photo_captions": {
+          "1": "File photo: Central Bank headquarters in Brasília, February 2015; not the current announcement."
+        },
         "slug": "brazil-s-central-bank-authorizes-grafeno-and-quick-soft-to-record-electronic-2026-12-31"
       },
       "es": {
@@ -381,8 +401,22 @@
         "facts": "El Banco Central de Brasil (BC) autorizó a Quick Soft y SPC Grafeno a escriturar duplicatas electrónicas mediante decisiones del 29 de diciembre de 2026 publicadas en el Diario Oficial de la Unión el 31 de diciembre. El aviso identifica dos expedientes, numerados 308397 y 309226. SPC Grafeno informó que su fase de operación asistida está prevista hasta el 15 de enero de 2027.",
         "analysis": "La escrituración digital permite rastrear derechos de cobro derivados de ventas a plazo y puede facilitar la evaluación de garantías por entidades financieras. Proveedores y compradores pueden beneficiarse de registros más trazables, mientras nuevos operadores amplían las opciones de infraestructura.",
         "counterpoint": "La autorización no garantiza una reducción inmediata de los intereses ni elimina el fraude. Los beneficios dependen de la integración de sistemas, la calidad de los datos y la adopción empresarial.",
+        "photo_captions": {
+          "1": "Foto de archivo: sede del Banco Central en Brasilia, febrero de 2015; no corresponde al anuncio actual."
+        },
         "slug": "el-banco-central-de-brasil-autoriza-a-grafeno-y-quick-soft-a-escriturar-2026-12-31"
       },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_%2816011635094%29.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC BY 2.0",
+          "credit": "Jonas Pereira/Agência Senado",
+          "source_article": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16011635094).jpg",
+          "caption": "Foto de arquivo: sede do Banco Central em Brasília, fevereiro de 2015. Não retrata o anúncio atual."
+        }
+      ],
       "firstSeen": "2026-12-31T17:57:00.000Z"
     },
     {
@@ -410,6 +444,9 @@
         "facts": "A federal delegation announced new wildfire response measures in Santarém, Pará, during its December 30–31, 2026 visit. According to the city government, the package includes BRL 100 million in supplementary funding for the Brazilian Institute of Environment and Renewable Natural Resources (Ibama) and the Chico Mendes Institute for Biodiversity Conservation (ICMBio), as well as 60 emergency hires. Assistance from the National Force of Brazil's Unified Health System (SUS) is also expected to continue.",
         "analysis": "The measures aim to support communities exposed to smoke and expand firefighting capacity in hard-to-reach areas. New fire concentrations in neighboring municipalities require teams and aerial support to be redistributed without abandoning previously affected areas.",
         "counterpoint": "Announced funding and hiring do not establish that all funds have been spent or personnel deployed. Fire conditions also depend on weather, logistics and prevention of new fires.",
+        "photo_captions": {
+          "1": "File photo: fires in São Félix do Xingu, Pará, 2008; not the current fires."
+        },
         "slug": "brazil-announces-brl-100-million-to-fight-wildfires-in-para-2026-12-31"
       },
       "es": {
@@ -418,8 +455,22 @@
         "facts": "Una delegación federal anunció nuevas medidas contra los incendios forestales en Santarém, Pará, durante su visita del 30 y 31 de diciembre de 2026. Según la alcaldía, el paquete prevé un crédito suplementario de 100 millones de reales para el Instituto Brasileño del Medio Ambiente y de los Recursos Naturales Renovables (Ibama) y el Instituto Chico Mendes de Conservación de la Biodiversidad (ICMBio), además de 60 contrataciones de emergencia. También está prevista la continuidad de la asistencia de la Fuerza Nacional del Sistema Único de Salud (SUS).",
         "analysis": "El refuerzo busca atender a las comunidades expuestas al humo y ampliar la capacidad de combate en zonas de difícil acceso. Los nuevos focos en municipios vecinos requieren redistribuir equipos y apoyo aéreo sin abandonar las zonas previamente afectadas.",
         "counterpoint": "El anuncio de créditos y contrataciones no demuestra que todos los fondos se hayan ejecutado ni que el personal haya llegado al terreno. La evolución de los incendios depende también del clima, la logística y la prevención de nuevas quemas.",
+        "photo_captions": {
+          "1": "Foto de archivo: quemas en São Félix do Xingu, Pará, 2008; no muestra los incendios actuales."
+        },
         "slug": "brasil-anuncia-100-millones-de-reales-para-combatir-incendios-en-para-2026-12-31"
       },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/QueimadaSaoFelix.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC BY 3.0/br",
+          "credit": "Valter Campanato/Agência Brasil",
+          "source_article": "https://commons.wikimedia.org/wiki/File:QueimadaSaoFelix.jpg",
+          "caption": "Foto de arquivo: queimadas em São Félix do Xingu (PA), 2008; não retrata os incêndios atuais."
+        }
+      ],
       "firstSeen": "2026-12-31T16:57:05.000Z"
     },
     {
@@ -447,6 +498,9 @@
         "facts": "Brazil's federal government announced on December 31, 2026, an extension of gasoline tax relief through January 31, 2027, under Decree 13,226/2026. According to the Finance Ministry, cited by agência eixos and Estadão, relief falls from BRL 0.89 to BRL 0.79 per liter, with an estimated monthly fiscal impact of BRL 1.78 billion, down from BRL 2 billion. Hydrated ethanol retains full tax relief.",
         "analysis": "The smaller benefit reduces the estimated fiscal cost by BRL 220 million between the monthly projections. For motorists and transport companies, the partial restoration of taxation may increase fueling costs.",
         "counterpoint": "The BRL 0.10 per liter tax difference does not necessarily translate into an identical increase at the pump. Ethanol blending, commercial margins, exchange rates and oil prices also affect retail prices. The measure runs through the end of January.",
+        "photo_captions": {
+          "1": "File photo: fuel station, May 2018; it does not indicate January 2027 prices."
+        },
         "slug": "brazil-extends-gasoline-tax-relief-with-a-smaller-january-discount-2026-12-31"
       },
       "es": {
@@ -455,8 +509,22 @@
         "facts": "El Gobierno federal brasileño anunció el 31 de diciembre de 2026 la prórroga de la desgravación de la gasolina hasta el 31 de enero de 2027 mediante el Decreto 13.226/2026. Según el Ministerio de Hacienda, citado por agência eixos y Estadão, el beneficio baja de 0,89 a 0,79 reales por litro, con un impacto fiscal mensual estimado de 1.780 millones de reales, frente a 2.000 millones. El etanol hidratado mantiene la exención íntegra.",
         "analysis": "La reducción del beneficio disminuye el coste fiscal estimado en 220 millones de reales entre las proyecciones mensuales. Para conductores y empresas de transporte, la recuperación parcial de la tributación puede elevar los costes de abastecimiento.",
         "counterpoint": "La diferencia tributaria de 0,10 reales por litro no implica necesariamente un aumento idéntico en las estaciones de servicio. La mezcla de etanol, los márgenes comerciales, el tipo de cambio y el petróleo también influyen en el precio final. La medida tiene vigencia hasta finales de enero.",
+        "photo_captions": {
+          "1": "Foto de archivo: estación de servicio, mayo de 2018; no indica los precios de enero de 2027."
+        },
         "slug": "brasil-prorroga-la-exencion-fiscal-de-la-gasolina-con-un-descuento-menor-en-2026-12-31"
       },
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Fotos_produzidas_pelo_Senado_%2827025604307%29.jpg/1280px-Fotos_produzidas_pelo_Senado_%2827025604307%29.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC BY 2.0",
+          "credit": "Roque de Sá/Agência Senado",
+          "source_article": "https://commons.wikimedia.org/wiki/File:Fotos_produzidas_pelo_Senado_(27025604307).jpg",
+          "caption": "Foto de arquivo: posto de combustíveis, maio de 2018; não indica os preços de janeiro de 2027."
+        }
+      ],
       "firstSeen": "2026-12-31T15:05:16.897Z"
     },
     {
@@ -484,6 +552,9 @@
         "facts": "Brazil's Attorney General's Office (AGU) released recruitment notices for four federal legal careers on December 30, 2026. The agency announced 170 vacancies: 50 each for federal government attorneys, National Treasury attorneys and federal agency attorneys, plus 20 for Central Bank attorneys. Registration for the National Public Advocacy Examination (ENAP) is scheduled for January 6–28, 2027, with a BRL 96 fee and an examination on March 21.",
         "analysis": "The common exam consolidates initial qualification for the four careers. Subsequently, a single BRL 375 registration fee will allow applicants to take all four objective tests before making their final career choice.",
         "counterpoint": "Passing the national exam neither guarantees appointment nor adds ranking points. Applicants must still meet the requirements and pass the specific stages of each recruitment process.",
+        "photo_captions": {
+          "1": "File photo: Jorge Messias taking office at the AGU, Planalto Palace, January 2023; not the current recruitment."
+        },
         "slug": "brazil-s-attorney-general-s-office-announces-170-legal-career-vacancies-2026-12-30"
       },
       "es": {
@@ -492,8 +563,22 @@
         "facts": "La Abogacía General de la Unión (AGU) publicó el 30 de diciembre de 2026, en Brasil, las convocatorias para cuatro carreras jurídicas federales. Según la institución, hay 170 plazas: 50 para cada una de las carreras de abogado de la Unión, procurador de Hacienda Nacional y procurador federal, además de 20 para procurador del Banco Central. La inscripción al Examen Nacional de la Abogacía Pública (ENAP) está prevista del 6 al 28 de enero de 2027, con una tasa de 96 reales y prueba el 21 de marzo.",
         "analysis": "El examen común concentra la habilitación inicial de los aspirantes a las cuatro carreras. Posteriormente, una tasa única de 375 reales permitirá realizar las cuatro pruebas objetivas antes de elegir definitivamente una carrera.",
         "counterpoint": "Aprobar el examen nacional no garantiza un nombramiento ni suma puntos a la clasificación. Los aspirantes todavía deben cumplir los requisitos y superar las etapas específicas de cada concurso.",
+        "photo_captions": {
+          "1": "Foto de archivo: toma de posesión de Jorge Messias en la AGU, Palacio de Planalto, enero de 2023; no corresponde a los concursos actuales."
+        },
         "slug": "la-abogacia-general-de-la-union-de-brasil-convoca-170-plazas-juridicas-2026-12-30"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/01.01.2023_-_Posse_de_Jorge_Messias%2C_Ministro-chefe_da_AGU_%2852656527805%29.jpg/1280px-01.01.2023_-_Posse_de_Jorge_Messias%2C_Ministro-chefe_da_AGU_%2852656527805%29.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC BY 2.0",
+          "credit": "Ricardo Stuckert/PR",
+          "source_article": "https://commons.wikimedia.org/wiki/File:01.01.2023_-_Posse_de_Jorge_Messias,_Ministro-chefe_da_AGU_(52656527805).jpg",
+          "caption": "Foto de arquivo: posse de Jorge Messias na AGU, Palácio do Planalto, janeiro de 2023; não retrata os concursos atuais."
+        }
+      ]
     },
     {
       "id": "porto-alegre-cancela-reveillon-palco-2026-12-30",
@@ -520,6 +605,9 @@
         "facts": "On December 30, 2026, Porto Alegre city hall canceled the New Year's Eve celebration scheduled for the following day at Harmonia Park after strong winds destroyed the stage. The city rescheduled the shows for January 3, 2027, from 4 p.m. to midnight, with gates opening at 3 p.m. According to city hall, gusts exceeded 107 km/h near Salgado Filho Airport and reached 93 km/h at the municipal monitoring station in Guarujá.",
         "analysis": "The change affects residents, tourists, performers and workers involved in the celebration. Canceling the original event prioritizes the safety of construction crews and the audience, while rescheduling aims to preserve the contracted performances.",
         "counterpoint": "The revised schedule is a plan announced by city hall, not a guarantee that the event will take place. The announcement does not quantify financial losses or confirm fireworks on the new date.",
+        "photo_captions": {
+          "1": "File photo: sunset over the Guaíba, off Porto Alegre docks, November 2014; not the storm or damaged stage."
+        },
         "slug": "porto-alegre-cancels-new-year-s-eve-event-after-wind-destroys-stage-2026-12-30"
       },
       "es": {
@@ -528,8 +616,22 @@
         "facts": "El Ayuntamiento de Porto Alegre canceló el 30 de diciembre de 2026 la celebración de fin de año prevista para el día siguiente en el Parque Harmonia, después de que fuertes vientos destruyeran el escenario. Los conciertos se trasladaron al 3 de enero de 2027, de las 16 horas a la medianoche, con apertura de puertas a las 15 horas. Según el Ayuntamiento, las ráfagas superaron los 107 km/h cerca del aeropuerto Salgado Filho y alcanzaron 93 km/h en la estación municipal del barrio Guarujá.",
         "analysis": "El cambio afecta a residentes, turistas, artistas y trabajadores vinculados a la celebración. La cancelación en la fecha original prioriza la seguridad del montaje y del público, mientras que la reprogramación busca mantener las actuaciones contratadas.",
         "counterpoint": "La nueva programación es una previsión anunciada por el Ayuntamiento, no una garantía de realización. El comunicado no cuantifica las pérdidas económicas ni confirma fuegos artificiales para la nueva fecha.",
+        "photo_captions": {
+          "1": "Foto de archivo: puesta de sol sobre el Guaíba, frente al muelle de Porto Alegre, noviembre de 2014; no muestra el vendaval ni el escenario dañado."
+        },
         "slug": "porto-alegre-cancela-el-fin-de-ano-tras-la-destruccion-del-escenario-por-el-2026-12-30"
-      }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/P%C3%B4r_do_sol_Lago_Gua%C3%ADba_1.JPG",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC BY-SA 3.0",
+          "credit": "Jonas Schen",
+          "source_article": "https://commons.wikimedia.org/wiki/File:P%C3%B4r_do_sol_Lago_Gua%C3%ADba_1.JPG",
+          "caption": "Foto de arquivo: pôr do sol no Guaíba, em frente ao cais de Porto Alegre, novembro de 2014; não retrata o vendaval nem o palco danificado."
+        }
+      ]
     },
     {
       "id": "lula-completa-41-ministerios-2026-12-30",
