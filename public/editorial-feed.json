@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "arraial-do-cabo-buscas-tres-pescadores-2027-01-01",
+      "date": "2027-01-01",
+      "category": "BRASIL",
+      "title": "BOMBEIROS BUSCAM TRÊS PESCADORES APÓS NAUFRÁGIO NO RJ",
+      "subtitle": "Dois dos cinco ocupantes foram resgatados na véspera; buscas continuam na Região dos Lagos.",
+      "facts": "O Corpo de Bombeiros do Rio de Janeiro continuou nesta sexta-feira (1º) as buscas por três pescadores desaparecidos após o naufrágio de uma embarcação na região de Arraial do Cabo. Segundo o UOL, havia cinco pessoas a bordo e duas foram resgatadas em 31 de dezembro por um cruzeiro, a aproximadamente dez quilômetros do litoral. A TV Brasil também confirmou que três pessoas permaneciam desaparecidas.",
+      "analysis": "A operação envolve a localização dos desaparecidos e a coordenação entre equipes marítimas e terrestres. O relato dos sobreviventes orienta a investigação nas proximidades de uma ilha, enquanto familiares aguardam informações confirmadas.",
+      "counterpoint": "A possibilidade de pescadores terem alcançado uma ilha ainda não foi confirmada. As informações disponíveis não estabelecem a causa do naufrágio nem o paradeiro dos desaparecidos.",
+      "sources": [
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/01/buscas-naufragio-arraial-do-cabo.ghtm"
+        },
+        {
+          "name": "TV Brasil",
+          "url": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2027/01/reporter-brasil-tarde-de-1o-de-janeiro-de-2027-assista-na-integra"
+        }
+      ],
+      "en": {
+        "title": "FIREFIGHTERS SEARCH FOR THREE FISHERMEN AFTER SHIPWRECK IN RIO STATE",
+        "subtitle": "Two of the five people aboard were rescued the previous day; searches continue in the Lakes Region.",
+        "facts": "Rio de Janeiro state firefighters continued searching on Friday, January 1, for three fishermen missing after a boat sank near Arraial do Cabo. According to UOL, five people were aboard and two were rescued on December 31 by a cruise ship approximately ten kilometers offshore. TV Brasil also confirmed that three people remained missing.",
+        "analysis": "The operation requires locating the missing fishermen and coordinating maritime and land teams. Survivors' accounts are guiding inquiries near an island while families await confirmed information.",
+        "counterpoint": "The possibility that fishermen reached an island remains unconfirmed. Available information establishes neither the cause of the sinking nor the whereabouts of those missing.",
+        "slug": "firefighters-search-for-three-fishermen-after-shipwreck-in-rio-state-2027-01-01"
+      },
+      "es": {
+        "title": "BOMBEROS BUSCAN A TRES PESCADORES TRAS NAUFRAGIO EN RÍO DE JANEIRO",
+        "subtitle": "Dos de los cinco ocupantes fueron rescatados la víspera; la búsqueda continúa en la Región de los Lagos.",
+        "facts": "Los bomberos del estado de Río de Janeiro continuaron este viernes 1 de enero la búsqueda de tres pescadores desaparecidos tras el naufragio de una embarcación cerca de Arraial do Cabo. Según UOL, cinco personas iban a bordo y dos fueron rescatadas el 31 de diciembre por un crucero a unos diez kilómetros de la costa. TV Brasil también confirmó que tres personas seguían desaparecidas.",
+        "analysis": "La operación requiere localizar a los desaparecidos y coordinar equipos marítimos y terrestres. Los testimonios de los supervivientes orientan las pesquisas cerca de una isla mientras las familias esperan información confirmada.",
+        "counterpoint": "La posibilidad de que los pescadores hayan llegado a una isla sigue sin confirmarse. La información disponible no establece la causa del naufragio ni el paradero de los desaparecidos.",
+        "slug": "bomberos-buscan-a-tres-pescadores-tras-naufragio-en-rio-de-janeiro-2027-01-01"
+      },
+      "firstSeen": "2027-01-01T18:03:48.000Z"
+    },
+    {
       "id": "rio-reveillon-2027-balanco-5-milhoes-2027-01-01",
       "date": "2027-01-01",
       "category": "BRASIL",
