@@ -29,15 +29,32 @@
         "subtitle": "Two of the five people aboard were rescued the previous day; searches continue in the Lakes Region.",
         "facts": "Rio de Janeiro state firefighters continued searching on Friday, January 1, for three fishermen missing after a boat sank near Arraial do Cabo. According to UOL, five people were aboard and two were rescued on December 31 by a cruise ship approximately ten kilometers offshore. TV Brasil also confirmed that three people remained missing.",
         "analysis": "The operation requires locating the missing fishermen and coordinating maritime and land teams. Survivors' accounts are guiding inquiries near an island while families await confirmed information.",
-        "counterpoint": "The possibility that fishermen reached an island remains unconfirmed. Available information establishes neither the cause of the sinking nor the whereabouts of those missing."
+        "counterpoint": "The possibility that fishermen reached an island remains unconfirmed. Available information establishes neither the cause of the sinking nor the whereabouts of those missing.",
+        "photo_captions": {
+          "1": "File photo: fishing boat off Arraial do Cabo, Rio de Janeiro, on June 11, 2023. This is not the vessel or search operation covered by this story."
+        }
       },
       "es": {
         "title": "BOMBEROS BUSCAN A TRES PESCADORES TRAS NAUFRAGIO EN RÍO DE JANEIRO",
         "subtitle": "Dos de los cinco ocupantes fueron rescatados la víspera; la búsqueda continúa en la Región de los Lagos.",
         "facts": "Los bomberos del estado de Río de Janeiro continuaron este viernes 1 de enero la búsqueda de tres pescadores desaparecidos tras el naufragio de una embarcación cerca de Arraial do Cabo. Según UOL, cinco personas iban a bordo y dos fueron rescatadas el 31 de diciembre por un crucero a unos diez kilómetros de la costa. TV Brasil también confirmó que tres personas seguían desaparecidas.",
         "analysis": "La operación requiere localizar a los desaparecidos y coordinar equipos marítimos y terrestres. Los testimonios de los supervivientes orientan las pesquisas cerca de una isla mientras las familias esperan información confirmada.",
-        "counterpoint": "La posibilidad de que los pescadores hayan llegado a una isla sigue sin confirmarse. La información disponible no establece la causa del naufragio ni el paradero de los desaparecidos."
-      }
+        "counterpoint": "La posibilidad de que los pescadores hayan llegado a una isla sigue sin confirmarse. La información disponible no establece la causa del naufragio ni el paradero de los desaparecidos.",
+        "photo_captions": {
+          "1": "Foto de archivo: barco pesquero frente a Arraial do Cabo, Río de Janeiro, el 11 de junio de 2023. No es la embarcación ni la operación de búsqueda de esta noticia."
+        }
+      },
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Fishing_boat_off_Arraial_do_Cabo%2C_Rio_de_Janeiro%2C_Brazil.jpg/1280px-Fishing_boat_off_Arraial_do_Cabo%2C_Rio_de_Janeiro%2C_Brazil.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC0",
+          "credit": "Wilfredo Rodríguez (Wilfredor)",
+          "source_article": "https://commons.wikimedia.org/wiki/File:Fishing_boat_off_Arraial_do_Cabo,_Rio_de_Janeiro,_Brazil.jpg",
+          "caption": "Foto de arquivo: barco de pesca ao largo de Arraial do Cabo (RJ), em 11 de junho de 2023. Não é a embarcação nem a operação de busca desta notícia."
+        }
+      ]
     },
     {
       "id": "rio-reveillon-2027-balanco-5-milhoes-2027-01-01",
@@ -59,15 +76,32 @@
         "subtitle": "The municipal report estimates 2.6 million attendees in Copacabana and events across 13 stages.",
         "facts": "On January 1, 2027, Riotur released its report on New Year celebrations in Rio de Janeiro. According to the municipal tourism company, five million people attended festivities across 13 stages, including 2.6 million in Copacabana. The beach fireworks lasted 12 minutes.",
         "analysis": "Events across different neighborhoods broaden access and may benefit merchants and service providers beyond Copacabana's waterfront. The concentration of visitors also requires planning for transport, sanitation and public services.",
-        "counterpoint": "Attendance is an estimate from the municipal organizer. The report alone does not establish the event's net economic return or the accuracy of the attendance count."
+        "counterpoint": "Attendance is an estimate from the municipal organizer. The report alone does not establish the event's net economic return or the accuracy of the attendance count.",
+        "photo_captions": {
+          "1": "File photo: New Year fireworks at Copacabana, Rio de Janeiro, on January 1, 2024; not the 2027 celebration."
+        }
       },
       "es": {
         "title": "EL AÑO NUEVO EN RÍO REÚNE A CINCO MILLONES DE PERSONAS, SEGÚN RIOTUR",
         "subtitle": "El balance municipal estima 2,6 millones de asistentes en Copacabana y actividades en 13 escenarios.",
         "facts": "El 1 de enero de 2027, Riotur publicó su balance de las celebraciones de Año Nuevo en Río de Janeiro. Según la empresa municipal de turismo, cinco millones de personas participaron en las fiestas distribuidas en 13 escenarios, incluidos 2,6 millones en Copacabana. Los fuegos artificiales de la playa duraron 12 minutos.",
         "analysis": "La programación en distintos barrios amplía el acceso y puede beneficiar a comerciantes y prestadores de servicios fuera del paseo marítimo de Copacabana. La concentración de visitantes también exige planificación del transporte, la limpieza y los servicios públicos.",
-        "counterpoint": "La asistencia es una estimación de la organización municipal. El balance por sí solo no demuestra el retorno económico neto del evento ni la precisión del recuento de asistentes."
-      }
+        "counterpoint": "La asistencia es una estimación de la organización municipal. El balance por sí solo no demuestra el retorno económico neto del evento ni la precisión del recuento de asistentes.",
+        "photo_captions": {
+          "1": "Foto de archivo: fuegos artificiales de Año Nuevo en Copacabana, Río de Janeiro, el 1 de enero de 2024; no corresponde a la fiesta de 2027."
+        }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/2024_Copacabana.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC BY-SA 4.0",
+          "credit": "Cesar Vieira",
+          "source_article": "https://commons.wikimedia.org/wiki/File:2024_Copacabana.jpg",
+          "caption": "Foto de arquivo: fogos de Ano-Novo em Copacabana, Rio de Janeiro, em 1º de janeiro de 2024; não retrata a festa de 2027."
+        }
+      ]
     },
     {
       "id": "ibge-alagoas-rio-grande-do-sul-projecao-populacional-2027-01-01",
@@ -93,15 +127,32 @@
         "subtitle": "IBGE projections indicate population declines in both states ahead of the national trend.",
         "facts": "Alagoas and Rio Grande do Sul enter 2027, the first year of population decline projected by the Brazilian Institute of Geography and Statistics (IBGE). According to a January 1 Folha de S.Paulo report based on the 2024 demographic revision, the projected decreases are 188 residents in Alagoas and 3,089 in Rio Grande do Sul. The national decline is projected to begin in 2042.",
         "analysis": "Lower birth rates, aging and migration may change demand for schools, health services and infrastructure. State governments and businesses need to consider these trends in long-term planning.",
-        "counterpoint": "These figures are projections, not observed population counts in 2027. Changes in migration, fertility and mortality may alter the projected trajectory."
+        "counterpoint": "These figures are projections, not observed population counts in 2027. Changes in migration, fertility and mortality may alter the projected trajectory.",
+        "photo_captions": {
+          "1": "File photo: IBGE office in Curitiba, Paraná, on March 27, 2016. Institutional image; it does not depict the population of either state discussed."
+        }
       },
       "es": {
         "title": "ALAGOAS Y RIO GRANDE DO SUL PODRÍAN EMPEZAR A PERDER POBLACIÓN EN 2027",
         "subtitle": "Las proyecciones del IBGE indican una reducción de habitantes en ambos estados antes de la tendencia nacional.",
         "facts": "Alagoas y Rio Grande do Sul entran en 2027, el primer año de descenso poblacional previsto por el Instituto Brasileño de Geografía y Estadística (IBGE). Según un reportaje de Folha de S.Paulo del 1 de enero, basado en la revisión demográfica de 2024, se proyecta una reducción de 188 habitantes en Alagoas y 3.089 en Rio Grande do Sul. El descenso nacional se prevé a partir de 2042.",
         "analysis": "La menor natalidad, el envejecimiento y la migración pueden modificar la demanda de escuelas, servicios sanitarios e infraestructura. Los gobiernos estatales y las empresas deben considerar estas tendencias en su planificación a largo plazo.",
-        "counterpoint": "Las cifras son proyecciones, no recuentos observados en 2027. Los cambios en migración, fecundidad y mortalidad pueden modificar la trayectoria prevista."
-      }
+        "counterpoint": "Las cifras son proyecciones, no recuentos observados en 2027. Los cambios en migración, fecundidad y mortalidad pueden modificar la trayectoria prevista.",
+        "photo_captions": {
+          "1": "Foto de archivo: sede del IBGE en Curitiba, Paraná, el 27 de marzo de 2016. Imagen institucional; no representa a la población de los estados citados."
+        }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Centro_Curitiba_Sede_do_IBGE_%2811%29.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC BY-SA 4.0",
+          "credit": "DAR7",
+          "source_article": "https://commons.wikimedia.org/wiki/File:Centro_Curitiba_Sede_do_IBGE_(11).jpg",
+          "caption": "Foto de arquivo: unidade do IBGE em Curitiba (PR), em 27 de março de 2016. Imagem institucional, não representa a população dos estados citados."
+        }
+      ]
     },
     {
       "id": "anvisa-ype-detergentes-desinfetantes-janeiro-2025-2026-12-31",
@@ -123,15 +174,32 @@
         "subtitle": "The resolution permits sale and use of six product lines manufactured since January 2025.",
         "facts": "On December 31, 2026, Brazil's National Health Surveillance Agency (Anvisa) announced clearance for Ypê dishwashing detergents and disinfectants manufactured since January 2025. According to the agency, Resolution 5,069/2026 covers six product lines following satisfactory laboratory results for production from January through October 2025.",
         "analysis": "The decision expands the stocks eligible for sale and use. Consumers and retailers should check the product category, manufacturing date and batch identifier.",
-        "counterpoint": "Clearance is not unrestricted: batches ending in 1 manufactured through December 2024 remain suspended. The measure should not be interpreted as blanket clearance for laundry detergents."
+        "counterpoint": "Clearance is not unrestricted: batches ending in 1 manufactured through December 2024 remain suspended. The measure should not be interpreted as blanket clearance for laundry detergents.",
+        "photo_captions": {
+          "1": "Institutional illustration: Anvisa logo (2015 file). It does not depict the products or batches mentioned in this story."
+        }
       },
       "es": {
         "title": "ANVISA AMPLÍA LA AUTORIZACIÓN DE DETERGENTES Y DESINFECTANTES YPÊ",
         "subtitle": "La resolución permite la venta y el uso de seis líneas fabricadas desde enero de 2025.",
         "facts": "El 31 de diciembre de 2026, la Agencia Nacional de Vigilancia Sanitaria (Anvisa) anunció en Brasil la autorización de detergentes lavavajillas y desinfectantes Ypê fabricados desde enero de 2025. Según la agencia, la Resolución 5.069/2026 abarca seis líneas tras resultados satisfactorios de laboratorio para la producción de enero a octubre de 2025.",
         "analysis": "La decisión amplía las existencias aptas para la venta y el uso. Consumidores y comerciantes deben comprobar la categoría, la fecha de fabricación y la identificación del lote.",
-        "counterpoint": "La autorización no es ilimitada: los lotes terminados en 1 fabricados hasta diciembre de 2024 siguen suspendidos. La medida no debe interpretarse como una autorización general de detergentes para ropa."
-      }
+        "counterpoint": "La autorización no es ilimitada: los lotes terminados en 1 fabricados hasta diciembre de 2024 siguen suspendidos. La medida no debe interpretarse como una autorización general de detergentes para ropa.",
+        "photo_captions": {
+          "1": "Imagen institucional: logotipo de Anvisa (archivo de 2015). No muestra los productos ni los lotes mencionados en esta noticia."
+        }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Logotipo_da_Anvisa.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC0",
+          "credit": "Agência Nacional de Vigilância Sanitária",
+          "source_article": "https://commons.wikimedia.org/wiki/File:Logotipo_da_Anvisa.jpg",
+          "caption": "Imagem institucional: logotipo da Anvisa (arquivo de 2015). Não retrata os produtos ou lotes mencionados nesta notícia."
+        }
+      ]
     },
     {
       "id": "rs-defesa-civil-157-municipios-temporais-2026-12-31",
@@ -157,15 +225,32 @@
         "subtitle": "Federal authorities maintain an orange operational alert as the state coordinates relief and service restoration.",
         "facts": "On December 31, 2026, Brazil's National Civil Defense reported monitoring 157 municipalities affected by storms in Rio Grande do Sul. The National Center for Risk and Disaster Management (Cenad) is operating at orange alert level. At a state meeting on December 30, Civil Defense reported that the road authority had recorded seven full and six partial road closures due to fallen trees.",
         "analysis": "Coordination among federal, state and municipal authorities can facilitate humanitarian assistance and restoration of essential services. Road closures complicate travel and supply deliveries.",
-        "counterpoint": "State assessments are preliminary and may change. Cenad's operational alert does not mean every municipality faces the same weather risk."
+        "counterpoint": "State assessments are preliminary and may change. Cenad's operational alert does not mean every municipality faces the same weather risk.",
+        "photo_captions": {
+          "1": "File photo: flooding on Marcílio Dias Street in Porto Alegre, Rio Grande do Sul, on May 4, 2024; not the December 2026 storms."
+        }
       },
       "es": {
         "title": "DEFENSA CIVIL NACIONAL MONITOREA 157 MUNICIPIOS DEL SUR DE BRASIL TRAS TEMPORALES",
         "subtitle": "El gobierno federal mantiene la alerta naranja mientras el estado coordina la asistencia y la recuperación de servicios.",
         "facts": "El 31 de diciembre de 2026, la Defensa Civil Nacional de Brasil informó que monitorea 157 municipios de Rio Grande do Sul afectados por temporales. El Centro Nacional de Gestión de Riesgos y Desastres (Cenad) opera en alerta naranja. En una reunión estatal del 30 de diciembre, la Defensa Civil informó que el organismo vial registró siete cierres totales y seis parciales por caída de árboles.",
         "analysis": "La coordinación entre las autoridades federales, estatales y municipales puede facilitar la asistencia humanitaria y el restablecimiento de servicios esenciales. Los cierres viales dificultan los desplazamientos y la entrega de suministros.",
-        "counterpoint": "Los balances estatales son preliminares y pueden cambiar. El nivel operativo del Cenad no significa que todos los municipios afronten el mismo riesgo meteorológico."
-      }
+        "counterpoint": "Los balances estatales son preliminares y pueden cambiar. El nivel operativo del Cenad no significa que todos los municipios afronten el mismo riesgo meteorológico.",
+        "photo_captions": {
+          "1": "Foto de archivo: inundación en la calle Marcílio Dias, Porto Alegre, Río Grande do Sul, el 4 de mayo de 2024; no corresponde a los temporales de diciembre de 2026."
+        }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Rua_Marc%C3%ADlio_Dias%2C_em_Porto_Alegre%2C_durante_a_enchente_de_maio_de_2024.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC BY-SA 4.0",
+          "credit": "Apesito.nomas",
+          "source_article": "https://commons.wikimedia.org/wiki/File:Rua_Marc%C3%ADlio_Dias,_em_Porto_Alegre,_durante_a_enchente_de_maio_de_2024.jpg",
+          "caption": "Foto de arquivo: alagamento na Rua Marcílio Dias, em Porto Alegre (RS), em 4 de maio de 2024; não retrata os temporais de dezembro de 2026."
+        }
+      ]
     },
     {
       "id": "dengue-alerta-866-mil-casos-temporada-2027-2026-12-31",
@@ -187,15 +272,32 @@
         "subtitle": "A forecast cited by Brazil's Health Ministry estimates 866,000 probable cases during the season.",
         "facts": "On December 30, 2026, Brazil's Health Ministry reinforced dengue prevention amid the risk of increased transmission in early 2027. According to the ministry, Infodengue estimates 866,000 probable cases during the season. By December 12, 2026, 544,358 probable cases had been recorded, 66.4% below the same period in 2025.",
         "analysis": "The warning allows municipalities to plan staffing and surveillance before the seasonal increase. Eliminating breeding sites and vaccinating eligible groups through the Unified Health System (SUS) are part of the response.",
-        "counterpoint": "The estimate is not a count of future cases. Outcomes depend on weather, viral circulation and the effectiveness of control measures."
+        "counterpoint": "The estimate is not a count of future cases. Outcomes depend on weather, viral circulation and the effectiveness of control measures.",
+        "photo_captions": {
+          "1": "File photo: female Aedes aegypti mosquito feeding, photographed by James Gathany/CDC (2006). This image shows the species, not a current clinical case."
+        }
       },
       "es": {
         "title": "SALUD ALERTA DEL RIESGO DE AUMENTO DEL DENGUE EN 2027",
         "subtitle": "Una proyección citada por el Ministerio de Salud de Brasil estima 866.000 casos probables durante la temporada.",
         "facts": "El 30 de diciembre de 2026, el Ministerio de Salud de Brasil reforzó la prevención del dengue ante el riesgo de mayor transmisión a comienzos de 2027. Según el ministerio, Infodengue estima 866.000 casos probables durante la temporada. Hasta el 12 de diciembre de 2026 se registraron 544.358 casos probables, un 66,4% menos que en el mismo período de 2025.",
         "analysis": "La alerta permite a los municipios planificar personal y vigilancia antes del aumento estacional. La eliminación de criaderos y la vacunación de grupos elegibles mediante el Sistema Único de Salud (SUS) forman parte de la respuesta.",
-        "counterpoint": "La estimación no es un recuento de casos futuros. La evolución depende del clima, la circulación viral y la eficacia de las medidas de control."
-      }
+        "counterpoint": "La estimación no es un recuento de casos futuros. La evolución depende del clima, la circulación viral y la eficacia de las medidas de control.",
+        "photo_captions": {
+          "1": "Foto de archivo: hembra del mosquito Aedes aegypti alimentándose, fotografiada por James Gathany/CDC (2006). Muestra la especie, no un caso clínico actual."
+        }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Aedes_aegypti_during_blood_meal.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "Public domain",
+          "credit": "James Gathany/CDC",
+          "source_article": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_during_blood_meal.jpg",
+          "caption": "Foto de arquivo: fêmea do mosquito Aedes aegypti durante alimentação, por James Gathany/CDC (2006). Imagem da espécie, não associada a caso clínico atual."
+        }
+      ]
     },
     {
       "id": "rio-bonito-buscas-dois-vereadores-2026-12-31",
