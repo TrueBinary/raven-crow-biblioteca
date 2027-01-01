@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2026-12-31T22:56:13.000Z",
+  "updatedAt": "2027-01-01T00:57:54.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "anvisa-ype-detergentes-desinfetantes-janeiro-2025-2026-12-31",
+      "date": "2026-12-31",
+      "category": "SAÚDE",
+      "title": "ANVISA AMPLIA LIBERAÇÃO DE DETERGENTES E DESINFETANTES YPÊ",
+      "subtitle": "Resolução permite a venda e o uso de seis linhas fabricadas desde janeiro de 2025.",
+      "facts": "Em 31 de dezembro de 2026, a Agência Nacional de Vigilância Sanitária (Anvisa) anunciou no Brasil a liberação de detergentes e desinfetantes Ypê fabricados desde janeiro de 2025. Segundo a agência, a Resolução 5.069/2026 abrange seis linhas de produtos, após resultados laboratoriais satisfatórios referentes à produção de janeiro a outubro de 2025.",
+      "analysis": "A decisão amplia o conjunto de estoques que podem voltar à comercialização e ao uso. Consumidores e comerciantes devem conferir a categoria do produto, a data de fabricação e a identificação do lote.",
+      "counterpoint": "A autorização não é irrestrita: lotes terminados em 1 produzidos até dezembro de 2024 continuam suspensos. A nova medida não deve ser interpretada como liberação geral de sabões para roupas.",
+      "sources": [
+        {
+          "name": "Anvisa",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-libera-lava-loucas-e-desinfetantes-ype-fabricados-a-partir-de-janeiro-de-2025"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL'S HEALTH REGULATOR EXPANDS CLEARANCE OF YPÊ DETERGENTS AND DISINFECTANTS",
+        "subtitle": "The resolution permits sale and use of six product lines manufactured since January 2025.",
+        "facts": "On December 31, 2026, Brazil's National Health Surveillance Agency (Anvisa) announced clearance for Ypê dishwashing detergents and disinfectants manufactured since January 2025. According to the agency, Resolution 5,069/2026 covers six product lines following satisfactory laboratory results for production from January through October 2025.",
+        "analysis": "The decision expands the stocks eligible for sale and use. Consumers and retailers should check the product category, manufacturing date and batch identifier.",
+        "counterpoint": "Clearance is not unrestricted: batches ending in 1 manufactured through December 2024 remain suspended. The measure should not be interpreted as blanket clearance for laundry detergents."
+      },
+      "es": {
+        "title": "ANVISA AMPLÍA LA AUTORIZACIÓN DE DETERGENTES Y DESINFECTANTES YPÊ",
+        "subtitle": "La resolución permite la venta y el uso de seis líneas fabricadas desde enero de 2025.",
+        "facts": "El 31 de diciembre de 2026, la Agencia Nacional de Vigilancia Sanitaria (Anvisa) anunció en Brasil la autorización de detergentes lavavajillas y desinfectantes Ypê fabricados desde enero de 2025. Según la agencia, la Resolución 5.069/2026 abarca seis líneas tras resultados satisfactorios de laboratorio para la producción de enero a octubre de 2025.",
+        "analysis": "La decisión amplía las existencias aptas para la venta y el uso. Consumidores y comerciantes deben comprobar la categoría, la fecha de fabricación y la identificación del lote.",
+        "counterpoint": "La autorización no es ilimitada: los lotes terminados en 1 fabricados hasta diciembre de 2024 siguen suspendidos. La medida no debe interpretarse como una autorización general de detergentes para ropa."
+      }
+    },
     {
       "id": "rs-defesa-civil-157-municipios-temporais-2026-12-31",
       "date": "2026-12-31",
