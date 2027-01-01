@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "ibge-alagoas-rio-grande-do-sul-projecao-populacional-2027-01-01",
+      "date": "2027-01-01",
+      "category": "BRASIL",
+      "title": "ALAGOAS E RIO GRANDE DO SUL PODEM INICIAR QUEDA POPULACIONAL EM 2027",
+      "subtitle": "Projeções do IBGE indicam redução de habitantes nos dois estados antes da tendência nacional.",
+      "facts": "Alagoas e Rio Grande do Sul entram em 2027 no primeiro ano de redução populacional previsto pelo Instituto Brasileiro de Geografia e Estatística (IBGE). Segundo reportagem da Folha de S.Paulo de 1º de janeiro, baseada na revisão demográfica de 2024, a queda projetada é de 188 habitantes em Alagoas e 3.089 no Rio Grande do Sul. A projeção nacional aponta início do declínio em 2042.",
+      "analysis": "A combinação de menor natalidade, envelhecimento e migração pode alterar a demanda por escolas, serviços de saúde e infraestrutura. Governos estaduais e empresas precisam considerar essas tendências no planejamento de longo prazo.",
+      "counterpoint": "Os números são projeções, não contagens observadas em 2027. Mudanças na migração, fecundidade e mortalidade podem modificar a trajetória prevista.",
+      "sources": [
+        {
+          "name": "IBGE",
+          "url": "https://www.ibge.gov.br/estatisticas/sociais/populacao/9109-projecao-da-populacao.html"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2027/01/trajetoria-de-queda-da-populacao-pode-comecar-em-2027-em-alagoas-e-no-rio-grande-do-sul.shtml"
+        }
+      ],
+      "en": {
+        "title": "ALAGOAS AND RIO GRANDE DO SUL COULD BEGIN LOSING POPULATION IN 2027",
+        "subtitle": "IBGE projections indicate population declines in both states ahead of the national trend.",
+        "facts": "Alagoas and Rio Grande do Sul enter 2027, the first year of population decline projected by the Brazilian Institute of Geography and Statistics (IBGE). According to a January 1 Folha de S.Paulo report based on the 2024 demographic revision, the projected decreases are 188 residents in Alagoas and 3,089 in Rio Grande do Sul. The national decline is projected to begin in 2042.",
+        "analysis": "Lower birth rates, aging and migration may change demand for schools, health services and infrastructure. State governments and businesses need to consider these trends in long-term planning.",
+        "counterpoint": "These figures are projections, not observed population counts in 2027. Changes in migration, fertility and mortality may alter the projected trajectory.",
+        "slug": "alagoas-and-rio-grande-do-sul-could-begin-losing-population-in-2027-2027-01-01"
+      },
+      "es": {
+        "title": "ALAGOAS Y RIO GRANDE DO SUL PODRÍAN EMPEZAR A PERDER POBLACIÓN EN 2027",
+        "subtitle": "Las proyecciones del IBGE indican una reducción de habitantes en ambos estados antes de la tendencia nacional.",
+        "facts": "Alagoas y Rio Grande do Sul entran en 2027, el primer año de descenso poblacional previsto por el Instituto Brasileño de Geografía y Estadística (IBGE). Según un reportaje de Folha de S.Paulo del 1 de enero, basado en la revisión demográfica de 2024, se proyecta una reducción de 188 habitantes en Alagoas y 3.089 en Rio Grande do Sul. El descenso nacional se prevé a partir de 2042.",
+        "analysis": "La menor natalidad, el envejecimiento y la migración pueden modificar la demanda de escuelas, servicios sanitarios e infraestructura. Los gobiernos estatales y las empresas deben considerar estas tendencias en su planificación a largo plazo.",
+        "counterpoint": "Las cifras son proyecciones, no recuentos observados en 2027. Los cambios en migración, fecundidad y mortalidad pueden modificar la trayectoria prevista.",
+        "slug": "alagoas-y-rio-grande-do-sul-podrian-empezar-a-perder-poblacion-en-2027-2027-01-01"
+      },
+      "firstSeen": "2027-01-01T08:58:23.000Z"
+    },
+    {
       "id": "anvisa-ype-detergentes-desinfetantes-janeiro-2025-2026-12-31",
       "date": "2026-12-31",
       "category": "SAÚDE",
