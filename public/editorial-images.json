@@ -962,7 +962,13 @@
     "sudene-fne-orcamento-2027-2026-12-01": "editorial/photos/sudene-fne-orcamento-2027-2026-12-01.jpg",
     "lula-reafirma-expansao-pe-de-meia-universitario-2026-11-29": "editorial/photos/lula-reafirma-expansao-pe-de-meia-universitario-2026-11-29.jpg",
     "brasil-recorde-106-milhoes-graduacao-censo-2025-2026-11-27": "editorial/photos/brasil-recorde-106-milhoes-graduacao-censo-2025-2026-11-27.jpg",
-    "gecex-prorroga-imposto-exportacao-petroleo-2026-12-24": "editorial/photos/gecex-prorroga-imposto-exportacao-petroleo-2026-12-24.jpg"
+    "gecex-prorroga-imposto-exportacao-petroleo-2026-12-24": "editorial/photos/gecex-prorroga-imposto-exportacao-petroleo-2026-12-24.jpg",
+    "arraial-do-cabo-buscas-tres-pescadores-2027-01-01": "editorial/photos/arraial-do-cabo-buscas-tres-pescadores-2027-01-01.jpg",
+    "rio-reveillon-2027-balanco-5-milhoes-2027-01-01": "editorial/photos/rio-reveillon-2027-balanco-5-milhoes-2027-01-01.jpg",
+    "ibge-alagoas-rio-grande-do-sul-projecao-populacional-2027-01-01": "editorial/photos/ibge-alagoas-rio-grande-do-sul-projecao-populacional-2027-01-01.jpg",
+    "anvisa-ype-detergentes-desinfetantes-janeiro-2025-2026-12-31": "editorial/photos/anvisa-ype-detergentes-desinfetantes-janeiro-2025-2026-12-31.jpg",
+    "rs-defesa-civil-157-municipios-temporais-2026-12-31": "editorial/photos/rs-defesa-civil-157-municipios-temporais-2026-12-31.jpg",
+    "dengue-alerta-866-mil-casos-temporada-2027-2026-12-31": "editorial/photos/dengue-alerta-866-mil-casos-temporada-2027-2026-12-31.jpg"
   },
   "photoVariants": {
     "cmo-creditos-roraima-regra-de-ouro-2026": {
@@ -3004,6 +3010,42 @@
       "srcset": "editorial/photos/gecex-prorroga-imposto-exportacao-petroleo-2026-12-24-320.webp 320w, editorial/photos/gecex-prorroga-imposto-exportacao-petroleo-2026-12-24-640.webp 640w, editorial/photos/gecex-prorroga-imposto-exportacao-petroleo-2026-12-24-960.webp 960w, editorial/photos/gecex-prorroga-imposto-exportacao-petroleo-2026-12-24-1280.webp 1280w",
       "width": 1280,
       "height": 840
+    },
+    "arraial-do-cabo-buscas-tres-pescadores-2027-01-01": {
+      "src": "editorial/photos/arraial-do-cabo-buscas-tres-pescadores-2027-01-01-1280.webp",
+      "srcset": "editorial/photos/arraial-do-cabo-buscas-tres-pescadores-2027-01-01-320.webp 320w, editorial/photos/arraial-do-cabo-buscas-tres-pescadores-2027-01-01-640.webp 640w, editorial/photos/arraial-do-cabo-buscas-tres-pescadores-2027-01-01-960.webp 960w, editorial/photos/arraial-do-cabo-buscas-tres-pescadores-2027-01-01-1280.webp 1280w",
+      "width": 1280,
+      "height": 755
+    },
+    "rio-reveillon-2027-balanco-5-milhoes-2027-01-01": {
+      "src": "editorial/photos/rio-reveillon-2027-balanco-5-milhoes-2027-01-01-1280.webp",
+      "srcset": "editorial/photos/rio-reveillon-2027-balanco-5-milhoes-2027-01-01-320.webp 320w, editorial/photos/rio-reveillon-2027-balanco-5-milhoes-2027-01-01-640.webp 640w, editorial/photos/rio-reveillon-2027-balanco-5-milhoes-2027-01-01-960.webp 960w, editorial/photos/rio-reveillon-2027-balanco-5-milhoes-2027-01-01-1280.webp 1280w",
+      "width": 1280,
+      "height": 663
+    },
+    "ibge-alagoas-rio-grande-do-sul-projecao-populacional-2027-01-01": {
+      "src": "editorial/photos/ibge-alagoas-rio-grande-do-sul-projecao-populacional-2027-01-01-1280.webp",
+      "srcset": "editorial/photos/ibge-alagoas-rio-grande-do-sul-projecao-populacional-2027-01-01-320.webp 320w, editorial/photos/ibge-alagoas-rio-grande-do-sul-projecao-populacional-2027-01-01-640.webp 640w, editorial/photos/ibge-alagoas-rio-grande-do-sul-projecao-populacional-2027-01-01-960.webp 960w, editorial/photos/ibge-alagoas-rio-grande-do-sul-projecao-populacional-2027-01-01-1280.webp 1280w",
+      "width": 1280,
+      "height": 927
+    },
+    "anvisa-ype-detergentes-desinfetantes-janeiro-2025-2026-12-31": {
+      "src": "editorial/photos/anvisa-ype-detergentes-desinfetantes-janeiro-2025-2026-12-31-1023.webp",
+      "srcset": "editorial/photos/anvisa-ype-detergentes-desinfetantes-janeiro-2025-2026-12-31-320.webp 320w, editorial/photos/anvisa-ype-detergentes-desinfetantes-janeiro-2025-2026-12-31-640.webp 640w, editorial/photos/anvisa-ype-detergentes-desinfetantes-janeiro-2025-2026-12-31-960.webp 960w, editorial/photos/anvisa-ype-detergentes-desinfetantes-janeiro-2025-2026-12-31-1023.webp 1023w",
+      "width": 1023,
+      "height": 958
+    },
+    "rs-defesa-civil-157-municipios-temporais-2026-12-31": {
+      "src": "editorial/photos/rs-defesa-civil-157-municipios-temporais-2026-12-31-1280.webp",
+      "srcset": "editorial/photos/rs-defesa-civil-157-municipios-temporais-2026-12-31-320.webp 320w, editorial/photos/rs-defesa-civil-157-municipios-temporais-2026-12-31-640.webp 640w, editorial/photos/rs-defesa-civil-157-municipios-temporais-2026-12-31-960.webp 960w, editorial/photos/rs-defesa-civil-157-municipios-temporais-2026-12-31-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
+    "dengue-alerta-866-mil-casos-temporada-2027-2026-12-31": {
+      "src": "editorial/photos/dengue-alerta-866-mil-casos-temporada-2027-2026-12-31-700.webp",
+      "srcset": "editorial/photos/dengue-alerta-866-mil-casos-temporada-2027-2026-12-31-320.webp 320w, editorial/photos/dengue-alerta-866-mil-casos-temporada-2027-2026-12-31-640.webp 640w, editorial/photos/dengue-alerta-866-mil-casos-temporada-2027-2026-12-31-700.webp 700w",
+      "width": 700,
+      "height": 463
     }
   }
 }
