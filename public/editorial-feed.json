@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "rio-reveillon-2027-balanco-5-milhoes-2027-01-01",
+      "date": "2027-01-01",
+      "category": "BRASIL",
+      "title": "RÉVEILLON DO RIO REÚNE 5 MILHÕES DE PESSOAS, SEGUNDO RIOTUR",
+      "subtitle": "Balanço municipal aponta 2,6 milhões de participantes em Copacabana e programação em 13 palcos.",
+      "facts": "A Riotur divulgou em 1º de janeiro de 2027 o balanço das celebrações de Ano-Novo no Rio de Janeiro. Segundo a empresa municipal de turismo, cinco milhões de pessoas participaram da festa em 13 palcos, das quais 2,6 milhões estiveram em Copacabana. A queima de fogos na praia durou 12 minutos.",
+      "analysis": "A distribuição da programação por diferentes bairros amplia o acesso à festa e pode beneficiar comerciantes e prestadores de serviços fora da orla de Copacabana. A concentração de visitantes também exige planejamento de transporte, limpeza e atendimento público.",
+      "counterpoint": "O público informado é uma estimativa da organização municipal. O balanço não demonstra, por si só, o retorno econômico líquido do evento nem a precisão da contagem de participantes.",
+      "sources": [
+        {
+          "name": "Riotur",
+          "url": "https://www.riotur.rio/es/noticias/rio-reveillon-2027-reune-a-5-millones-de-personas-en-los-13-escenarios"
+        }
+      ],
+      "en": {
+        "title": "RIO NEW YEAR CELEBRATIONS DRAW FIVE MILLION PEOPLE, RIOTUR SAYS",
+        "subtitle": "The municipal report estimates 2.6 million attendees in Copacabana and events across 13 stages.",
+        "facts": "On January 1, 2027, Riotur released its report on New Year celebrations in Rio de Janeiro. According to the municipal tourism company, five million people attended festivities across 13 stages, including 2.6 million in Copacabana. The beach fireworks lasted 12 minutes.",
+        "analysis": "Events across different neighborhoods broaden access and may benefit merchants and service providers beyond Copacabana's waterfront. The concentration of visitors also requires planning for transport, sanitation and public services.",
+        "counterpoint": "Attendance is an estimate from the municipal organizer. The report alone does not establish the event's net economic return or the accuracy of the attendance count.",
+        "slug": "rio-new-year-celebrations-draw-five-million-people-riotur-says-2027-01-01"
+      },
+      "es": {
+        "title": "EL AÑO NUEVO EN RÍO REÚNE A CINCO MILLONES DE PERSONAS, SEGÚN RIOTUR",
+        "subtitle": "El balance municipal estima 2,6 millones de asistentes en Copacabana y actividades en 13 escenarios.",
+        "facts": "El 1 de enero de 2027, Riotur publicó su balance de las celebraciones de Año Nuevo en Río de Janeiro. Según la empresa municipal de turismo, cinco millones de personas participaron en las fiestas distribuidas en 13 escenarios, incluidos 2,6 millones en Copacabana. Los fuegos artificiales de la playa duraron 12 minutos.",
+        "analysis": "La programación en distintos barrios amplía el acceso y puede beneficiar a comerciantes y prestadores de servicios fuera del paseo marítimo de Copacabana. La concentración de visitantes también exige planificación del transporte, la limpieza y los servicios públicos.",
+        "counterpoint": "La asistencia es una estimación de la organización municipal. El balance por sí solo no demuestra el retorno económico neto del evento ni la precisión del recuento de asistentes.",
+        "slug": "el-ano-nuevo-en-rio-reune-a-cinco-millones-de-personas-segun-riotur-2027-01-01"
+      },
+      "firstSeen": "2027-01-01T16:59:23.641Z"
+    },
+    {
       "id": "ibge-alagoas-rio-grande-do-sul-projecao-populacional-2027-01-01",
       "date": "2027-01-01",
       "category": "BRASIL",
