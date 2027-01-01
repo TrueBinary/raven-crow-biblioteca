@@ -2,9 +2,47 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2027-01-01T18:03:48.000Z",
+  "updatedAt": "2027-01-01T23:55:38.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "salvador-desabamento-reveillon-blue-praia-2027-01-01",
+      "date": "2027-01-01",
+      "category": "BRASIL",
+      "title": "DESABAMENTO EM RÉVEILLON DE SALVADOR MATA MÉDICA E DEIXA FERIDOS",
+      "subtitle": "Defesa Civil investiga desgaste e sobrecarga em estrutura de bar no Rio Vermelho; estabelecimento foi interditado.",
+      "facts": "Uma estrutura do Blue Praia Bar, em Salvador (BA), cedeu na noite de 31 de dezembro de 2026 durante uma festa de Réveillon. A médica Maria Luisa Gama Andrade, de 27 anos, morreu. Segundo o UOL, dez pessoas ficaram feridas e cinco foram levadas ao Hospital Geral do Estado pelo Serviço de Atendimento Móvel de Urgência (Samu); a Folha de S.Paulo informou 12 feridos. O Jornal Correio relatou que a Defesa Civil identificou sinais de oxidação e considera a sobrecarga uma hipótese preliminar. O estabelecimento foi interditado.",
+      "analysis": "O acidente evidencia a importância da manutenção de estruturas expostas à maresia e da fiscalização de espaços que recebem grandes públicos. A interdição protege frequentadores e trabalhadores enquanto as autoridades avaliam a segurança do imóvel.",
+      "counterpoint": "A causa definitiva depende de perícia. A divergência entre os balanços de feridos ainda precisa ser esclarecida. O estabelecimento afirmou que a festa estava licenciada e que acionou sua equipe de emergência; isso não determina responsabilidade pelo colapso.",
+      "sources": [
+        {
+          "name": "UOL",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2027/01/01/desabamento-em-festa-de-reveillon-deixa-ao-menos-um-morto-e-feridos-em-salvador.ghtm"
+        },
+        {
+          "name": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2027/01/desabamento-em-festa-de-reveillon-mata-medica-em-salvador.shtml"
+        },
+        {
+          "name": "Jornal Correio",
+          "url": "https://www.correio24horas.com.br/salvador/estrutura-que-desabou-em-festa-de-reveillon-estava-oxidada-aponta-avaliacao-preliminar-da-codesal-0127"
+        }
+      ],
+      "en": {
+        "title": "NEW YEAR'S EVE COLLAPSE IN SALVADOR KILLS DOCTOR AND INJURES OTHERS",
+        "subtitle": "Civil Defense investigates deterioration and overloading at a bar in Rio Vermelho; the premises have been closed.",
+        "facts": "A structure at Blue Praia Bar in Salvador, Bahia, collapsed during a New Year's Eve party on December 31, 2026. Doctor Maria Luisa Gama Andrade, 27, died. UOL reported ten injuries and five transfers to the State General Hospital by the Mobile Emergency Care Service (Samu); Folha de S.Paulo reported 12 injuries. Jornal Correio reported that Civil Defense identified signs of corrosion and considers overloading a preliminary hypothesis. The premises were closed.",
+        "analysis": "The accident highlights the importance of maintaining structures exposed to sea air and inspecting venues that accommodate large crowds. The closure protects customers and workers while authorities assess the building's safety.",
+        "counterpoint": "The definitive cause requires forensic examination. The discrepancy in injury totals remains unresolved. The venue said the party was licensed and its emergency team was activated; this does not establish responsibility for the collapse."
+      },
+      "es": {
+        "title": "DERRUMBE EN FIESTA DE FIN DE AÑO EN SALVADOR MATA A MÉDICA Y DEJA HERIDOS",
+        "subtitle": "Defensa Civil investiga el deterioro y la sobrecarga de una estructura en Río Vermelho; el local fue clausurado.",
+        "facts": "Una estructura del Blue Praia Bar, en Salvador, Bahía, cedió durante una fiesta de fin de año el 31 de diciembre de 2026. La médica Maria Luisa Gama Andrade, de 27 años, murió. Según UOL, diez personas resultaron heridas y cinco fueron trasladadas al Hospital General del Estado por el Servicio de Atención Móvil de Urgencia (Samu); Folha de S.Paulo informó de 12 heridos. Jornal Correio señaló que Defensa Civil detectó signos de corrosión y considera la sobrecarga una hipótesis preliminar. El local fue clausurado.",
+        "analysis": "El accidente destaca la importancia del mantenimiento de estructuras expuestas al ambiente marino y de la inspección de locales que reciben grandes multitudes. La clausura protege a clientes y trabajadores mientras las autoridades evalúan la seguridad del inmueble.",
+        "counterpoint": "La causa definitiva depende de un peritaje. La discrepancia en las cifras de heridos sigue sin aclararse. El establecimiento afirmó que la fiesta tenía licencia y que activó su equipo de emergencias; esto no determina la responsabilidad por el derrumbe."
+      }
+    },
     {
       "id": "arraial-do-cabo-buscas-tres-pescadores-2027-01-01",
       "date": "2027-01-01",
