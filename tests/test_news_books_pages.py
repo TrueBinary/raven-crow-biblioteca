@@ -108,6 +108,20 @@ class NewsAndBooksTests(unittest.TestCase):
    self.assertRegex(home_html,r'<a\b[^>]*href="'+url+r'#inflation-exercise"[^>]*data-track="library"[^>]*data-placement="homepage-inflation-exercise"[^>]*>',home)
    self.assertEqual(library_html.count('id="inflation-exercise"'),1,library)
    self.assertRegex(library_html,r'<details class="rc-reading-exercise">\s*<summary id="inflation-exercise">',library)
+ def test_home_ebook_link_resolves_to_visible_paid_offer_in_each_language(self):
+  editions=[(ROOT/'index.html',PUBLIC/'livros.html','/livros','Guia de economia (PDF)'),
+            (PUBLIC/'en/index.html',PUBLIC/'en/library.html','/en/library','Economics guide (Portuguese PDF)'),
+            (PUBLIC/'es/index.html',PUBLIC/'es/libros.html','/es/libros','Guía de economía (PDF en portugués)')]
+  for home,library,url,label in editions:
+   home_html=home.read_text(encoding='utf-8')
+   library_html=library.read_text(encoding='utf-8')
+   link=re.search(r'<a\b[^>]*href="'+url+r'#ebook-offer-title"[^>]*data-track="library"[^>]*data-placement="homepage-ebook"[^>]*>([^<]+)</a>',home_html)
+   self.assertIsNotNone(link,home)
+   self.assertIn(label,link.group(1),home)
+   self.assertIn('R$ 14,90',link.group(1),home)
+   self.assertEqual(home_html.count('data-placement="homepage-ebook"'),1,home)
+   self.assertEqual(library_html.count('id="ebook-offer-title"'),1,library)
+   self.assertNotIn('https://pay.cakto.com.br/38buga7_1590375',home_html,home)
  def test_inflation_articles_offer_matching_free_exercise_only(self):
   pairs=(
    ('noticias/fgv-inflacao-acelera-cinco-capitais-2026-12-28','noticias/banco-central-concurso-150-vagas-2026-12-28','/livros'),
