@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "rio-apagao-39-mil-imoveis-aneel-2027-01-01",
+      "date": "2027-01-01",
+      "category": "BRASIL",
+      "title": "RIO TEM MAIS DE 39 MIL IMÓVEIS SEM LUZ E ANEEL PREPARA FISCALIZAÇÃO",
+      "subtitle": "Interrupções persistem durante onda de calor; agência reguladora prevê inspeção entre 5 e 7 de janeiro.",
+      "facts": "Em 1º de janeiro de 2027, a cidade do Rio de Janeiro continuava enfrentando interrupções no fornecimento elétrico em meio ao calor intenso. Segundo o SBT News, o painel da Light registrava 39.527 unidades consumidoras afetadas às 16h14, com mais de 19 mil em Copacabana. A Agência Brasil informou que havia moradores sem eletricidade havia mais de 48 horas. A Agência Nacional de Energia Elétrica (Aneel) anunciou fiscalização presencial de 5 a 7 de janeiro, conforme o SBT News.",
+      "analysis": "A interrupção prolongada compromete a refrigeração de alimentos e medicamentos, o funcionamento do comércio e o conforto térmico das famílias. A fiscalização poderá esclarecer se os investimentos e os planos de contingência da concessionária foram suficientes.",
+      "counterpoint": "Os totais variam conforme o horário da consulta ao painel. A Light atribui parte dos desligamentos a intervenções emergenciais de segurança e informa que mobilizou equipes e geradores. A inspeção ainda não estabelece responsabilidade definitiva.",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/rio-inicia-2027-com-40-mil-casas-sem-energia-e-temperatura-de-40oc"
+        },
+        {
+          "name": "SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/policia/rio-tem-mais-de-39-mil-imoveis-sem-luz-no-1-dia-de-2027"
+        }
+      ],
+      "en": {
+        "title": "RIO HAS OVER 39,000 PROPERTIES WITHOUT POWER AS REGULATOR PLANS INSPECTION",
+        "subtitle": "Outages persist during a heatwave; the electricity regulator plans an inspection from January 5 to 7.",
+        "facts": "On January 1, 2027, Rio de Janeiro continued to experience power outages amid intense heat. According to SBT News, Light's dashboard showed 39,527 affected customer connections at 4:14 p.m., including over 19,000 in Copacabana. Agência Brasil reported that some residents had been without electricity for more than 48 hours. The National Electric Energy Agency (Aneel) announced an on-site inspection from January 5 to 7, according to SBT News.",
+        "analysis": "Prolonged outages compromise food and medicine refrigeration, business operations and household thermal comfort. The inspection may clarify whether the utility's investments and contingency plans were adequate.",
+        "counterpoint": "Totals vary according to when the dashboard is consulted. Light attributes some outages to emergency safety work and says it has deployed crews and generators. The inspection has not yet established definitive responsibility.",
+        "slug": "rio-has-over-39-000-properties-without-power-as-regulator-plans-inspection-2027-01-01"
+      },
+      "es": {
+        "title": "RÍO TIENE MÁS DE 39.000 INMUEBLES SIN LUZ Y EL REGULADOR PREPARA UNA INSPECCIÓN",
+        "subtitle": "Los cortes persisten durante una ola de calor; el regulador eléctrico prevé una inspección del 5 al 7 de enero.",
+        "facts": "El 1 de enero de 2027, Río de Janeiro seguía sufriendo cortes eléctricos en medio del calor intenso. Según SBT News, el panel de Light registraba 39.527 suministros afectados a las 16:14, más de 19.000 en Copacabana. Agência Brasil informó de vecinos sin electricidad desde hacía más de 48 horas. La Agencia Nacional de Energía Eléctrica (Aneel) anunció una inspección presencial del 5 al 7 de enero, según SBT News.",
+        "analysis": "Los cortes prolongados comprometen la refrigeración de alimentos y medicamentos, la actividad comercial y el confort térmico de los hogares. La inspección podría aclarar si las inversiones y los planes de contingencia de la empresa fueron suficientes.",
+        "counterpoint": "Las cifras varían según la hora de consulta del panel. Light atribuye parte de los cortes a intervenciones urgentes de seguridad y afirma haber movilizado equipos y generadores. La inspección aún no determina responsabilidades definitivas.",
+        "slug": "rio-tiene-mas-de-39-000-inmuebles-sin-luz-y-el-regulador-prepara-una-inspeccion-2027-01-01"
+      }
+    },
+    {
       "id": "salvador-desabamento-reveillon-blue-praia-2027-01-01",
       "date": "2027-01-01",
       "category": "BRASIL",
