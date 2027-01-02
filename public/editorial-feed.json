@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "mega-da-virada-905-milhoes-sete-apostas-2027-01-01",
+      "date": "2027-01-01",
+      "category": "BRASIL",
+      "title": "SETE APOSTAS DIVIDEM R$ 905 MILHÕES DA MEGA DA VIRADA",
+      "subtitle": "Sorteio da edição de 2026 ocorreu em 1º de janeiro, em São Paulo; seis dos bilhetes vencedores eram bolões.",
+      "facts": "A Caixa Econômica Federal realizou em São Paulo, em 1º de janeiro de 2027, o sorteio da Mega da Virada de 2026. Segundo a Radioagência Nacional e o UOL, sete apostas dividirão aproximadamente R$ 905 milhões, com cerca de R$ 129,3 milhões por bilhete vencedor. Seis eram apostas coletivas e uma individual, registrada em Maceió.",
+      "analysis": "A distribuição entre apostas coletivas significa que o valor recebido por cada participante depende de sua cota. A divulgação do resultado também exige atenção à distinção entre o prêmio principal e o total distribuído nas demais faixas.",
+      "counterpoint": "O resultado não permite determinar quantas pessoas receberam a premiação individualmente, nem representa uma garantia de retorno em apostas futuras.",
+      "sources": [
+        {
+          "name": "Radioagência Nacional",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2027-01/sete-apostas-vao-dividir-r-905-milhoes-da-mega-da-virada"
+        },
+        {
+          "name": "UOL",
+          "url": "https://economia.uol.com.br/noticias/redacao/2027/01/01/mega-da-virada-resultado.ghtm"
+        }
+      ],
+      "en": {
+        "title": "SEVEN TICKETS SHARE R$905 MILLION MEGA DA VIRADA JACKPOT",
+        "subtitle": "The 2026 edition was drawn on January 1 in São Paulo; six winning tickets were group entries.",
+        "facts": "Caixa Econômica Federal held the 2026 Mega da Virada draw in São Paulo on January 1, 2027. According to Radioagência Nacional and UOL, seven tickets will share approximately R$905 million, with about R$129.3 million per winning ticket. Six were group entries and one was an individual entry registered in Maceió.",
+        "analysis": "Group entries mean that each participant's payment depends on their share. The results also require distinguishing the jackpot from the total distributed across other prize tiers.",
+        "counterpoint": "The results do not establish how many individuals received prizes and offer no guarantee of returns on future lottery entries.",
+        "slug": "seven-tickets-share-r-905-million-mega-da-virada-jackpot-2027-01-01"
+      },
+      "es": {
+        "title": "SIETE APUESTAS REPARTEN R$ 905 MILLONES DE LA MEGA DA VIRADA",
+        "subtitle": "El sorteo de la edición de 2026 se celebró el 1 de enero en São Paulo; seis boletos ganadores eran colectivos.",
+        "facts": "Caixa Econômica Federal celebró en São Paulo el 1 de enero de 2027 el sorteo de la Mega da Virada de 2026. Según Radioagência Nacional y UOL, siete apuestas repartirán aproximadamente R$ 905 millones, con unos R$ 129,3 millones por boleto ganador. Seis eran apuestas colectivas y una individual, registrada en Maceió.",
+        "analysis": "Las apuestas colectivas implican que el importe recibido por cada participante depende de su cuota. También es necesario distinguir el premio principal del total distribuido en las demás categorías.",
+        "counterpoint": "El resultado no permite determinar cuántas personas recibieron premios individualmente ni garantiza rendimientos en futuras apuestas.",
+        "slug": "siete-apuestas-reparten-r-905-millones-de-la-mega-da-virada-2027-01-01"
+      },
+      "firstSeen": "2027-01-01T23:00:29-03:00"
+    },
+    {
       "id": "rio-apagao-39-mil-imoveis-aneel-2027-01-01",
       "date": "2027-01-01",
       "category": "BRASIL",
