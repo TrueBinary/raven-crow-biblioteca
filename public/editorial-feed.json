@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "petrobras-reduz-querosene-aviacao-20-9-2027-01-01",
+      "date": "2027-01-01",
+      "category": "ECONOMIA",
+      "title": "PETROBRAS REDUZ EM 20,9% O PREÇO DO QUEROSENE DE AVIAÇÃO",
+      "subtitle": "Reajuste de janeiro diminui em R$ 1,41 por litro o preço médio cobrado das distribuidoras.",
+      "facts": "A Petrobras reduziu, em 1º de janeiro de 2027, o preço médio do querosene de aviação (QAV) vendido às distribuidoras no Brasil. Segundo comunicado da companhia, o recuo foi de 20,9% frente a dezembro, equivalente a R$ 1,41 por litro. A empresa informou também que confirmou os volumes solicitados para janeiro.",
+      "analysis": "A redução pode aliviar os custos de abastecimento das companhias aéreas, conforme os contratos com seus fornecedores. O efeito sobre as tarifas dependerá também da concorrência, da demanda e dos demais custos operacionais.",
+      "counterpoint": "O reajuste não determina o preço final do combustível nos aeroportos nem garante passagens mais baratas. A redução anunciada se refere à comercialização da Petrobras com distribuidoras.",
+      "sources": [
+        {
+          "name": "Agência Petrobras",
+          "url": "https://agencia.petrobras.com.br/w/negocio/novos-pre%C3%A7os-de-venda-de-querosene-de-avia%C3%A7%C3%A3o-da-petrobras-para-as-distribuidoras-a-partir-de-1%C2%BA-de-janeiro-de-2027"
+        }
+      ],
+      "en": {
+        "title": "PETROBRAS CUTS JET FUEL PRICE BY 20.9%",
+        "subtitle": "January adjustment lowers the average price charged to distributors by R$1.41 per liter.",
+        "facts": "On January 1, 2027, Petrobras lowered the average price of aviation kerosene (QAV) sold to distributors in Brazil. According to the company, the decrease was 20.9% from December, equivalent to R$1.41 per liter. Petrobras also confirmed the volumes requested for January.",
+        "analysis": "The reduction could ease airline fueling costs, depending on supplier contracts. The effect on fares will also depend on competition, demand and other operating costs.",
+        "counterpoint": "The adjustment does not determine final airport fuel prices or guarantee cheaper tickets. The announced reduction applies to Petrobras sales to distributors.",
+        "slug": "petrobras-cuts-jet-fuel-price-by-20-9-2027-01-01"
+      },
+      "es": {
+        "title": "PETROBRAS REDUCE UN 20,9% EL PRECIO DEL QUEROSENO DE AVIACIÓN",
+        "subtitle": "El ajuste de enero reduce en R$ 1,41 por litro el precio medio cobrado a las distribuidoras.",
+        "facts": "Petrobras redujo el 1 de enero de 2027 el precio medio del queroseno de aviación (QAV) vendido a las distribuidoras en Brasil. Según la compañía, la caída fue del 20,9% respecto a diciembre, equivalente a R$ 1,41 por litro. Petrobras también confirmó los volúmenes solicitados para enero.",
+        "analysis": "La reducción podría aliviar los costes de abastecimiento de las aerolíneas, según sus contratos con proveedores. El efecto sobre las tarifas dependerá también de la competencia, la demanda y otros costes operativos.",
+        "counterpoint": "El ajuste no determina el precio final del combustible en los aeropuertos ni garantiza billetes más baratos. La reducción anunciada corresponde a las ventas de Petrobras a distribuidoras.",
+        "slug": "petrobras-reduce-un-20-9-el-precio-del-queroseno-de-aviacion-2027-01-01"
+      }
+    },
+    {
       "id": "mega-da-virada-905-milhoes-sete-apostas-2027-01-01",
       "date": "2027-01-01",
       "category": "BRASIL",
