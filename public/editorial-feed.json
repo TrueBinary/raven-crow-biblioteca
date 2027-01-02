@@ -305,6 +305,42 @@
       "firstSeen": "2027-01-01T08:58:23.000Z"
     },
     {
+      "id": "governo-prorroga-biometria-beneficios-junho-2027-2026-12-31",
+      "date": "2026-12-31",
+      "category": "BRASIL",
+      "title": "GOVERNO ADIA EXIGÊNCIA DE BIOMETRIA PARA DETERMINADOS BENEFÍCIOS SOCIAIS",
+      "subtitle": "Dispensa temporária vai até 30 de junho de 2027 e não abrange novos pedidos de aposentadoria.",
+      "facts": "Entraram em vigor no Brasil, em 31 de dezembro de 2026, novas regras federais para o cadastro biométrico de beneficiários sociais e previdenciários. Segundo o Ministério da Gestão e da Inovação em Serviços Públicos, a dispensa para públicos contemplados foi estendida até 30 de junho de 2027, e registros de bases alternativas coletados até essa data poderão ser aceitos até 30 de junho de 2028. O ministério informa que 70 milhões de carteiras de identidade nacionais já foram emitidas.",
+      "analysis": "A transição dá mais tempo a famílias elegíveis ao Bolsa Família e a requerentes de benefícios como salário-maternidade, salário-paternidade e pensão por morte. A emissão gratuita da primeira via da Carteira de Identidade Nacional (CIN) oferece uma forma de regularização.",
+      "counterpoint": "A dispensa não é universal: novos pedidos de aposentadoria e do Benefício de Prestação Continuada (BPC) não estão abrangidos pela nova exceção. Os cidadãos devem verificar as condições específicas do benefício e os canais oficiais.",
+      "sources": [
+        {
+          "name": "Ministério da Gestão e da Inovação em Serviços Públicos",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/governo-do-brasil-amplia-prazos-para-exigencia-de-cadastro-biometrico-em-beneficios-sociais"
+        },
+        {
+          "name": "Ministério da Previdência Social",
+          "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/varios-beneficios-do-inss-seguem-sem-a-exigencia-de-biometria-ate-30-de-junho-de-2027"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL POSTPONES BIOMETRIC REQUIREMENT FOR CERTAIN SOCIAL BENEFITS",
+        "subtitle": "Temporary exemption lasts until June 30, 2027, and excludes new retirement claims.",
+        "facts": "New federal biometric registration rules for social and pension benefit recipients took effect in Brazil on December 31, 2026. According to the Ministry of Management and Innovation in Public Services, the exemption for eligible groups was extended until June 30, 2027, and alternative database records collected by that date may be accepted until June 30, 2028. The ministry reports that 70 million national identity cards have been issued.",
+        "analysis": "The transition gives eligible Bolsa Família households and applicants for benefits such as maternity pay, paternity pay and survivor pensions more time. The free initial issuance of the National Identity Card (CIN) provides a way to comply.",
+        "counterpoint": "The exemption is not universal: new retirement and Continuous Cash Benefit (BPC) claims are not covered by the new exception. Citizens should check benefit-specific conditions and official channels.",
+        "slug": "brazil-postpones-biometric-requirement-for-certain-social-benefits-2026-12-31"
+      },
+      "es": {
+        "title": "BRASIL APLAZA LA EXIGENCIA DE BIOMETRÍA PARA DETERMINADAS PRESTACIONES SOCIALES",
+        "subtitle": "La exención temporal dura hasta el 30 de junio de 2027 y excluye nuevas solicitudes de jubilación.",
+        "facts": "El 31 de diciembre de 2026 entraron en vigor en Brasil nuevas reglas federales de registro biométrico para beneficiarios sociales y previsionales. Según el Ministerio de Gestión e Innovación en Servicios Públicos, la exención para los grupos contemplados se amplió hasta el 30 de junio de 2027 y los registros de bases alternativas recogidos hasta esa fecha podrán aceptarse hasta el 30 de junio de 2028. El ministerio informa que ya se han emitido 70 millones de documentos nacionales de identidad.",
+        "analysis": "La transición concede más tiempo a las familias elegibles para Bolsa Família y a los solicitantes de prestaciones como maternidad, paternidad y pensión por fallecimiento. La primera expedición gratuita del Documento Nacional de Identidad (CIN) permite regularizar el registro.",
+        "counterpoint": "La exención no es universal: las nuevas solicitudes de jubilación y de la Prestación de Pago Continuado (BPC) no están incluidas en la nueva excepción. Los ciudadanos deben consultar las condiciones específicas de cada prestación y los canales oficiales.",
+        "slug": "brasil-aplaza-la-exigencia-de-biometria-para-determinadas-prestaciones-sociales-2026-12-31"
+      }
+    },
+    {
       "id": "anvisa-ype-detergentes-desinfetantes-janeiro-2025-2026-12-31",
       "date": "2026-12-31",
       "category": "SAÚDE",
