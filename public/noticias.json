@@ -29,15 +29,32 @@
         "subtitle": "Temporary exemption lasts until June 30, 2027, and excludes new retirement claims.",
         "facts": "New federal biometric registration rules for social and pension benefit recipients took effect in Brazil on December 31, 2026. According to the Ministry of Management and Innovation in Public Services, the exemption for eligible groups was extended until June 30, 2027, and alternative database records collected by that date may be accepted until June 30, 2028. The ministry reports that 70 million national identity cards have been issued.",
         "analysis": "The transition gives eligible Bolsa Família households and applicants for benefits such as maternity pay, paternity pay and survivor pensions more time. The free initial issuance of the National Identity Card (CIN) provides a way to comply.",
-        "counterpoint": "The exemption is not universal: new retirement and Continuous Cash Benefit (BPC) claims are not covered by the new exception. Citizens should check benefit-specific conditions and official channels."
+        "counterpoint": "The exemption is not universal: new retirement and Continuous Cash Benefit (BPC) claims are not covered by the new exception. Citizens should check benefit-specific conditions and official channels.",
+        "photo_captions": {
+          "1": "Fingerprint reader in a government building in Brazil, photo published in 2009; file image illustrating biometrics, not current benefit enrollment."
+        }
       },
       "es": {
         "title": "BRASIL APLAZA LA EXIGENCIA DE BIOMETRÍA PARA DETERMINADAS PRESTACIONES SOCIALES",
         "subtitle": "La exención temporal dura hasta el 30 de junio de 2027 y excluye nuevas solicitudes de jubilación.",
         "facts": "El 31 de diciembre de 2026 entraron en vigor en Brasil nuevas reglas federales de registro biométrico para beneficiarios sociales y previsionales. Según el Ministerio de Gestión e Innovación en Servicios Públicos, la exención para los grupos contemplados se amplió hasta el 30 de junio de 2027 y los registros de bases alternativas recogidos hasta esa fecha podrán aceptarse hasta el 30 de junio de 2028. El ministerio informa que ya se han emitido 70 millones de documentos nacionales de identidad.",
         "analysis": "La transición concede más tiempo a las familias elegibles para Bolsa Família y a los solicitantes de prestaciones como maternidad, paternidad y pensión por fallecimiento. La primera expedición gratuita del Documento Nacional de Identidad (CIN) permite regularizar el registro.",
-        "counterpoint": "La exención no es universal: las nuevas solicitudes de jubilación y de la Prestación de Pago Continuado (BPC) no están incluidas en la nueva excepción. Los ciudadanos deben consultar las condiciones específicas de cada prestación y los canales oficiales."
-      }
+        "counterpoint": "La exención no es universal: las nuevas solicitudes de jubilación y de la Prestación de Pago Continuado (BPC) no están incluidas en la nueva excepción. Los ciudadanos deben consultar las condiciones específicas de cada prestación y los canales oficiales.",
+        "photo_captions": {
+          "1": "Lector de huellas digitales en un edificio público de Brasil, foto publicada en 2009; imagen de archivo para ilustrar la biometría, no el registro actual de prestaciones."
+        }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Fingerprint_scanner_identification.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC BY-SA 3.0",
+          "credit": "Rachmaninoff",
+          "source_article": "https://commons.wikimedia.org/wiki/File:Fingerprint_scanner_identification.jpg",
+          "caption": "Leitor de impressões digitais em prédio público no Brasil, fotografia publicada em 2009; imagem de arquivo para contextualizar a biometria, não o cadastro atual de benefícios."
+        }
+      ]
     },
     {
       "id": "petrobras-reduz-querosene-aviacao-20-9-2027-01-01",
@@ -59,15 +76,32 @@
         "subtitle": "January adjustment lowers the average price charged to distributors by R$1.41 per liter.",
         "facts": "On January 1, 2027, Petrobras lowered the average price of aviation kerosene (QAV) sold to distributors in Brazil. According to the company, the decrease was 20.9% from December, equivalent to R$1.41 per liter. Petrobras also confirmed the volumes requested for January.",
         "analysis": "The reduction could ease airline fueling costs, depending on supplier contracts. The effect on fares will also depend on competition, demand and other operating costs.",
-        "counterpoint": "The adjustment does not determine final airport fuel prices or guarantee cheaper tickets. The announced reduction applies to Petrobras sales to distributors."
+        "counterpoint": "The adjustment does not determine final airport fuel prices or guarantee cheaper tickets. The announced reduction applies to Petrobras sales to distributors.",
+        "photo_captions": {
+          "1": "Aircraft refueling at Congonhas Airport, São Paulo, in May 2022; file photo, not the 2027 price cut."
+        }
       },
       "es": {
         "title": "PETROBRAS REDUCE UN 20,9% EL PRECIO DEL QUEROSENO DE AVIACIÓN",
         "subtitle": "El ajuste de enero reduce en R$ 1,41 por litro el precio medio cobrado a las distribuidoras.",
         "facts": "Petrobras redujo el 1 de enero de 2027 el precio medio del queroseno de aviación (QAV) vendido a las distribuidoras en Brasil. Según la compañía, la caída fue del 20,9% respecto a diciembre, equivalente a R$ 1,41 por litro. Petrobras también confirmó los volúmenes solicitados para enero.",
         "analysis": "La reducción podría aliviar los costes de abastecimiento de las aerolíneas, según sus contratos con proveedores. El efecto sobre las tarifas dependerá también de la competencia, la demanda y otros costes operativos.",
-        "counterpoint": "El ajuste no determina el precio final del combustible en los aeropuertos ni garantiza billetes más baratos. La reducción anunciada corresponde a las ventas de Petrobras a distribuidoras."
-      }
+        "counterpoint": "El ajuste no determina el precio final del combustible en los aeropuertos ni garantiza billetes más baratos. La reducción anunciada corresponde a las ventas de Petrobras a distribuidoras.",
+        "photo_captions": {
+          "1": "Repostaje de un avión en Congonhas, São Paulo, en mayo de 2022; foto de archivo, no muestra la reducción de precio de 2027."
+        }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Congonhas_Airport%2C_Sao_Paulo%2C_Brazil_-_plane_refueling.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC BY-SA 4.0",
+          "credit": "Lou Fernando",
+          "source_article": "https://commons.wikimedia.org/wiki/File:Congonhas_Airport,_Sao_Paulo,_Brazil_-_plane_refueling.jpg",
+          "caption": "Abastecimento de avião em Congonhas, São Paulo, em maio de 2022; foto de arquivo, não registra a redução de preço de 2027."
+        }
+      ]
     },
     {
       "id": "mega-da-virada-905-milhoes-sete-apostas-2027-01-01",
@@ -93,15 +127,32 @@
         "subtitle": "The 2026 edition was drawn on January 1 in São Paulo; six winning tickets were group entries.",
         "facts": "Caixa Econômica Federal held the 2026 Mega da Virada draw in São Paulo on January 1, 2027. According to Radioagência Nacional and UOL, seven tickets will share approximately R$905 million, with about R$129.3 million per winning ticket. Six were group entries and one was an individual entry registered in Maceió.",
         "analysis": "Group entries mean that each participant's payment depends on their share. The results also require distinguishing the jackpot from the total distributed across other prize tiers.",
-        "counterpoint": "The results do not establish how many individuals received prizes and offer no guarantee of returns on future lottery entries."
+        "counterpoint": "The results do not establish how many individuals received prizes and offer no guarantee of returns on future lottery entries.",
+        "photo_captions": {
+          "1": "File photo: a lottery shop in Brasília, June 2011; the amount on the sign does not correspond to the 2026 Mega da Virada prize."
+        }
       },
       "es": {
         "title": "SIETE APUESTAS REPARTEN R$ 905 MILLONES DE LA MEGA DA VIRADA",
         "subtitle": "El sorteo de la edición de 2026 se celebró el 1 de enero en São Paulo; seis boletos ganadores eran colectivos.",
         "facts": "Caixa Econômica Federal celebró en São Paulo el 1 de enero de 2027 el sorteo de la Mega da Virada de 2026. Según Radioagência Nacional y UOL, siete apuestas repartirán aproximadamente R$ 905 millones, con unos R$ 129,3 millones por boleto ganador. Seis eran apuestas colectivas y una individual, registrada en Maceió.",
         "analysis": "Las apuestas colectivas implican que el importe recibido por cada participante depende de su cuota. También es necesario distinguir el premio principal del total distribuido en las demás categorías.",
-        "counterpoint": "El resultado no permite determinar cuántas personas recibieron premios individualmente ni garantiza rendimientos en futuras apuestas."
-      }
+        "counterpoint": "El resultado no permite determinar cuántas personas recibieron premios individualmente ni garantiza rendimientos en futuras apuestas.",
+        "photo_captions": {
+          "1": "Foto de archivo: una lotería en Brasilia, junio de 2011; el importe del cartel no corresponde al premio de la Mega da Virada de 2026."
+        }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Loteria_Mega-Sena_%282011%29.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC BY 3.0/br",
+          "credit": "Wilson Dias/Abr",
+          "source_article": "https://commons.wikimedia.org/wiki/File:Loteria_Mega-Sena_(2011).jpg",
+          "caption": "Foto de arquivo: casa lotérica em Brasília, junho de 2011; o valor no cartaz não corresponde ao prêmio da Mega da Virada de 2026."
+        }
+      ]
     },
     {
       "id": "rio-apagao-39-mil-imoveis-aneel-2027-01-01",
@@ -127,15 +178,32 @@
         "subtitle": "Outages persist during a heatwave; the electricity regulator plans an inspection from January 5 to 7.",
         "facts": "On January 1, 2027, Rio de Janeiro continued to experience power outages amid intense heat. According to SBT News, Light's dashboard showed 39,527 affected customer connections at 4:14 p.m., including over 19,000 in Copacabana. Agência Brasil reported that some residents had been without electricity for more than 48 hours. The National Electric Energy Agency (Aneel) announced an on-site inspection from January 5 to 7, according to SBT News.",
         "analysis": "Prolonged outages compromise food and medicine refrigeration, business operations and household thermal comfort. The inspection may clarify whether the utility's investments and contingency plans were adequate.",
-        "counterpoint": "Totals vary according to when the dashboard is consulted. Light attributes some outages to emergency safety work and says it has deployed crews and generators. The inspection has not yet established definitive responsibility."
+        "counterpoint": "Totals vary according to when the dashboard is consulted. Light attributes some outages to emergency safety work and says it has deployed crews and generators. The inspection has not yet established definitive responsibility.",
+        "photo_captions": {
+          "1": "Urban view with utility lines in Rio de Janeiro, June 2023; file photo, no confirmed link to the current outages."
+        }
       },
       "es": {
         "title": "RÍO TIENE MÁS DE 39.000 INMUEBLES SIN LUZ Y EL REGULADOR PREPARA UNA INSPECCIÓN",
         "subtitle": "Los cortes persisten durante una ola de calor; el regulador eléctrico prevé una inspección del 5 al 7 de enero.",
         "facts": "El 1 de enero de 2027, Río de Janeiro seguía sufriendo cortes eléctricos en medio del calor intenso. Según SBT News, el panel de Light registraba 39.527 suministros afectados a las 16:14, más de 19.000 en Copacabana. Agência Brasil informó de vecinos sin electricidad desde hacía más de 48 horas. La Agencia Nacional de Energía Eléctrica (Aneel) anunció una inspección presencial del 5 al 7 de enero, según SBT News.",
         "analysis": "Los cortes prolongados comprometen la refrigeración de alimentos y medicamentos, la actividad comercial y el confort térmico de los hogares. La inspección podría aclarar si las inversiones y los planes de contingencia de la empresa fueron suficientes.",
-        "counterpoint": "Las cifras varían según la hora de consulta del panel. Light atribuye parte de los cortes a intervenciones urgentes de seguridad y afirma haber movilizado equipos y generadores. La inspección aún no determina responsabilidades definitivas."
-      }
+        "counterpoint": "Las cifras varían según la hora de consulta del panel. Light atribuye parte de los cortes a intervenciones urgentes de seguridad y afirma haber movilizado equipos y generadores. La inspección aún no determina responsabilidades definitivas.",
+        "photo_captions": {
+          "1": "Vista urbana con líneas eléctricas en Río de Janeiro, junio de 2023; foto de archivo, sin relación comprobada con los cortes actuales."
+        }
+      },
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Dense_urban_neighborhood_and_high-rise_buildings_in_Rio_de_Janeiro%2C_Brazil.jpg/1280px-Dense_urban_neighborhood_and_high-rise_buildings_in_Rio_de_Janeiro%2C_Brazil.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC0",
+          "credit": "Wilfredo Rodríguez (Wilfredor)",
+          "source_article": "https://commons.wikimedia.org/wiki/File:Dense_urban_neighborhood_and_high-rise_buildings_in_Rio_de_Janeiro,_Brazil.jpg",
+          "caption": "Vista urbana com rede elétrica no Rio de Janeiro, em junho de 2023; foto de arquivo, sem relação comprovada com as interrupções atuais."
+        }
+      ]
     },
     {
       "id": "salvador-desabamento-reveillon-blue-praia-2027-01-01",
@@ -165,15 +233,32 @@
         "subtitle": "Civil Defense investigates deterioration and overloading at a bar in Rio Vermelho; the premises have been closed.",
         "facts": "A structure at Blue Praia Bar in Salvador, Bahia, collapsed during a New Year's Eve party on December 31, 2026. Doctor Maria Luisa Gama Andrade, 27, died. UOL reported ten injuries and five transfers to the State General Hospital by the Mobile Emergency Care Service (Samu); Folha de S.Paulo reported 12 injuries. Jornal Correio reported that Civil Defense identified signs of corrosion and considers overloading a preliminary hypothesis. The premises were closed.",
         "analysis": "The accident highlights the importance of maintaining structures exposed to sea air and inspecting venues that accommodate large crowds. The closure protects customers and workers while authorities assess the building's safety.",
-        "counterpoint": "The definitive cause requires forensic examination. The discrepancy in injury totals remains unresolved. The venue said the party was licensed and its emergency team was activated; this does not establish responsibility for the collapse."
+        "counterpoint": "The definitive cause requires forensic examination. The discrepancy in injury totals remains unresolved. The venue said the party was licensed and its emergency team was activated; this does not establish responsibility for the collapse.",
+        "photo_captions": {
+          "1": "Buracão Beach in Rio Vermelho, Salvador, in 2016, the area where the venue is located; file photo, not the collapse."
+        }
       },
       "es": {
         "title": "DERRUMBE EN FIESTA DE FIN DE AÑO EN SALVADOR MATA A MÉDICA Y DEJA HERIDOS",
         "subtitle": "Defensa Civil investiga el deterioro y la sobrecarga de una estructura en Río Vermelho; el local fue clausurado.",
         "facts": "Una estructura del Blue Praia Bar, en Salvador, Bahía, cedió durante una fiesta de fin de año el 31 de diciembre de 2026. La médica Maria Luisa Gama Andrade, de 27 años, murió. Según UOL, diez personas resultaron heridas y cinco fueron trasladadas al Hospital General del Estado por el Servicio de Atención Móvil de Urgencia (Samu); Folha de S.Paulo informó de 12 heridos. Jornal Correio señaló que Defensa Civil detectó signos de corrosión y considera la sobrecarga una hipótesis preliminar. El local fue clausurado.",
         "analysis": "El accidente destaca la importancia del mantenimiento de estructuras expuestas al ambiente marino y de la inspección de locales que reciben grandes multitudes. La clausura protege a clientes y trabajadores mientras las autoridades evalúan la seguridad del inmueble.",
-        "counterpoint": "La causa definitiva depende de un peritaje. La discrepancia en las cifras de heridos sigue sin aclararse. El establecimiento afirmó que la fiesta tenía licencia y que activó su equipo de emergencias; esto no determina la responsabilidad por el derrumbe."
-      }
+        "counterpoint": "La causa definitiva depende de un peritaje. La discrepancia en las cifras de heridos sigue sin aclararse. El establecimiento afirmó que la fiesta tenía licencia y que activó su equipo de emergencias; esto no determina la responsabilidad por el derrumbe.",
+        "photo_captions": {
+          "1": "Playa de Buracão, en Rio Vermelho, Salvador, en 2016, zona donde se ubica el local; foto de archivo, no muestra el derrumbe."
+        }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Praia_do_Burac%C3%A3o%2C_Salvador.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC BY-SA 3.0",
+          "credit": "Willemarcel",
+          "source_article": "https://commons.wikimedia.org/wiki/File:Praia_do_Burac%C3%A3o,_Salvador.jpg",
+          "caption": "Praia do Buracão, no Rio Vermelho, Salvador, em 2016, região onde fica o estabelecimento; foto de arquivo, não mostra o desabamento."
+        }
+      ]
     },
     {
       "id": "arraial-do-cabo-buscas-tres-pescadores-2027-01-01",
@@ -1092,15 +1177,32 @@
         "subtitle": "Funds committed in 2026 include the purchase of 1,948 vehicles and police modernization.",
         "facts": "Brazil's Ministry of Justice announced in Brasília on December 30, 2026, that BRL 1.8 billion had been set aside for public security investment in 2027. According to the ministry, BRL 693.3 million will fund the purchase of 1,948 vehicles for the states. The funds were committed in 2026 and will be administered by the new Ministry of Public Security.",
         "analysis": "Fleet renewal may improve vehicle availability for state police forces. Allocating resources between federal and state authorities will require coordination to address local needs.",
-        "counterpoint": "A budget commitment does not mean equipment has been delivered. Security outcomes will depend on procurement, fleet maintenance and evaluation."
+        "counterpoint": "A budget commitment does not mean equipment has been delivered. Security outcomes will depend on procurement, fleet maintenance and evaluation.",
+        "photo_captions": {
+          "1": "Palace of Justice, ministerial headquarters in Brasília, April 2015; file photo, not the announcement of 2027 funding."
+        }
       },
       "es": {
         "title": "BRASIL RESERVA 1.800 MILLONES DE REALES PARA SEGURIDAD PÚBLICA EN 2027",
         "subtitle": "Los fondos comprometidos en 2026 incluyen la compra de 1.948 vehículos y la modernización policial.",
         "facts": "El Ministerio de Justicia de Brasil anunció en Brasilia el 30 de diciembre de 2026 la reserva de 1.800 millones de reales para inversiones en seguridad pública en 2027. Según el ministerio, 693,3 millones de reales financiarán la compra de 1.948 vehículos para los estados. Los fondos se comprometieron en 2026 y serán administrados por el nuevo Ministerio de Seguridad Pública.",
         "analysis": "La renovación de las flotas puede mejorar la disponibilidad de vehículos para las policías estatales. La distribución de recursos entre la Unión y los estados exigirá coordinación para atender las necesidades locales.",
-        "counterpoint": "El compromiso presupuestario no equivale a la entrega de equipos. Los resultados dependerán de las compras, el mantenimiento de las flotas y la evaluación de sus efectos."
-      }
+        "counterpoint": "El compromiso presupuestario no equivale a la entrega de equipos. Los resultados dependerán de las compras, el mantenimiento de las flotas y la evaluación de sus efectos.",
+        "photo_captions": {
+          "1": "Palacio de Justicia, sede ministerial en Brasilia, abril de 2015; foto de archivo, no muestra el anuncio de fondos para 2027."
+        }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Pal%C3%A1cio_da_Justi%C3%A7a_em_Bras%C3%ADlia.JPG",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC BY-SA 4.0",
+          "credit": "Joehawkins",
+          "source_article": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_da_Justi%C3%A7a_em_Bras%C3%ADlia.JPG",
+          "caption": "Palácio da Justiça, sede ministerial em Brasília, em abril de 2015; foto de arquivo, não registra o anúncio de verbas para 2027."
+        }
+      ]
     },
     {
       "id": "cgu-ocde-ia-ouvidorias-2026-12-30",
@@ -1126,15 +1228,32 @@
         "subtitle": "CGU initiatives join an international observatory of artificial intelligence policies.",
         "facts": "Brazil's Office of the Comptroller General (CGU) announced on December 30, 2026, that the Organisation for Economic Co-operation and Development (OECD) had selected three artificial intelligence initiatives. The projects analyze trends, detect unusual changes in submission volumes and connect reports to public services. In a December 10 statement, the CGU said more than 3,000 agencies and entities use Fala.BR.",
         "analysis": "Automated analysis may help managers identify recurring problems and direct resources toward services with greater demand. Its usefulness depends on data quality and the ability to turn alerts into action.",
-        "counterpoint": "Inclusion in the observatory does not establish productivity or service quality gains. Human oversight, data protection and error assessment remain necessary."
+        "counterpoint": "Inclusion in the observatory does not establish productivity or service quality gains. Human oversight, data protection and error assessment remain necessary.",
+        "photo_captions": {
+          "1": "Darcy Ribeiro building, CGU headquarters in Brasília, 2013; file photo, not the OECD selection of projects."
+        }
       },
       "es": {
         "title": "LA OCDE SELECCIONA TRES PROYECTOS DE IA DE LAS OFICINAS DE ATENCIÓN CIUDADANA BRASILEÑAS",
         "subtitle": "Las iniciativas de la CGU se incorporan a un observatorio internacional de políticas de inteligencia artificial.",
         "facts": "La Contraloría General de la Unión (CGU) anunció el 30 de diciembre de 2026 en Brasil la selección de tres iniciativas de inteligencia artificial por la Organización para la Cooperación y el Desarrollo Económicos (OCDE). Los proyectos analizan tendencias, detectan cambios inusuales en el volumen de comunicaciones y vinculan los relatos con servicios públicos. En un comunicado del 10 de diciembre, la CGU informó que más de 3.000 organismos y entidades utilizan Fala.BR.",
         "analysis": "El análisis automatizado puede ayudar a identificar problemas recurrentes y dirigir recursos hacia servicios con mayor demanda. Su utilidad depende de la calidad de los datos y de la capacidad de convertir alertas en acciones.",
-        "counterpoint": "La inclusión en el observatorio no demuestra mejoras de productividad ni de calidad de atención. La supervisión humana, la protección de datos y la evaluación de errores siguen siendo necesarias."
-      }
+        "counterpoint": "La inclusión en el observatorio no demuestra mejoras de productividad ni de calidad de atención. La supervisión humana, la protección de datos y la evaluación de errores siguen siendo necesarias.",
+        "photo_captions": {
+          "1": "Edificio Darcy Ribeiro, sede de la CGU en Brasilia, 2013; foto de archivo, no representa la selección de proyectos de la OCDE."
+        }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Sede_da_CGU.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC BY-SA 4.0",
+          "credit": "Ascom/CGU",
+          "source_article": "https://commons.wikimedia.org/wiki/File:Sede_da_CGU.jpg",
+          "caption": "Edifício Darcy Ribeiro, sede da CGU em Brasília, em 2013; foto de arquivo, não representa a seleção dos projetos pela OCDE."
+        }
+      ]
     },
     {
       "id": "brasil-lei-alerta-pri-desaparecidos-2026-12-30",
@@ -1282,7 +1401,10 @@
         "subtitle": "Net formal employment growth from January through November remains positive at 1.248 million jobs.",
         "facts": "Brazil's Ministry of Labor and Employment released November 2026 results from the New General Register of Employed and Unemployed Workers (Novo Caged) on Wednesday, December 30. The country lost 12,751 net jobs during the month, while the January–November total reached 1,248,384 net jobs, a 2.65% increase, according to the ministry.",
         "analysis": "The contrast between the monthly and cumulative results shows that formal employment growth was uneven throughout the year. Construction and industry lost jobs in November, while commerce and services posted net gains.",
-        "counterpoint": "A single month's result may reflect seasonal factors and does not establish a recession trend on its own. The register tracks formal employment relationships and does not directly measure unemployment across the population."
+        "counterpoint": "A single month's result may reflect seasonal factors and does not establish a recession trend on its own. The register tracks formal employment relationships and does not directly measure unemployment across the population.",
+        "photo_captions": {
+          "1": "Distribution of employment record books in Brasília on May 1, 2007; file photo, not the November 2026 jobs survey."
+        }
       },
       "es": {
         "category": "ECONOMÍA",
@@ -1290,8 +1412,22 @@
         "subtitle": "El saldo acumulado de enero a noviembre sigue siendo positivo, con 1,248 millones de puestos.",
         "facts": "El Ministerio de Trabajo y Empleo de Brasil publicó este miércoles 30 de diciembre los resultados de noviembre de 2026 del Nuevo Registro General de Empleados y Desempleados (Novo Caged). El país perdió 12.751 puestos netos en el mes, mientras que el acumulado de enero a noviembre alcanzó 1.248.384 empleos, un aumento del 2,65%, según el ministerio.",
         "analysis": "El contraste entre el resultado mensual y el acumulado muestra que el crecimiento del empleo formal fue desigual durante el año. La construcción y la industria perdieron puestos en noviembre, mientras que el comercio y los servicios registraron saldos positivos.",
-        "counterpoint": "El resultado de un solo mes puede reflejar factores estacionales y no demuestra por sí solo una tendencia recesiva. El registro sigue los vínculos laborales formales y no mide directamente el desempleo de toda la población."
-      }
+        "counterpoint": "El resultado de un solo mes puede reflejar factores estacionales y no demuestra por sí solo una tendencia recesiva. El registro sigue los vínculos laborales formales y no mide directamente el desempleo de toda la población.",
+        "photo_captions": {
+          "1": "Entrega de cartillas laborales en Brasilia el 1 de mayo de 2007; foto de archivo, no muestra el informe de empleo de noviembre de 2026."
+        }
+      },
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Carteiradetrabalho.jpg",
+          "slot": 1,
+          "uso_liberado": true,
+          "license": "CC BY 3.0/br",
+          "credit": "Marcello Casal Jr/ABr",
+          "source_article": "https://commons.wikimedia.org/wiki/File:Carteiradetrabalho.jpg",
+          "caption": "Distribuição de carteiras de trabalho em Brasília em 1º de maio de 2007; foto de arquivo, não retrata o levantamento de empregos de novembro de 2026."
+        }
+      ]
     },
     {
       "id": "brasil-calendario-federal-feriados-2027-2026-12-30",
