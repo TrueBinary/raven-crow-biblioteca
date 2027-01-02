@@ -2,9 +2,39 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2027-01-02T10:03:35.000Z",
+  "updatedAt": "2027-01-02T11:56:39.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "brasil-abre-mercados-agro-quatro-paises-2026-12-31",
+      "date": "2026-12-31",
+      "category": "ECONOMIA",
+      "title": "BRASIL ABRE NOVOS MERCADOS AGROPECUÁRIOS EM QUATRO PAÍSES",
+      "subtitle": "Autorizações na África e na América Central elevam a 742 as aberturas comerciais do agro desde 2023.",
+      "facts": "Em 31 de dezembro de 2026, o governo brasileiro anunciou a conclusão de negociações sanitárias para exportar novos produtos a quatro países. A Argélia autorizou feno; a Namíbia, malte de cevada; o Gabão, ovos férteis e pintos de um dia; e a Costa Rica, uvas frescas. Segundo o Ministério da Agricultura e Pecuária (Mapa) e o Ministério das Relações Exteriores (MRE), o total de aberturas desde 2023 chegou a 742. Em 2025, a Argélia comprou US$ 2 bilhões em produtos agropecuários brasileiros e a Costa Rica, mais de US$ 137 milhões.",
+      "analysis": "A diversificação oferece oportunidades a produtores de forragens, fornecedores de malte, empresas de genética avícola e fruticultores. Novos destinos podem reduzir a dependência de compradores tradicionais.",
+      "counterpoint": "A autorização sanitária não equivale a contratos ou embarques realizados. O resultado comercial dependerá da demanda, dos custos logísticos e do cumprimento das exigências locais.",
+      "sources": [
+        {
+          "name": "Ministério da Agricultura e Pecuária — nota conjunta Mapa/MRE",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-na-argelia-na-namibia-no-gabao-e-na-costa-rica"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL OPENS NEW AGRICULTURAL MARKETS IN FOUR COUNTRIES",
+        "subtitle": "Approvals in Africa and Central America bring agricultural market openings since 2023 to 742.",
+        "facts": "On December 31, 2026, Brazil announced the completion of sanitary negotiations to export new products to four countries. Algeria approved hay; Namibia, barley malt; Gabon, hatching eggs and day-old chicks; and Costa Rica, fresh grapes. According to the Ministry of Agriculture and Livestock (Mapa) and the Ministry of Foreign Affairs (MRE), market openings since 2023 reached 742. In 2025, Algeria bought US$2 billion in Brazilian agricultural products and Costa Rica more than US$137 million.",
+        "analysis": "Diversification offers opportunities to forage producers, malt suppliers, poultry genetics companies and fruit growers. New destinations may reduce dependence on traditional buyers.",
+        "counterpoint": "Sanitary approval does not amount to signed contracts or completed shipments. Commercial results depend on demand, logistics costs and compliance with local requirements."
+      },
+      "es": {
+        "title": "BRASIL ABRE NUEVOS MERCADOS AGROPECUARIOS EN CUATRO PAÍSES",
+        "subtitle": "Las autorizaciones en África y Centroamérica elevan a 742 las aperturas comerciales del agro desde 2023.",
+        "facts": "El 31 de diciembre de 2026, Brasil anunció la conclusión de negociaciones sanitarias para exportar nuevos productos a cuatro países. Argelia autorizó heno; Namibia, malta de cebada; Gabón, huevos fértiles y pollitos de un día; y Costa Rica, uvas frescas. Según el Ministerio de Agricultura y Ganadería (Mapa) y el Ministerio de Relaciones Exteriores (MRE), las aperturas desde 2023 llegaron a 742. En 2025, Argelia compró productos agropecuarios brasileños por US$ 2.000 millones y Costa Rica por más de US$ 137 millones.",
+        "analysis": "La diversificación ofrece oportunidades a productores de forraje, proveedores de malta, empresas de genética avícola y fruticultores. Los nuevos destinos pueden reducir la dependencia de compradores tradicionales.",
+        "counterpoint": "La autorización sanitaria no equivale a contratos firmados ni a envíos realizados. Los resultados comerciales dependerán de la demanda, los costes logísticos y el cumplimiento de los requisitos locales."
+      }
+    },
     {
       "id": "governo-prorroga-biometria-beneficios-junho-2027-2026-12-31",
       "date": "2026-12-31",
