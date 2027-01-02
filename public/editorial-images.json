@@ -985,7 +985,15 @@
     "sao-paulo-recorde-calor-dezembro-374-2026-12-30": "editorial/photos/sao-paulo-recorde-calor-dezembro-374-2026-12-30.jpg",
     "bc-divida-bruta-836-pib-novembro-2026-12-30": "editorial/photos/bc-divida-bruta-836-pib-novembro-2026-12-30.jpg",
     "ibovespa-fechamento-anual-2026-2026-12-30": "editorial/photos/ibovespa-fechamento-anual-2026-2026-12-30.jpg",
-    "brasil-sancao-lei-streaming-cotas-2026-12-30": "editorial/photos/brasil-sancao-lei-streaming-cotas-2026-12-30.jpg"
+    "brasil-sancao-lei-streaming-cotas-2026-12-30": "editorial/photos/brasil-sancao-lei-streaming-cotas-2026-12-30.jpg",
+    "governo-prorroga-biometria-beneficios-junho-2027-2026-12-31": "editorial/photos/governo-prorroga-biometria-beneficios-junho-2027-2026-12-31.jpg",
+    "petrobras-reduz-querosene-aviacao-20-9-2027-01-01": "editorial/photos/petrobras-reduz-querosene-aviacao-20-9-2027-01-01.jpg",
+    "mega-da-virada-905-milhoes-sete-apostas-2027-01-01": "editorial/photos/mega-da-virada-905-milhoes-sete-apostas-2027-01-01.jpg",
+    "rio-apagao-39-mil-imoveis-aneel-2027-01-01": "editorial/photos/rio-apagao-39-mil-imoveis-aneel-2027-01-01.jpg",
+    "salvador-desabamento-reveillon-blue-praia-2027-01-01": "editorial/photos/salvador-desabamento-reveillon-blue-praia-2027-01-01.jpg",
+    "brasil-seguranca-publica-18-bilhao-2027-2026-12-30": "editorial/photos/brasil-seguranca-publica-18-bilhao-2027-2026-12-30.jpg",
+    "cgu-ocde-ia-ouvidorias-2026-12-30": "editorial/photos/cgu-ocde-ia-ouvidorias-2026-12-30.jpg",
+    "novo-caged-perda-12751-empregos-novembro-2026-12-30": "editorial/photos/novo-caged-perda-12751-empregos-novembro-2026-12-30.jpg"
   },
   "photoVariants": {
     "cmo-creditos-roraima-regra-de-ouro-2026": {
@@ -3135,6 +3143,54 @@
       "srcset": "editorial/photos/brasil-sancao-lei-streaming-cotas-2026-12-30-320.webp 320w, editorial/photos/brasil-sancao-lei-streaming-cotas-2026-12-30-640.webp 640w, editorial/photos/brasil-sancao-lei-streaming-cotas-2026-12-30-960.webp 960w, editorial/photos/brasil-sancao-lei-streaming-cotas-2026-12-30-1280.webp 1280w",
       "width": 1280,
       "height": 883
+    },
+    "governo-prorroga-biometria-beneficios-junho-2027-2026-12-31": {
+      "src": "editorial/photos/governo-prorroga-biometria-beneficios-junho-2027-2026-12-31-1280.webp",
+      "srcset": "editorial/photos/governo-prorroga-biometria-beneficios-junho-2027-2026-12-31-320.webp 320w, editorial/photos/governo-prorroga-biometria-beneficios-junho-2027-2026-12-31-640.webp 640w, editorial/photos/governo-prorroga-biometria-beneficios-junho-2027-2026-12-31-960.webp 960w, editorial/photos/governo-prorroga-biometria-beneficios-junho-2027-2026-12-31-1280.webp 1280w",
+      "width": 1280,
+      "height": 960
+    },
+    "petrobras-reduz-querosene-aviacao-20-9-2027-01-01": {
+      "src": "editorial/photos/petrobras-reduz-querosene-aviacao-20-9-2027-01-01-1280.webp",
+      "srcset": "editorial/photos/petrobras-reduz-querosene-aviacao-20-9-2027-01-01-320.webp 320w, editorial/photos/petrobras-reduz-querosene-aviacao-20-9-2027-01-01-640.webp 640w, editorial/photos/petrobras-reduz-querosene-aviacao-20-9-2027-01-01-960.webp 960w, editorial/photos/petrobras-reduz-querosene-aviacao-20-9-2027-01-01-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
+    "mega-da-virada-905-milhoes-sete-apostas-2027-01-01": {
+      "src": "editorial/photos/mega-da-virada-905-milhoes-sete-apostas-2027-01-01-1280.webp",
+      "srcset": "editorial/photos/mega-da-virada-905-milhoes-sete-apostas-2027-01-01-320.webp 320w, editorial/photos/mega-da-virada-905-milhoes-sete-apostas-2027-01-01-640.webp 640w, editorial/photos/mega-da-virada-905-milhoes-sete-apostas-2027-01-01-960.webp 960w, editorial/photos/mega-da-virada-905-milhoes-sete-apostas-2027-01-01-1280.webp 1280w",
+      "width": 1280,
+      "height": 852
+    },
+    "rio-apagao-39-mil-imoveis-aneel-2027-01-01": {
+      "src": "editorial/photos/rio-apagao-39-mil-imoveis-aneel-2027-01-01-1280.webp",
+      "srcset": "editorial/photos/rio-apagao-39-mil-imoveis-aneel-2027-01-01-320.webp 320w, editorial/photos/rio-apagao-39-mil-imoveis-aneel-2027-01-01-640.webp 640w, editorial/photos/rio-apagao-39-mil-imoveis-aneel-2027-01-01-960.webp 960w, editorial/photos/rio-apagao-39-mil-imoveis-aneel-2027-01-01-1280.webp 1280w",
+      "width": 1280,
+      "height": 787
+    },
+    "salvador-desabamento-reveillon-blue-praia-2027-01-01": {
+      "src": "editorial/photos/salvador-desabamento-reveillon-blue-praia-2027-01-01-1280.webp",
+      "srcset": "editorial/photos/salvador-desabamento-reveillon-blue-praia-2027-01-01-320.webp 320w, editorial/photos/salvador-desabamento-reveillon-blue-praia-2027-01-01-640.webp 640w, editorial/photos/salvador-desabamento-reveillon-blue-praia-2027-01-01-960.webp 960w, editorial/photos/salvador-desabamento-reveillon-blue-praia-2027-01-01-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
+    "brasil-seguranca-publica-18-bilhao-2027-2026-12-30": {
+      "src": "editorial/photos/brasil-seguranca-publica-18-bilhao-2027-2026-12-30-1280.webp",
+      "srcset": "editorial/photos/brasil-seguranca-publica-18-bilhao-2027-2026-12-30-320.webp 320w, editorial/photos/brasil-seguranca-publica-18-bilhao-2027-2026-12-30-640.webp 640w, editorial/photos/brasil-seguranca-publica-18-bilhao-2027-2026-12-30-960.webp 960w, editorial/photos/brasil-seguranca-publica-18-bilhao-2027-2026-12-30-1280.webp 1280w",
+      "width": 1280,
+      "height": 720
+    },
+    "cgu-ocde-ia-ouvidorias-2026-12-30": {
+      "src": "editorial/photos/cgu-ocde-ia-ouvidorias-2026-12-30-1280.webp",
+      "srcset": "editorial/photos/cgu-ocde-ia-ouvidorias-2026-12-30-320.webp 320w, editorial/photos/cgu-ocde-ia-ouvidorias-2026-12-30-640.webp 640w, editorial/photos/cgu-ocde-ia-ouvidorias-2026-12-30-960.webp 960w, editorial/photos/cgu-ocde-ia-ouvidorias-2026-12-30-1280.webp 1280w",
+      "width": 1280,
+      "height": 1920
+    },
+    "novo-caged-perda-12751-empregos-novembro-2026-12-30": {
+      "src": "editorial/photos/novo-caged-perda-12751-empregos-novembro-2026-12-30-1280.webp",
+      "srcset": "editorial/photos/novo-caged-perda-12751-empregos-novembro-2026-12-30-320.webp 320w, editorial/photos/novo-caged-perda-12751-empregos-novembro-2026-12-30-640.webp 640w, editorial/photos/novo-caged-perda-12751-empregos-novembro-2026-12-30-960.webp 960w, editorial/photos/novo-caged-perda-12751-empregos-novembro-2026-12-30-1280.webp 1280w",
+      "width": 1280,
+      "height": 905
     }
   }
 }
