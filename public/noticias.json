@@ -2,9 +2,43 @@
   "schemaVersion": 1,
   "editorial": "O Corvo Investigador",
   "edition": "12/11/2026",
-  "updatedAt": "2027-01-02T11:56:39.000Z",
+  "updatedAt": "2027-01-02T15:00:43.000Z",
   "tz": "America/Sao_Paulo",
   "articles": [
+    {
+      "id": "inmet-alerta-tempestades-chuva-litoral-2027-01-02",
+      "date": "2027-01-02",
+      "category": "MEIO AMBIENTE",
+      "title": "INMET ALERTA PARA TEMPORAIS E CHUVA DE ATÉ 100 MM NO LITORAL",
+      "subtitle": "Avisos de 2 de janeiro abrangem várias regiões; trechos de Santa Catarina, Paraná e São Paulo têm alerta laranja.",
+      "facts": "Neste sábado (2), o Instituto Nacional de Meteorologia (Inmet) mantém avisos de tempestade em diversas regiões brasileiras e de chuva acumulada no litoral de Santa Catarina, Paraná e sul de São Paulo. Segundo a Agência Brasil, o aviso laranja prevê até 100 milímetros de chuva nessas áreas, enquanto os avisos de tempestade indicam até 50 milímetros ao dia. A cobertura dos avisos amarelos varia entre os levantamentos publicados na sexta-feira e no sábado.",
+      "analysis": "A chuva sobre solos já úmidos pode aumentar o risco de alagamentos e deslizamentos, afetando moradores e viajantes do feriado. É importante acompanhar os comunicados locais da Defesa Civil.",
+      "counterpoint": "Os volumes são previsões, não medições de chuva efetivamente registrada. Os avisos abrangem áreas específicas, podem mudar e não significam que todos os municípios de um estado serão atingidos.",
+      "sources": [
+        {
+          "name": "Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados"
+        },
+        {
+          "name": "UOL / Agência Estado",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2027/01/02/inmet-alerta-para-tempestades-em-ao-menos-24-estados-neste-sabado.amp.htm"
+        }
+      ],
+      "en": {
+        "title": "BRAZIL WEATHER SERVICE WARNS OF STORMS AND UP TO 100 MM OF COASTAL RAIN",
+        "subtitle": "January 2 warnings cover several regions; parts of Santa Catarina, Paraná and São Paulo are under an orange alert.",
+        "facts": "On Saturday, January 2, Brazil’s National Institute of Meteorology (Inmet) maintained storm warnings across several regions and accumulated rainfall warnings along the coast of Santa Catarina, Paraná and southern São Paulo. According to Agência Brasil, the orange warning forecasts up to 100 millimeters of rain there, while storm warnings indicate up to 50 millimeters per day. The coverage of yellow warnings differs between reports published on Friday and Saturday.",
+        "analysis": "Rain falling on already wet soil may increase flood and landslide risks, affecting residents and holiday travelers. Local civil defense updates are important.",
+        "counterpoint": "These amounts are forecasts, not observed rainfall. Warnings cover specific areas, may change and do not mean every municipality in a state will be affected."
+      },
+      "es": {
+        "title": "INMET ALERTA DE TORMENTAS Y LLUVIAS DE HASTA 100 MM EN EL LITORAL",
+        "subtitle": "Los avisos del 2 de enero abarcan varias regiones; zonas de Santa Catarina, Paraná y São Paulo están en alerta naranja.",
+        "facts": "Este sábado 2 de enero, el Instituto Nacional de Meteorología (Inmet) de Brasil mantiene avisos de tormentas en varias regiones y de lluvia acumulada en el litoral de Santa Catarina, Paraná y el sur de São Paulo. Según Agência Brasil, la alerta naranja prevé hasta 100 milímetros de lluvia en esas zonas, mientras que los avisos de tormentas indican hasta 50 milímetros diarios. La cobertura de los avisos amarillos varía entre los informes publicados el viernes y el sábado.",
+        "analysis": "La lluvia sobre suelos ya húmedos puede elevar el riesgo de inundaciones y deslizamientos, afectando a residentes y viajeros. Conviene seguir los comunicados locales de Defensa Civil.",
+        "counterpoint": "Los volúmenes son previsiones, no mediciones de lluvia registrada. Los avisos abarcan zonas específicas, pueden cambiar y no implican que todos los municipios de un estado resulten afectados."
+      }
+    },
     {
       "id": "brasil-abre-mercados-agro-quatro-paises-2026-12-31",
       "date": "2026-12-31",
